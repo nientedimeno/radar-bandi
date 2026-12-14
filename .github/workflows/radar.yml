@@ -1,0 +1,39 @@
+name: radar-bandi
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  push:
+    branches: [main]
+    paths: ["radar/**", "config/**", "requirements.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Esegui radar
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mkdir -p output
+          python -m radar.main 2>&1 | tee output/ultimo-log.txt
+      - name: Salva risultati
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add output
+          git diff --cached --quiet || git commit -m "Risultati radar"
+          git pull --rebase origin main
+          git push
