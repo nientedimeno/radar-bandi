@@ -1,0 +1,39 @@
+"""Configurazione del radar: regioni, parole chiave, esclusioni."""
+
+REGIONI = {"Campania", "Puglia", "Lazio", "Basilicata", "Calabria", "Molise", "Abruzzo"}
+
+# Parole cercate nel testo completo degli atti su ANAC (ricerca esatta, non fuzzy)
+PAROLE_RICERCA = [
+    "animazione", "intrattenimento", "spettacolo", "spettacoli", "organizzazione eventi",
+    "organizzazione di eventi", "evento", "eventi", "festival", "concerto", "concerti",
+    "artisti di strada", "buskers", "natale", "natalizio", "natalizie", "natalizi", "capodanno",
+    "carnevale", "notte bianca", "scenografia", "scenografie", "allestimento", "allestimenti",
+    "service audio", "impianto audio", "service luci", "gonfiabili", "street marketing",
+    "guerrilla marketing", "marketing esperienziale", "convention", "congresso", "premiazione",
+    "cerimonia", "cena di gala", "rassegna", "parata", "villaggio di natale", "luminarie",
+    "segreteria organizzativa", "estate", "cartellone", "installazione artistica",
+]
+
+CPV_RICERCA = [
+    "79952000", "79952100", "79953000", "79954000", "79950000", "79951000", "79956000",
+    "79342200", "92000000", "92300000", "92312000", "92331210", "92340000", "92370000",
+]
+
+# Segnali positivi (per il pre-filtro, prima dell'AI)
+POSITIVI = [
+    "animazion", "intratteniment", "spettacol", "event", "festival", "concert", "artisti di strada",
+    "busker", "natal", "capodanno", "carnevale", "notte bianca", "scenograf", "allestiment",
+    "service audio", "audio", "luci", "gonfiabil", "street marketing", "guerrilla", "esperienzial",
+    "convention", "congress", "premiazion", "cerimoni", "gala", "rassegna", "parata", "villaggio",
+    "luminari", "segreteria organizzativa", "cartellone", "installazion", "manifestazioni culturali",
+    "promozione turistica", "promozione del territorio",
+]
+
+# Esclusioni nette
+ESCLUSIONI = [
+    "centro estivo", "centri estivi", "ludoteca", "ludoteche", "animazione territoriale",
+    "animatore digitale", "socio-educativ", "socio educativ", "mensa", "refezione",
+    "lavori di", "manutenzione strad", "farmac", "vigilanza armata", "pulizi", "rifiuti",
+    "trasporto scolastico", "formazione del personale", "eventi avversi", "eventi sismici",
+    "evento sismico", "eventi meteo", "eventi calamitosi", "evento calamitoso",
+]

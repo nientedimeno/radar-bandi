@@ -1,10 +1,12 @@
-"""Radar bandi - diagnostica 5: struttura completa dei dati ANAC e payload MEPA."""
+"""Radar bandi - esecuzione: raccolta ANAC, filtro regioni e pre-filtro di settore."""
 import json
 import os
-import re
+import time
 from datetime import date, datetime, timedelta, timezone
 
 import requests
+
+from radar import anac, config, istat
 
 S = requests.Session()
 S.headers.update({
@@ -12,73 +14,99 @@ S.headers.update({
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "it-IT,it;q=0.9",
 })
-OUT = {}
-ANAC = "https://pubblicitalegale.anticorruzione.it/api/v0"
+
+GIORNI = int(os.environ.get("RADAR_GIORNI", "30"))
 
 
-def it(d):
-    return d.strftime("%d/%m/%Y")
+def regione_di(rec, mappa):
+    for luogo in rec.get("luoghi") or []:
+        r = mappa.get(istat.norm(luogo))
+        if r:
+            return r
+    ente = istat.norm(rec.get("ente"))
+    for prefisso in ("COMUNE DI ", "CITTA DI ", "COMUNE "):
+        if ente.startswith(prefisso):
+            r = mappa.get(ente[len(prefisso):].strip())
+            if r:
+                return r
+    return None
 
 
-def contesti(testo, chiave, n=4, ampiezza=1200):
-    res = []
-    for m in re.finditer(re.escape(chiave), testo):
-        a = max(0, m.start() - ampiezza)
-        res.append(testo[a:m.end() + ampiezza])
-        if len(res) >= n:
-            break
-    return res
-
-
-def anac():
-    ieri = date.today() - timedelta(days=1)
-    res = {}
-    # bandi di un giorno (schede usate dalla sezione Bandi del portale)
-    p = {"dataPubblicazioneStart": it(ieri), "dataPubblicazioneEnd": it(ieri), "page": 0, "size": 100,
-         "codiceScheda": "1,3,5a,5b,6,8b,10"}
-    r = S.get(ANAC + "/avvisi", params=p, timeout=90)
-    j = r.json() if r.ok else {}
-    res["bandi_ieri"] = {"stato": r.status_code, "totalElements": j.get("totalElements"), "totalPages": j.get("totalPages"),
-                         "chiavi": list(j.keys())}
-    if j.get("content"):
-        res["esempio_bando_completo"] = j["content"][0]
-    # tutti gli avvisi di un giorno (anche avvisi e affidamenti)
-    p2 = {"dataPubblicazioneStart": it(ieri), "dataPubblicazioneEnd": it(ieri), "page": 0, "size": 5}
-    r2 = S.get(ANAC + "/avvisi", params=p2, timeout=90)
-    j2 = r2.json() if r2.ok else {}
-    res["tutti_ieri"] = {"stato": r2.status_code, "totalElements": j2.get("totalElements")}
-    # ricerca full text
-    inizio = date.today() - timedelta(days=30)
-    for nome, extra in {
-        "kw": {"keywords": "animazione"},
-        "cpv": {"cpv": "79952000"},
-    }.items():
-        q = {"dataPubblicazioneStart": it(inizio), "dataPubblicazioneEnd": it(date.today()), "page": 0, "size": 8,
-             "sortField": "dataPubblicazione", "sortDirection": "desc", **extra}
-        r3 = S.get(ANAC + "/avvisi-full-text-search", params=q, timeout=90)
-        res["fulltext_" + nome] = {"stato": r3.status_code, "anteprima": r3.text[:2500]}
-    return res
-
-
-def mepa():
-    js = S.get("https://www.acquistinretepa.it/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js", timeout=60).text
-    ctx = contesti(js, "paginazione", 4) + contesti(js, "GET_ALTRI_BANDI_URL", 4, 1500)
-    prova = {"isArchive": False, "idt": 0, "orderBy": "dataPubblicazione",
-             "paginazione": {"numeroPagina": 0, "dimensionePagina": 10}}
-    r = S.post("https://www.acquistinretepa.it/publicservices/vetrineservices/getAltriBandiRdoAperte", json=prova, timeout=60)
-    return {"contesti_js": ctx, "prova": {"stato": r.status_code, "anteprima": r.text[:1500]}}
+def prefiltro(rec):
+    testo = " ".join([rec.get("titolo") or "", rec.get("descrizione") or "",
+                      " ".join(l.get("descrizione") or "" for l in rec.get("lotti") or []),
+                      " ".join(rec.get("cpv") or [])]).lower()
+    escl = [e for e in config.ESCLUSIONI if e in testo]
+    pos = [p for p in config.POSITIVI if p in testo]
+    return pos, escl
 
 
 def main():
+    t0 = time.time()
     os.makedirs("output", exist_ok=True)
-    for nome, fn in [("anac", anac), ("mepa", mepa)]:
-        try:
-            OUT[nome] = fn()
-        except Exception as e:  # noqa: BLE001
-            OUT[nome] = {"errore": str(e)[:400]}
-        print(nome, "fatto")
-    with open("output/diagnostica5.json", "w", encoding="utf-8") as f:
-        json.dump({"eseguito": datetime.now(timezone.utc).isoformat(), **OUT}, f, ensure_ascii=False, indent=2)
+    fine = date.today()
+    inizio = fine - timedelta(days=GIORNI)
+    print(f"Periodo: {inizio} -> {fine}")
+
+    mappa = istat.carica(S)
+    print(f"Comuni ISTAT caricati: {len(mappa)}")
+
+    grezzi = {}
+    conteggi = {}
+    for kw in config.PAROLE_RICERCA:
+        res = anac.cerca(S, inizio, fine, keywords=kw)
+        conteggi["kw:" + kw] = len(res)
+        for a in res:
+            grezzi[a.get("idAvviso")] = a
+        print(f"  parola '{kw}': {len(res)}")
+    for c in config.CPV_RICERCA:
+        res = anac.cerca(S, inizio, fine, cpv=c)
+        conteggi["cpv:" + c] = len(res)
+        for a in res:
+            grezzi[a.get("idAvviso")] = a
+        print(f"  cpv {c}: {len(res)}")
+    print(f"Atti unici raccolti in Italia: {len(grezzi)}")
+
+    record = [anac.normalizza(a) for a in grezzi.values()]
+    nelle_regioni, senza_regione = [], 0
+    for rec in record:
+        reg = regione_di(rec, mappa)
+        rec["regione"] = reg
+        if reg is None:
+            senza_regione += 1
+        if reg in config.REGIONI:
+            pos, escl = prefiltro(rec)
+            rec["segnali"], rec["esclusioni"] = pos, escl
+            rec["aperto"] = anac.aperto(rec)
+            nelle_regioni.append(rec)
+
+    opportunita = [r for r in nelle_regioni if r["aperto"] and r["segnali"] and not r["esclusioni"]]
+    intelligence = [r for r in nelle_regioni if not r["aperto"] and r["segnali"] and not r["esclusioni"]]
+    scartati = [r for r in nelle_regioni if r["esclusioni"] or not r["segnali"]]
+    opportunita.sort(key=lambda r: r.get("scadenza") or "9999")
+
+    riepilogo = {
+        "eseguito": datetime.now(timezone.utc).isoformat(),
+        "periodo": [inizio.isoformat(), fine.isoformat()],
+        "atti_italia": len(record),
+        "senza_regione": senza_regione,
+        "nelle_7_regioni": len(nelle_regioni),
+        "opportunita_aperte": len(opportunita),
+        "affidamenti_e_altri_atti_del_settore": len(intelligence),
+        "scartati_prefiltro": len(scartati),
+        "per_regione": {reg: sum(1 for r in opportunita if r["regione"] == reg) for reg in sorted(config.REGIONI)},
+        "conteggi_ricerche": conteggi,
+        "secondi": round(time.time() - t0),
+    }
+    with open("output/riepilogo.json", "w", encoding="utf-8") as f:
+        json.dump(riepilogo, f, ensure_ascii=False, indent=2)
+    with open("output/opportunita.json", "w", encoding="utf-8") as f:
+        json.dump(opportunita, f, ensure_ascii=False, indent=1)
+    with open("output/settore_altri_atti.json", "w", encoding="utf-8") as f:
+        json.dump(intelligence, f, ensure_ascii=False, indent=1)
+    with open("output/scartati_campione.json", "w", encoding="utf-8") as f:
+        json.dump(scartati[:150], f, ensure_ascii=False, indent=1)
+    print(json.dumps({k: v for k, v in riepilogo.items() if k != "conteggi_ricerche"}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
