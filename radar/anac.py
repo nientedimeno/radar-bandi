@@ -1,52 +1,58 @@
 """Lettore della piattaforma ANAC di pubblicita legale (api/v0)."""
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 API = "https://pubblicitalegale.anticorruzione.it/api/v0"
 DETTAGLIO = "https://pubblicitalegale.anticorruzione.it/bandi/"
+LIMITE = 100  # risultati massimi restituiti da ANAC per singola ricerca
 
 
 def _it(d):
     return d.strftime("%d/%m/%Y")
 
 
-def cerca(sessione, inizio, fine, keywords=None, cpv=None, max_pagine=15, size=100, log=print):
-    """Restituisce gli atti grezzi che corrispondono a una parola chiave o a un CPV."""
-    visti, risultati = set(), []
-    token = None
-    for pagina in range(max_pagine):
-        p = {"dataPubblicazioneStart": _it(inizio), "dataPubblicazioneEnd": _it(fine), "page": pagina,
-             "size": size, "sortField": "dataPubblicazione", "sortDirection": "desc",
-             "atlasFuzzySearchEnabled": "false"}
-        if keywords:
-            p["keywords"] = keywords
-        if cpv:
-            p["cpv"] = cpv
-        if token:
-            p["paginationToken"] = token
-        for tentativo in range(3):
-            try:
-                r = sessione.get(API + "/avvisi-full-text-search", params=p, timeout=90)
-                break
-            except Exception as e:  # noqa: BLE001
-                log(f"  errore rete ({e.__class__.__name__}), riprovo")
-                time.sleep(5)
-        else:
-            break
-        if not r.ok:
-            log(f"  {keywords or cpv}: stato {r.status_code} {r.text[:200]}")
-            break
-        contenuto = (r.json() or {}).get("content") or []
-        nuovi = [a for a in contenuto if a.get("idAvviso") not in visti]
-        for a in nuovi:
-            visti.add(a.get("idAvviso"))
-        risultati.extend(nuovi)
-        totale = int(contenuto[0].get("count") or 0) if contenuto else 0
-        if not nuovi or len(contenuto) < size or len(risultati) >= totale:
-            break
-        token = contenuto[-1].get("paginationToken")
-        time.sleep(0.5)
-    return risultati
+def _una_ricerca(sessione, inizio, fine, keywords=None, cpv=None, log=print):
+    p = {"dataPubblicazioneStart": _it(inizio), "dataPubblicazioneEnd": _it(fine), "page": 0,
+         "size": LIMITE, "sortField": "dataPubblicazione", "sortDirection": "desc",
+         "atlasFuzzySearchEnabled": "false"}
+    if keywords:
+        p["keywords"] = keywords
+    if cpv:
+        p["cpv"] = cpv
+    for _ in range(3):
+        try:
+            r = sessione.get(API + "/avvisi-full-text-search", params=p, timeout=90)
+            if r.ok:
+                return (r.json() or {}).get("content") or []
+            log(f"  {keywords or cpv} {inizio}..{fine}: stato {r.status_code} {r.text[:150]}")
+            if r.status_code < 500:
+                return []
+        except Exception as e:  # noqa: BLE001
+            log(f"  errore rete ({e.__class__.__name__}), riprovo")
+        time.sleep(4)
+    return []
+
+
+def cerca(sessione, inizio, fine, keywords=None, cpv=None, log=print, _troncati=None):
+    """Ricerca completa: se un intervallo supera il limite di ANAC lo divide a meta, ricorsivamente."""
+    risultati = _una_ricerca(sessione, inizio, fine, keywords, cpv, log)
+    time.sleep(0.3)
+    if len(risultati) < LIMITE:
+        return risultati
+    if inizio >= fine:
+        log(f"  ATTENZIONE: '{keywords or cpv}' il {inizio} supera {LIMITE} risultati in un solo giorno")
+        if _troncati is not None:
+            _troncati.append(f"{keywords or cpv} {inizio}")
+        return risultati
+    meta = inizio + timedelta(days=(fine - inizio).days // 2)
+    a = cerca(sessione, inizio, meta, keywords, cpv, log, _troncati)
+    b = cerca(sessione, meta + timedelta(days=1), fine, keywords, cpv, log, _troncati)
+    visti, uniti = set(), []
+    for x in a + b:
+        if x.get("idAvviso") not in visti:
+            visti.add(x.get("idAvviso"))
+            uniti.append(x)
+    return uniti
 
 
 def normalizza(a):
@@ -71,6 +77,8 @@ def normalizza(a):
                 "termine": it.get("termine_invito") or it.get("termine_ricezione") or it.get("termine_ricezione_offerte"),
                 "link": it.get("documenti_di_gara_link"),
                 "natura": it.get("natura_principale"),
+                "aggiudicatari": [s.get("denominazione") for ag in (it.get("aggiudicatari_ad") or [])
+                                  for s in (ag.get("soggetti") or []) if s.get("denominazione")],
             })
             link_doc = link_doc or it.get("documenti_di_gara_link") or ""
     scadenza = a.get("dataScadenza") or next((l["termine"] for l in lotti if l.get("termine")), None)
@@ -89,22 +97,29 @@ def normalizza(a):
         "cig": [l["cig"] for l in lotti if l.get("cig")],
         "cpv": sorted({l["cpv"] for l in lotti if l.get("cpv")}),
         "luoghi": sorted({l["luogo_istat"] for l in lotti if l.get("luogo_istat")}),
+        "aggiudicatari": sorted({x for l in lotti for x in l.get("aggiudicatari") or []}),
         "lotti": lotti,
         "link_documenti": link_doc,
         "link_anac": DETTAGLIO + str(a.get("idAvviso")),
     }
 
 
+def _data(s):
+    s = (s or "").strip()
+    try:
+        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            d = datetime.fromisoformat(s[:10] + "T23:59:00")
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d
+
+
 def aperto(rec, oggi=None):
     """True se l'atto ha una scadenza futura (opportunita ancora aperta)."""
     oggi = oggi or datetime.now(timezone.utc)
-    s = rec.get("scadenza")
-    if not s:
-        return False
-    try:
-        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
-        if d.tzinfo is None:
-            d = d.replace(tzinfo=timezone.utc)
-        return d >= oggi
-    except ValueError:
-        return False
+    d = _data(rec.get("scadenza"))
+    return bool(d and d >= oggi)

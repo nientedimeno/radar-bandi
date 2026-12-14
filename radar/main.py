@@ -51,20 +51,17 @@ def main():
     mappa = istat.carica(S)
     print(f"Comuni ISTAT caricati: {len(mappa)}")
 
-    grezzi = {}
-    conteggi = {}
-    for kw in config.PAROLE_RICERCA:
-        res = anac.cerca(S, inizio, fine, keywords=kw)
-        conteggi["kw:" + kw] = len(res)
+    grezzi, conteggi, troncati = {}, {}, []
+    ricerche = [("kw", k) for k in config.PAROLE_RICERCA] + [("cpv", c) for c in config.CPV_RICERCA]
+    for tipo, valore in ricerche:
+        if tipo == "kw":
+            res = anac.cerca(S, inizio, fine, keywords=valore, _troncati=troncati)
+        else:
+            res = anac.cerca(S, inizio, fine, cpv=valore, _troncati=troncati)
+        conteggi[f"{tipo}:{valore}"] = len(res)
         for a in res:
             grezzi[a.get("idAvviso")] = a
-        print(f"  parola '{kw}': {len(res)}")
-    for c in config.CPV_RICERCA:
-        res = anac.cerca(S, inizio, fine, cpv=c)
-        conteggi["cpv:" + c] = len(res)
-        for a in res:
-            grezzi[a.get("idAvviso")] = a
-        print(f"  cpv {c}: {len(res)}")
+        print(f"  {tipo} '{valore}': {len(res)}")
     print(f"Atti unici raccolti in Italia: {len(grezzi)}")
 
     record = [anac.normalizza(a) for a in grezzi.values()]
@@ -85,6 +82,10 @@ def main():
     scartati = [r for r in nelle_regioni if r["esclusioni"] or not r["segnali"]]
     opportunita.sort(key=lambda r: r.get("scadenza") or "9999")
 
+    tipologie = {}
+    for r in nelle_regioni:
+        tipologie[r.get("tipologia")] = tipologie.get(r.get("tipologia"), 0) + 1
+
     riepilogo = {
         "eseguito": datetime.now(timezone.utc).isoformat(),
         "periodo": [inizio.isoformat(), fine.isoformat()],
@@ -95,6 +96,8 @@ def main():
         "affidamenti_e_altri_atti_del_settore": len(intelligence),
         "scartati_prefiltro": len(scartati),
         "per_regione": {reg: sum(1 for r in opportunita if r["regione"] == reg) for reg in sorted(config.REGIONI)},
+        "tipologie_nelle_regioni": tipologie,
+        "ricerche_troncate": troncati,
         "conteggi_ricerche": conteggi,
         "secondi": round(time.time() - t0),
     }
