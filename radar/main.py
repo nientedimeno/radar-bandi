@@ -1,4 +1,4 @@
-"""Radar bandi - diagnostica 4: chiamate reali ai servizi dati ANAC PVL e MEPA."""
+"""Radar bandi - diagnostica 5: struttura completa dei dati ANAC e payload MEPA."""
 import json
 import os
 import re
@@ -13,9 +13,14 @@ S.headers.update({
     "Accept-Language": "it-IT,it;q=0.9",
 })
 OUT = {}
+ANAC = "https://pubblicitalegale.anticorruzione.it/api/v0"
 
 
-def contesti(testo, chiave, n=4, ampiezza=900):
+def it(d):
+    return d.strftime("%d/%m/%Y")
+
+
+def contesti(testo, chiave, n=4, ampiezza=1200):
     res = []
     for m in re.finditer(re.escape(chiave), testo):
         a = max(0, m.start() - ampiezza)
@@ -25,57 +30,43 @@ def contesti(testo, chiave, n=4, ampiezza=900):
     return res
 
 
-def breve(r):
-    return {"stato": r.status_code, "tipo": r.headers.get("content-type"), "byte": len(r.content), "anteprima": r.text[:1500]}
-
-
 def anac():
-    base = "https://pubblicitalegale.anticorruzione.it/api/v0"
-    oggi = date.today()
-    inizio = oggi - timedelta(days=7)
-    prove = {}
-    formati = {
-        "iso": (inizio.isoformat(), oggi.isoformat()),
-        "iso_ora": (inizio.isoformat() + "T00:00:00", oggi.isoformat() + "T23:59:59"),
-        "it": (inizio.strftime("%d/%m/%Y"), oggi.strftime("%d/%m/%Y")),
-    }
-    for nome, (a, b) in formati.items():
-        p = {"dataPubblicazioneStart": a, "dataPubblicazioneEnd": b, "page": 0, "size": 5}
-        prove["avvisi_" + nome] = breve(S.get(base + "/avvisi", params=p, timeout=60))
-    p = {"dataPubblicazioneStart": inizio.isoformat(), "dataPubblicazioneEnd": oggi.isoformat(),
-         "page": 0, "size": 5, "cpv": "79952000"}
-    prove["avvisi_cpv"] = breve(S.get(base + "/avvisi", params=p, timeout=60))
-    p = {"dataPubblicazioneStart": inizio.isoformat(), "dataPubblicazioneEnd": oggi.isoformat(),
-         "page": 0, "size": 5, "testo": "animazione", "text": "animazione", "q": "animazione"}
-    prove["full_text"] = breve(S.get(base + "/avvisi-full-text", params=p, timeout=60))
-    # parametri usati dal frontend
-    js = S.get("https://pubblicitalegale.anticorruzione.it/main.e59fdcd1059cbf44.js", timeout=60).text
-    ctx = contesti(js, "getAvvisiFullText", 2) + contesti(js, "dataPubblicazioneStart", 3, 600)
-    return {"prove": prove, "contesti_js": ctx}
+    ieri = date.today() - timedelta(days=1)
+    res = {}
+    # bandi di un giorno (schede usate dalla sezione Bandi del portale)
+    p = {"dataPubblicazioneStart": it(ieri), "dataPubblicazioneEnd": it(ieri), "page": 0, "size": 100,
+         "codiceScheda": "1,3,5a,5b,6,8b,10"}
+    r = S.get(ANAC + "/avvisi", params=p, timeout=90)
+    j = r.json() if r.ok else {}
+    res["bandi_ieri"] = {"stato": r.status_code, "totalElements": j.get("totalElements"), "totalPages": j.get("totalPages"),
+                         "chiavi": list(j.keys())}
+    if j.get("content"):
+        res["esempio_bando_completo"] = j["content"][0]
+    # tutti gli avvisi di un giorno (anche avvisi e affidamenti)
+    p2 = {"dataPubblicazioneStart": it(ieri), "dataPubblicazioneEnd": it(ieri), "page": 0, "size": 5}
+    r2 = S.get(ANAC + "/avvisi", params=p2, timeout=90)
+    j2 = r2.json() if r2.ok else {}
+    res["tutti_ieri"] = {"stato": r2.status_code, "totalElements": j2.get("totalElements")}
+    # ricerca full text
+    inizio = date.today() - timedelta(days=30)
+    for nome, extra in {
+        "kw": {"keywords": "animazione"},
+        "cpv": {"cpv": "79952000"},
+    }.items():
+        q = {"dataPubblicazioneStart": it(inizio), "dataPubblicazioneEnd": it(date.today()), "page": 0, "size": 8,
+             "sortField": "dataPubblicazione", "sortDirection": "desc", **extra}
+        r3 = S.get(ANAC + "/avvisi-full-text-search", params=q, timeout=90)
+        res["fulltext_" + nome] = {"stato": r3.status_code, "anteprima": r3.text[:2500]}
+    return res
 
 
 def mepa():
     js = S.get("https://www.acquistinretepa.it/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js", timeout=60).text
-    ctx = contesti(js, "getAltriBandiRdoAperte", 3) + contesti(js, "vetrina/ricerca", 2)
-    prove = {}
-    base = "https://www.acquistinretepa.it"
-    for metodo, path, corpo in [
-        ("GET", "/publicservices/vetrineservices/getAltriBandiRdoAperte", None),
-        ("POST", "/publicservices/vetrineservices/getAltriBandiRdoAperte", {}),
-        ("POST", "/publicservices/vetrineservices/getAltriBandiRdoAperte", {"tipoBando": "RDO"}),
-        ("POST", "/adi/api/v1/vetrina/ricerca", {}),
-        ("POST", "/adi/api/v1/vetrina/ricerca", {"strumento": "RDO"}),
-    ]:
-        chiave = f"{metodo} {path} {json.dumps(corpo)}"
-        try:
-            if metodo == "GET":
-                r = S.get(base + path, timeout=60)
-            else:
-                r = S.post(base + path, json=corpo, timeout=60)
-            prove[chiave] = breve(r)
-        except Exception as e:  # noqa: BLE001
-            prove[chiave] = {"errore": str(e)[:300]}
-    return {"contesti_js": ctx, "prove": prove}
+    ctx = contesti(js, "paginazione", 4) + contesti(js, "GET_ALTRI_BANDI_URL", 4, 1500)
+    prova = {"isArchive": False, "idt": 0, "orderBy": "dataPubblicazione",
+             "paginazione": {"numeroPagina": 0, "dimensionePagina": 10}}
+    r = S.post("https://www.acquistinretepa.it/publicservices/vetrineservices/getAltriBandiRdoAperte", json=prova, timeout=60)
+    return {"contesti_js": ctx, "prova": {"stato": r.status_code, "anteprima": r.text[:1500]}}
 
 
 def main():
@@ -86,7 +77,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             OUT[nome] = {"errore": str(e)[:400]}
         print(nome, "fatto")
-    with open("output/diagnostica4.json", "w", encoding="utf-8") as f:
+    with open("output/diagnostica5.json", "w", encoding="utf-8") as f:
         json.dump({"eseguito": datetime.now(timezone.utc).isoformat(), **OUT}, f, ensure_ascii=False, indent=2)
 
 
