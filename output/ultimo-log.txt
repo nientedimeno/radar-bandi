@@ -1,84 +1,96 @@
 Periodo: 2026-11-14 -> 2026-12-14
 Comuni ISTAT caricati: 7890
-  parola 'animazione': 100
-  parola 'intrattenimento': 74
-  parola 'spettacolo': 100
-  parola 'spettacoli': 100
-  parola 'organizzazione eventi': 53
-  parola 'organizzazione di eventi': 10
-  parola 'evento': 100
-  parola 'eventi': 100
-  parola 'festival': 100
-  parola 'concerto': 100
-  parola 'concerti': 53
-  parola 'artisti di strada': 8
-  parola 'buskers': 2
-  parola 'natale': 100
-  parola 'natalizio': 100
-  parola 'natalizie': 100
-  parola 'natalizi': 100
-  parola 'capodanno': 100
-  parola 'carnevale': 39
-  parola 'notte bianca': 7
-  parola 'scenografia': 9
-  parola 'scenografie': 14
-  parola 'allestimento': 100
-  parola 'allestimenti': 100
-  parola 'service audio': 35
-  parola 'impianto audio': 32
-  parola 'service luci': 2
-  parola 'gonfiabili': 4
-  parola 'street marketing': 0
-  parola 'guerrilla marketing': 0
-  parola 'marketing esperienziale': 0
-  parola 'convention': 22
-  parola 'congresso': 15
-  parola 'premiazione': 2
-  parola 'cerimonia': 32
-  parola 'cena di gala': 6
-  parola 'rassegna': 100
-  parola 'parata': 3
-  parola 'villaggio di natale': 23
-  parola 'luminarie': 100
-  parola 'segreteria organizzativa': 17
-  parola 'estate': 100
-  parola 'cartellone': 39
-  parola 'installazione artistica': 2
-  cpv 79952000: 100
-  cpv 79952100: 8
-  cpv 79953000: 5
-  cpv 79954000: 1
-  cpv 79950000: 24
-  cpv 79951000: 0
-  cpv 79956000: 14
-  cpv 79342200: 0
-  cpv 92000000: 27
-  cpv 92300000: 6
-  cpv 92312000: 7
-  cpv 92331210: 1
-  cpv 92340000: 0
-  cpv 92370000: 0
-Atti unici raccolti in Italia: 1909
+  kw 'animazione': 183
+  kw 'intrattenimento': 74
+  kw 'spettacolo': 381
+  kw 'spettacoli': 162
+  kw 'organizzazione eventi': 53
+  kw 'organizzazione di eventi': 10
+  kw 'evento': 505
+  kw 'eventi': 1182
+  kw 'festival': 216
+  kw 'concerto': 201
+  kw 'concerti': 53
+  kw 'artisti di strada': 8
+  kw 'buskers': 2
+  kw 'natale': 938
+  kw 'natalizio': 179
+  kw 'natalizie': 1112
+  kw 'natalizi': 295
+  kw 'capodanno': 116
+  kw 'carnevale': 39
+  kw 'notte bianca': 7
+  kw 'scenografia': 9
+  kw 'scenografie': 14
+  kw 'allestimento': 928
+  kw 'allestimenti': 239
+  kw 'service audio': 35
+  kw 'impianto audio': 32
+  kw 'service luci': 2
+  kw 'gonfiabili': 4
+  kw 'street marketing': 0
+  kw 'guerrilla marketing': 0
+  kw 'marketing esperienziale': 0
+  kw 'convention': 22
+  kw 'congresso': 15
+  kw 'premiazione': 2
+  kw 'cerimonia': 32
+  kw 'cena di gala': 6
+  kw 'rassegna': 173
+  kw 'parata': 3
+  kw 'villaggio di natale': 23
+  kw 'luminarie': 1133
+  kw 'segreteria organizzativa': 17
+  kw 'estate': 103
+  kw 'cartellone': 39
+  kw 'installazione artistica': 2
+  cpv '79952000': 101
+  cpv '79952100': 8
+  cpv '79953000': 5
+  cpv '79954000': 1
+  cpv '79950000': 24
+  cpv '79951000': 0
+  cpv '79956000': 14
+  cpv '79342200': 0
+  cpv '92000000': 27
+  cpv '92300000': 6
+  cpv '92312000': 7
+  cpv '92331210': 1
+  cpv '92340000': 0
+  cpv '92370000': 0
+Atti unici raccolti in Italia: 5858
 {
-  "eseguito": "2026-12-14T14:22:11.100473+00:00",
+  "eseguito": "2026-12-14T14:29:36.363810+00:00",
   "periodo": [
     "2026-11-14",
     "2026-12-14"
   ],
-  "atti_italia": 1909,
-  "senza_regione": 40,
-  "nelle_7_regioni": 801,
-  "opportunita_aperte": 5,
-  "affidamenti_e_altri_atti_del_settore": 714,
-  "scartati_prefiltro": 82,
+  "atti_italia": 5858,
+  "senza_regione": 106,
+  "nelle_7_regioni": 2392,
+  "opportunita_aperte": 6,
+  "affidamenti_e_altri_atti_del_settore": 2162,
+  "scartati_prefiltro": 224,
   "per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
     "Campania": 1,
-    "Lazio": 4,
+    "Lazio": 5,
     "Molise": 0,
     "Puglia": 0
   },
-  "secondi": 29
+  "tipologie_nelle_regioni": {
+    "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA": 2256,
+    "AFFIDAMENTI_IN_HOUSE": 9,
+    "RISULTATI": 76,
+    "MODIFICHE_CONTRATTUALI": 23,
+    "BANDI": 16,
+    "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": 7,
+    "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI": 1,
+    "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI": 3,
+    "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": 1
+  },
+  "ricerche_troncate": [],
+  "secondi": 167
 }

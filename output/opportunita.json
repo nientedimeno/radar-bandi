@@ -1,5 +1,49 @@
 [
  {
+  "id": "anac-5afbe822-46b7-4651-b04b-5c273710aa08",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+  "codice_scheda": "P7_1_3",
+  "titolo": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
+  "descrizione": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
+  "ente": "COMUNE DI VITERBO",
+  "pubblicato": "2026-12-04T07:00:00.443+00:00",
+  "scadenza": "2026-12-18T09:00:00.000+00:00",
+  "importo": 195085.23,
+  "cig": [
+   "BE2086899D"
+  ],
+  "cpv": [
+   "Servizi di movimentazione, magazzinaggio e servizi affini"
+  ],
+  "luoghi": [
+   "VITERBO"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE2086899D",
+    "descrizione": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
+    "cpv": "Servizi di movimentazione, magazzinaggio e servizi affini",
+    "importo": 195085.23,
+    "luogo_istat": "VITERBO",
+    "luogo_nuts": "Viterbo",
+    "termine": "2026-12-18T10:00:00+01:00",
+    "link": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06567",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06567",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5afbe822-46b7-4651-b04b-5c273710aa08",
+  "regione": "Lazio",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "anac-e92cd02f-3524-45ad-be08-535378a81080",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
@@ -19,6 +63,7 @@
   "luoghi": [
    "ROMA"
   ],
+  "aggiudicatari": [],
   "lotti": [
    {
     "cig": "BE40B11F9F",
@@ -29,7 +74,8 @@
     "luogo_nuts": "Roma",
     "termine": "2026-12-22T10:30:00Z",
     "link": "https://uniroma1.ubuy.cineca.it/PortaleAppalti/it/homepage.wp",
-    "natura": "Servizi"
+    "natura": "Servizi",
+    "aggiudicatari": []
    }
   ],
   "link_documenti": "https://uniroma1.ubuy.cineca.it/PortaleAppalti/it/homepage.wp",
@@ -62,6 +108,7 @@
   "luoghi": [
    "ROMA"
   ],
+  "aggiudicatari": [],
   "lotti": [
    {
     "cig": "BE19FFAC04",
@@ -72,7 +119,8 @@
     "luogo_nuts": "Roma",
     "termine": "2027-01-05+01:00",
     "link": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
-    "natura": "Servizi"
+    "natura": "Servizi",
+    "aggiudicatari": []
    }
   ],
   "link_documenti": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
@@ -104,6 +152,7 @@
   "luoghi": [
    "ROMA"
   ],
+  "aggiudicatari": [],
   "lotti": [
    {
     "cig": "BDEEC93BD2",
@@ -114,7 +163,8 @@
     "luogo_nuts": "Roma",
     "termine": "2027-01-07+01:00",
     "link": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-    "natura": "Servizi"
+    "natura": "Servizi",
+    "aggiudicatari": []
    }
   ],
   "link_documenti": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
@@ -150,6 +200,7 @@
   "luoghi": [
    "ROMA"
   ],
+  "aggiudicatari": [],
   "lotti": [
    {
     "cig": "BDF58AD124",
@@ -160,7 +211,8 @@
     "luogo_nuts": null,
     "termine": "2027-01-15+01:00",
     "link": "https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20250",
-    "natura": "Servizi"
+    "natura": "Servizi",
+    "aggiudicatari": []
    },
    {
     "cig": "BDF58AE1F7",
@@ -171,7 +223,8 @@
     "luogo_nuts": null,
     "termine": "2027-01-15+01:00",
     "link": "https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20250",
-    "natura": "Servizi"
+    "natura": "Servizi",
+    "aggiudicatari": []
    }
   ],
   "link_documenti": "https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20250",
@@ -211,6 +264,7 @@
   "luoghi": [
    "NAPOLI"
   ],
+  "aggiudicatari": [],
   "lotti": [
    {
     "cig": "BE2879E3EF",
@@ -221,7 +275,8 @@
     "luogo_nuts": "Napoli",
     "termine": "2027-01-18+01:00",
     "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture"
+    "natura": "Forniture",
+    "aggiudicatari": []
    },
    {
     "cig": "BE2879F4C2",
@@ -232,7 +287,8 @@
     "luogo_nuts": "Napoli",
     "termine": "2027-01-18+01:00",
     "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture"
+    "natura": "Forniture",
+    "aggiudicatari": []
    },
    {
     "cig": "BE287A0595",
@@ -243,7 +299,8 @@
     "luogo_nuts": "Napoli",
     "termine": "2027-01-18+01:00",
     "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture"
+    "natura": "Forniture",
+    "aggiudicatari": []
    },
    {
     "cig": "BE287A1668",
@@ -254,7 +311,8 @@
     "luogo_nuts": "Napoli",
     "termine": "2027-01-18+01:00",
     "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture"
+    "natura": "Forniture",
+    "aggiudicatari": []
    },
    {
     "cig": "BE287A273B",
@@ -265,7 +323,8 @@
     "luogo_nuts": "Napoli",
     "termine": "2027-01-18+01:00",
     "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture"
+    "natura": "Forniture",
+    "aggiudicatari": []
    }
   ],
   "link_documenti": "https://www.unina.it/it/w/dsc_erc_2026",
