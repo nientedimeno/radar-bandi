@@ -1,0 +1,181 @@
+{
+  "eseguito": "2026-12-14T14:05:59.902288+00:00",
+  "anac_pvl": {
+    "script": [
+      "runtime.4779a7088a5d8ee3.js",
+      "polyfills.27ff7d1223f13c85.js",
+      "scripts.7273a35a4b7392d6.js",
+      "main.e59fdcd1059cbf44.js"
+    ],
+    "endpoint": [
+      "http://www.w3.org/1998/MathML/",
+      "http://www.w3.org/1999/xhtml",
+      "http://www.w3.org/1999/xlink",
+      "http://www.w3.org/2000/svg",
+      "http://www.w3.org/2000/xmlns/",
+      "http://www.w3.org/XML/1998/namespace",
+      "https://${t}",
+      "https://dati.anticorruzione.it/superset/dashboard/appalti/",
+      "https://dati.anticorruzione.it/superset/dashboard/dettaglio_cig/?cig=",
+      "https://dati.anticorruzione.it/superset/dashboard/dettaglio_cig/?cig=${encodeURIComponent(this.cig)}",
+      "https://g.co/ng/security#xss",
+      "https://img.youtube.com/vi/",
+      "https://portale-servizi.anticorruzione.it",
+      "https://pubblicitalegale.anticorruzione.it/api/v0",
+      "https://www.anticorruzione.it",
+      "https://www.anticorruzione.it/accessibilit%C3%A0",
+      "https://www.anticorruzione.it/amministrazione-trasparente",
+      "https://www.youtube-nocookie.com",
+      "https://www.youtube.com/iframe_api"
+    ]
+  },
+  "anac_opendata": {
+    "stato": 200,
+    "anteprima": "<!DOCTYPE html>\n<!--[if IE 7]> <html lang=\"it\" class=\"ie ie7\"> <![endif]-->\n<!--[if IE 8]> <html lang=\"it\" class=\"ie ie8\"> <![endif]-->\n<!--[if IE 9]> <html lang=\"it\" class=\"ie9\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html lang=\"it\"> <!--<![endif]-->\n  <head>\n    <!--[if lte ie 8]><script type=\"text/"
+  },
+  "empulia": {
+    "errore": "HTTPSConnectionPool(host='www.empulia.it', port=443): Max retries exceeded with url: /tno-a/empulia/SitePages/Home.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.empulia.it', port=443) at 0x7e883c081f70>, 'Connection to www.empulia.it timed out. (connect timeout=90)'))"
+  },
+  "mepa": {
+    "link_utili": [
+      "/eproc2Rdo/#!/appuntiMepa",
+      "/opencms/opencms/chisiamo_strumenti_Gare_in_ASP.html",
+      "/opencms/opencms/vetrina_bandi.html?filter=AB",
+      "/opencms/opencms/vetrina_bandi.html?filter=AQ",
+      "/opencms/opencms/vetrina_bandi.html?filter=CO",
+      "/opencms/opencms/vetrina_bandi.html?filter=ME",
+      "/opencms/opencms/vetrina_bandi.html?filter=RDO",
+      "/opencms/opencms/vetrina_bandi.html?filter=SD",
+      "/opencms/opencms/vetrina_iniziative.html?filter=AQ",
+      "/opencms/opencms/vetrina_iniziative.html?filter=CO",
+      "/opencms/opencms/vetrina_iniziative.html?filter=ME",
+      "/opencms/opencms/vetrina_iniziative.html?filter=SD",
+      "/opencms/piano-gare.html",
+      "/opencms/vetrina_bandi.html",
+      "/opencms/vetrina_iniziative.html"
+    ],
+    "pagine": {
+      "https://www.acquistinretepa.it/eproc2Rdo/#!/appuntiMepa": {
+        "stato": 200,
+        "byte": 312947,
+        "titolo": "Homepage &#124; Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/chisiamo_strumenti_Gare_in_ASP.html": {
+        "stato": 200,
+        "byte": 308533,
+        "titolo": "Gare in ASP &#124; Strumenti | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=AB": {
+        "stato": 200,
+        "byte": 292909,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=AQ": {
+        "stato": 200,
+        "byte": 292909,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=CO": {
+        "stato": 200,
+        "byte": 292910,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=ME": {
+        "stato": 200,
+        "byte": 292908,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO": {
+        "stato": 200,
+        "byte": 292908,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=SD": {
+        "stato": 200,
+        "byte": 292908,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_iniziative.html?filter=AQ": {
+        "stato": 200,
+        "byte": 274871,
+        "titolo": "Iniziative d&#39;acquisto | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_iniziative.html?filter=CO": {
+        "stato": 200,
+        "byte": 274872,
+        "titolo": "Iniziative d&#39;acquisto | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_iniziative.html?filter=ME": {
+        "stato": 200,
+        "byte": 274873,
+        "titolo": "Iniziative d&#39;acquisto | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/opencms/vetrina_iniziative.html?filter=SD": {
+        "stato": 200,
+        "byte": 274872,
+        "titolo": "Iniziative d&#39;acquisto | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/piano-gare.html": {
+        "stato": 200,
+        "byte": 285805,
+        "titolo": "Piano gare | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/vetrina_bandi.html": {
+        "stato": 200,
+        "byte": 292909,
+        "titolo": "Bandi | Acquisti in rete",
+        "cita_rdo_aperte": true
+      },
+      "https://www.acquistinretepa.it/opencms/vetrina_iniziative.html": {
+        "stato": 200,
+        "byte": 274873,
+        "titolo": "Iniziative d&#39;acquisto | Acquisti in rete",
+        "cita_rdo_aperte": true
+      }
+    }
+  },
+  "campania": {
+    "righe_tabella": 7,
+    "esempi": [
+      "Portale gare | Sei qui: &#160; Home Bandi Di Gara",
+      "Tutte le Tipologie Forniture Servizi Lavori Esiti",
+      "Descrizione Tipo Ente Proponente Ente Appaltante Importo Scadenza Dettaglio",
+      "Procedura di gara aperta telematica di rilevanza comunitaria, ai sensi degli artt. 14, 25 e 71 del D.lgs. 36/2023, suddivisa in 2 lotti, per l&rsquo;affidamento triennale dei servizi di vigilanza armata, di reception e custodia presso le sedi della Giunta Regionale della Campania. Bando Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti 19.264.809,35&euro; 18/12/2026 13:00",
+      "Bando Rettificato - Proc 4487/AP/2026_Procedura di gara aperta telematica ai sensi degli artt. 25 e 71 del D.lgs. 36/2023 inerente all&rsquo;affidamento dei lavori relativi agli &ldquo;Interventi di Messa in Sicurezza Operativa della discarica di localit&agrave; Nocecchia, Comune di Sant&rsquo;Arcangelo Trimonte (BN), ai sensi dell&rsquo;art. 240, comma 1, lettera n), del D.Lgs. n. 152/2006 e s.m.i Bando Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti 1.237.360,13&euro; 18/12/2026 13:00",
+      "Procedura di gara aperta telematica, ai sensi degli artt. 25 e 71 del D.lgs. n. 36/2023, finalizzata alla fornitura di mezzi ed attrezzature necessarie per il potenziamento della Colonna Mobile della Protezione Civile della Regione Campania &ndash; CUP B29I25002580006 &ndash; PR FESR 2021/2027 &ndash; Azione 2.4.1, articolata in n. 6 lotti, di cui i Lotti nn. 1, 2, 3, 4 e 6 da aggiudicarsi secondo il criterio del minor prezzo e il Lotto n. 5 secondo il criterio dell&rsquo;offerta economicamente pi&ugrave; vantaggiosa, ai sensi dell&rsquo;art. 108 del D.lgs. n. 36/2023. Bando Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti 8.035.000,00&euro; 15/02/2027 13:00",
+      "Portale Gare Giunta Regionale della Campania (Cod. Fiscale 800.119.906.39) via S. Lucia, 81 - 80132 Napoli – Tel. 081-7964524"
+    ],
+    "link": [
+      "/portalegare/modules/mod_rss_aflink/mod_rss_aflink.php?modalericerca=yes&amp;chiamante=https%3A%2F%2Fpgt.regione.campania.it%2Fportalegare%2Findex.php%2Fbandi%3F&amp;desc_prot=Protocollo&amp;COL_DATA=DtScadenzaBandoTecnical&amp;COL_DESC=Oggetto&amp;COL_PROTOCOLLO=RegistroSistema&amp;FILE_CSS=https://pgt.regione.campania.it/portalegare/templates/aflinktemplate3/css/aflink_style.css?Monday 14th of December 2026 02:05:57 PM&amp;PATH_CSS=https://pgt.regione.campania.it/portalegare/templates/aflinktemplate3/css&amp;hidden_field=&amp;add_field=&amp;TIPO_FILTRO_ENTE=",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=ESITO",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=FORNITURE",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=LAVORI",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=SERVIZI",
+      "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=yes&amp;tipobando="
+    ]
+  },
+  "ted": {
+    "con_data": {
+      "stato": 200,
+      "risposta": "{\"notices\":[{\"publication-number\":\"602124-2026\",\"publication-date\":\"2026-09-01+02:00\",\"buyer-name\":{\"ita\":[\"MELFI\"]},\"links\":{\"xml\":{\"MUL\":\"https://ted.europa.eu/en/notice/602124-2026/xml\"},\"pdf\":{\"BUL\":\"https://ted.europa.eu/bg/notice/602124-2026/pdf\",\"SPA\":\"https://ted.europa.eu/es/notice/602124-2026/pdf\",\"CES\":\"https://ted.europa.eu/cs/notice/602124-2026/pdf\",\"DAN\":\"https://ted.europa.eu/da/notice/602124-2026/pdf\",\"DEU\":\"https://ted.europa.eu/de/notice/602124-2026/pdf\",\"EST\":\"https://ted.europa.eu/et/notice/602124-2026/pdf\",\"ELL\":\"https://ted.europa.eu/el/notice/602124-2026/pdf\",\"ENG\":\"https://ted.europa.eu/en/notice/602124-2026/pdf\",\"FRA\":\"https://ted.europa.eu/fr/notice/602124-2026/pdf\",\"GLE\":\"https://ted.europa.eu/ga/notice/602124-2026/pdf\",\"HRV\":\"https://ted.europa.eu/hr/notice/602124-2026/pdf\",\"ITA\":\"https://ted.europa.eu/it/notice/602124-2026/pdf\",\"LAV\":\"https://ted.europa.eu/lv/notice/602124-2026/pdf\",\"LIT\":\"https://ted.europa.eu/lt/notice/602124-2026/pdf\",\"HUN\":\"https://ted.europa.eu/hu/notice/602124-2026/pdf\",\"MLT\":\"https://ted.europa.eu/mt/notice/602124-2026/pdf\",\"NLD\":\"https://ted.europa.eu/nl/notice/602124-2026/pdf\",\"POL\":\"https://ted.europa.eu/pl/notice/602124-2026/pdf\",\"POR\":\"https://ted.europa.eu/pt/notice/602124-2026/pdf\",\"RON\":\"https://ted.europa.eu/ro/notice/602124-2026/pdf\",\"SLK\":\"https://ted.europa.eu/sk/notice/602124-2026/pdf\",\"SLV\":\"https://ted.europa.eu/sl/notice/602124-2026/pdf\",\"FIN\":\"https://ted.europa.eu/fi/notice/602124-2026/pdf\",\"SWE\":\"https://ted.europa.eu/sv/notice/602124-2026/pdf\"},\"pdfs\":{\"ITA\":\"https://ted.europa.eu/it/notice/602124-2026/pdfs\"},\"html\":{\"BUL\":\"https://ted.europa.eu/bg/notice/-/detail/602124-2026\",\"SPA\":\"https://ted.europa.eu/es/notice/-/detail/602124-2026\",\"CES\":\"https://ted.europa.eu/cs/notice/-/detail/602124-2026\",\"DAN\":\"https://ted.europa.eu/da/notice/-/detail/602124-2026\",\"DEU\":\"https://ted.europa.eu/de/notice/-/detail/602124-2026\",\"EST\":\"https://ted.europa.eu/et/notice/-/detail/602124-2026\",\"ELL\":\"https://ted.europa.eu/el/notice/-/detail/602124-2026\",\"ENG\":\"https://ted.europa.eu/en/notice/-/detail/602124-2026\",\"FRA\":\"https://ted.europa.eu/fr/notice/-/detail/602124-2026\",\"GLE\":\"https://ted.europa.eu/ga/notice/-/detail/602124-2026\",\"HRV\":\"https://ted.europa.eu/hr/notice/-/detail/602124-2026\",\"ITA\":\"https://ted.europa.eu/it/notice/-/detail/602124-2026\",\"LAV\":\"https://ted.europa.eu/lv/notice/-/detail/602124-2026\",\"LIT\":\"https://ted.europa.eu/lt/notice/-/detail/602124-2026\",\"HUN\":\"https://ted.europa.eu/hu/notice/-/detail/602124-2026\",\"MLT\":\"https://ted.europa.eu/mt/notice/-/detail/602124-2026\",\"NLD\":\"https://ted.europa.eu/nl/notice/-/detail/602124-2026\",\"POL\":\"https://ted.europa.eu/pl/notice/-/detail/602124-2026\",\"POR\":\"https://ted.europa.eu/pt/notice/-/detail/602124-2026\",\"RON\":\"https://ted.europa.eu/ro/notice/-/detail/602124-2026\",\"SLK\":\"https://ted.europa.eu/sk/notice/-/detail/602124-2026\",\"SLV\":\"https://ted.europa.eu/sl/notice/-/detail/602124-2026\",\"FIN\":\"https://ted.europa.eu/fi/notice/-/d"
+    },
+    "senza_data": {
+      "stato": 200,
+      "risposta": "{\"notices\":[{\"publication-number\":\"437531-2016\",\"publication-date\":\"2016-12-13+01:00\",\"buyer-name\":{\"ita\":[\"Scabec SpA a socio unico\"]},\"links\":{\"xml\":{\"MUL\":\"https://ted.europa.eu/en/notice/437531-2016/xml\"},\"pdf\":{\"BUL\":\"https://ted.europa.eu/bg/notice/437531-2016/pdf\",\"SPA\":\"https://ted.europa.eu/es/notice/437531-2016/pdf\",\"CES\":\"https://ted.europa.eu/cs/notice/437531-2016/pdf\",\"DAN\":\"https://ted.europa.eu/da/notice/437531-2016/pdf\",\"DEU\":\"https://ted.europa.eu/de/notice/437531-2016/pdf\",\"EST\":\"https://ted.europa.eu/et/notice/437531-2016/pdf\",\"ELL\":\"https://ted.europa.eu/el/notice/437531-2016/pdf\",\"ENG\":\"https://ted.europa.eu/en/notice/437531-2016/pdf\",\"FRA\":\"https://ted.europa.eu/fr/notice/437531-2016/pdf\",\"GLE\":\"https://ted.europa.eu/ga/notice/437531-2016/pdf\",\"HRV\":\"https://ted.europa.eu/hr/notice/437531-2016/pdf\",\"ITA\":\"https://ted.europa.eu/it/notice/437531-2016/pdf\",\"LAV\":\"https://ted.europa.eu/lv/notice/437531-2016/pdf\",\"LIT\":\"https://ted.europa.eu/lt/notice/437531-2016/pdf\",\"HUN\":\"https://ted.europa.eu/hu/notice/437531-2016/pdf\",\"MLT\":\"https://ted.europa.eu/mt/notice/437531-2016/pdf\",\"NLD\":\"https://ted.europa.eu/nl/notice/437531-2016/pdf\",\"POL\":\"https://ted.europa.eu/pl/notice/437531-2016/pdf\",\"POR\":\"https://ted.europa.eu/pt/notice/437531-2016/pdf\",\"RON\":\"https://ted.europa.eu/ro/notice/437531-2016/pdf\",\"SLK\":\"https://ted.europa.eu/sk/notice/437531-2016/pdf\",\"SLV\":\"https://ted.europa.eu/sl/notice/437531-2016/pdf\",\"FIN\":\"https://ted.europa.eu/fi/notice/437531-2016/pdf\",\"SWE\":\"https://ted.europa.eu/sv/notice/437531-2016/pdf\"},\"pdfs\":{\"ITA\":\"https://ted.europa.eu/it/notice/437531-2016/pdfs\"},\"html\":{\"BUL\":\"https://ted.europa.eu/bg/notice/-/detail/437531-2016\",\"SPA\":\"https://ted.europa.eu/es/notice/-/detail/437531-2016\",\"CES\":\"https://ted.europa.eu/cs/notice/-/detail/437531-2016\",\"DAN\":\"https://ted.europa.eu/da/notice/-/detail/437531-2016\",\"DEU\":\"https://ted.europa.eu/de/notice/-/detail/437531-2016\",\"EST\":\"https://ted.europa.eu/et/notice/-/detail/437531-2016\",\"ELL\":\"https://ted.europa.eu/el/notice/-/detail/437531-2016\",\"ENG\":\"https://ted.europa.eu/en/notice/-/detail/437531-2016\",\"FRA\":\"https://ted.europa.eu/fr/notice/-/detail/437531-2016\",\"GLE\":\"https://ted.europa.eu/ga/notice/-/detail/437531-2016\",\"HRV\":\"https://ted.europa.eu/hr/notice/-/detail/437531-2016\",\"ITA\":\"https://ted.europa.eu/it/notice/-/detail/437531-2016\",\"LAV\":\"https://ted.europa.eu/lv/notice/-/detail/437531-2016\",\"LIT\":\"https://ted.europa.eu/lt/notice/-/detail/437531-2016\",\"HUN\":\"https://ted.europa.eu/hu/notice/-/detail/437531-2016\",\"MLT\":\"https://ted.europa.eu/mt/notice/-/detail/437531-2016\",\"NLD\":\"https://ted.europa.eu/nl/notice/-/detail/437531-2016\",\"POL\":\"https://ted.europa.eu/pl/notice/-/detail/437531-2016\",\"POR\":\"https://ted.europa.eu/pt/notice/-/detail/437531-2016\",\"RON\":\"https://ted.europa.eu/ro/notice/-/detail/437531-2016\",\"SLK\":\"https://ted.europa.eu/sk/notice/-/detail/437531-2016\",\"SLV\":\"https://ted.europa.eu/sl/notice/-/detail/437531-2016\",\"FIN\":\"https://ted.euro"
+    }
+  }
+}
