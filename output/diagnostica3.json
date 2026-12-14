@@ -1,0 +1,233 @@
+{
+  "eseguito": "2026-12-14T14:07:13.141777+00:00",
+  "anac": {
+    "main_js": "main.e59fdcd1059cbf44.js",
+    "rotte": [
+      "/avvisi",
+      "/avvisi/",
+      "/bandi",
+      "/bandi/",
+      "/bandi/${t.id}",
+      "/esiti",
+      "/esiti/",
+      "/ricerca-avanzata",
+      "/ricerca-generica"
+    ],
+    "contesti": [
+      "oneEnd=\"\",this.denominazioneSA=\"\",this.cpv=\"\",this.sa=\"\",this.tipologia=null,this.categorie=[],this.operatore=!1,this.importoLottoDa=null,this.importoLottoA=null,this.termineRicezioneDa=\"\",this.termineRicezioneA=\"\",this.codNuts=\"\",this.istat=\"\"}}let Xa=(()=>{class n{constructor(t){this.http=t,this.apiUrl=\"https://pubblicitalegale.anticorruzione.it/api/v0\",console.log(\" BackendServicenew instance\")}getAvvisi(t){return t=this.removeBlankFields(t),console.log(t),this.http.get(`${this.apiUrl}/avvisi`,{params:t}).pipe(Gr(o=>(console.error(\"API Error:\",o),bc(()=>o))))}getAvvisiFullText(t){return t=this.removeBlankFields(t),this.http.get(`${this.apiUrl}/avvisi-full-text`,{params:t}).pipe(Gr(o=>(console.e",
+      "loading),O(1),T(\"ngIf\",i.searchClicked&&!i.loading),O(1),T(\"ngIf\",!i.loading),O(2),T(\"currentPage\",i.currentPage)(\"pageNumbers\",i.totalPages))},dependencies:[yo,ue,xm,qc,Hd,lc,fr,Ss,Vd,Ag,j1,ze],encapsulation:2})}}return n})();function Upt(n,e){if(1&n){const t=Fe();w(0,\"li\")(1,\"div\",16),Yt(\"click\",function(){jn(t);const i=U();return Hn(i.navigate(\"/bandi?dataPubblicazione=\"+i.date))}),w(2,\"div\",17)(3,\"span\",18),Qn(4,19),ct(5,\"translate\"),y(),Jn(),w(6,\"svg\",20),Dt(7,\"use\",21),y()()()()}2&n&&(O(5),Bn(lt(5,1,\"BANDI_E_AVVISI_DI_INDIZIONE\")),Vn(4))}function $pt(n,e){1&n&&(w(0,\"span\")(1,\"div\",22)(2,\"div\",17)(3,\"span\",18),Qn(4,23),ct(5,\"translate\"),y()()()()),2&n&&(O(5),Bn(lt(5,1,\"NESSUN_BANDO\")),Vn(4))}",
+      "aPubblicazione,\"dd/MM/yyyy\"))}}let MPt=(()=>{class n{constructor(t,o,i){this.location=t,this.dialogRef=o,this.data=i,this.elements=[1,2,3],this.root=\"\",this.today=(new Date).toISOString()}ngOnInit(){this.location.path().includes(\"/esiti/\")?this.root=\"esiti\":this.location.path().includes(\"/avvisi/\")?this.root=\"avvisi\":this.location.path().includes(\"/bandi/\")&&(this.root=\"bandi\")}closeDialog(){this.dialogRef.close()}getMetadata(t){return(t?.templates?.at(0)).template.metadata}getNote(t){return(t?.templates?.at(0)).template.note}getTipologia(t){const{section:o}=this.getTemplate(t.codiceScheda);switch(o){case\"avvisi\":return\"ALTRI_AVVISI\";case\"esiti\":return\"ESITO_DI_GARA\";case\"bandi\":return\"BANDO_DI_GA",
+      "],templateTipologia:[],scadenza:[]},this.categorieLavoriHidden=[],this.languages=[],this.currentLanguage=\"IT\",this.aggiudicatariColumns=[\"denominazione\",\"codice_fiscale\"],this.avvisoCronologia=[]}ngOnInit(){this.layoutService.isMobile$.subscribe(t=>{this.isMobile=t,this.changeDetectorRef.markForCheck()}),this.avvisoId=this.location.path().replace(\"/bandi/\",\"\").replace(\"/avvisi/\",\"\").replace(\"/esiti/\",\"\").replace(/\\?.*/,\"\"),this.location.path().includes(\"/esiti/\")?this.root=\"esiti\":this.location.path().includes(\"/avvisi/\")&&(this.root=\"avvisi\"),this.getCategorieLavori(),this.localStorageService.removeItem(\"avvisoDetail\"),this.backend.getAvviso(this.avvisoId).subscribe({next:t=>{this.bando=t,this.se",
+      ",c){this.location=t,this.backend=o,this.notificationService=i,this.breadcrumbService=r,this.route=c,this.avvisoId=\"\",this.bando=null,this.sections=[],this.languages=[],this.currentLanguage=\"IT\"}ngOnInit(){this.route.queryParams.subscribe(t=>{this.currentLanguage=t.language?t.language.toUpperCase():\"IT\"}),this.avvisoId=this.location.path().replace(\"/bandi/\",\"\").replace(\"/avvisi/\",\"\").replace(\"/esiti/\",\"\").replace(\"/json\",\"\"),this.backend.getAvviso(this.avvisoId).subscribe(t=>{this.bando=t,this.setExistingLanguage(),this.setSectionsForCurrentLanguage()})}copyToClipboard(){window.navigator.clipboard.writeText(JSON.stringify(this.sections)),this.notificationService.success(\"Successo!\",\"JSON copiato ne",
+      "==t.avvisi||0==t.avvisi.length),O(1),T(\"ngIf\",t.showResults&&!t.loading&&t.avvisi&&t.avvisi.length>0),O(1),T(\"ngIf\",!t.loading&&t.avvisi&&t.avvisi.length>0)}}const Y0t=[{path:\"\",component:Wut,data:{breadcrumb:[{label:\"HOME\",href:\"/\"}]}},{path:\"bandi\",component:Lpt,data:{breadcrumb:[{label:\"HOME\",href:\"/\"},{label:\"BANDI_E_AVVISI_DI_INDIZIONE\",href:\"/bandi\"}]}},{path:\"esiti\",component:Gpt,data:{breadcrumb:[{label:\"HOME\",href:\"/\"},{label:\"ESITI_DI_GARA\",href:\"/esiti\"}]}},{path:\"avvisi\",component:vpt,data:{breadcrumb:[{label:\"HOME\",href:\"/\"},{label:\"ALTRI_AVVISI\",href:\"/avvisi\"}]}},{path:\"ricerca-generica\",component:aPt,data:{breadcrumb:[{label:\"HOME\",href:\"/\"},{label:\"RICERCA_AVANZATA\",href:\"/ricerca",
+      "t:\"top\"},{value:this.layoutService.truncate(c,25),tooltipLabel:c,tooltipPlacement:\"top\"},{value:this.layoutService.truncate(a,20),tooltipLabel:a,tooltipPlacement:\"top\"},{value:this.datePipe.transform(o.dataPubblicazione,\"dd/MM/yyyy\")},{value:this.datePipe.transform(o.dataScadenza,\"dd/MM/yyyy\")}],actions:[{label:this.translate.dettaglioAvviso,link:\"/bandi/\"+o.idAvviso,action:()=>this.dettaglioBando(o.idAvviso)}]}}):[]}dettaglioBando(t){this.router.navigate([\"/bandi/\"+t],{})}handleChangeOrderTab(t){this.sortBy=t?.id,this.sortDirection=t?.order}handlePagination(t){this.paginationOptions=t}compareCategorie(t,o){return t&&o?t.codice===o.codice:t===o}setFilters(){this.dataPubblicazioneStart=this.filterS",
+      "o.firstCreatePass&&function hV(n,e,t,o,i,r){const c=Ru(),a=[],s=[],l=[[]];i=function wV(n,e){if(function bV(n){return-1===n}(e))return yS(n);{const t=n.indexOf(`:${e}${Mf}`)+2+e.toString().length,o=n.search(new RegExp(`${Mf}\\\\/\\\\*\\\\d+:${e}${Mf}`));return yS(n.substring(t,o))}}(i,r);const u=function CV(n){return n.replace(mV,\" \")}(i).split(fV);for(let m=0;m<u.length;m++){let D=u[m];if(1&m){const S=47===D",
+      "this._location.href}get protocol(){return this._location.protocol}get hostname(){return this._location.hostname}get port(){return this._location.port}get pathname(){return this._location.pathname}get search(){return this._location.search}get hash(){return this._location.hash}set pathname(t){this._location.pathname=t}pushState(t,o,i){this._history.pushState(t,o,i)}replaceState(t,o,i){this._history.replac",
+      "l(){return this._location.protocol}get hostname(){return this._location.hostname}get port(){return this._location.port}get pathname(){return this._location.pathname}get search(){return this._location.search}get hash(){return this._location.hash}set pathname(t){this._location.pathname=t}pushState(t,o,i){this._history.pushState(t,o,i)}replaceState(t,o,i){this._history.replaceState(t,o,i)}forward(){this._h",
+      "s._platformLocation.onHashChange(t))}getBaseHref(){return this._baseHref}prepareExternalUrl(t){return cv(this._baseHref,t)}path(t=!1){const o=this._platformLocation.pathname+sl(this._platformLocation.search),i=this._platformLocation.hash;return i&&t?`${o}${i}`:o}pushState(t,o,i,r){const c=this.prepareExternalUrl(i+sl(r));this._platformLocation.pushState(t,o,c)}replaceState(t,o,i,r){const c=this.prepareE",
+      "f e?e:2}(o),c.maxFrac=c.minFrac,function _v(n,e,t,o,i,r,c=!1){let a=\"\",s=!1;if(isFinite(n)){let l=function V$(n){let o,i,r,c,a,e=Math.abs(n)+\"\",t=0;for((i=e.indexOf(aM))>-1&&(e=e.replace(aM,\"\")),(r=e.search(/e/i))>0?(i<0&&(i=r),i+=+e.slice(r+1),e=e.substring(0,r)):i<0&&(i=e.length),r=0;e.charAt(r)===kf;r++);if(r===(a=e.length))o=[0],i=1;else{for(a--;e.charAt(a)===kf;)a--;for(i-=r,o=[],c=0;r<=a;r++,c++)o",
+      "Attribute(\"aria-valuenow\",t),Tn.trigger(this._element,mK),this._textElement){let o=this._scoreText(e);0===this._element.value.length&&e<=0&&(o=this._config.enterPass),-1===this._textElement.innerHTML.search(o)&&(this._textElement.innerHTML=o,this._textElement.classList.forEach(i=>{i.match(/(^|\\s)text-\\S+/g)&&this._textElement.classList.remove(i)}),this._textElement.classList.add(\"text-\"+this._scoreColor"
+    ],
+    "prove": {
+      "/api/v0/bandi": {
+        "stato": 404,
+        "tipo": "application/problem+json",
+        "anteprima": "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource api/v0/bandi.\",\"instance\":\"/api/v0/bandi\"}"
+      },
+      "/api/v0/bandi?page=0&size=5": {
+        "stato": 404,
+        "tipo": "application/problem+json",
+        "anteprima": "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource api/v0/bandi.\",\"instance\":\"/api/v0/bandi\"}"
+      },
+      "/api/v0/avvisi?page=0&size=5": {
+        "stato": 400,
+        "tipo": "application/json",
+        "anteprima": "{\"apiPath\":\"uri=/api/v0/avvisi\",\"errorMessage\":\"Bisogna fornire entrambi i parametri dataPubblicazioneStart e dataPubblicazioneEnd.\",\"status\":400,\"errorDate\":\"2026-12-14T15:07:09.157957425\",\"error\":\"Bad Request\"}"
+      },
+      "/api/v0/search?page=0&size=5": {
+        "stato": 404,
+        "tipo": "application/problem+json",
+        "anteprima": "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource api/v0/search.\",\"instance\":\"/api/v0/search\"}"
+      },
+      "/api/v0/bandi/search?page=0&size=5": {
+        "stato": 404,
+        "tipo": "application/problem+json",
+        "anteprima": "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource api/v0/bandi/search.\",\"instance\":\"/api/v0/bandi/search\"}"
+      }
+    }
+  },
+  "mepa": {
+    "script": [
+      "/opencms/ruxitagentjs_ICANVfghqrux_10351261123132658.js",
+      "/opencms/export/my_template/resources/js/jQueryv2.1.3.js",
+      "/opencms/export/my_template/resources/js/jquery-migrate-1.2.1.min.js",
+      "/opencms/export/my_template/resources/js/angular.min.js",
+      "/opencms/export/my_template/resources/js/angular-animate.min.js",
+      "/opencms/export/my_template/resources/js/ui-bootstrap-tpls.min.js",
+      "/opencms/export/my_template/resources/js/slick.js",
+      "/opencms/export/my_template/resources/js/angular-slick.js",
+      "/opencms/export/my_template/resources/js/spin.min.js",
+      "/opencms/export/my_template/resources/js/angular-spinner.min.js",
+      "/opencms/export/my_template/resources/js/moment.js",
+      "/opencms/export/my_template/resources/js/humanize-duration.js",
+      "/opencms/export/my_template/resources/js/angular-timer.min.js",
+      "/opencms/export/restyle.template/resources/js/EprocAAW.js",
+      "/opencms/system/modules/my.template/resources/js/EprocNav.js",
+      "/opencms/export/my_template/resources/js/ng-map.min.js",
+      "/opencms/export/my_template/resources/js/ngAutocomplete.js",
+      "/opencms/export/my_template/resources/js/tmstickup.js",
+      "/opencms/export/my_template/resources/js/angular-sanitize.js",
+      "/opencms/export/my_template/resources/js/dirPagination.js",
+      "/opencms/export/my_template/resources/js/angular-filter.js",
+      "/opencms/export/my_template/resources/js/angular-route.js",
+      "/opencms/export/my_template/resources/js/DoubleTapToGo.js",
+      "/opencms/export/my_template/resources/js/download.js",
+      "/opencms/export/my_template/resources/js/angular-drag-and-drop-lists.min.js",
+      "/opencms/export/my_template/resources/js/gm.datepickerMultiSelect.js",
+      "/opencms/export/my_template/resources/js/angular-drag-and-drop-lists.min.js",
+      "/opencms/export/my_template/resources/js/ocLazyLoad.min.js",
+      "/opencms/export/my_template/resources/js/ocLazyLoad.require.js",
+      "/opencms/export/my_template/resources/js/angular-ui-router_old.js",
+      "/opencms/export/my_template/resources/js/i18n/angular-locale_it-it.js",
+      "/opencms/export/my_template/resources/js/angular-base64-upload.js",
+      "/opencms/export/my_template/resources/js/FileSaver.js",
+      "/opencms/export/my_template/resources/js/modernizr.custom.js",
+      "/opencms/export/my_template/resources/js/jquery.dlmenu.js",
+      "/opencms/export/my_template/resources/js/angular-busy.js",
+      "/opencms/export/my_template/resources/js/Chart.js",
+      "/opencms/export/my_template/resources/js/angular-chart.min.js",
+      "/opencms/export/my_template/resources/js/clipboard.min.js",
+      "/opencms/export/my_template/resources/js/ngclipboard.js",
+      "/opencms/export/my_template/resources/js/he.js",
+      "/opencms/export/my_template/resources/js/angular-cookies.js",
+      "/opencms/export/my_template/resources/js/bootstrap.min.js",
+      "/opencms/export/restyle.template/resources/js/Utils.js",
+      "/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js"
+    ],
+    "url_dati": [
+      "/authservices/getToken",
+      "/autorizzazioneservices/getSpidProviderList",
+      "/catalogoservices/getCategoriaProdottiMenu",
+      "/eproc2/alberomerceologicoservices/getCategoriaProdottiMenu",
+      "/eproc2/autorizzazioneservices/getUserInfo",
+      "/eproc2RdoServices/rdoservices/getAbilitazioneUtentePaListeMepa",
+      "/ext/ordiniservices/getNumItemsCarrello",
+      "/ext/utente/shres/userProfileJSON",
+      "/opencms/export/restyle.template/resources/css/bootstrap-icons/font/bootstrap-icons.css",
+      "/opencms/export/restyle.template/resources/css/bootstrap.css",
+      "/opencms/export/restyle.template/resources/css/restyle-footer.css",
+      "/opencms/export/restyle.template/resources/css/restyle-header.css",
+      "/opencms/export/restyle.template/resources/css/restyle.css",
+      "/opencms/export/restyle.template/resources/css/scheda_iniziativa_acquista.css",
+      "/opencms/export/restyle.template/resources/css/vetrina_bandi_dyn-restyle.css",
+      "/opencms/export/restyle.template/resources/img/Consip_logo.svg",
+      "/opencms/export/restyle.template/resources/img/MEF_logo.svg",
+      "/opencms/export/restyle.template/resources/img/acquistinretepaGreenLogo.svg",
+      "/opencms/export/restyle.template/resources/js/EprocAAW.js",
+      "/opencms/export/restyle.template/resources/js/Utils.js",
+      "/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js",
+      "/opencms/opencms/cruscotto/json/getContatoreTabMessaggi.json",
+      "/opencms/opencms/immagini/consip-restyle-img/Menu/Menu-Chi-siamo.png",
+      "/opencms/opencms/immagini/consip-restyle-img/Menu/Menu-Media.png",
+      "/opencms/opencms/rifacimento_nuovo_portale/getSpidProvider.json",
+      "/opencms/opencms/spid/MOCK.json",
+      "/opencms/opencms/system/modules/my.template/resources/getNumItemCarrello.json",
+      "/opencms/opencms/system/modules/my.template/resources/getPersonalInfo.json",
+      "/opencms/opencms/system/modules/restyle.template/resources/css/bootstrap-icons/font/bootstrap-icons.css",
+      "/opencms/opencms/system/modules/restyle.template/resources/css/footer.css",
+      "/opencms/opencms/system/modules/restyle.template/resources/css/restyle-footer.css",
+      "/opencms/opencms/vetrina_bandi.html?filter=AB",
+      "/opencms/opencms/vetrina_bandi.html?filter=AQ",
+      "/opencms/opencms/vetrina_bandi.html?filter=CO",
+      "/opencms/opencms/vetrina_bandi.html?filter=ME",
+      "/opencms/opencms/vetrina_bandi.html?filter=RDO",
+      "/opencms/opencms/vetrina_bandi.html?filter=SD",
+      "/opencms/opencms/vetrina_iniziative.html?filter=AQ",
+      "/opencms/opencms/vetrina_iniziative.html?filter=CO",
+      "/opencms/opencms/vetrina_iniziative.html?filter=ME",
+      "/opencms/opencms/vetrina_iniziative.html?filter=SD",
+      "/opencms/vetrina_bandi.html",
+      "/opencms/vetrina_iniziative.html",
+      "/shres/internal/userProfileJSON",
+      "/vetrineservices/geDettagliotIniziativaDummy/"
+    ],
+    "contesti_RDO": [
+      "quadro</a>\n                  </li>\n                  <li>\n                    <a data-ng-href=\"/opencms/opencms/vetrina_bandi.html?filter=AB\">Partecipa agli Altri bandi</a>\n                  </li>\n                  <li>\n                    <a data-ng-href=\"/opencms/opencms/vetrina_bandi.html?filter=RDO\">Se sei abilitato al MePA, rispondi alle RDO APERTE</a>\n                  </li>\n                  <li>\n                    <a\n                      href=\"/opencms/vetrina_bandi.html\">Tutti i bandi\n                    </a>\n                  </li>\n                  <li>\n                    <a\n       ",
+      "        <li>\n                    <a data-ng-href=\"/opencms/opencms/vetrina_bandi.html?filter=AB\">Partecipa agli Altri bandi</a>\n                  </li>\n                  <li>\n                    <a data-ng-href=\"/opencms/opencms/vetrina_bandi.html?filter=RDO\">Se sei abilitato al MePA, rispondi alle RDO APERTE</a>\n                  </li>\n                  <li>\n                    <a\n                      href=\"/opencms/vetrina_bandi.html\">Tutti i bandi\n                    </a>\n                  </li>\n                  <li>\n                    <a\n                      href=\"/opencms/come_vendere.ht",
+      "items-center\">\n            <i\n              class=\"bi bi-info-circle icon-restyle-xs\"\n              tabindex=\"0\"\n              role=\"img\"\n              aria-describedby=\"tooltip-info\"\n              data-toggle=\"tooltip\"\n              data-placement=\"top\"\n              data-original-title=\"I filtri “RDO aperte” e “Altri bandi” operano in modalità esclusiva e non sono combinabili con gli altri strumenti di vendita. La selezione di uno dei due attiva, comunque, ulteriori criteri di ricerca disponibili \t\t\t\t\t   nella sezione Filtri.\"\n            >\n            </i>\n\n            <span\n              id=\"",
+      "endita. La selezione di uno dei due attiva, comunque, ulteriori criteri di ricerca disponibili \t\t\t\t\t   nella sezione Filtri.\"\n            >\n            </i>\n\n            <span\n              id=\"tooltip-info\"\n              class=\"sr-only\"\n            >\n              Informazioni sui filtri I filtri “RDO aperte” e “Altri bandi” operano in modalità esclusiva e non sono combinabili con gli altri strumenti di vendita. La selezione di uno dei due attiva, comunque, ulteriori criteri di ricerca disponibili nella sezione Filtri.\n            </span>\n\n            <p class=\"margin-tooltip\">Strumento</p>\n    ",
+      "         </div>\n\n            <div\n              class=\"btn-group\"\n              role=\"group\"\n            >\n              <button\n                type=\"button\"\n                class=\"btn btn-default btn-chip btn-mepa\"\n                ng-class=\"{'active': model.rdo}\"\n                ng-click=\"filtra('RDO APERTE',true)\"\n              >\n                RDO APERTE\n\n                <span\n                  ng-if=\"model.rdo\"\n                  ng-click=\"$event.stopPropagation(); clearRDO($event, 'RDO_APERTE')\"\n                >\n                  <i class=\"bi bi-x-lg strumento-x-icon\"></i>\n                ",
+      "ss=\"btn-group\"\n              role=\"group\"\n            >\n              <button\n                type=\"button\"\n                class=\"btn btn-default btn-chip btn-mepa\"\n                ng-class=\"{'active': model.rdo}\"\n                ng-click=\"filtra('RDO APERTE',true)\"\n              >\n                RDO APERTE\n\n                <span\n                  ng-if=\"model.rdo\"\n                  ng-click=\"$event.stopPropagation(); clearRDO($event, 'RDO_APERTE')\"\n                >\n                  <i class=\"bi bi-x-lg strumento-x-icon\"></i>\n                </span>\n              </button>\n            </div>\n",
+      "=\"btn btn-default btn-chip btn-mepa\"\n                ng-class=\"{'active': model.rdo}\"\n                ng-click=\"filtra('RDO APERTE',true)\"\n              >\n                RDO APERTE\n\n                <span\n                  ng-if=\"model.rdo\"\n                  ng-click=\"$event.stopPropagation(); clearRDO($event, 'RDO_APERTE')\"\n                >\n                  <i class=\"bi bi-x-lg strumento-x-icon\"></i>\n                </span>\n              </button>\n            </div>\n\n            <div\n              class=\"btn-group\"\n              role=\"group\"\n            >\n              <button\n                ",
+      "ault btn-chip btn-mepa\"\n                ng-class=\"{'active': model.rdo}\"\n                ng-click=\"filtra('RDO APERTE',true)\"\n              >\n                RDO APERTE\n\n                <span\n                  ng-if=\"model.rdo\"\n                  ng-click=\"$event.stopPropagation(); clearRDO($event, 'RDO_APERTE')\"\n                >\n                  <i class=\"bi bi-x-lg strumento-x-icon\"></i>\n                </span>\n              </button>\n            </div>\n\n            <div\n              class=\"btn-group\"\n              role=\"group\"\n            >\n              <button\n                type=\"button\"",
+      "\"row\">\n                <div class=\"col-sm-12\">\n                  <div class=\"d-flex-center-btw pb-3\">\n                    <div class=\"\">\n                      <div\n                        data-ng-class=\"{\n                          'labelME': (item.strumento | uppercase) == 'MERCATO ELETTRONICO' || 'RDO APERTE',\n                          'labelCO': (item.strumento | uppercase) == 'CONVENZIONI',\n                          'labelAQ': (item.strumento | uppercase) == 'ACCORDI QUADRO',\n                          'labelSD': (item.strumento | uppercase) == 'SISTEMA DINAMICO',\n                          'lab",
+      "'ME'\"> Bando {{ item.stato }} </span>\n                        <span ng-if=\"item.strumentoSigla === 'SD'\"> Bando {{ item.stato }} </span>\n                        <span ng-if=\"item.strumentoSigla === 'A'\"> {{ getStatoBando(item) }} </span>\n                        <span ng-if=\"item.strumentoSigla === 'RDO'\"> RDO Attiva </span>\n                      </p> -->\n                      <!-- nuova logica allineata alla pagina dettaglio -->\n                      <div data-ng-if=\" (item.strumentoSigla !== 'RDO' && (\n                        item.stato.toLowerCase() == 'attivo' || \n                        item."
+    ],
+    "js_vetrina": {
+      "/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js": [
+        "/adi/api/v1/vetrina/ricerca",
+        "/div>",
+        "/li>",
+        "/opencms/opencms/consip-restyle/contents/Bandi/modalAlertAltriBandioRdo.html",
+        "/opencms/opencms/consip-restyle/contents/Iniziative/modal-aree-merc-iniziative-restyle.html",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/aggiudicata_icona.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/attivo_icona.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/chiuso_icona.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/default.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/deserto_icona.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/esame_icona.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/revocate.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/sospese.svg",
+        "/opencms/opencms/immagini/consip-restyle-img/Iniziative/studio_icona.svg",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/vista_categorie_off.png",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/vista_categorie_on.png",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/vista_elenco_off.png",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/vista_elenco_on.png",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/sort-down.png",
+        "/opencms/opencms/immagini/rifacimento_nuovo_portale/sort-up.png",
+        "/opencms/opencms/rifacimento_nuovo_portale/addcategorytofavourite.json",
+        "/opencms/opencms/rifacimento_nuovo_portale/contents/Bandi/modalRicercaBandi.html",
+        "/opencms/opencms/vetrina_bandi_priv.html?filter=",
+        "/publicservices/vetrineservices/getAltriBandiRdoAperte",
+        "/publicservices/vetrineservices/getBandi",
+        "/publicservices/vetrineservices/getCategorieBandi",
+        "/vetrineservices/getAltriBandiRdoAperte",
+        "/vetrineservices/getBandi",
+        "/vetrineservices/getCategorieBandi",
+        "/vetrineservices/removeCategoryFromFavourite"
+      ]
+    }
+  },
+  "campania": {
+    "n": 5,
+    "righe": [
+      {
+        "testo": "Portale gare | Sei qui: &#160; Home Bandi Di Gara",
+        "link": [
+          "#",
+          "/portalegare/index.php"
+        ]
+      },
+      {
+        "testo": "Tutte le Tipologie Forniture Servizi Lavori Esiti",
+        "link": [
+          "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=",
+          "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=FORNITURE",
+          "https://pgt.regione.campania.it/portalegare/index.php/bandi?scaduti=no&amp;tipobando=SERVIZI"
+        ]
+      },
+      {
+        "testo": "Descrizione Tipo Ente Proponente Ente Appaltante Importo Scadenza Dettaglio",
+        "link": []
+      },
+      {
+        "testo": "Procedura di gara aperta telematica di rilevanza comunitaria, ai sensi degli artt. 14, 25 e 71 del D.lgs. 36/2023, suddivisa in 2 lotti, per l&rsquo;affidamento triennale dei servizi di vigilanza armata, di reception e custodia presso le sedi della Giunta Regionale della Campania. Bando Giunta Regionale della Campania - Ufficio Speciale Centrale Acquisti Giunta Regionale della Campania - Ufficio S",
+        "link": []
+      },
+      {
+        "testo": "Portale Gare Giunta Regionale della Campania (Cod. Fiscale 800.119.906.39) via S. Lucia, 81 - 80132 Napoli – Tel. 081-7964524",
+        "link": []
+      }
+    ]
+  }
+}
