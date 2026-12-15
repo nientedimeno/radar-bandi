@@ -5,15 +5,18 @@ import io
 import re
 import time
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urljoin, urlparse
 
 import requests
 
-from radar import istat
+from radar import istat, progresso
 
 CKAN = "https://indicepa.gov.it/ipa-dati/api/3/action/"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+MAX_BYTE = 600_000
+TEMPO_SITO = 25
+TEMPO_TOTALE = 20 * 60
 
 FIRME = {
     "halley": ["halleyweb", "halley"],
@@ -42,13 +45,13 @@ FIRME = {
 ANCORE = re.compile(r'<a\b[^>]*?href\s*=\s*["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', re.I | re.S)
 
 
-def _risorse_csv(S, log):
+def _risorse_csv(S):
     trovate = []
     for azione in ("package_show?id=enti", "package_search?q=enti&rows=30"):
         try:
             j = S.get(CKAN + azione, timeout=60).json()
         except Exception as e:  # noqa: BLE001
-            log(f"  IPA {azione}: {e}")
+            progresso.segna(f"IPA {azione}: {e}")
             continue
         res = j.get("result") or {}
         pacchetti = res.get("results") if isinstance(res, dict) and "results" in res else [res]
@@ -67,9 +70,9 @@ def _leggi_csv(testo):
     return list(csv.DictReader(io.StringIO(testo), dialect=dialetto))
 
 
-def comuni_ipa(S, mappa, regioni, log=print):
-    risorse = _risorse_csv(S, log)
-    log(f"  IPA risorse CSV: {[(r['pacchetto'], r['nome']) for r in risorse][:10]}")
+def comuni_ipa(S, mappa, regioni):
+    risorse = _risorse_csv(S)
+    progresso.segna(f"IPA risorse CSV: {[(r['pacchetto'], r['nome']) for r in risorse][:8]}", forza=True)
     scelta = next((r for r in risorse if (r["nome"] or "").strip().lower() in ("enti", "elenco enti")), None) \
         or next((r for r in risorse if "enti" in (r["nome"] or "").lower()), None) or (risorse[0] if risorse else None)
     if not scelta:
@@ -82,7 +85,7 @@ def comuni_ipa(S, mappa, regioni, log=print):
     chiavi = list(righe[0].keys())
     k_den = next(k for k in chiavi if "denominazione" in k.lower())
     k_sito = next((k for k in chiavi if "sito" in k.lower()), None)
-    log(f"  IPA: {len(righe)} enti, colonne: {chiavi[:20]}")
+    progresso.segna(f"IPA: {len(righe)} enti, colonne: {chiavi[:20]}", forza=True)
     out = []
     for r in righe:
         den = (r.get(k_den) or "").strip()
@@ -96,6 +99,20 @@ def comuni_ipa(S, mappa, regioni, log=print):
     return out
 
 
+def _scarica(S, url):
+    """GET con limite di tempo totale e di dimensione."""
+    t0 = time.time()
+    r = S.get(url, timeout=(8, 12), allow_redirects=True, stream=True)
+    dati = b""
+    for pezzo in r.iter_content(32768):
+        dati += pezzo
+        if len(dati) > MAX_BYTE or time.time() - t0 > TEMPO_SITO:
+            break
+    r.close()
+    cod = r.encoding or "utf-8"
+    return r.status_code, r.url, dati.decode(cod, "replace")
+
+
 def analizza(c):
     S = requests.Session()
     S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
@@ -105,13 +122,12 @@ def analizza(c):
     if not url.startswith("http"):
         url = "https://" + url
     try:
-        r = S.get(url, timeout=20, allow_redirects=True)
+        stato, finale, html = _scarica(S, url)
     except Exception:  # noqa: BLE001
         try:
-            r = S.get(url.replace("https://", "http://"), timeout=20, allow_redirects=True)
+            stato, finale, html = _scarica(S, url.replace("https://", "http://"))
         except Exception as e:  # noqa: BLE001
             return {**c, "stato": "irraggiungibile", "errore": e.__class__.__name__}
-    html = r.text[:600000]
     low = html.lower()
     software = [k for k, firme in FIRME.items() if any(f in low for f in firme)]
     albo, gare = [], []
@@ -119,24 +135,40 @@ def analizza(c):
         t = re.sub(r"<[^>]+>", " ", testo).lower()
         h = href.lower()
         if "albo" in t or "albo" in h:
-            albo.append(urljoin(r.url, href.strip()))
+            albo.append(urljoin(finale, href.strip()))
         if re.search(r"bandi|gare|avvisi", t):
-            gare.append(urljoin(r.url, href.strip()))
+            gare.append(urljoin(finale, href.strip()))
     albo = list(dict.fromkeys(albo))[:5]
     gare = list(dict.fromkeys(gare))[:5]
-    return {**c, "stato": r.status_code, "url_finale": r.url, "software": software,
+    return {**c, "stato": stato, "url_finale": finale, "software": software,
             "albo": albo, "albo_dominio": urlparse(albo[0]).netloc if albo else None, "gare": gare}
 
 
 def esegui(S, mappa, regioni, log=print):
     t0 = time.time()
-    comuni = comuni_ipa(S, mappa, regioni, log)
-    log(f"  Comuni nelle regioni: {len(comuni)}")
-    with ThreadPoolExecutor(max_workers=24) as ex:
-        risultati = list(ex.map(analizza, comuni))
+    comuni = comuni_ipa(S, mappa, regioni)
+    progresso.segna(f"Comuni nelle regioni: {len(comuni)}", forza=True)
+    risultati = []
+    ex = ThreadPoolExecutor(max_workers=32)
+    futuri = {ex.submit(analizza, c): c for c in comuni}
+    try:
+        for f in as_completed(futuri, timeout=TEMPO_TOTALE):
+            try:
+                risultati.append(f.result())
+            except Exception as e:  # noqa: BLE001
+                risultati.append({**futuri[f], "stato": "errore", "errore": str(e)[:100]})
+            if len(risultati) % 100 == 0:
+                progresso.segna(f"Censimento: {len(risultati)}/{len(comuni)} siti analizzati")
+    except Exception:  # noqa: BLE001
+        progresso.segna("Censimento: tempo massimo raggiunto", forza=True)
+    fatti = {id(futuri[f]) for f in futuri if f.done()}
+    for f, c in futuri.items():
+        if not f.done():
+            risultati.append({**c, "stato": "tempo scaduto"})
+    ex.shutdown(wait=False, cancel_futures=True)
     ok = [r for r in risultati if r.get("stato") == 200]
     riepilogo = {
-        "comuni": len(risultati),
+        "comuni": len(comuni),
         "siti_raggiungibili": len(ok),
         "con_link_albo": sum(1 for r in ok if r.get("albo")),
         "per_regione": dict(Counter(r["regione"] for r in risultati)),
@@ -145,6 +177,7 @@ def esegui(S, mappa, regioni, log=print):
         "stati": dict(Counter(str(r.get("stato")) for r in risultati)),
         "secondi": round(time.time() - t0),
     }
+    progresso.segna(f"Censimento finito in {riepilogo['secondi']}s", forza=True)
     return risultati, riepilogo
 
 
@@ -154,8 +187,6 @@ def _famiglia(dominio):
         return None
     parti = dominio.lower().split(".")
     base = ".".join(parti[-2:]) if len(parti) >= 2 else dominio
-    if base in ("gov.it", "it") or base.startswith("comune."):
-        return "sito del comune"
-    if parti[0] in ("www", "comune") or "comune" in base:
+    if base in ("gov.it", "it") or parti[0] in ("www", "comune") or "comune" in dominio:
         return "sito del comune"
     return base
