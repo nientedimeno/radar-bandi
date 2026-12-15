@@ -1,12 +1,15 @@
 """Radar bandi - esecuzione: raccolta ANAC, filtro regioni, pre-filtro, filtro AI, mercato."""
 import json
 import os
+import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
 import requests
 
 from radar import ai, anac, config, istat, mepa
+
+sys.stdout.reconfigure(line_buffering=True)
 
 S = requests.Session()
 S.headers.update({
@@ -55,6 +58,14 @@ def salva(percorso, dati, indent=1):
         json.dump(dati, f, ensure_ascii=False, indent=indent)
 
 
+def _ordine(r):
+    try:
+        giorno = datetime.fromisoformat((r.get("pubblicato") or "2000-01-01")[:10]).toordinal()
+    except ValueError:
+        giorno = 0
+    return (not r["aperto"], -giorno)
+
+
 def main():
     t0 = time.time()
     os.makedirs("output", exist_ok=True)
@@ -85,31 +96,30 @@ def main():
             rec["segnali"], rec["esclusioni"] = prefiltro(rec)
             rec["aperto"] = anac.aperto(rec)
             nelle_regioni.append(rec)
-    candidati = [r for r in nelle_regioni if r["segnali"] and not r["esclusioni"]]
+    candidati = sorted([r for r in nelle_regioni if r["segnali"] and not r["esclusioni"]], key=_ordine)
     print(f"Nelle 7 regioni: {len(nelle_regioni)}, candidati dopo pre-filtro: {len(candidati)}")
 
-    # Filtro AI
     cache = carica_json(CACHE_AI, {})
-    stato_ai = "ok"
+    stato_ai, in_attesa = "ok", 0
     try:
-        ai.classifica(candidati, cache)
+        in_attesa = ai.classifica(candidati, cache, salva=lambda: salva(CACHE_AI, cache, indent=0))
     except ai.ErroreAI as e:
-        stato_ai = f"non disponibile: {e}"
+        stato_ai = f"errore: {e}"
         print("  AI " + stato_ai)
         for r in candidati:
             r["ai"] = cache.get(r["id"])
+        in_attesa = sum(1 for r in candidati if r["ai"] is None)
     salva(CACHE_AI, cache, indent=0)
 
     def pertinente(r):
-        return (r.get("ai") or {}).get("pertinente") if r.get("ai") else stato_ai != "ok"
+        return True if r.get("ai") is None else bool(r["ai"].get("pertinente"))
 
     opportunita = sorted([r for r in candidati if r["aperto"] and pertinente(r)],
                          key=lambda r: r.get("scadenza") or "9999")
-    mercato = sorted([r for r in candidati if not r["aperto"] and pertinente(r)],
+    mercato = sorted([r for r in candidati if not r["aperto"] and r.get("ai") and r["ai"].get("pertinente")],
                      key=lambda r: r.get("pubblicato") or "", reverse=True)
     scartati_ai = [r for r in candidati if r.get("ai") and not r["ai"].get("pertinente")]
 
-    # Diagnostica MEPA (temporanea)
     try:
         salva("output/diag_mepa.json", mepa.diagnostica(S), indent=2)
     except Exception as e:  # noqa: BLE001
@@ -122,6 +132,7 @@ def main():
         "nelle_7_regioni": len(nelle_regioni),
         "candidati_prefiltro": len(candidati),
         "filtro_ai": stato_ai,
+        "ai_in_attesa": in_attesa,
         "opportunita_aperte": len(opportunita),
         "mercato_affidamenti_pertinenti": len(mercato),
         "scartati_dall_ai": len(scartati_ai),

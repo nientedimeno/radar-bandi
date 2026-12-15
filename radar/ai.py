@@ -21,7 +21,7 @@ def chiama(prompt, max_tokens=6000, log=print):
         raise ErroreAI("ANTHROPIC_API_KEY non impostata nei Secrets")
     ultimo = ""
     for modello in MODELLI:
-        for tentativo in range(4):
+        for tentativo in range(5):
             try:
                 r = requests.post(URL, timeout=240, headers={
                     "x-api-key": chiave, "anthropic-version": "2023-06-01", "content-type": "application/json"},
@@ -35,7 +35,9 @@ def chiama(prompt, max_tokens=6000, log=print):
                 return "".join(b.get("text", "") for b in r.json().get("content", []))
             ultimo = f"{modello}: {r.status_code} {r.text[:300]}"
             if r.status_code in (429, 500, 502, 503, 529):
-                time.sleep(15 * (tentativo + 1))
+                attesa = int(r.headers.get("retry-after") or 0) or 15 * (tentativo + 1)
+                log(f"  AI {r.status_code}, attendo {attesa}s")
+                time.sleep(min(attesa, 120))
                 continue
             log("  AI " + ultimo)
             break
@@ -54,27 +56,34 @@ def _scheda(rec):
         "id": rec["id"],
         "tipologia": rec.get("tipologia"),
         "ente": rec.get("ente"),
-        "oggetto": (rec.get("titolo") or "")[:700],
-        "descrizione": (rec.get("descrizione") or "")[:700],
-        "lotti": [(l.get("descrizione") or "")[:300] for l in (rec.get("lotti") or [])[:6]],
+        "oggetto": (rec.get("titolo") or "")[:600],
+        "descrizione": (rec.get("descrizione") or "")[:600] if rec.get("descrizione") != rec.get("titolo") else "",
+        "lotti": [(l.get("descrizione") or "")[:250] for l in (rec.get("lotti") or [])[:5]],
         "cpv": rec.get("cpv"),
         "importo": rec.get("importo"),
     }
 
 
-def classifica(record, cache, dimensione=25, massimo=4000, log=print):
-    """Aggiunge rec['ai'] a ogni record; usa e aggiorna la cache {id: esito}."""
-    da_fare = [r for r in record if r["id"] not in cache][:massimo]
+def classifica(record, cache, salva=None, dimensione=20, tempo_max=55 * 60, log=print):
+    """Aggiunge rec['ai'] a ogni record. Salva la cache dopo ogni blocco; si ferma dopo tempo_max secondi.
+    Restituisce il numero di atti rimasti da valutare."""
+    t0 = time.time()
+    da_fare = [r for r in record if r["id"] not in cache]
     log(f"  AI: {len(record) - len(da_fare)} gia in cache, {len(da_fare)} da valutare")
-    for i in range(0, len(da_fare), dimensione):
+    blocchi = (len(da_fare) + dimensione - 1) // dimensione
+    for n, i in enumerate(range(0, len(da_fare), dimensione), start=1):
+        if time.time() - t0 > tempo_max:
+            log("  AI: tempo massimo raggiunto, riprendo al prossimo giro")
+            break
         blocco = da_fare[i:i + dimensione]
         prompt = (
             "Sei l'analista gare di un'agenzia eventi. Per ogni atto pubblico qui sotto decidi se e pertinente "
             "al profilo aziendale, applicando le regole.\n\nPROFILO:\n" + PROFILO + "\n\nREGOLE:\n" + REGOLE +
             "\n\nCategorie ammesse: " + ", ".join(CATEGORIE) +
-            "\n\nRispondi SOLO con un array JSON, un oggetto per atto, nello stesso ordine, con i campi: "
-            '{"id": str, "pertinente": bool, "categoria": str, "punteggio": int 0-100 (quanto e adatto a Nientedimeno), '
-            '"motivo": str (max 20 parole, in italiano)}.\n\nATTI:\n' +
+            "\n\nRispondi SOLO con un array JSON valido (niente testo prima o dopo), un oggetto per atto, "
+            'nello stesso ordine, con i campi: {"id": str, "pertinente": bool, "categoria": str, '
+            '"punteggio": int 0-100 (quanto e adatto a Nientedimeno), "motivo": str (max 15 parole, in italiano, '
+            'senza virgolette doppie)}.\n\nATTI:\n' +
             json.dumps([_scheda(r) for r in blocco], ensure_ascii=False)
         )
         try:
@@ -82,12 +91,14 @@ def classifica(record, cache, dimensione=25, massimo=4000, log=print):
         except ErroreAI:
             raise
         except Exception as e:  # noqa: BLE001
-            log(f"  AI blocco {i // dimensione}: risposta non valida ({e}), salto")
+            log(f"  AI blocco {n}: risposta non valida ({e}), salto")
             continue
         for e in esiti:
-            if isinstance(e, dict) and e.get("id"):
+            if isinstance(e, dict) and e.get("id") and isinstance(e.get("pertinente"), bool):
                 cache[e["id"]] = {k: e.get(k) for k in ("pertinente", "categoria", "punteggio", "motivo")}
-        log(f"  AI blocco {i // dimensione + 1}/{(len(da_fare) + dimensione - 1) // dimensione} fatto")
+        if salva:
+            salva()
+        log(f"  AI blocco {n}/{blocchi} fatto ({round(time.time() - t0)}s)")
     for r in record:
         r["ai"] = cache.get(r["id"])
-    return record
+    return sum(1 for r in record if r["ai"] is None)
