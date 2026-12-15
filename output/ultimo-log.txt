@@ -1,5 +1,8 @@
 Periodo: 2026-11-15 -> 2026-12-15
 Comuni ISTAT caricati: 7890
+Censimento Comuni: avvio
+14:33:55 UTC  IPA risorse CSV: []
+Censimento Comuni: errore nessun CSV IPA trovato
 ANAC: atti unici raccolti in Italia: 6178
   MEPA pagina 1: 50 RdO
   MEPA pagina 2: 50 RdO
@@ -9,12 +12,13 @@ ANAC: atti unici raccolti in Italia: 6178
   MEPA pagina 6: 50 RdO
   MEPA pagina 7: 50 RdO
 MEPA RdO aperte lette: 386 (totale dichiarato: 386)
-MEPA candidati dopo pre-filtro: 17
-Nelle 7 regioni (ANAC + MEPA): 2894, candidati dopo pre-filtro: 2322
-  AI: 2302 gia in cache, 20 da valutare
+MEPA candidati dopo pre-filtro: 15
+Nelle 7 regioni (ANAC + MEPA): 2864, candidati dopo pre-filtro: 2321
+  AI: 2300 gia in cache, 21 da valutare
   AI blocco 1: risposta non valida (risposta senza JSON), salto
+  AI blocco 2/2 fatto (27s)
 {
-  "eseguito": "2026-12-15T14:01:53.542103+00:00",
+  "eseguito": "2026-12-15T14:37:26.542519+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
@@ -22,17 +26,16 @@ Nelle 7 regioni (ANAC + MEPA): 2894, candidati dopo pre-filtro: 2322
   "atti_anac_italia": 6178,
   "mepa": "ok",
   "mepa_rdo_aperte_italia": 386,
-  "mepa_rdo_regioni_o_nd": 347,
-  "nelle_7_regioni": 2894,
-  "candidati_prefiltro": 2322,
+  "mepa_rdo_regioni_o_nd": 313,
+  "nelle_7_regioni": 2864,
+  "candidati_prefiltro": 2321,
   "filtro_ai": "ok",
   "ai_in_attesa": 20,
-  "opportunita_aperte": 6,
+  "opportunita_aperte": 4,
   "opportunita_per_fonte": {
-    "MEPA RdO aperte": 2,
     "ANAC pubblicita legale": 4
   },
-  "mercato_affidamenti_pertinenti": 1151,
+  "mercato_affidamenti_pertinenti": 1152,
   "scartati_dall_ai": 1145,
   "opportunita_per_regione": {
     "Abruzzo": 0,
@@ -50,8 +53,8 @@ Nelle 7 regioni (ANAC + MEPA): 2894, candidati dopo pre-filtro: 2322
     "Campania": 355,
     "Lazio": 400,
     "Molise": 36,
-    "Puglia": 173
+    "Puglia": 174
   },
   "ricerche_troncate": [],
-  "secondi": 192
+  "secondi": 217
 }

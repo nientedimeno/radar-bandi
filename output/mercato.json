@@ -41954,6 +41954,59 @@
   }
  },
  {
+  "id": "anac-127559f7-a3ab-4f19-be45-e895d9976dcd",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizi di allestimento strutture e tecnologie per eventi presso il Cimitero di Andria",
+  "descrizione": "Servizi di allestimento strutture e tecnologie per eventi presso il Cimitero di Andria",
+  "ente": "ANDRIA MULTISERVICE SPA",
+  "pubblicato": "2026-11-26T07:00:00.707+00:00",
+  "scadenza": null,
+  "importo": 5000.0,
+  "cig": [
+   "BDF523E1FE"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ANDRIA"
+  ],
+  "aggiudicatari": [
+   "CHECK SOUND SRLS"
+  ],
+  "lotti": [
+   {
+    "cig": "BDF523E1FE",
+    "descrizione": "Servizi di allestimento strutture e tecnologie per eventi presso il Cimitero di Andria",
+    "cpv": null,
+    "importo": 5000.0,
+    "luogo_istat": "ANDRIA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://andriamultiservice.traspare.com/announcements/400",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "CHECK SOUND SRLS"
+    ]
+   }
+  ],
+  "link_documenti": "https://andriamultiservice.traspare.com/announcements/400",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/127559f7-a3ab-4f19-be45-e895d9976dcd",
+  "regione": "Puglia",
+  "segnali": [
+   "event",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 70,
+   "motivo": "Allestimento strutture e tecnologie per eventi, coerente con scenografie e audio-luci del profilo"
+  }
+ },
+ {
   "id": "anac-ae61ac52-6726-45a5-91e5-6c33f9cfa492",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
