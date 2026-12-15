@@ -1,4 +1,4 @@
-"""Radar bandi - esecuzione: raccolta ANAC, filtro regioni, pre-filtro, filtro AI, mercato."""
+"""Radar bandi - esecuzione: raccolta ANAC + MEPA, filtro regioni, pre-filtro, filtro AI, mercato."""
 import json
 import os
 import sys
@@ -28,7 +28,7 @@ def regione_di(rec, mappa):
         if r:
             return r
     ente = istat.norm(rec.get("ente"))
-    for prefisso in ("COMUNE DI ", "CITTA DI ", "COMUNE "):
+    for prefisso in ("COMUNE DI ", "CITTA DI ", "COMUNE ", "CITTA METROPOLITANA DI ", "PROVINCIA DI "):
         if ente.startswith(prefisso):
             r = mappa.get(ente[len(prefisso):].strip())
             if r:
@@ -39,7 +39,7 @@ def regione_di(rec, mappa):
 def prefiltro(rec):
     testo = " ".join([rec.get("titolo") or "", rec.get("descrizione") or "",
                       " ".join(l.get("descrizione") or "" for l in rec.get("lotti") or []),
-                      " ".join(rec.get("cpv") or [])]).lower()
+                      " ".join(rec.get("cpv") or []), str(rec.get("categoria_mepa") or "")]).lower()
     escl = [e for e in config.ESCLUSIONI if e in testo]
     pos = [p for p in config.POSITIVI if p in testo]
     return pos, escl
@@ -76,6 +76,7 @@ def main():
     mappa = istat.carica(S)
     print(f"Comuni ISTAT caricati: {len(mappa)}")
 
+    # --- ANAC
     grezzi, conteggi, troncati = {}, {}, []
     ricerche = [("kw", k) for k in config.PAROLE_RICERCA] + [("cpv", c) for c in config.CPV_RICERCA]
     for tipo, valore in ricerche:
@@ -86,9 +87,20 @@ def main():
         conteggi[f"{tipo}:{valore}"] = len(res)
         for a in res:
             grezzi[a.get("idAvviso")] = a
-    print(f"Atti unici raccolti in Italia: {len(grezzi)}")
-
+    print(f"ANAC: atti unici raccolti in Italia: {len(grezzi)}")
     record = [anac.normalizza(a) for a in grezzi.values()]
+
+    # --- MEPA RdO aperte
+    stato_mepa = "ok"
+    mepa_rec = []
+    try:
+        grezzi_mepa = mepa.leggi_rdo(S)
+        salva("output/mepa_campione_grezzo.json", grezzi_mepa[:5], indent=2)
+        mepa_rec = [mepa.normalizza(b) for b in grezzi_mepa]
+    except Exception as e:  # noqa: BLE001
+        stato_mepa = f"errore: {e}"
+        print("MEPA " + stato_mepa)
+
     nelle_regioni = []
     for rec in record:
         rec["regione"] = regione_di(rec, mappa)
@@ -96,8 +108,18 @@ def main():
             rec["segnali"], rec["esclusioni"] = prefiltro(rec)
             rec["aperto"] = anac.aperto(rec)
             nelle_regioni.append(rec)
+    mepa_regioni = 0
+    for rec in mepa_rec:
+        rec["regione"] = regione_di(rec, mappa)
+        # RdO aperte: tengo quelle delle 7 regioni e quelle con regione non riconosciuta
+        if rec["regione"] in config.REGIONI or rec["regione"] is None:
+            rec["segnali"], rec["esclusioni"] = prefiltro(rec)
+            rec["aperto"] = True
+            nelle_regioni.append(rec)
+            mepa_regioni += 1
+
     candidati = sorted([r for r in nelle_regioni if r["segnali"] and not r["esclusioni"]], key=_ordine)
-    print(f"Nelle 7 regioni: {len(nelle_regioni)}, candidati dopo pre-filtro: {len(candidati)}")
+    print(f"Nelle 7 regioni (ANAC + MEPA): {len(nelle_regioni)}, candidati dopo pre-filtro: {len(candidati)}")
 
     cache = carica_json(CACHE_AI, {})
     stato_ai, in_attesa = "ok", 0
@@ -120,20 +142,19 @@ def main():
                      key=lambda r: r.get("pubblicato") or "", reverse=True)
     scartati_ai = [r for r in candidati if r.get("ai") and not r["ai"].get("pertinente")]
 
-    try:
-        salva("output/diag_mepa.json", mepa.diagnostica(S), indent=2)
-    except Exception as e:  # noqa: BLE001
-        print("diag mepa:", e)
-
     riepilogo = {
         "eseguito": datetime.now(timezone.utc).isoformat(),
         "periodo": [inizio.isoformat(), fine.isoformat()],
-        "atti_italia": len(record),
+        "atti_anac_italia": len(record),
+        "mepa": stato_mepa,
+        "mepa_rdo_aperte_italia": len(mepa_rec),
+        "mepa_rdo_regioni_o_nd": mepa_regioni,
         "nelle_7_regioni": len(nelle_regioni),
         "candidati_prefiltro": len(candidati),
         "filtro_ai": stato_ai,
         "ai_in_attesa": in_attesa,
         "opportunita_aperte": len(opportunita),
+        "opportunita_per_fonte": {f: sum(1 for r in opportunita if r["fonte"] == f) for f in {r["fonte"] for r in opportunita}},
         "mercato_affidamenti_pertinenti": len(mercato),
         "scartati_dall_ai": len(scartati_ai),
         "opportunita_per_regione": {g: sum(1 for r in opportunita if r["regione"] == g) for g in sorted(config.REGIONI)},
@@ -146,7 +167,7 @@ def main():
     salva("output/opportunita.json", opportunita)
     salva("output/mercato.json", mercato)
     salva("output/scartati_ai_campione.json", scartati_ai[:200])
-    for vecchio in ("output/settore_altri_atti.json", "output/scartati_campione.json"):
+    for vecchio in ("output/settore_altri_atti.json", "output/scartati_campione.json", "output/diag_mepa.json"):
         if os.path.exists(vecchio):
             os.remove(vecchio)
     print(json.dumps({k: v for k, v in riepilogo.items() if k != "conteggi_ricerche"}, ensure_ascii=False, indent=2))

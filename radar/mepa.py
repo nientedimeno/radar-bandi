@@ -1,44 +1,86 @@
-"""Vetrina pubblica MEPA: RdO aperte e altri bandi (in costruzione)."""
-import re
+"""Vetrina pubblica MEPA: RdO aperte (visibili senza login)."""
+import time
 
 BASE = "https://www.acquistinretepa.it"
-JS = BASE + "/opencms/export/restyle.template/resources/js/vetrina_bandi_dyn-restyle.js"
 SERVIZIO = BASE + "/publicservices/vetrineservices/getAltriBandiRdoAperte"
+VETRINA = BASE + "/opencms/opencms/vetrina_bandi.html?filter=RDO"
+INTEST = {"Content-Type": "application/json", "Origin": BASE, "Referer": VETRINA}
 
 
-def _contesti(testo, chiave, n=6, prima=300, dopo=2500):
-    out = []
-    for m in re.finditer(re.escape(chiave), testo):
-        out.append(testo[max(0, m.start() - prima):m.end() + dopo])
-        if len(out) >= n:
+def _pagina(sessione, n, per_pagina):
+    corpo = {"isArchive": False, "idt": "", "orderBy": {"campo": "dataPubblicazione", "verso": "desc"},
+             "paginazione": {"pagina": n, "itemPagina": per_pagina},
+             "strumento": [{"id": "RDO", "label": "RDO APERTE"}], "categoria": [], "stato": [], "tempo": {}}
+    r = sessione.post(SERVIZIO, json=corpo, timeout=90, headers=INTEST)
+    r.raise_for_status()
+    j = r.json()
+    payload = j.get("payload") or {}
+    if str((j.get("result") or {}).get("exitCode")) != "200":
+        raise RuntimeError(f"MEPA: {j.get('result')}")
+    totale = ((payload.get("filters") or {}).get("paginazione") or {}).get("totaleIniziative")
+    return payload.get("elencoBandi") or [], totale
+
+
+def leggi_rdo(sessione, per_pagina=50, max_pagine=60, log=print):
+    tutti, visti = [], set()
+    totale = None
+    for n in range(1, max_pagine + 1):
+        elenco, tot = _pagina(sessione, n, per_pagina)
+        totale = totale or tot
+        nuovi = [b for b in elenco if b.get("idBando") not in visti]
+        for b in nuovi:
+            visti.add(b.get("idBando"))
+        tutti.extend(nuovi)
+        if not nuovi or len(elenco) < per_pagina or (totale and len(tutti) >= int(totale)):
             break
-    return out
+        time.sleep(0.5)
+    log(f"MEPA RdO aperte lette: {len(tutti)} (totale dichiarato: {totale})")
+    return tutti
 
 
-def diagnostica(sessione):
-    js = sessione.get(JS, timeout=60).text
-    ctx = {
-        "input": _contesti(js, "input: {", 6),
-        "callFilterService": _contesti(js, "uri: $scope.callFilterService", 3),
-        "EprocAAW": _contesti(js, "EprocAAW.", 4, 200, 800),
+def _campo(b, *chiavi):
+    for k in chiavi:
+        if b.get(k) not in (None, ""):
+            return b[k]
+    for k, v in b.items():
+        if any(c.lower() in k.lower() for c in chiavi) and v not in (None, ""):
+            return v
+    return None
+
+
+def _data(v):
+    if v is None:
+        return None
+    if isinstance(v, (int, float)) and v > 10**11:
+        from datetime import datetime, timezone
+        return datetime.fromtimestamp(v / 1000, tz=timezone.utc).isoformat()
+    return str(v)
+
+
+def normalizza(b):
+    ente = _campo(b, "enteCommittente", "stazioneAppaltante") or ""
+    valore = _campo(b, "valore")
+    try:
+        valore = float(str(valore).replace(",", ".")) if valore not in (None, "") else None
+    except ValueError:
+        valore = None
+    titolo = (_campo(b, "titoloBando") or "").strip()
+    return {
+        "id": "mepa-" + str(b.get("idBando")),
+        "fonte": "MEPA RdO aperte",
+        "tipologia": "RDO_APERTA_MEPA",
+        "titolo": titolo,
+        "descrizione": (_campo(b, "descrizioneBando") or "").strip(),
+        "ente": ente,
+        "pubblicato": _data(_campo(b, "dataPubblicazione", "dataInizio")),
+        "scadenza": _data(_campo(b, "dataScadenza", "dataFine", "termine", "scadenza")),
+        "importo": valore,
+        "cig": [],
+        "cpv": [],
+        "luoghi": [],
+        "lotti": [],
+        "categoria_mepa": _campo(b, "categoria", "categorie", "bando"),
+        "link_documenti": VETRINA,
+        "link_anac": None,
+        "id_mepa": b.get("idBando"),
     }
-    base = {"isArchive": False, "idt": "", "orderBy": {"campo": "dataPubblicazione", "verso": "desc"},
-            "paginazione": {"pagina": 1, "itemPagina": 20},
-            "strumento": [{"id": "RDO", "label": "RDO APERTE"}], "categoria": [], "stato": [], "tempo": {}}
-    varianti = {
-        "base": base,
-        "idt_null": {**base, "idt": None},
-        "pag0": {**base, "paginazione": {"pagina": 0, "itemPagina": 20}},
-        "senza_strumento": {k: v for k, v in base.items() if k != "strumento"},
-        "wrapper": {"uri": "/publicservices/vetrineservices/getAltriBandiRdoAperte", "method": "POST", "input": base},
-    }
-    prove = {}
-    for nome, corpo in varianti.items():
-        try:
-            r = sessione.post(SERVIZIO, json=corpo, timeout=60,
-                              headers={"Content-Type": "application/json", "Origin": BASE,
-                                       "Referer": BASE + "/opencms/opencms/vetrina_bandi.html?filter=RDO"})
-            prove[nome] = {"stato": r.status_code, "anteprima": r.text[:1200]}
-        except Exception as e:  # noqa: BLE001
-            prove[nome] = {"errore": str(e)[:300]}
-    return {"contesti": ctx, "prove": prove}
