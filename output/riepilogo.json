@@ -1,17 +1,24 @@
 {
-  "eseguito": "2026-12-15T09:58:34.701903+00:00",
+  "eseguito": "2026-12-15T13:51:18.336098+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
   ],
-  "atti_italia": 6178,
-  "nelle_7_regioni": 2547,
-  "candidati_prefiltro": 2305,
+  "atti_anac_italia": 6178,
+  "mepa": "ok",
+  "mepa_rdo_aperte_italia": 384,
+  "mepa_rdo_regioni_o_nd": 345,
+  "nelle_7_regioni": 2892,
+  "candidati_prefiltro": 2322,
   "filtro_ai": "ok",
-  "ai_in_attesa": 60,
-  "opportunita_aperte": 4,
-  "mercato_affidamenti_pertinenti": 1127,
-  "scartati_dall_ai": 1114,
+  "ai_in_attesa": 20,
+  "opportunita_aperte": 6,
+  "opportunita_per_fonte": {
+    "MEPA RdO aperte": 2,
+    "ANAC pubblicita legale": 4
+  },
+  "mercato_affidamenti_pertinenti": 1151,
+  "scartati_dall_ai": 1145,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -22,13 +29,13 @@
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 61,
+    "Abruzzo": 63,
     "Basilicata": 51,
-    "Calabria": 72,
-    "Campania": 349,
-    "Lazio": 389,
+    "Calabria": 73,
+    "Campania": 355,
+    "Lazio": 400,
     "Molise": 36,
-    "Puglia": 169
+    "Puglia": 173
   },
   "ricerche_troncate": [],
   "conteggi_ricerche": {
@@ -91,5 +98,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 1200
+  "secondi": 247
 }

@@ -13468,5 +13468,347 @@
 "categoria": "mista",
 "punteggio": 70,
 "motivo": "Organizzazione eventi promozionali in Cina con finalità di internazionalizzazione, gara mista."
+},
+"mepa-7f7b65f0ea18f6ee": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di kit sanitari, nessuna attinenza con eventi."
+},
+"mepa-1821ec3c5bca5c9a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di elettrodi sanitari, nessuna attinenza con eventi."
+},
+"mepa-65f558bac9a8c110": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Telefonia, internet e adeguamento sale, non eventi."
+},
+"mepa-69bf3191d118d4c8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Dispositivi medici per compressione pneumatica, non pertinenti."
+},
+"mepa-05aa8f8bf09e3401": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Manutenzione attrezzature di cucine e lavanderia detentive."
+},
+"mepa-4780051840d037db": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"motivo": "Assistenza tecnica agli eventi con supporto audio e sale conferenze."
+},
+"mepa-adc84e78287a4da7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di elettrocardiografi, nessuna attinenza con eventi."
+},
+"mepa-4b477acfe785a252": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di presidi sanitari neonatali, non pertinenti."
+},
+"mepa-41c36d07f324e3be": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Manutenzione di impianto iperbarico, servizio sanitario tecnico."
+},
+"mepa-ac4245f196582c40": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di dispositivi medici monouso, non pertinenti."
+},
+"mepa-52d30707673a95f3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di stampanti per etichette e braccialetti sanitari."
+},
+"mepa-a2834a42e92eb44e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Custodia di cani randagi, servizio non legato a eventi."
+},
+"mepa-2aad00e4f09b495a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di cateteri venosi neonatali, non pertinenti."
+},
+"mepa-b522b0021876d931": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Organizzazione di eventi promossi o sponsorizzati dall'Università."
+},
+"mepa-2c20e885ad713dfb": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di apparecchiature medicali per otorinolaringoiatria."
+},
+"mepa-3ffca8e539f73794": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Fornitura di panel PC medicali per blocco operatorio."
+},
+"mepa-08c5a7ab4b0a37ed": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Rassegna stampa e report di monitoraggio, senza componente eventi."
+},
+"anac-afe4449c-5b80-406d-a76c-1b01b8912032": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 55,
+"motivo": "Contributo per presenza italiana in festival musicale internazionale."
+},
+"anac-2c11ce34-e07f-4eca-9b98-445ae9e359da": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"motivo": "Affidamento di figuranti per opera lirica Turandot, Salerno."
+},
+"anac-9376ccf4-b234-4b87-9ba8-6919a5c7f058": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 50,
+"motivo": "Contributo per due concerti di musica barocca italiana."
+},
+"anac-dbebead2-c503-4ce8-a5d0-f6def9fae362": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"motivo": "Promozione radio, assimilabile ad acquisto di spazi pubblicitari; non organizzazione di eventi."
+},
+"anac-a494e96f-89f0-4fe0-9ac7-09e47d8fd3c1": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"motivo": "Service audio e luci per eventi comunali, in linea con noleggio attrezzature audio-video."
+},
+"anac-d0b974b8-cbb8-4c55-8daa-a625b293c65d": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 80,
+"motivo": "Gestione integrata di eventi istituzionali con organizzazione completa, coerente col profilo."
+},
+"anac-3e1feed3-bb74-431b-8dce-de3085800913": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Servizi culturali di gestione di teatro, musei e biblioteche; eventi solo accessori."
+},
+"anac-7cef77fa-a232-440d-bfe7-4bf4b066113c": {
+"pertinente": true,
+"categoria": "marketing_esperienziale",
+"punteggio": 55,
+"motivo": "Promozione outdoor di eventi, riconducibile a street e outdoor marketing; spazi pubblicitari da verificare."
+},
+"anac-59f7687e-1cb1-4701-9fcb-56d182bdfd48": {
+"pertinente": true,
+"categoria": "marketing_esperienziale",
+"punteggio": 55,
+"motivo": "Promozione outdoor di eventi, riconducibile a street e outdoor marketing; spazi pubblicitari da verificare."
+},
+"anac-ddd73408-4be2-4dfd-8bfd-d607929b1f9f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Promozione generica di eventi senza componente esperienziale o organizzativa dichiarata."
+},
+"anac-8eeff04a-07e0-4150-832f-74755d878ac4": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"motivo": "Progettazione di piattaforma IA sanitaria; nessuna attinenza con eventi."
+},
+"anac-22dc24db-fdc2-415c-bce9-b58b4f1a4ed2": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Promozione generica di eventi senza componente esperienziale o organizzativa dichiarata."
+},
+"anac-c2f4648f-eda1-415f-82fa-16f91689ecf9": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 88,
+"motivo": "Organizzazione di evento congressuale tramite MEPA, core del profilo aziendale."
+},
+"anac-d062f83d-4150-454c-8242-b87ed7d41a10": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 72,
+"motivo": "Animazione e valorizzazione di eventi natalizi; affidamento in house, non contendibile."
+},
+"anac-c6aa7383-c319-4afa-909e-758014797f9d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Servizio di rimozione e custodia veicoli con carro attrezzi; non attinente."
+},
+"anac-0e0ebcd6-d128-417d-8c26-f74f1edf0c4f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"motivo": "Sola fornitura di fiori; nessuna organizzazione o allestimento di eventi."
+},
+"anac-e0b29e64-b129-4905-9b65-9ab5e070e4a8": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 90,
+"motivo": "Organizzazione e gestione di giornate con eventi natalizi, core del profilo."
+},
+"anac-19c8def5-4812-4da9-bf69-5a95e55e2887": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 80,
+"motivo": "Realizzazione chiavi in mano di evento nell'ambito di festival del cinema."
+},
+"anac-9617b67b-4be2-4bc4-ad46-0e68ea014dc5": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 45,
+"motivo": "Sola fornitura di casette per allestimento festival; attinenza solo parziale."
+},
+"anac-42511d6c-fb2b-4950-8dc0-775433108c12": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 45,
+"motivo": "Contributo a programma di festival d'opera; utile come informazione di mercato."
+},
+"anac-df1decc1-f252-4f0d-9515-9b22f42f7278": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Allestimento di spazi universitari per esame; allestimento aule escluso."
+},
+"anac-9c8908cb-cec6-4b02-819a-99c6ce0b18f9": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"motivo": "Noleggio casette per allestimento Giardino di Natale, evento natalizio."
+},
+"anac-10052a9c-fc4a-4e05-91cb-1746bdb720e6": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 60,
+"motivo": "Organizzazione di festival culturale per bambini; componente educativa da verificare."
+},
+"anac-9f4e7b12-e851-430a-8096-cef89faa8769": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"motivo": "Servizi di partecipazione a una conferenza istituzionale, attinenti all'organizzazione di eventi ma con oggetto non chiaro"
+},
+"anac-cc329b5d-e90b-4099-9ead-6246df1493d5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Acquisto di spazi espositivi, assimilabile all'acquisto di spazi, non organizzazione evento"
+},
+"anac-6e8ba9af-f866-4a40-8c65-d79050e76201": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 75,
+"motivo": "Organizzazione e realizzazione di tre spettacoli serali, attività centrale del profilo"
+},
+"anac-a6116eca-b391-47f1-8dcd-c53b6a154258": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 75,
+"motivo": "Evento di videomapping, spettacolo con componente scenotecnica e audiovisiva"
+},
+"anac-01d785ca-633b-4c81-9798-9ce3e87b33df": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Sola fornitura materiali generici per evento, senza organizzazione o servizi di evento"
+},
+"anac-14be22e2-6ea1-42ef-8d78-0bc0b4ae7364": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 40,
+"motivo": "Solo trasporto logistico di installazione, senza organizzazione o allestimento dell'evento"
+},
+"anac-c06cf5e6-f6d1-43c9-8d6c-1519ce69b80b": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Fornitura di gadget, bene non legato all'organizzazione dell'evento"
+},
+"anac-d4dc282f-95d3-4fa5-b1f9-f4a21e262a02": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 75,
+"motivo": "Servizio di gestione e organizzazione di un evento, non formazione in senso proprio"
+},
+"anac-6d2c89f2-48fe-4a65-85e1-1ef60a767bcf": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"motivo": "Prestazione artistica di direttore e coro per evento natalizio, informazione di mercato spettacolo"
+},
+"anac-c3a75a35-fbdf-4e29-8600-9e09cb112445": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Organizzazione di evento istituzionale con affidamento diretto, core business del profilo"
+},
+"anac-ac1de569-8f7f-4701-86ef-3378598cc0bf": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Servizio di solo catering, escluso dal profilo"
+},
+"anac-6b502cbe-a9e4-45aa-8f0a-90918ba7376e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 12,
+"motivo": "Solo catering per festival, escluso dal profilo"
+},
+"anac-7654d54a-9cab-4ced-a94f-a9574106764a": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 80,
+"motivo": "Allestimento fieristico e audiovisivi per evento promozionale, vicino al profilo tecnico"
+},
+"anac-4d0054a8-e1ab-4333-8b53-ec6229edcfc8": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 45,
+"motivo": "Servizio editoriale e di comunicazione per evento ECM, possibile componente formativa"
+},
+"anac-ae534e45-c529-4ad8-888e-f76b8608f990": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Redazione piani di emergenza, servizio tecnico di sicurezza non legato all'organizzazione"
+},
+"anac-edfa25e0-f858-46a6-aca4-64e9a99ee202": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Forniture foodservice per eventi, solo servizio di catering"
+},
+"anac-9f733446-ff14-4999-8c60-6d855f314cb0": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"motivo": "Allestimenti scenotecnici ed effetti speciali per grandi eventi, core del profilo"
 }
 }

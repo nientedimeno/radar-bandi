@@ -1,5 +1,67 @@
 [
  {
+  "id": "mepa-7f7b65f0ea18f6ee",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "FORNITURA PER FABBISOGNO PRESUNTO TRIENNALE DI KIT TATUAGGIO E KIT CROMOENDOSCOPIA PER LE ESIGENZE DELLE SSD  GASTROENTEROLOGIE ASREM. RICHIESTA PREVENTIVO.  (Lotti n. 3)",
+  "descrizione": "",
+  "ente": "ASREM - AZIENDA SANITARIA REGIONALE DEL MOLISE",
+  "pubblicato": "2026-12-14T23:00:00+00:00",
+  "scadenza": "2026-12-23T11:00:00+00:00",
+  "importo": 32250.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "7f7b65f0ea18f6ee",
+  "regione": null,
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di kit sanitari, nessuna attinenza con eventi."
+  }
+ },
+ {
+  "id": "mepa-1821ec3c5bca5c9a",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "FORNITURA PER FABBISOGNO PRESUNTO ANNUALE DI N.10.000 PEZZI DI ELETTRODI MONOUSO ADESIVI PREGELLATI PER PROVA DA SFORZO IN FOAM PER TUTTI GLI AMBULATORI DI CARDIOLOGIA DISTRETTO DI CAMPOBASSO. RICHIESTA PREVENTIVO.",
+  "descrizione": "",
+  "ente": "ASREM - AZIENDA SANITARIA REGIONALE DEL MOLISE",
+  "pubblicato": "2026-12-13T23:00:00+00:00",
+  "scadenza": "2026-12-22T11:00:00+00:00",
+  "importo": 1500.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "1821ec3c5bca5c9a",
+  "regione": null,
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di elettrodi sanitari, nessuna attinenza con eventi."
+  }
+ },
+ {
   "id": "anac-4996b74b-c4d5-410e-96bd-de99983a6a25",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "BANDI",
@@ -106,6 +168,194 @@
   }
  },
  {
+  "id": "mepa-65f558bac9a8c110",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Confronto di preventivi per il servizio di telefonia ed internet e adeguamento sale del Comune di Aversa periodo 2027-2029",
+  "descrizione": "",
+  "ente": "COMUNE DI AVERSA",
+  "pubblicato": "2026-12-10T23:00:00+00:00",
+  "scadenza": "2026-12-16T07:00:00+00:00",
+  "importo": 105000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "65f558bac9a8c110",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Telefonia, internet e adeguamento sale, non eventi."
+  }
+ },
+ {
+  "id": "mepa-69bf3191d118d4c8",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "l’acquisto di “Cosciali, Gambaletti, Braccioli, monopazienti per compressione pneumatica sequenziale degli arti inferiori e superiori per la prevenzione della Trombosi Venosa Profonda (TVP) e dell’Embolia Polmonare (EP), occorrenti alle UU.OO.CC. di Anestesia e Rianimazione dei PP.OO. della ASL Napoli 2 Nord",
+  "descrizione": "",
+  "ente": "ASL NAPOLI 2 NORD",
+  "pubblicato": "2026-12-10T23:00:00+00:00",
+  "scadenza": "2026-12-23T11:00:00+00:00",
+  "importo": 203280.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "69bf3191d118d4c8",
+  "regione": null,
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Dispositivi medici per compressione pneumatica, non pertinenti."
+  }
+ },
+ {
+  "id": "mepa-05aa8f8bf09e3401",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Contratto anno 2027-2028 per il servizio di manutenzione ordinaria ed eventuale straordinaria delle attrezzature cucine detentive e lavanderia detenuti della Casa Circondariale di Santa Maria Capua Vetere",
+  "descrizione": "",
+  "ente": "MINISTERO DELLA GIUSTIZIA",
+  "pubblicato": "2026-12-09T23:00:00+00:00",
+  "scadenza": "2026-12-18T09:00:00+00:00",
+  "importo": 26000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [
+   "Arredi, complementi ed elettrodomestici  "
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "05aa8f8bf09e3401",
+  "regione": null,
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Manutenzione attrezzature di cucine e lavanderia detentive."
+  }
+ },
+ {
+  "id": "mepa-adc84e78287a4da7",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Fornitura di n 2 elettrocardiografi per il PO S Timoteo e per il PO Veneziale (Lotto 1) e di n 2 elettrocardiografi per la UOC di Anestesia e Rianimazione del PO Cardarelli (Lotto 2)",
+  "descrizione": "",
+  "ente": "ASREM - AZIENDA SANITARIA REGIONALE DEL MOLISE",
+  "pubblicato": "2026-12-08T23:00:00+00:00",
+  "scadenza": "2026-12-18T09:00:00+00:00",
+  "importo": 20000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "adc84e78287a4da7",
+  "regione": null,
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di elettrocardiografi, nessuna attinenza con eventi."
+  }
+ },
+ {
+  "id": "mepa-4b477acfe785a252",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO ANNUALE, CON OPZIONE DI RINNOVO PER ALTRI 12 MESI, DELLA FORNITURA DI PRESIDI PER FISSAGGI ACCESSI VASCOLARI NEONATALI DESTINATI ALLA U.O.C. TERAPIA INTENSIVA NEONATALE",
+  "descrizione": "",
+  "ente": "AZIENDA OSPEDALIERA OSPEDALI RIUNITI SAN GIOVANNI DI DIO E RUGGI D'ARAGONA SALERNO",
+  "pubblicato": "2026-12-08T23:00:00+00:00",
+  "scadenza": "2026-12-21T09:00:00+00:00",
+  "importo": 185400.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "4b477acfe785a252",
+  "regione": null,
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di presidi sanitari neonatali, non pertinenti."
+  }
+ },
+ {
+  "id": "mepa-41c36d07f324e3be",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Servizio sanitario di manutenzione programmata ordinaria dell'Impianto Iperbarico in uso al servizio di Medicina Iperbarica del COM, comprensiva della manutenzione di 4 autorespiratori e di assistenza tecnica con fornitura di eventuali attrezzature dedicate per le attività di verifica ispettiva periodica a cura UTOV INAIL, eventualmente ricadenti nel periodo di validità del service  periodo 01.01.2027  31.12.2027",
+  "descrizione": "",
+  "ente": "MINISTERO DELLA DIFESA",
+  "pubblicato": "2026-12-08T23:00:00+00:00",
+  "scadenza": "2026-12-18T09:00:00+00:00",
+  "importo": 42700.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "41c36d07f324e3be",
+  "regione": null,
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Manutenzione di impianto iperbarico, servizio sanitario tecnico."
+  }
+ },
+ {
   "id": "anac-5afbe822-46b7-4651-b04b-5c273710aa08",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
@@ -153,6 +403,229 @@
    "categoria": "nessuna",
    "punteggio": 8,
    "motivo": "Montaggio tabelloni elettorali e allestimento sezioni di voto: non è organizzazione di eventi."
+  }
+ },
+ {
+  "id": "mepa-ac4245f196582c40",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "FORNITURA DI DISPOSITIVI MEDICI MONOUSO PER LA U.O.C. DI ANESTESIA E RIANIMAZIONE DEL P.O. DI CROTONE.",
+  "descrizione": "",
+  "ente": "AZIENDA SANITARIA PROVINCIALE DI CROTONE",
+  "pubblicato": "2026-12-03T23:00:00+00:00",
+  "scadenza": "2026-12-21T09:00:00+00:00",
+  "importo": 174710.75,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "ac4245f196582c40",
+  "regione": null,
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di dispositivi medici monouso, non pertinenti."
+  }
+ },
+ {
+  "id": "mepa-52d30707673a95f3",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Procedura per l'affidamento della fornitura triennale con eventuale opzione di proroga annuale di stampanti per etichette e braccialetti identificativi",
+  "descrizione": "",
+  "ente": "AZIENDA OSPEDALIERA OSPEDALI RIUNITI VILLA SOFIA-CERVELLO",
+  "pubblicato": "2026-12-03T23:00:00+00:00",
+  "scadenza": "2026-12-24T12:00:00+00:00",
+  "importo": 60000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "52d30707673a95f3",
+  "regione": null,
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di stampanti per etichette e braccialetti sanitari."
+  }
+ },
+ {
+  "id": "mepa-a2834a42e92eb44e",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "l'affidamento del servizio di ricovero, mantenimento e custodia dei cani randagi catturati sul territorio comunale, nonché smaltimento delle eventuali carogne dei cani deceduti in regime di custodia (durata: anni 1)",
+  "descrizione": "",
+  "ente": "COMUNE DI CASAVATORE",
+  "pubblicato": "2026-12-03T23:00:00+00:00",
+  "scadenza": "2026-12-16T23:00:00+00:00",
+  "importo": 27692.5,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [
+   "Sanità, Ricerca e Welfare"
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "a2834a42e92eb44e",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Custodia di cani randagi, servizio non legato a eventi."
+  }
+ },
+ {
+  "id": "mepa-2aad00e4f09b495a",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Fornitura in somministrazione, per anni 2 di cateteri per accesso venoso per pazienti neonatali",
+  "descrizione": "",
+  "ente": "AZIENDA OSPEDALIERO-UNIVERSITARIA RENATO DULBECCO",
+  "pubblicato": "2026-12-01T23:00:00+00:00",
+  "scadenza": "2026-12-16T15:00:00+00:00",
+  "importo": 75000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "2aad00e4f09b495a",
+  "regione": null,
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di cateteri venosi neonatali, non pertinenti."
+  }
+ },
+ {
+  "id": "mepa-2c20e885ad713dfb",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Fornitura di_ Lotto 1-n.2 Microscopi Ambulatoriali con stativo a pavimento_ Lotto 2- n.1 Audiometro clinico per audiologia infantile e neonatale_ Lotto 3-n.1 Impedenzometro clinico per audiologia infantile e per adulti_ per Otorinolaringoiatria",
+  "descrizione": "",
+  "ente": "AZIENDA OSPEDALIERA S. CARLO POTENZA",
+  "pubblicato": "2026-11-30T23:00:00+00:00",
+  "scadenza": "2026-12-18T12:00:00+00:00",
+  "importo": 78000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "2c20e885ad713dfb",
+  "regione": null,
+  "segnali": [
+   "natal",
+   "audio"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di apparecchiature medicali per otorinolaringoiatria."
+  }
+ },
+ {
+  "id": "mepa-3ffca8e539f73794",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "ACQUISTO MEDIANTE RDO SU PIATTAFORMA MEPA DI CONSIP DI PANEL PC MEDICAL GRADE E RELATIVI ACCESSORI DA DESTINARE ALLA DIGITALIZZAZIONE DEI PERCORSI DI BLOCCO OPERATORIO E RIANIMAZIONE AFFERENTI AI PP.OO. DELL’ASL NAPOLI 2 NORD",
+  "descrizione": "",
+  "ente": "ASL NAPOLI 2 NORD",
+  "pubblicato": "2026-11-25T23:00:00+00:00",
+  "scadenza": "2026-12-21T11:00:00+00:00",
+  "importo": 139500.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "3ffca8e539f73794",
+  "regione": null,
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di panel PC medicali per blocco operatorio."
+  }
+ },
+ {
+  "id": "mepa-08c5a7ab4b0a37ed",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "Servizio di rassegna stampa telematico nazionale e locale, web, social e produzione di report",
+  "descrizione": "",
+  "ente": "AGENZIA PER L'ITALIA DIGITALE",
+  "pubblicato": "2026-11-24T23:00:00+00:00",
+  "scadenza": "2026-12-28T11:00:00+00:00",
+  "importo": 39300.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [
+   "Editoria, Eventi e Comunicazione"
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "08c5a7ab4b0a37ed",
+  "regione": null,
+  "segnali": [
+   "event",
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Rassegna stampa e report di monitoraggio, senza componente eventi."
   }
  },
  {
@@ -9814,792 +10287,6 @@
    "categoria": "nessuna",
    "punteggio": 5,
    "motivo": "Campagna OOH su impianti pubblicitari: acquisto di spazi pubblicitari, escluso."
-  }
- },
- {
-  "id": "anac-59cd4046-d1b2-40dd-a89f-6199e743d993",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento diretto ai sensi dell' art. 50 comma 1 lettera b) per allestimento asili nido.",
-  "descrizione": "Affidamento diretto ai sensi dell' art. 50 comma 1 lettera b) per allestimento asili nido.",
-  "ente": "CITTA' DI AGROPOLI",
-  "pubblicato": "2026-12-10T07:00:00.415+00:00",
-  "scadenza": null,
-  "importo": 82140.0,
-  "cig": [
-   "BE3155BB41"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "AGROPOLI"
-  ],
-  "aggiudicatari": [
-   "ARREDAMENTI PALADINO DI PALADINO LEONARDO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3155BB41",
-    "descrizione": "Affidamento diretto ai sensi dell' art. 50 comma 1 lettera b) per allestimento asili nido.",
-    "cpv": null,
-    "importo": 82140.0,
-    "luogo_istat": "AGROPOLI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comune.agropoli.sa.it/",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "ARREDAMENTI PALADINO DI PALADINO LEONARDO"
-    ]
-   }
-  ],
-  "link_documenti": "https://comune.agropoli.sa.it/",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/59cd4046-d1b2-40dd-a89f-6199e743d993",
-  "regione": "Campania",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 3,
-   "motivo": "Allestimento di asili nido, servizio non legato a eventi."
-  }
- },
- {
-  "id": "anac-c6f076e2-8925-49e8-8379-09d06411eacd",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento temporaneo per il mese di dicembre del graticcio del Teatro San Filippo",
-  "descrizione": "Allestimento temporaneo per il mese di dicembre del graticcio del Teatro San Filippo",
-  "ente": "ENTE TEATRALE REGIONALE TEATRO STABILE D'ABRUZZO",
-  "pubblicato": "2026-12-10T07:00:00.319+00:00",
-  "scadenza": null,
-  "importo": 5000.0,
-  "cig": [
-   "BE311B9BCB"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "L'AQUILA"
-  ],
-  "aggiudicatari": [
-   "FATTORE FRANCESCA"
-  ],
-  "lotti": [
-   {
-    "cig": "BE311B9BCB",
-    "descrizione": "Allestimento temporaneo per il mese di dicembre del graticcio del Teatro San Filippo",
-    "cpv": null,
-    "importo": 5000.0,
-    "luogo_istat": "L'AQUILA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b7f0fbf7325dd0cc",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "FATTORE FRANCESCA"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b7f0fbf7325dd0cc",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c6f076e2-8925-49e8-8379-09d06411eacd",
-  "regione": "Abruzzo",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "motivo": "Allestimento tecnico temporaneo di infrastruttura teatrale (graticcio), non evento."
-  }
- },
- {
-  "id": "anac-d049b559-1def-48c9-acff-6b623d626dba",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) – MISSIONE 1 – DIGITALIZZAZIONE, INNOVAZIONE, COMPETIVITÀ E CULTURA - COMPONENTE 3 – CULTURA 4.0 (M1C3) – MISURA 1 “PATRIMONIO CULTURALE PER LA PROSSIMA GENERAZIONE” - INVESTIMENTO 1.2 “RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE IN MUSEI, BIBLIOTECHE E ARCHIVI PER CONSENTIRE UN PIÙ AMPIO ACCESSO E PARTECIPAZIONE ALLA CULTURA. ”RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE E SENSORIALI DEL PIANO PRIMO DI PALAZZO GORGONI ATTUALE SEDE DELL'ARCHIVIO STORICO - BIBLIOTECA \\\"F. RATTA\\\". IMPORTO COMPLESIVO €.350.000,00 - CUP: C17G22000370006. AFFIDAMENTO PROGETTO ALLESTIMENTO FINALE , FORNITURE MULTIMEDIALI E PRODUZIONE CONTENUTI CON D.L.",
-  "descrizione": "PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) – MISSIONE 1 – DIGITALIZZAZIONE, INNOVAZIONE, COMPETIVITÀ E CULTURA - COMPONENTE 3 – CULTURA 4.0 (M1C3) – MISURA 1 “PATRIMONIO CULTURALE PER LA PROSSIMA GENERAZIONE” - INVESTIMENTO 1.2 “RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE IN MUSEI, BIBLIOTECHE E ARCHIVI PER CONSENTIRE UN PIÙ AMPIO ACCESSO E PARTECIPAZIONE ALLA CULTURA. ”RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE E SENSORIALI DEL PIANO PRIMO DI PALAZZO GORGONI ATTUALE SEDE DELL'ARCHIVIO STORICO - BIBLIOTECA \\\"F. RATTA\\\". IMPORTO COMPLESIVO €.350.000,00 - CUP: C17G22000370006. AFFIDAMENTO PROGETTO ALLESTIMENTO FINALE , FORNITURE MULTIMEDIALI E PRODUZIONE CONTENUTI CON D.L.",
-  "ente": "COMUNE DI LEVERANO",
-  "pubblicato": "2026-12-10T07:00:00.316+00:00",
-  "scadenza": null,
-  "importo": 28000.0,
-  "cig": [
-   "BC088194D2"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "LEVERANO"
-  ],
-  "aggiudicatari": [
-   "BIG SUR SOCIETA’ COOPERATIVA – IMPRESA SOCIALE ETS"
-  ],
-  "lotti": [
-   {
-    "cig": "BC088194D2",
-    "descrizione": "(PNRR) – M.1 – C.3 – CULTURA  – MISURA 1 “PATRIMONIO CULTURALE PER LA PROSSIMA GENERAZIONE” - INVESTIMENTO 1.2 “RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE IN MUSEI, BIBLIOTECHE E ARCHIVI PER CONSENTIRE UN PIÙ AMPIO ACCESSO E PARTECIPAZIONE ALLA CULTURA. ”RIMOZIONE DELLE BARRIERE FISICHE E COGNITIVE E SENSORIALI DEL PIANO PRIMO DI PALAZZO GORGONI ATTUALE SEDE DELL'ARCHIVIO STORICO - BIBLIOTECA",
-    "cpv": null,
-    "importo": 28000.0,
-    "luogo_istat": "LEVERANO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comuneleverano.tuttogare.it/gare/dettaglio.php?codice=887",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "BIG SUR SOCIETA’ COOPERATIVA – IMPRESA SOCIALE ETS"
-    ]
-   }
-  ],
-  "link_documenti": "https://comuneleverano.tuttogare.it/gare/dettaglio.php?codice=887",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d049b559-1def-48c9-acff-6b623d626dba",
-  "regione": "Puglia",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Progetto PNRR di rimozione barriere, allestimento e forniture multimediali per archivio-biblioteca."
-  }
- },
- {
-  "id": "anac-c07ae1f4-8e8c-47b2-b2ef-0992d2ebbb44",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FORNITURA DI N. 14 MOTOCICLI, IN ALLESTIMENTO POLIZIA LOCALE, DESTINATI A SODDISFARE LE ESIGENZE OPERATIVE DELLA RIPARTIZIONE DI P.L.",
-  "descrizione": "FORNITURA DI N. 14 MOTOCICLI, IN ALLESTIMENTO POLIZIA LOCALE, DESTINATI A SODDISFARE LE ESIGENZE OPERATIVE DELLA RIPARTIZIONE DI P.L.",
-  "ente": "COMUNE DI BARI",
-  "pubblicato": "2026-12-10T07:00:00.268+00:00",
-  "scadenza": null,
-  "importo": 136780.0,
-  "cig": [
-   "BDE55E0F6B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "DMC CUSTOM TAILORED S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BDE55E0F6B",
-    "descrizione": "FORNITURA DI N. 14 MOTOCICLI, IN ALLESTIMENTO POLIZIA LOCALE, DESTINATI A SODDISFARE LE ESIGENZE OPERATIVE DELLA RIPARTIZIONE DI P.L.",
-    "cpv": null,
-    "importo": 136780.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/42260bf762b08386",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "DMC CUSTOM TAILORED S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/42260bf762b08386",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c07ae1f4-8e8c-47b2-b2ef-0992d2ebbb44",
-  "regione": "Puglia",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "motivo": "Fornitura di motocicli per polizia locale, nessun legame con eventi."
-  }
- },
- {
-  "id": "anac-c5276150-e402-4825-b42d-f3db16c1cbd5",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "a Fornitura di materiale  ICT per allestimento nuova sala CED del Dipartimento dei Vigili del Fuoco del Soccorso Pubblico e della  Difesa Civile",
-  "descrizione": "a Fornitura di materiale  ICT per allestimento nuova sala CED del Dipartimento dei Vigili del Fuoco del Soccorso Pubblico e della  Difesa Civile",
-  "ente": "MINISTERO INTERNO DIPARTIMENTO DEI VIGILI DEL FUOCO",
-  "pubblicato": "2026-12-10T07:00:00.215+00:00",
-  "scadenza": null,
-  "importo": 138200.0,
-  "cig": [
-   "BE2F688B65"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "DATAMATE S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BE2F688B65",
-    "descrizione": "a Fornitura di materiale  ICT per allestimento nuova sala CED del Dipartimento dei Vigili del Fuoco del Soccorso Pubblico e della  Difesa Civile",
-    "cpv": null,
-    "importo": 138200.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.vigilfuoco.it",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "DATAMATE S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.vigilfuoco.it",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c5276150-e402-4825-b42d-f3db16c1cbd5",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "motivo": "Fornitura di materiale ICT per sala CED, non legata a eventi."
-  }
- },
- {
-  "id": "anac-8344777c-9b59-4cdd-b60a-7cee25a0f694",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Attrezzature e Allestimento Cucina Asili Nido in via Padre Gianfranco Scerbo.  PNRR Missione 4: Istruzione e Ricerca. Componente 1. Investimento 1.1 Finanziato dall'Unione Europea Next  Generation",
-  "descrizione": "Attrezzature e Allestimento Cucina Asili Nido in via Padre Gianfranco Scerbo.  PNRR Missione 4: Istruzione e Ricerca. Componente 1. Investimento 1.1 Finanziato dall'Unione Europea Next  Generation",
-  "ente": "COMUNE DI TERRANOVA DI SIBARI",
-  "pubblicato": "2026-12-10T07:00:00.199+00:00",
-  "scadenza": null,
-  "importo": 14450.0,
-  "cig": [
-   "BE30B053B7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "TERRANOVA DA SIBARI"
-  ],
-  "aggiudicatari": [
-   "NG DESIGN ARREDAMENTI DI NOIA GIUSEPPE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE30B053B7",
-    "descrizione": "Attrezzature e Allestimento Cucina Asili Nido in via Padre Gianfranco Scerbo.  PNRR Missione 4: Istruzione e Ricerca. Componente 1. Investimento 1.1 Finanziato dall'Unione Europea Next  Generation",
-    "cpv": null,
-    "importo": 14450.0,
-    "luogo_istat": "TERRANOVA DA SIBARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ca36c1bec3f12681",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "NG DESIGN ARREDAMENTI DI NOIA GIUSEPPE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ca36c1bec3f12681",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8344777c-9b59-4cdd-b60a-7cee25a0f694",
-  "regione": "Calabria",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 2,
-   "motivo": "Attrezzature e allestimento cucina per asilo nido, non legati a eventi."
-  }
- },
- {
-  "id": "anac-6ea2b1d6-e1ef-4158-85a1-b1cea16c102f",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento Luminarie 2026/2027",
-  "descrizione": "Allestimento Luminarie 2026/2027",
-  "ente": "COMUNE DI CRISPANO",
-  "pubblicato": "2026-12-10T07:00:00.085+00:00",
-  "scadenza": null,
-  "importo": 11475.41,
-  "cig": [
-   "BE2D176402"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CRISPANO"
-  ],
-  "aggiudicatari": [
-   "ARTELUX DI GIOVANNI ARMONIOSO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE2D176402",
-    "descrizione": "Allestimento Luminarie 2026/2027",
-    "cpv": null,
-    "importo": 11475.41,
-    "luogo_istat": "CRISPANO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/297745a704db7150",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ARTELUX DI GIOVANNI ARMONIOSO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/297745a704db7150",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6ea2b1d6-e1ef-4158-85a1-b1cea16c102f",
-  "regione": "Campania",
-  "segnali": [
-   "allestiment",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Sola allestimento di luminarie natalizie, senza eventi o animazione."
-  }
- },
- {
-  "id": "anac-376e7c3d-2825-4abe-8c6d-9504abc7b3c4",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Direzione regionale Musei nazionali Lazio – Canino (VT), Museo archeologico di Vulci e Castello dell'Abbadia. Fornitura e posa in opera di allestimenti e arredi con predisposizione degli spazi museali. Trattativa Diretta, ai sensi dell’art. 50, comma 1, ltr. b), del decreto legislativo 36/2023, su piattaforma di approvvigionamento digitale certificata.Finanziamento da decreto ministeriale 11 maggio 2023, n. 194, “Programma triennale dei lavori pubblici 2023-2025”, disponibile con CUP F67B22001450001 sul cap. 7433 p.g. 2, annualità 2023, gestito sulla contabilità dei residui di spesa del funzionario delegato – A.F. 2026.Importo stimato della fornitura € 86.000,00, compresi costi aggiuntivi per la sicurezza, oltre IVA al 22%T.D. n. 869/2026 su p.a.d. DRMNL/DigitalPA CIG ________",
-  "descrizione": "Direzione regionale Musei nazionali Lazio – Canino (VT), Museo archeologico di Vulci e Castello dell'Abbadia. Fornitura e posa in opera di allestimenti e arredi con predisposizione degli spazi museali. Trattativa Diretta, ai sensi dell’art. 50, comma 1, ltr. b), del decreto legislativo 36/2023, su piattaforma di approvvigionamento digitale certificata.Finanziamento da decreto ministeriale 11 maggio 2023, n. 194, “Programma triennale dei lavori pubblici 2023-2025”, disponibile con CUP F67B22001450001 sul cap. 7433 p.g. 2, annualità 2023, gestito sulla contabilità dei residui di spesa del funzionario delegato – A.F. 2026.Importo stimato della fornitura € 86.000,00, compresi costi aggiuntivi per la sicurezza, oltre IVA al 22%T.D. n. 869/2026 su p.a.d. DRMNL/DigitalPA CIG ________",
-  "ente": "DIREZIONE REGIONALE MUSEI NAZIONALI LAZIO",
-  "pubblicato": "2026-12-10T07:00:00.996+00:00",
-  "scadenza": null,
-  "importo": 85917.23,
-  "cig": [
-   "BE2EED1D92"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "VITERBO"
-  ],
-  "aggiudicatari": [
-   "ARTICOLARTE SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE2EED1D92",
-    "descrizione": "Direzione regionale Musei nazionali Lazio – Canino (VT), Museo archeologico di Vulci e Castello dell'Abbadia. Fornitura e posa in opera di allestimenti e arredi con predisposizione degli spazi museali. Trattativa Diretta, ai sensi dell’art. 50, comma 1, ltr. b), del decreto legislativo 36/2023, su piattaforma di approvvigionamento digitale certificata.Finanziamento da decreto ministeriale 11 maggio 2023, n. 194, “Programma triennale dei lavori pubblici 2023-2025”, disponibile con CUP F67B22001450001 sul cap. 7433 p.g. 2, annualità 2023, gestito sulla contabilità dei residui di spesa del funzionario delegato – A.F. 2026.Importo stimato della fornitura € 86.000,00, compresi costi aggiuntivi per la sicurezza, oltre IVA al 22%T.D. n. 869/2026 su p.a.d. DRMNL/DigitalPA CIG ________",
-    "cpv": null,
-    "importo": 85917.23,
-    "luogo_istat": "VITERBO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://polomusealelazio.acquistitelematici.it/tender-esiti/dettaglio/869",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "ARTICOLARTE SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://polomusealelazio.acquistitelematici.it/tender-esiti/dettaglio/869",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/376e7c3d-2825-4abe-8c6d-9504abc7b3c4",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "motivo": "Fornitura e posa di allestimenti museali permanenti, non legati a eventi."
-  }
- },
- {
-  "id": "anac-81960dc1-d4ca-4fbb-a1fb-49d2a0a8c57a",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio allestimenti montaggio e smontaggio installazioni luminose",
-  "descrizione": "Servizio allestimenti montaggio e smontaggio installazioni luminose",
-  "ente": "COMUNE DI LOCOROTONDO",
-  "pubblicato": "2026-12-10T07:00:00.801+00:00",
-  "scadenza": null,
-  "importo": 28688.5,
-  "cig": [
-   "BDAFCF6993"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "LOCOROTONDO"
-  ],
-  "aggiudicatari": [
-   "Ars Labor Cooperativa Sociale"
-  ],
-  "lotti": [
-   {
-    "cig": "BDAFCF6993",
-    "descrizione": "Servizio allestimenti montaggio e smontaggio installazioni luminose",
-    "cpv": null,
-    "importo": 28688.5,
-    "luogo_istat": "LOCOROTONDO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://montedoro.traspare.com/announcements/30692",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Ars Labor Cooperativa Sociale"
-    ]
-   }
-  ],
-  "link_documenti": "https://montedoro.traspare.com/announcements/30692",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/81960dc1-d4ca-4fbb-a1fb-49d2a0a8c57a",
-  "regione": "Puglia",
-  "segnali": [
-   "allestiment",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "motivo": "Montaggio e smontaggio di installazioni luminose senza evento associato."
-  }
- },
- {
-  "id": "anac-8b0e8e20-b415-42d0-b7ac-0a9afd211097",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Restauro e risanamento conservativo Complesso monumentale della SS Annunziata per destinazione museale ed attivita' correlate a tale destinazione - allestimenti tecnologici e museali - Affidamento dell’incarico di Progettazione esecutiva e direzione dell'esecuzione",
-  "descrizione": "Restauro e risanamento conservativo Complesso monumentale della SS Annunziata per destinazione museale ed attivita' correlate a tale destinazione - allestimenti tecnologici e museali - Affidamento dell’incarico di Progettazione esecutiva e direzione dell'esecuzione",
-  "ente": "AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA REGIONALE ISTITUTI RIUNITI DEL LAZIO",
-  "pubblicato": "2026-12-10T07:00:00.266+00:00",
-  "scadenza": null,
-  "importo": 100000.0,
-  "cig": [
-   "BE3302CC6E"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GAETA"
-  ],
-  "aggiudicatari": [
-   "ING. ANTONIO MONACO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3302CC6E",
-    "descrizione": "Restauro e risanamento conservativo Complesso monumentale della SS Annunziata per destinazione museale ed attivita' correlate a tale destinazione - allestimenti tecnologici e museali - Affidamento dell’incarico di Progettazione esecutiva e direzione dell'esecuzione",
-    "cpv": null,
-    "importo": 100000.0,
-    "luogo_istat": "GAETA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/382f931b29b23b57",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ING. ANTONIO MONACO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/382f931b29b23b57",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8b0e8e20-b415-42d0-b7ac-0a9afd211097",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Restauro e progettazione museale, lavori e servizi tecnici esclusi."
-  }
- },
- {
-  "id": "anac-ec31fae8-89e2-4d65-9eb3-a3ccc25685d9",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio stampa grafica stand per la presenza Istituzionale al NAMM 2027  presso l’Anaheim Convention Center (Anaheim 28 gennaio - 30 gennaio 2027)",
-  "descrizione": "Servizio stampa grafica stand per la presenza Istituzionale al NAMM 2027  presso l’Anaheim Convention Center (Anaheim 28 gennaio - 30 gennaio 2027)",
-  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
-  "pubblicato": "2026-12-10T07:00:00.189+00:00",
-  "scadenza": null,
-  "importo": 19948.64,
-  "cig": [
-   "BE2C81DD3B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Freeman Expositions, LLC d/b/a Freeman"
-  ],
-  "lotti": [
-   {
-    "cig": "BE2C81DD3B",
-    "descrizione": "Servizio stampa grafica stand per la presenza Istituzionale al NAMM 2027  presso l’Anaheim Convention Center (Anaheim 28 gennaio - 30 gennaio 2027)",
-    "cpv": null,
-    "importo": 19948.64,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://ice.traspare.com/announcements/19109",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Freeman Expositions, LLC d/b/a Freeman"
-    ]
-   }
-  ],
-  "link_documenti": "https://ice.traspare.com/announcements/19109",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/ec31fae8-89e2-4d65-9eb3-a3ccc25685d9",
-  "regione": "Lazio",
-  "segnali": [
-   "convention"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 30,
-   "motivo": "Sola stampa grafica di stand fieristico: grafica senza componente di evento."
-  }
- },
- {
-  "id": "anac-6584bf0e-bf7f-4569-aa6e-d6f484155dea",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di rassegna stampa quotidiana telematica per l'A.S.L. Lecce",
-  "descrizione": "Servizio di rassegna stampa quotidiana telematica per l'A.S.L. Lecce",
-  "ente": "AZIENDA SANITARIA LOCALE LECCE",
-  "pubblicato": "2026-12-10T07:00:00.156+00:00",
-  "scadenza": null,
-  "importo": 19750.0,
-  "cig": [
-   "BE32128844"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "LECCE"
-  ],
-  "aggiudicatari": [
-   "EXTRAPOLA SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE32128844",
-    "descrizione": "Servizio di rassegna stampa quotidiana telematica per l'A.S.L. Lecce",
-    "cpv": null,
-    "importo": 19750.0,
-    "luogo_istat": "LECCE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/a13a0d0a35c5d75b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "EXTRAPOLA SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/a13a0d0a35c5d75b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6584bf0e-bf7f-4569-aa6e-d6f484155dea",
-  "regione": "Puglia",
-  "segnali": [
-   "rassegna"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "motivo": "Servizio di rassegna stampa telematica: non attinente agli eventi."
-  }
- },
- {
-  "id": "anac-30b4a8f4-de8b-4429-a15e-232ae6f8e896",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di installazione di luminarie artistiche",
-  "descrizione": "Servizio di installazione di luminarie artistiche",
-  "ente": "COMUNE MONTE DI PROCIDA",
-  "pubblicato": "2026-12-10T07:00:00.990+00:00",
-  "scadenza": null,
-  "importo": 30000.0,
-  "cig": [
-   "BE23313F8D"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "MONTE DI PROCIDA"
-  ],
-  "aggiudicatari": [
-   "NICOSTAGE DI BIONDI NICOLA "
-  ],
-  "lotti": [
-   {
-    "cig": "BE23313F8D",
-    "descrizione": "Servizio di installazione di luminarie artistiche",
-    "cpv": null,
-    "importo": 30000.0,
-    "luogo_istat": "MONTE DI PROCIDA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunemontediprocida.traspare.com/announcements/61",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "NICOSTAGE DI BIONDI NICOLA "
-    ]
-   }
-  ],
-  "link_documenti": "https://comunemontediprocida.traspare.com/announcements/61",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/30b4a8f4-de8b-4429-a15e-232ae6f8e896",
-  "regione": "Campania",
-  "segnali": [
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Sola installazione di luminarie artistiche, senza eventi, animazione o spettacoli."
-  }
- },
- {
-  "id": "anac-b2d04dbc-2c8b-44d5-88f7-3976ffa2f9ce",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Albero buoni propositi e luminarie 2026",
-  "descrizione": "Albero buoni propositi e luminarie 2026",
-  "ente": "COMUNE DI BRUSCIANO",
-  "pubblicato": "2026-12-10T07:00:00.849+00:00",
-  "scadenza": null,
-  "importo": 21516.0,
-  "cig": [
-   "BE2F409C13"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BRUSCIANO"
-  ],
-  "aggiudicatari": [
-   "WELD PRO LUX S.A.S. DI IASEVOLI SALVATORE & C."
-  ],
-  "lotti": [
-   {
-    "cig": "BE2F409C13",
-    "descrizione": "Albero buoni propositi e luminarie 2026",
-    "cpv": null,
-    "importo": 21516.0,
-    "luogo_istat": "BRUSCIANO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "http://www.comune.brusciano.na.it",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "WELD PRO LUX S.A.S. DI IASEVOLI SALVATORE & C."
-    ]
-   }
-  ],
-  "link_documenti": "http://www.comune.brusciano.na.it",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b2d04dbc-2c8b-44d5-88f7-3976ffa2f9ce",
-  "regione": "Campania",
-  "segnali": [
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "motivo": "Albero dei buoni propositi e luminarie natalizie: sola fornitura o installazione, senza eventi."
-  }
- },
- {
-  "id": "anac-f7543497-3549-413b-844b-995b0f4f2c44",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Richiesta di preventivo per l’affidamento del servizio di “Installazione luminarie natalizie”.",
-  "descrizione": "Richiesta di preventivo per l’affidamento del servizio di “Installazione luminarie natalizie”.",
-  "ente": "COMUNE DI ISPANI",
-  "pubblicato": "2026-12-10T07:00:00.563+00:00",
-  "scadenza": null,
-  "importo": 7375.0,
-  "cig": [
-   "BE3375EC7F"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ISPANI"
-  ],
-  "aggiudicatari": [
-   "ARTISTICHE LUMINARIE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3375EC7F",
-    "descrizione": "Richiesta di preventivo per l’affidamento del servizio di “Installazione luminarie natalizie”.",
-    "cpv": null,
-    "importo": 7375.0,
-    "luogo_istat": "ISPANI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127522",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ARTISTICHE LUMINARIE"
-    ]
-   }
-  ],
-  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127522",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/f7543497-3549-413b-844b-995b0f4f2c44",
-  "regione": "Campania",
-  "segnali": [
-   "event",
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Installazione di luminarie natalizie, senza eventi o animazione nello stesso affidamento."
   }
  }
 ]

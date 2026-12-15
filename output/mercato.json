@@ -5173,6 +5173,58 @@
   }
  },
  {
+  "id": "anac-2c11ce34-e07f-4eca-9b98-445ae9e359da",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "TEATRO MUNICIPALE G VERDI STAGIONE MUSICALE DI LIRICA BALLETTI E CONCERTI 2026 DGRC N 641 DEL 18 09 2025 PIANO STRATEGICO PER LA CULTURA E TURISMO PER L ANNUALITA 2026 RISORSE A VALERE SUL FONDO DI ROTAZIONE 183 1987 FSC 2021 2027 PROGETTO ATTIVITA MUSICALI DEL TEATRO VERDI E ALTRE ATTIVITA CULTURALI 2026 CUP I59I26000760002 OPERA LIRICA TURANDOT 21 23 E 26 DICEMBRE 2026 AFFIDAMENTO ALL ASSOCIAZIONE ALL OPERA DEL TEATRO PER L IMPIEGO DI N 22 FIGURANTI",
+  "descrizione": "TEATRO MUNICIPALE G VERDI STAGIONE MUSICALE DI LIRICA BALLETTI E CONCERTI 2026 DGRC N 641 DEL 18 09 2025 PIANO STRATEGICO PER LA CULTURA E TURISMO PER L ANNUALITA 2026 RISORSE A VALERE SUL FONDO DI ROTAZIONE 183 1987 FSC 2021 2027 PROGETTO ATTIVITA MUSICALI DEL TEATRO VERDI E ALTRE ATTIVITA CULTURALI 2026 CUP I59I26000760002 OPERA LIRICA TURANDOT 21 23 E 26 DICEMBRE 2026 AFFIDAMENTO ALL ASSOCIAZIONE ALL OPERA DEL TEATRO PER L IMPIEGO DI N 22 FIGURANTI",
+  "ente": "COMUNE DI SALERNO",
+  "pubblicato": "2026-12-14T07:00:00.823+00:00",
+  "scadenza": null,
+  "importo": 18650.0,
+  "cig": [
+   "BE3D9ABBD1"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SALERNO"
+  ],
+  "aggiudicatari": [
+   "ASSOCIAZIONE ALL'OPERA DEL TEATRO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE3D9ABBD1",
+    "descrizione": "TEATRO MUNICIPALE G VERDI STAGIONE MUSICALE DI LIRICA BALLETTI E CONCERTI 2026 DGRC N 641 DEL 18 09 2025 PIANO STRATEGICO PER LA CULTURA E TURISMO PER L ANNUALITA 2026 RISORSE A VALERE SUL FONDO DI ROTAZIONE 183 1987 FSC 2021 2027 PROGETTO ATTIVITA MUSICALI DEL TEATRO VERDI E ALTRE ATTIVITA CULTURALI 2026 CUP I59I26000760002 OPERA LIRICA TURANDOT 21 23 E 26 DICEMBRE 2026 AFFIDAMENTO ALL ASSOCIAZIONE ALL OPERA DEL TEATRO PER L IMPIEGO DI N 22 FIGURANTI",
+    "cpv": null,
+    "importo": 18650.0,
+    "luogo_istat": "SALERNO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ec0f9e0cbfc8883a",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ASSOCIAZIONE ALL'OPERA DEL TEATRO"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ec0f9e0cbfc8883a",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/2c11ce34-e07f-4eca-9b98-445ae9e359da",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 60,
+   "motivo": "Affidamento di figuranti per opera lirica Turandot, Salerno."
+  }
+ },
+ {
   "id": "anac-50a9ff96-5ad1-4587-af77-74d2eed6fdda",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -6810,6 +6862,58 @@
   }
  },
  {
+  "id": "anac-9376ccf4-b234-4b87-9ba8-6919a5c7f058",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Contributo per la presentazione di due concerti con un focus sulla musica barocca italiana",
+  "descrizione": "Contributo per la presentazione di due concerti con un focus sulla musica barocca italiana",
+  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
+  "pubblicato": "2026-12-14T07:00:00.452+00:00",
+  "scadenza": null,
+  "importo": 10000.0,
+  "cig": [
+   "BE3B43C7AE"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "FUNDACION SALVADME REINA DE FATIMA POR LA GRACIA DE JESUS"
+  ],
+  "lotti": [
+   {
+    "cig": "BE3B43C7AE",
+    "descrizione": "Contributo per la presentazione di due concerti con un focus sulla musica barocca italiana",
+    "cpv": null,
+    "importo": 10000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://maeci.traspare.com/announcements/98075",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "FUNDACION SALVADME REINA DE FATIMA POR LA GRACIA DE JESUS"
+    ]
+   }
+  ],
+  "link_documenti": "https://maeci.traspare.com/announcements/98075",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9376ccf4-b234-4b87-9ba8-6919a5c7f058",
+  "regione": "Lazio",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 50,
+   "motivo": "Contributo per due concerti di musica barocca italiana."
+  }
+ },
+ {
   "id": "anac-b7965f55-973b-49a2-be7e-d45e2458ca33",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -7865,6 +7969,58 @@
    "categoria": "eventi_istituzionali",
    "punteggio": 80,
    "motivo": "Servizio di organizzazione di eventi natalizi: attivita core del profilo."
+  }
+ },
+ {
+  "id": "anac-afe4449c-5b80-406d-a76c-1b01b8912032",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Contributo per la presenza italiana in occasione del XXI Festival di Musica di Cartagena",
+  "descrizione": "Contributo per la presenza italiana in occasione del XXI Festival di Musica di Cartagena",
+  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
+  "pubblicato": "2026-12-14T07:00:00.005+00:00",
+  "scadenza": null,
+  "importo": 20000.0,
+  "cig": [
+   "BE3B607277"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "FUNDACION SALVI"
+  ],
+  "lotti": [
+   {
+    "cig": "BE3B607277",
+    "descrizione": "Contributo per la presenza italiana in occasione del XXI Festival di Musica di Cartagena ",
+    "cpv": null,
+    "importo": 20000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://maeci.traspare.com/announcements/98097",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "FUNDACION SALVI"
+    ]
+   }
+  ],
+  "link_documenti": "https://maeci.traspare.com/announcements/98097",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/afe4449c-5b80-406d-a76c-1b01b8912032",
+  "regione": "Lazio",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 55,
+   "motivo": "Contributo per presenza italiana in festival musicale internazionale."
   }
  },
  {
@@ -41536,6 +41692,59 @@
   }
  },
  {
+  "id": "anac-19c8def5-4812-4da9-bf69-5a95e55e2887",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Realizzazione chiavi in mano dell'evento omaggio a Stefano Vanzina 'Steno. Una febbre lunga cinquant’anni' nell'ambito del XIX Festival del Cinema italiano di Madrid.",
+  "descrizione": "Realizzazione chiavi in mano dell'evento omaggio a Stefano Vanzina 'Steno. Una febbre lunga cinquant’anni' nell'ambito del XIX Festival del Cinema italiano di Madrid.",
+  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
+  "pubblicato": "2026-11-26T07:00:00.800+00:00",
+  "scadenza": null,
+  "importo": 38470.0,
+  "cig": [
+   "BDFC5102B0"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "ARTIX società cooperativa"
+  ],
+  "lotti": [
+   {
+    "cig": "BDFC5102B0",
+    "descrizione": "Realizzazione chiavi in mano dell'evento omaggio a Stefano Vanzina 'Steno. Una febbre lunga cinquant’anni' nell'ambito del XIX Festival del Cinema italiano di Madrid.",
+    "cpv": null,
+    "importo": 38470.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://maeci.traspare.com/announcements/95997",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ARTIX società cooperativa"
+    ]
+   }
+  ],
+  "link_documenti": "https://maeci.traspare.com/announcements/95997",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/19c8def5-4812-4da9-bf69-5a95e55e2887",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 80,
+   "motivo": "Realizzazione chiavi in mano di evento nell'ambito di festival del cinema."
+  }
+ },
+ {
   "id": "anac-4ae3d94e-0048-44e7-b91a-11a151a7d0cd",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -42165,6 +42374,218 @@
   }
  },
  {
+  "id": "anac-a494e96f-89f0-4fe0-9ac7-09e47d8fd3c1",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Service audio/luce per eventi 28/11, 8/12 e 12 e 13 Dicembre 2026.",
+  "descrizione": "Service audio/luce per eventi 28/11, 8/12 e 12 e 13 Dicembre 2026.",
+  "ente": "COMUNE DI PORTICI",
+  "pubblicato": "2026-11-26T07:00:00.551+00:00",
+  "scadenza": null,
+  "importo": 5300.0,
+  "cig": [
+   "BDFB2930E5"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "PORTICI"
+  ],
+  "aggiudicatari": [
+   "MEGASOUND di S.P."
+  ],
+  "lotti": [
+   {
+    "cig": "BDFB2930E5",
+    "descrizione": "Service audio/luce per eventi 28/11, 8/12 e 12 e 13 Dicembre 2026.",
+    "cpv": null,
+    "importo": 5300.0,
+    "luogo_istat": "PORTICI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://comuneportici-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00539",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "MEGASOUND di S.P."
+    ]
+   }
+  ],
+  "link_documenti": "https://comuneportici-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00539",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a494e96f-89f0-4fe0-9ac7-09e47d8fd3c1",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "service audio",
+   "audio"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 85,
+   "motivo": "Service audio e luci per eventi comunali, in linea con noleggio attrezzature audio-video."
+  }
+ },
+ {
+  "id": "anac-9617b67b-4be2-4bc4-ad46-0e68ea014dc5",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "PROGRAMMA INTERREG VI-A IPA SOUTH ADRIATIC \"PROGETTO “FOOD4TOURISM\" - Fornitura di n. 7 casette in legno per allestimenti in occasione dell'evento FOOD4TOURISM FESTIVAL",
+  "descrizione": "PROGRAMMA INTERREG VI-A IPA SOUTH ADRIATIC \"PROGETTO “FOOD4TOURISM\" - Fornitura di n. 7 casette in legno per allestimenti in occasione dell'evento FOOD4TOURISM FESTIVAL",
+  "ente": "COMUNE DI CEGLIE MESSAPICA",
+  "pubblicato": "2026-11-26T07:00:00.522+00:00",
+  "scadenza": null,
+  "importo": 17500.0,
+  "cig": [
+   "BDFAE92309"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CEGLIE MESSAPICA"
+  ],
+  "aggiudicatari": [
+   "GIOIA SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BDFAE92309",
+    "descrizione": "PROGRAMMA INTERREG VI-A IPA SOUTH ADRIATIC \"PROGETTO “FOOD4TOURISM\" - Fornitura di n. 7 casette in legno per allestimenti in occasione dell'evento FOOD4TOURISM FESTIVAL",
+    "cpv": null,
+    "importo": 17500.0,
+    "luogo_istat": "CEGLIE MESSAPICA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "http://halleyweb.com/ceglie/eg0/EGBANDI.HBL?bando=1170",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "GIOIA SRL"
+    ]
+   }
+  ],
+  "link_documenti": "http://halleyweb.com/ceglie/eg0/EGBANDI.HBL?bando=1170",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9617b67b-4be2-4bc4-ad46-0e68ea014dc5",
+  "regione": "Puglia",
+  "segnali": [
+   "event",
+   "festival",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 45,
+   "motivo": "Sola fornitura di casette per allestimento festival; attinenza solo parziale."
+  }
+ },
+ {
+  "id": "anac-42511d6c-fb2b-4950-8dc0-775433108c12",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Parziale copertura dei costi relativi al programma del Wexford Festival Opera",
+  "descrizione": "Parziale copertura dei costi relativi al programma del Wexford Festival Opera",
+  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
+  "pubblicato": "2026-11-26T07:00:00.516+00:00",
+  "scadenza": null,
+  "importo": 7500.0,
+  "cig": [
+   "BDFC65B3D6"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "Wexford Festival Opera, Nat. Opera House, High Street, Wexford"
+  ],
+  "lotti": [
+   {
+    "cig": "BDFC65B3D6",
+    "descrizione": "Parziale copertura dei costi relativi al programma del Wexford Festival Opera",
+    "cpv": null,
+    "importo": 7500.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://maeci.traspare.com/announcements/96009",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Wexford Festival Opera, Nat. Opera House, High Street, Wexford"
+    ]
+   }
+  ],
+  "link_documenti": "https://maeci.traspare.com/announcements/96009",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/42511d6c-fb2b-4950-8dc0-775433108c12",
+  "regione": "Lazio",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 45,
+   "motivo": "Contributo a programma di festival d'opera; utile come informazione di mercato."
+  }
+ },
+ {
+  "id": "anac-d0b974b8-cbb8-4c55-8daa-a625b293c65d",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio di gestione integrata degli eventi a titolarità del centro nazionale sangue, previsti nel il mese di dicembre 2026 e per l’annualità 2027",
+  "descrizione": "Servizio di gestione integrata degli eventi a titolarità del centro nazionale sangue, previsti nel il mese di dicembre 2026 e per l’annualità 2027",
+  "ente": "ISTITUTO SUPERIORE DI SANITA'",
+  "pubblicato": "2026-11-26T07:00:00.488+00:00",
+  "scadenza": null,
+  "importo": 137010.0,
+  "cig": [
+   "BDF8B1D076"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "INRETE "
+  ],
+  "lotti": [
+   {
+    "cig": "BDF8B1D076",
+    "descrizione": "Servizio di gestione integrata degli eventi a titolarità del centro nazionale sangue, previsti nel il mese di dicembre 2026 e per l’annualità 2027",
+    "cpv": null,
+    "importo": 137010.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0f5a7e3d4092c15e",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "INRETE "
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0f5a7e3d4092c15e",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d0b974b8-cbb8-4c55-8daa-a625b293c65d",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 80,
+   "motivo": "Gestione integrata di eventi istituzionali con organizzazione completa, coerente col profilo."
+  }
+ },
+ {
   "id": "anac-d3e38a3a-26f0-4924-a2d6-9443ca2c9f91",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -42375,6 +42796,58 @@
   }
  },
  {
+  "id": "anac-7cef77fa-a232-440d-bfe7-4bf4b066113c",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+  "descrizione": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+  "ente": "LazioCrea Spa",
+  "pubblicato": "2026-11-26T07:00:00.321+00:00",
+  "scadenza": null,
+  "importo": 20000.0,
+  "cig": [
+   "BDF9FAE944"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SANTA MARINELLA"
+  ],
+  "aggiudicatari": [
+   "WHITE ADVERTISING"
+  ],
+  "lotti": [
+   {
+    "cig": "BDF9FAE944",
+    "descrizione": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+    "cpv": null,
+    "importo": 20000.0,
+    "luogo_istat": "SANTA MARINELLA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "WHITE ADVERTISING"
+    ]
+   }
+  ],
+  "link_documenti": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7cef77fa-a232-440d-bfe7-4bf4b066113c",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "marketing_esperienziale",
+   "punteggio": 55,
+   "motivo": "Promozione outdoor di eventi, riconducibile a street e outdoor marketing; spazi pubblicitari da verificare."
+  }
+ },
+ {
   "id": "anac-25d32ad0-ad37-4a09-b69d-42180a34f15e",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -42424,6 +42897,58 @@
    "categoria": "scenografie_tecnica",
    "punteggio": 40,
    "motivo": "Allestimento temporaneo di aree per attività promozionali; affinità incerta con allestimento eventi."
+  }
+ },
+ {
+  "id": "anac-59f7687e-1cb1-4701-9fcb-56d182bdfd48",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+  "descrizione": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+  "ente": "LazioCrea Spa",
+  "pubblicato": "2026-11-26T07:00:00.313+00:00",
+  "scadenza": null,
+  "importo": 13000.0,
+  "cig": [
+   "BDF9D8A50C"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SANTA MARINELLA"
+  ],
+  "aggiudicatari": [
+   "Fasterprint S.r.l."
+  ],
+  "lotti": [
+   {
+    "cig": "BDF9D8A50C",
+    "descrizione": "Affidamento per la promozione outdoor degli eventi in programma al Castello di santa severa e della mostra “BRYAN ADAMS al WEGIL",
+    "cpv": null,
+    "importo": 13000.0,
+    "luogo_istat": "SANTA MARINELLA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Fasterprint S.r.l."
+    ]
+   }
+  ],
+  "link_documenti": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/59f7687e-1cb1-4701-9fcb-56d182bdfd48",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "marketing_esperienziale",
+   "punteggio": 55,
+   "motivo": "Promozione outdoor di eventi, riconducibile a street e outdoor marketing; spazi pubblicitari da verificare."
   }
  },
  {
@@ -42906,6 +43431,109 @@
   }
  },
  {
+  "id": "anac-c2f4648f-eda1-415f-82fa-16f91689ecf9",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Trattativa Diretta (TD) sul Mercato elettronico della Pubblica Amministrazione (Me.PA.), ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs n. 36/2023, ai fini dell’affidamento del servizio di organizzazione dell’evento congressuale che si terrà il giorno 02 Dicembre 2026 a Roma, in occasione del Comitato di Monitoraggio del piano strategico della PAC 2023-2027, nell’ambito delle attività del WP1 progetto esecutivo CR 01.01 della RetePAC 2025-2029. CUP J51C24000650007",
+  "descrizione": "Trattativa Diretta (TD) sul Mercato elettronico della Pubblica Amministrazione (Me.PA.), ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs n. 36/2023, ai fini dell’affidamento del servizio di organizzazione dell’evento congressuale che si terrà il giorno 02 Dicembre 2026 a Roma, in occasione del Comitato di Monitoraggio del piano strategico della PAC 2023-2027, nell’ambito delle attività del WP1 progetto esecutivo CR 01.01 della RetePAC 2025-2029. CUP J51C24000650007",
+  "ente": "CONSIGLIO PER LA RICERCA IN AGRIC. E L'ANALISI ECON. AGR.",
+  "pubblicato": "2026-11-26T07:00:00.158+00:00",
+  "scadenza": null,
+  "importo": 11795.0,
+  "cig": [
+   "BDF8C63D78"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "ROMA EVENTI S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDF8C63D78",
+    "descrizione": "Trattativa Diretta (TD) sul Mercato elettronico della Pubblica Amministrazione (Me.PA.), ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs n. 36/2023, ai fini dell’affidamento del servizio di organizzazione dell’evento congressuale che si terrà il giorno 02 Dicembre 2026 a Roma, in occasione del Comitato di Monitoraggio del piano strategico della PAC 2023-2027, nell’ambito delle attività del WP1 progetto esecutivo CR 01.01 della RetePAC 2025-2029. CUP J51C24000650007",
+    "cpv": null,
+    "importo": 11795.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/5b6438986af0c6b2",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ROMA EVENTI S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/5b6438986af0c6b2",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c2f4648f-eda1-415f-82fa-16f91689ecf9",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "congress"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 88,
+   "motivo": "Organizzazione di evento congressuale tramite MEPA, core del profilo aziendale."
+  }
+ },
+ {
+  "id": "anac-d062f83d-4150-454c-8242-b87ed7d41a10",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_IN_HOUSE",
+  "codice_scheda": "A3_6",
+  "titolo": "Programmazione Culturale 2026. Approvazione della valutazione economica, dello Studio di Fattibilità e contestuale affidamento in house providing, ai sensi dell'art. 7 del D.Lgs. n. 36/2023, alla società LAZIOcrea S.p.A. dei servizi di animazione, promozione e valorizzazione culturale degli eventi invernali e natalizi. Assunzione dell'impegno di spesa per un importo complessivo di euro 148.000,00 (IVA inclusa) a valere sul capitolo U0000C21924, in favore di LAZIOcrea S.p.A. (cod. cred. 164838) e di euro 35,00 sul Capitolo U0000T19427 in favore dell'Autorità Nazionale Anticorruzione (cod. cred. 159683), Esercizio Finanziario 2026.",
+  "descrizione": "Programmazione Culturale 2026. Approvazione della valutazione economica, dello Studio di Fattibilità e contestuale affidamento in house providing, ai sensi dell'art. 7 del D.Lgs. n. 36/2023, alla società LAZIOcrea S.p.A. dei servizi di animazione, promozione e valorizzazione culturale degli eventi invernali e natalizi. Assunzione dell'impegno di spesa per un importo complessivo di euro 148.000,00 (IVA inclusa) a valere sul capitolo U0000C21924, in favore di LAZIOcrea S.p.A. (cod. cred. 164838) e di euro 35,00 sul Capitolo U0000T19427 in favore dell'Autorità Nazionale Anticorruzione (cod. cred. 159683), Esercizio Finanziario 2026.",
+  "ente": "REGIONE LAZIO",
+  "pubblicato": "2026-11-26T07:00:00.154+00:00",
+  "scadenza": null,
+  "importo": null,
+  "cig": [
+   "BDFBFC1135"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BDFBFC1135",
+    "descrizione": "Programmazione Culturale 2026. Approvazione della valutazione economica, dello Studio di Fattibilità e contestuale affidamento in house providing, ai sensi dell'art. 7 del D.Lgs. n. 36/2023, alla società LAZIOcrea S.p.A. dei servizi di animazione, promozione e valorizzazione culturale degli eventi invernali e natalizi. Assunzione dell'impegno di spesa per un importo complessivo di euro 148.000,00 (IVA inclusa) a valere sul capitolo U0000C21924, in favore di LAZIOcrea S.p.A. (cod. cred. 164838) e di euro 35,00 sul Capitolo U0000T19427 in favore dell'Autorità Nazionale Anticorruzione (cod. cred. 159683), Esercizio Finanziario 2026.",
+    "cpv": null,
+    "importo": null,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": null,
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d062f83d-4150-454c-8242-b87ed7d41a10",
+  "regione": "Lazio",
+  "segnali": [
+   "animazion",
+   "event",
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 72,
+   "motivo": "Animazione e valorizzazione di eventi natalizi; affidamento in house, non contendibile."
+  }
+ },
+ {
   "id": "anac-fd481769-d474-4a68-b356-35a12a6f001f",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -43062,6 +43690,59 @@
    "categoria": "scenografie_tecnica",
    "punteggio": 60,
    "motivo": "Progettazione, allestimento e curatela di progetti culturali per Matera 2026; attività affini ma non puramente evento."
+  }
+ },
+ {
+  "id": "anac-e0b29e64-b129-4905-9b65-9ab5e070e4a8",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "servizio di \"Organizzazione e gestione di n. 6 giornate con eventi natalizi\"",
+  "descrizione": "servizio di \"Organizzazione e gestione di n. 6 giornate con eventi natalizi\"",
+  "ente": "COMUNE DI FRIGNANO",
+  "pubblicato": "2026-11-26T07:00:00.014+00:00",
+  "scadenza": null,
+  "importo": 8150.0,
+  "cig": [
+   "BDF9ACE364"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "FRIGNANO"
+  ],
+  "aggiudicatari": [
+   "ASSOCIAZIONE FRIGNANO VIVA"
+  ],
+  "lotti": [
+   {
+    "cig": "BDF9ACE364",
+    "descrizione": "servizio di \"Organizzazione e gestione di n. 6 giornate con eventi natalizi\"",
+    "cpv": null,
+    "importo": 8150.0,
+    "luogo_istat": "FRIGNANO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/73bfdbd7a15a4f16",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ASSOCIAZIONE FRIGNANO VIVA"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/73bfdbd7a15a4f16",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/e0b29e64-b129-4905-9b65-9ab5e070e4a8",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 90,
+   "motivo": "Organizzazione e gestione di giornate con eventi natalizi, core del profilo."
   }
  },
  {
@@ -54548,6 +55229,56 @@
   }
  },
  {
+  "id": "anac-9f4e7b12-e851-430a-8096-cef89faa8769",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "A2_29",
+  "titolo": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
+  "descrizione": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
+  "ente": "AZIENDA MUNICIPALE AMBIENTE SPA ROMA",
+  "pubblicato": "2026-11-18T07:00:00.930+00:00",
+  "scadenza": null,
+  "importo": 10000.0,
+  "cig": [
+   "BDAB25FBE1"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di mostre, fiere e congressi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BDAB25FBE1",
+    "descrizione": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
+    "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+    "importo": 10000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": null,
+    "link": null,
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://albofornitori.amaroma.it/PortaleAppalti/it/procedure/codice/26/000433",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9f4e7b12-e851-430a-8096-cef89faa8769",
+  "regione": "Lazio",
+  "segnali": [
+   "congress"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 50,
+   "motivo": "Servizi di partecipazione a una conferenza istituzionale, attinenti all'organizzazione di eventi ma con oggetto non chiaro"
+  }
+ },
+ {
   "id": "anac-a6f3ddba-90f1-4d2e-b129-ef43f7ca625b",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -54862,6 +55593,57 @@
    "categoria": "animazione_intrattenimento",
    "punteggio": 80,
    "motivo": "Realizzazione di evento natalizio comunale: servizio aderente al profilo."
+  }
+ },
+ {
+  "id": "anac-10052a9c-fc4a-4e05-91cb-1746bdb720e6",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI",
+  "codice_scheda": "P2_12",
+  "titolo": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande” – Annualità 2026Valore economico massimo di riferimento della distinta linea comunale del Festival: € 23.000,00, IVA compresa ove dovuta.",
+  "descrizione": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande” – Annualità 2026Valore economico massimo di riferimento della distinta linea comunale del Festival: € 23.000,00, IVA compresa ove dovuta.",
+  "ente": "COMUNE DI CALIMERA",
+  "pubblicato": "2026-11-18T07:00:00.744+00:00",
+  "scadenza": "2026-11-20T11:00:00.000+00:00",
+  "importo": 18852.46,
+  "cig": [
+   "BDCAAE21F8"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi culturali"
+  ],
+  "luoghi": [
+   "CALIMERA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BDCAAE21F8",
+    "descrizione": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande”",
+    "cpv": "Servizi di organizzazione di eventi culturali",
+    "importo": 18852.46,
+    "luogo_istat": "CALIMERA",
+    "luogo_nuts": "Lecce",
+    "termine": "2026-11-20T12:00:00+01:00",
+    "link": "https://calimera.tuttogare.it/gare/dettaglio.php?codice=339",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://calimera.tuttogare.it/gare/dettaglio.php?codice=339",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/10052a9c-fc4a-4e05-91cb-1746bdb720e6",
+  "regione": "Puglia",
+  "segnali": [
+   "event",
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 60,
+   "motivo": "Organizzazione di festival culturale per bambini; componente educativa da verificare."
   }
  },
  {
@@ -56226,6 +57008,60 @@
   }
  },
  {
+  "id": "anac-9c8908cb-cec6-4b02-819a-99c6ce0b18f9",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
+  "descrizione": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
+  "ente": "COMUNE DI COSENZA",
+  "pubblicato": "2026-11-18T07:00:00.059+00:00",
+  "scadenza": null,
+  "importo": 7722.0,
+  "cig": [
+   "BDD70F892D"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "COSENZA"
+  ],
+  "aggiudicatari": [
+   "DOTT. GIORGIO PERRONE SERVIZI PER LA PROMOZIONE TERRITORIALE  DI G. PERRONE"
+  ],
+  "lotti": [
+   {
+    "cig": "BDD70F892D",
+    "descrizione": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
+    "cpv": null,
+    "importo": 7722.0,
+    "luogo_istat": "COSENZA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://comunedicosenza.traspare.com/announcements/1065",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "DOTT. GIORGIO PERRONE SERVIZI PER LA PROMOZIONE TERRITORIALE  DI G. PERRONE"
+    ]
+   }
+  ],
+  "link_documenti": "https://comunedicosenza.traspare.com/announcements/1065",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9c8908cb-cec6-4b02-819a-99c6ce0b18f9",
+  "regione": "Calabria",
+  "segnali": [
+   "event",
+   "natal",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 70,
+   "motivo": "Noleggio casette per allestimento Giardino di Natale, evento natalizio."
+  }
+ },
+ {
   "id": "anac-6e8ef947-cbc0-4cee-8836-51d2294521bb",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -56900,6 +57736,58 @@
   }
  },
  {
+  "id": "anac-a6116eca-b391-47f1-8dcd-c53b6a154258",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "ANDRIA E I SUOI CASTELLI. Un museo Diffuso.  EVENTO VIDEOMAPPING",
+  "descrizione": "ANDRIA E I SUOI CASTELLI. Un museo Diffuso.  EVENTO VIDEOMAPPING",
+  "ente": "COMUNE DI ANDRIA",
+  "pubblicato": "2026-11-17T07:00:00.830+00:00",
+  "scadenza": null,
+  "importo": 23150.0,
+  "cig": [
+   "BDCEFC1786"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ANDRIA"
+  ],
+  "aggiudicatari": [
+   "ARCHIMEDIA181 S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDCEFC1786",
+    "descrizione": "ANDRIA E I SUOI CASTELLI. Un museo Diffuso.  EVENTO VIDEOMAPPING",
+    "cpv": null,
+    "importo": 23150.0,
+    "luogo_istat": "ANDRIA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/cee9bd74f006f361",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ARCHIMEDIA181 S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/cee9bd74f006f361",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a6116eca-b391-47f1-8dcd-c53b6a154258",
+  "regione": "Puglia",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 75,
+   "motivo": "Evento di videomapping, spettacolo con componente scenotecnica e audiovisiva"
+  }
+ },
+ {
   "id": "anac-55a762dd-4231-4606-907a-f8fb99ec76ae",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -57056,6 +57944,59 @@
    "categoria": "festival_spettacolo",
    "punteggio": 85,
    "motivo": "Organizzazione, realizzazione e gestione completa di un festival: core business."
+  }
+ },
+ {
+  "id": "anac-9f733446-ff14-4999-8c60-6d855f314cb0",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023 di servizi di supporto specialistico esterno in materia di allestimenti scenotecnici ed effetti speciali per grandi eventi con componente Entertainment  Architainment, comprensivo dello studio progettuale e delle prescrizioni tecnico-autorizzative, nell'ambito del Lotto 4 Intervento di ammodernamento dello Stadio Diego Armando Maradona.",
+  "descrizione": "Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023 di servizi di supporto specialistico esterno in materia di allestimenti scenotecnici ed effetti speciali per grandi eventi con componente Entertainment  Architainment, comprensivo dello studio progettuale e delle prescrizioni tecnico-autorizzative, nell'ambito del Lotto 4 Intervento di ammodernamento dello Stadio Diego Armando Maradona.",
+  "ente": "COMUNE DI NAPOLI",
+  "pubblicato": "2026-11-17T07:00:00.675+00:00",
+  "scadenza": null,
+  "importo": 33600.0,
+  "cig": [
+   "BDD1F44CBE"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "NAPOLI"
+  ],
+  "aggiudicatari": [
+   "Artech Of Italy S.r.l."
+  ],
+  "lotti": [
+   {
+    "cig": "BDD1F44CBE",
+    "descrizione": "Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023 di servizi di supporto specialistico esterno in materia di allestimenti scenotecnici ed effetti speciali per grandi eventi con componente Entertainment  Architainment, comprensivo dello studio progettuale e delle prescrizioni tecnico-autorizzative, nell'ambito del Lotto 4 Intervento di ammodernamento dello Stadio Diego Armando Maradona.",
+    "cpv": null,
+    "importo": 33600.0,
+    "luogo_istat": "NAPOLI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G05749",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Artech Of Italy S.r.l."
+    ]
+   }
+  ],
+  "link_documenti": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G05749",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9f733446-ff14-4999-8c60-6d855f314cb0",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 85,
+   "motivo": "Allestimenti scenotecnici ed effetti speciali per grandi eventi, core del profilo"
   }
  },
  {
@@ -57372,6 +58313,112 @@
   }
  },
  {
+  "id": "anac-6e8ba9af-f866-4a40-8c65-d79050e76201",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento diretto, ai sensi dellart. 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di organizzazione e realizzazione di n. 3 spettacoli serali dedicati al contrasto della violenza di genere, nellambito delle iniziative del 25, 28 e 29 novembre 2026.",
+  "descrizione": "Affidamento diretto, ai sensi dellart. 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di organizzazione e realizzazione di n. 3 spettacoli serali dedicati al contrasto della violenza di genere, nellambito delle iniziative del 25, 28 e 29 novembre 2026.",
+  "ente": "COMUNE DI SAN GIORGIO A CREMANO",
+  "pubblicato": "2026-11-17T07:00:00.506+00:00",
+  "scadenza": null,
+  "importo": 6500.0,
+  "cig": [
+   "BDD1C7B05F"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SAN GIORGIO A CREMANO"
+  ],
+  "aggiudicatari": [
+   "WUAUW SRLS"
+  ],
+  "lotti": [
+   {
+    "cig": "BDD1C7B05F",
+    "descrizione": "Affidamento diretto, ai sensi dellart. 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di organizzazione e realizzazione di n. 3 spettacoli serali dedicati al contrasto della violenza di genere, nellambito delle iniziative del 25, 28 e 29 novembre 2026.\r\n\r\n",
+    "cpv": null,
+    "importo": 6500.0,
+    "luogo_istat": "SAN GIORGIO A CREMANO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://sangiorgioacremano-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01494",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "WUAUW SRLS"
+    ]
+   }
+  ],
+  "link_documenti": "https://sangiorgioacremano-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01494",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6e8ba9af-f866-4a40-8c65-d79050e76201",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 75,
+   "motivo": "Organizzazione e realizzazione di tre spettacoli serali, attività centrale del profilo"
+  }
+ },
+ {
+  "id": "anac-d4dc282f-95d3-4fa5-b1f9-f4a21e262a02",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "AD2_25",
+  "titolo": "Servizio di gestione ed organizzazione evento 22 dicembre 2026 - Prof buonomo",
+  "descrizione": "Servizio di gestione ed organizzazione evento 22 dicembre 2026 - Prof buonomo",
+  "ente": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
+  "pubblicato": "2026-11-17T07:00:00.505+00:00",
+  "scadenza": null,
+  "importo": 7573.0,
+  "cig": [
+   "BDD163D9A6"
+  ],
+  "cpv": [
+   "Seminari di formazione"
+  ],
+  "luoghi": [
+   "NAPOLI"
+  ],
+  "aggiudicatari": [
+   "WEB EVENTS S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDD163D9A6",
+    "descrizione": "Servizio di gestione ed organizzazione evento 22 dicembre 2026 - Prof buonomo",
+    "cpv": "Seminari di formazione",
+    "importo": 7573.0,
+    "luogo_istat": "NAPOLI",
+    "luogo_nuts": "Napoli",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/cbd796a56361ca4d",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "WEB EVENTS S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/cbd796a56361ca4d",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d4dc282f-95d3-4fa5-b1f9-f4a21e262a02",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 75,
+   "motivo": "Servizio di gestione e organizzazione di un evento, non formazione in senso proprio"
+  }
+ },
+ {
   "id": "anac-9d6dc18e-5076-453b-9bf2-240edde02ffd",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -57685,6 +58732,113 @@
    "categoria": "eventi_istituzionali",
    "punteggio": 70,
    "motivo": "Organizzazione di iniziativa annuale Fabbriche Aperte, evento territoriale"
+  }
+ },
+ {
+  "id": "anac-6d2c89f2-48fe-4a65-85e1-1ef60a767bcf",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio di prestazione artistica evento natalizio “La Notte dei Serpenti Unplugged”, con la partecipazione del noto direttore d’orchestra M° Enrico Melozzi e del Coro femminile della Notte dei Serpenti del 28.12.2026",
+  "descrizione": "Servizio di prestazione artistica evento natalizio “La Notte dei Serpenti Unplugged”, con la partecipazione del noto direttore d’orchestra M° Enrico Melozzi e del Coro femminile della Notte dei Serpenti del 28.12.2026",
+  "ente": "COMUNE DI CELANO",
+  "pubblicato": "2026-11-17T07:00:00.290+00:00",
+  "scadenza": null,
+  "importo": 11000.0,
+  "cig": [
+   "BDCFED7A8B"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CELANO"
+  ],
+  "aggiudicatari": [
+   "Opera A.p.s"
+  ],
+  "lotti": [
+   {
+    "cig": "BDCFED7A8B",
+    "descrizione": "Servizio di prestazione artistica evento natalizio “La Notte dei Serpenti Unplugged”, con la partecipazione del noto direttore d’orchestra M° Enrico Melozzi e del Coro femminile della Notte dei Serpenti del 28.12.2026",
+    "cpv": null,
+    "importo": 11000.0,
+    "luogo_istat": "CELANO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://celano.acquistitelematici.it/tender-esiti/dettaglio/1066",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Opera A.p.s"
+    ]
+   }
+  ],
+  "link_documenti": "https://celano.acquistitelematici.it/tender-esiti/dettaglio/1066",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6d2c89f2-48fe-4a65-85e1-1ef60a767bcf",
+  "regione": "Abruzzo",
+  "segnali": [
+   "event",
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 70,
+   "motivo": "Prestazione artistica di direttore e coro per evento natalizio, informazione di mercato spettacolo"
+  }
+ },
+ {
+  "id": "anac-c3a75a35-fbdf-4e29-8600-9e09cb112445",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "AD2_25",
+  "titolo": "Affidamento diretto del servizio di organizzazione evento Stati generali arre protette Regione Abruzzo 2 3 dicembre",
+  "descrizione": "Affidamento diretto del servizio di organizzazione evento Stati generali arre protette Regione Abruzzo 2 3 dicembre",
+  "ente": "REGIONE ABRUZZO",
+  "pubblicato": "2026-11-17T07:00:00.263+00:00",
+  "scadenza": null,
+  "importo": 32704.92,
+  "cig": [
+   "BDD0863B65"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "L'AQUILA"
+  ],
+  "aggiudicatari": [
+   "ENFASI SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BDD0863B65",
+    "descrizione": "Affidamento diretto del servizio di organizzazione evento Stati generali arre protette Regione Abruzzo 2 3 dicembre",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 32704.92,
+    "luogo_istat": "L'AQUILA",
+    "luogo_nuts": "ITALIA",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9b1f00450970a3b5",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ENFASI SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9b1f00450970a3b5",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c3a75a35-fbdf-4e29-8600-9e09cb112445",
+  "regione": "Abruzzo",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 90,
+   "motivo": "Organizzazione di evento istituzionale con affidamento diretto, core business del profilo"
   }
  },
  {
@@ -58053,6 +59207,62 @@
   }
  },
  {
+  "id": "anac-7654d54a-9cab-4ced-a94f-a9574106764a",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "AD2_25",
+  "titolo": "Servizi di allestimento fieristico, audiovisivi, trasporto facility per evento promozionale GOING GLOBAL DESIGN IN PUGLIA 8-11 dicembre 2026 presso LA ROSSANI BilioTeca del Mediterraneo Bari",
+  "descrizione": "Servizi di allestimento fieristico, audiovisivi, trasporto facility per evento promozionale GOING GLOBAL DESIGN IN PUGLIA 8-11 dicembre 2026 presso LA ROSSANI BilioTeca del Mediterraneo Bari",
+  "ente": "UNIONCAMERE PUGLIA",
+  "pubblicato": "2026-11-17T07:00:00.075+00:00",
+  "scadenza": null,
+  "importo": 55800.0,
+  "cig": [
+   "BDD3DB186F"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "BARI"
+  ],
+  "aggiudicatari": [
+   "ROMANO EXHIBIT S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDD3DB186F",
+    "descrizione": "Servizi di allestimento fieristico, audiovisivi, trasporto facility per evento promozionale GOING GLOBAL DESIGN IN PUGLIA 8-11 dicembre 2026 presso LA ROSSANI BilioTeca del Mediterraneo Bari",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 55800.0,
+    "luogo_istat": "BARI",
+    "luogo_nuts": "Puglia",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/2ad612944ed3764d",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ROMANO EXHIBIT S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/2ad612944ed3764d",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7654d54a-9cab-4ced-a94f-a9574106764a",
+  "regione": "Puglia",
+  "segnali": [
+   "event",
+   "allestiment",
+   "audio"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 80,
+   "motivo": "Allestimento fieristico e audiovisivi per evento promozionale, vicino al profilo tecnico"
+  }
+ },
+ {
   "id": "anac-1c8fba89-8ace-4164-a27a-ebfe54949e96",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -58208,6 +59418,58 @@
    "categoria": "scenografie_tecnica",
    "punteggio": 70,
    "motivo": "Allestimento di manifestazione fieristica tradizionale comunale"
+  }
+ },
+ {
+  "id": "anac-4d0054a8-e1ab-4333-8b53-ec6229edcfc8",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "TRATTATIVA DIRETTA PER ACQUISIZIONE DI UN SERVIZIO EDITORIALE E DI COMUNICAZIONE PER EVENTO ECM DEL 20 NOVEMBRE 2026",
+  "descrizione": "TRATTATIVA DIRETTA PER ACQUISIZIONE DI UN SERVIZIO EDITORIALE E DI COMUNICAZIONE PER EVENTO ECM DEL 20 NOVEMBRE 2026",
+  "ente": "AGENZIA NAZIONALE PER I SERVIZI SANITARI REGIONALI",
+  "pubblicato": "2026-11-17T07:00:00.002+00:00",
+  "scadenza": null,
+  "importo": 7000.0,
+  "cig": [
+   "BDCEF00841"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "CONSULCESI HOMNYA SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BDCEF00841",
+    "descrizione": "TRATTATIVA DIRETTA PER ACQUISIZIONE DI UN SERVIZIO EDITORIALE E DI COMUNICAZIONE PER EVENTO ECM DEL 20 NOVEMBRE 2026",
+    "cpv": null,
+    "importo": 7000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7fd7502aba0d347d",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "CONSULCESI HOMNYA SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7fd7502aba0d347d",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4d0054a8-e1ab-4333-8b53-ec6229edcfc8",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 45,
+   "motivo": "Servizio editoriale e di comunicazione per evento ECM, possibile componente formativa"
   }
  },
  {
