@@ -1,96 +1,132 @@
 Periodo: 2026-11-15 -> 2026-12-15
 Comuni ISTAT caricati: 7890
-  kw 'animazione': 197
-  kw 'intrattenimento': 78
-  kw 'spettacolo': 415
-  kw 'spettacoli': 177
-  kw 'organizzazione eventi': 59
-  kw 'organizzazione di eventi': 10
-  kw 'evento': 528
-  kw 'eventi': 1255
-  kw 'festival': 228
-  kw 'concerto': 215
-  kw 'concerti': 59
-  kw 'artisti di strada': 8
-  kw 'buskers': 2
-  kw 'natale': 1000
-  kw 'natalizio': 190
-  kw 'natalizie': 1152
-  kw 'natalizi': 310
-  kw 'capodanno': 131
-  kw 'carnevale': 41
-  kw 'notte bianca': 7
-  kw 'scenografia': 11
-  kw 'scenografie': 17
-  kw 'allestimento': 973
-  kw 'allestimenti': 255
-  kw 'service audio': 37
-  kw 'impianto audio': 38
-  kw 'service luci': 2
-  kw 'gonfiabili': 5
-  kw 'street marketing': 0
-  kw 'guerrilla marketing': 0
-  kw 'marketing esperienziale': 0
-  kw 'convention': 24
-  kw 'congresso': 15
-  kw 'premiazione': 3
-  kw 'cerimonia': 33
-  kw 'cena di gala': 6
-  kw 'rassegna': 180
-  kw 'parata': 3
-  kw 'villaggio di natale': 23
-  kw 'luminarie': 1173
-  kw 'segreteria organizzativa': 17
-  kw 'estate': 106
-  kw 'cartellone': 43
-  kw 'installazione artistica': 3
-  cpv '79952000': 108
-  cpv '79952100': 9
-  cpv '79953000': 5
-  cpv '79954000': 1
-  cpv '79950000': 25
-  cpv '79951000': 0
-  cpv '79956000': 14
-  cpv '79342200': 0
-  cpv '92000000': 28
-  cpv '92300000': 6
-  cpv '92312000': 7
-  cpv '92331210': 1
-  cpv '92340000': 0
-  cpv '92370000': 0
 Atti unici raccolti in Italia: 6178
+Nelle 7 regioni: 2547, candidati dopo pre-filtro: 2305
+  AI: 0 gia in cache, 2305 da valutare
+  AI blocco 1/93 fatto
+  AI blocco 2/93 fatto
+  AI blocco 3/93 fatto
+  AI blocco 3: risposta non valida (risposta senza JSON), salto
+  AI blocco 5/93 fatto
+  AI blocco 6/93 fatto
+  AI blocco 7/93 fatto
+  AI blocco 8/93 fatto
+  AI blocco 9/93 fatto
+  AI blocco 10/93 fatto
+  AI blocco 10: risposta non valida (risposta senza JSON), salto
+  AI blocco 12/93 fatto
+  AI blocco 13/93 fatto
+  AI blocco 14/93 fatto
+  AI blocco 14: risposta non valida (risposta senza JSON), salto
+  AI blocco 16/93 fatto
+  AI blocco 16: risposta non valida (risposta senza JSON), salto
+  AI blocco 18/93 fatto
+  AI blocco 18: risposta non valida (risposta senza JSON), salto
+  AI blocco 20/93 fatto
+  AI blocco 20: risposta non valida (risposta senza JSON), salto
+  AI blocco 22/93 fatto
+  AI blocco 22: risposta non valida (risposta senza JSON), salto
+  AI blocco 23: risposta non valida (risposta senza JSON), salto
+  AI blocco 24: risposta non valida (risposta senza JSON), salto
+  AI blocco 26/93 fatto
+  AI blocco 26: risposta non valida (risposta senza JSON), salto
+  AI blocco 28/93 fatto
+  AI blocco 28: risposta non valida (risposta senza JSON), salto
+  AI blocco 29: risposta non valida (risposta senza JSON), salto
+  AI blocco 31/93 fatto
+  AI blocco 31: risposta non valida (risposta senza JSON), salto
+  AI blocco 32: risposta non valida (risposta senza JSON), salto
+  AI blocco 33: risposta non valida (risposta senza JSON), salto
+  AI blocco 34: risposta non valida (risposta senza JSON), salto
+  AI blocco 36/93 fatto
+  AI blocco 37/93 fatto
+  AI blocco 37: risposta non valida (risposta senza JSON), salto
+  AI blocco 38: risposta non valida (risposta senza JSON), salto
+  AI blocco 39: risposta non valida (risposta senza JSON), salto
+  AI blocco 41/93 fatto
+  AI blocco 42/93 fatto
+  AI blocco 43/93 fatto
+  AI blocco 43: risposta non valida (risposta senza JSON), salto
+  AI blocco 45/93 fatto
+  AI blocco 46/93 fatto
+  AI blocco 46: risposta non valida (risposta senza JSON), salto
+  AI blocco 47: risposta non valida (risposta senza JSON), salto
+  AI blocco 49/93 fatto
+  AI blocco 49: risposta non valida (risposta senza JSON), salto
+  AI blocco 50: risposta non valida (risposta senza JSON), salto
+  AI blocco 51: risposta non valida (risposta senza JSON), salto
+  AI blocco 52: risposta non valida (risposta senza JSON), salto
+  AI blocco 53: risposta non valida (risposta senza JSON), salto
+  AI blocco 54: risposta non valida (risposta senza JSON), salto
+  AI blocco 56/93 fatto
+  AI blocco 57/93 fatto
+  AI blocco 58/93 fatto
+  AI blocco 59/93 fatto
+  AI blocco 60/93 fatto
+  AI blocco 61/93 fatto
+  AI blocco 62/93 fatto
+  AI blocco 63/93 fatto
+  AI blocco 64/93 fatto
+  AI blocco 65/93 fatto
+  AI blocco 66/93 fatto
+  AI blocco 67/93 fatto
+  AI blocco 68/93 fatto
+  AI blocco 69/93 fatto
+  AI blocco 70/93 fatto
+  AI blocco 71/93 fatto
+  AI blocco 72/93 fatto
+  AI blocco 73/93 fatto
+  AI blocco 74/93 fatto
+  AI blocco 74: risposta non valida (risposta senza JSON), salto
+  AI blocco 75: risposta non valida (risposta senza JSON), salto
+  AI blocco 76: risposta non valida (risposta senza JSON), salto
+  AI blocco 78/93 fatto
+  AI blocco 79/93 fatto
+  AI blocco 80/93 fatto
+  AI blocco 81/93 fatto
+  AI blocco 82/93 fatto
+  AI blocco 82: risposta non valida (risposta senza JSON), salto
+  AI blocco 84/93 fatto
+  AI blocco 84: risposta non valida (risposta senza JSON), salto
+  AI blocco 86/93 fatto
+  AI blocco 87/93 fatto
+  AI blocco 88/93 fatto
+  AI blocco 89/93 fatto
+  AI blocco 90/93 fatto
+  AI blocco 91/93 fatto
+  AI blocco 91: risposta non valida (risposta senza JSON), salto
+  AI blocco 93/93 fatto
 {
-  "eseguito": "2026-12-15T07:16:01.124564+00:00",
+  "eseguito": "2026-12-15T09:37:27.891477+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
   ],
   "atti_italia": 6178,
-  "senza_regione": 106,
   "nelle_7_regioni": 2547,
-  "opportunita_aperte": 6,
-  "affidamenti_e_altri_atti_del_settore": 2299,
-  "scartati_prefiltro": 242,
-  "per_regione": {
+  "candidati_prefiltro": 2305,
+  "filtro_ai": "ok",
+  "opportunita_aperte": 2,
+  "mercato_affidamenti_pertinenti": 674,
+  "scartati_dall_ai": 779,
+  "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
-    "Campania": 1,
-    "Lazio": 5,
+    "Campania": 0,
+    "Lazio": 2,
     "Molise": 0,
     "Puglia": 0
   },
-  "tipologie_nelle_regioni": {
-    "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA": 2395,
-    "MODIFICHE_CONTRATTUALI": 25,
-    "AFFIDAMENTI_IN_HOUSE": 9,
-    "RISULTATI": 90,
-    "BANDI": 16,
-    "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": 7,
-    "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI": 1,
-    "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI": 3,
-    "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": 1
+  "mercato_per_regione": {
+    "Abruzzo": 41,
+    "Basilicata": 26,
+    "Calabria": 42,
+    "Campania": 210,
+    "Lazio": 225,
+    "Molise": 22,
+    "Puglia": 108
   },
   "ricerche_troncate": [],
-  "secondi": 207
+  "secondi": 2367
 }

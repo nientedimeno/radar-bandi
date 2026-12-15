@@ -1,34 +1,33 @@
 {
-  "eseguito": "2026-12-15T07:16:01.124564+00:00",
+  "eseguito": "2026-12-15T09:37:27.891477+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
   ],
   "atti_italia": 6178,
-  "senza_regione": 106,
   "nelle_7_regioni": 2547,
-  "opportunita_aperte": 6,
-  "affidamenti_e_altri_atti_del_settore": 2299,
-  "scartati_prefiltro": 242,
-  "per_regione": {
+  "candidati_prefiltro": 2305,
+  "filtro_ai": "ok",
+  "opportunita_aperte": 2,
+  "mercato_affidamenti_pertinenti": 674,
+  "scartati_dall_ai": 779,
+  "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
-    "Campania": 1,
-    "Lazio": 5,
+    "Campania": 0,
+    "Lazio": 2,
     "Molise": 0,
     "Puglia": 0
   },
-  "tipologie_nelle_regioni": {
-    "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA": 2395,
-    "MODIFICHE_CONTRATTUALI": 25,
-    "AFFIDAMENTI_IN_HOUSE": 9,
-    "RISULTATI": 90,
-    "BANDI": 16,
-    "INDAGINI_DI_MERCATO_SOTTO_SOGLIA": 7,
-    "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI": 1,
-    "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI": 3,
-    "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA": 1
+  "mercato_per_regione": {
+    "Abruzzo": 41,
+    "Basilicata": 26,
+    "Calabria": 42,
+    "Campania": 210,
+    "Lazio": 225,
+    "Molise": 22,
+    "Puglia": 108
   },
   "ricerche_troncate": [],
   "conteggi_ricerche": {
@@ -91,5 +90,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 207
+  "secondi": 2367
 }

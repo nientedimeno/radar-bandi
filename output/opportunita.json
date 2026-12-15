@@ -1,49 +1,5 @@
 [
  {
-  "id": "anac-5afbe822-46b7-4651-b04b-5c273710aa08",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "codice_scheda": "P7_1_3",
-  "titolo": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
-  "descrizione": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
-  "ente": "COMUNE DI VITERBO",
-  "pubblicato": "2026-12-04T07:00:00.443+00:00",
-  "scadenza": "2026-12-18T09:00:00.000+00:00",
-  "importo": 195085.23,
-  "cig": [
-   "BE2086899D"
-  ],
-  "cpv": [
-   "Servizi di movimentazione, magazzinaggio e servizi affini"
-  ],
-  "luoghi": [
-   "VITERBO"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BE2086899D",
-    "descrizione": "MANIFESTAZIONE D'INTERESSE PER L'AFFIDAMENTO, TRAMITE PROCEDURA NEGOZIATA, DEL SERVIZIO \"FULL SERVICE\" DI MONTAGGIO E SMONTAGGIO TABELLONI PROPAGANDA ELETTORALE, ALLESTIMENTO E SUCCESSIVO DISALLESTIMENTO DELLE SEZIONI ELETTORALI IN OCCASIONE DELLE CONSULTAZIONI ELETTORALI PER GLI ANNI 2027-2028",
-    "cpv": "Servizi di movimentazione, magazzinaggio e servizi affini",
-    "importo": 195085.23,
-    "luogo_istat": "VITERBO",
-    "luogo_nuts": "Viterbo",
-    "termine": "2026-12-18T10:00:00+01:00",
-    "link": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06567",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06567",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5afbe822-46b7-4651-b04b-5c273710aa08",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "anac-e92cd02f-3524-45ad-be08-535378a81080",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
@@ -86,97 +42,13 @@
    "allestiment"
   ],
   "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "anac-08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "BANDI",
-  "codice_scheda": "P1_16",
-  "titolo": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
-  "descrizione": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
-  "ente": "ACI SPORT SOCIETA' PER AZIONI",
-  "pubblicato": "2026-12-04T07:00:00.134+00:00",
-  "scadenza": "2027-01-05T17:00:00.000+00:00",
-  "importo": 3500000.0,
-  "cig": [
-   "BE19FFAC04"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di eventi"
-  ],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BE19FFAC04",
-    "descrizione": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
-    "cpv": "Servizi di organizzazione di eventi",
-    "importo": 3500000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": "Roma",
-    "termine": "2027-01-05+01:00",
-    "link": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
-  "regione": "Lazio",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "anac-6715024b-c36a-48f8-ae22-a2d6c456c65d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "BANDI",
-  "codice_scheda": "P1_16",
-  "titolo": "SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-  "descrizione": "PROCEDURA TELEMATICA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON DUE OPERATORI ECONOMICI, AI SENSI DELL’ARTICOLO 59, COMMA 4, LETTERA A), DEL D.LGS. 36/2023, AVENTE AD OGGETTO IL SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-  "ente": "SPORT E SALUTE S.P.A.",
-  "pubblicato": "2026-11-25T07:00:00.497+00:00",
-  "scadenza": "2027-01-07T11:00:00.000+00:00",
-  "importo": 10881600.0,
-  "cig": [
-   "BDEEC93BD2"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di mostre, fiere e congressi"
-  ],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BDEEC93BD2",
-    "descrizione": "Servizio di noleggio di allestimenti temporanei per eventi, anche di carattere non sportivo",
-    "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-    "importo": 10881600.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": "Roma",
-    "termine": "2027-01-07+01:00",
-    "link": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d",
-  "regione": "Lazio",
-  "segnali": [
-   "event",
-   "allestiment",
-   "congress"
-  ],
-  "esclusioni": [],
-  "aperto": true
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 78,
+   "motivo": "Progettazione e allestimento spazi espositivi per maxi eventi istituzionali."
+  }
  },
  {
   "id": "anac-0285bc1a-d594-4fc6-8dec-651425c8b797",
@@ -234,106 +106,12 @@
    "event"
   ],
   "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "anac-4996b74b-c4d5-410e-96bd-de99983a6a25",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "BANDI",
-  "codice_scheda": "P1_16",
-  "titolo": "Gara_ERC_2026_DSC FORNITURA DI ACQUISTO DI STRUMENTAZIONI E MATERIALE NECESSARI ALL ALLESTIMENTO DI UN LABORATORIO SCIENTIFICO",
-  "descrizione": "PROCEDURA APERTA ARTICOLATA IN 5 LOTTI CON APPLICAZIONE DELL’ARTICOLO 108, COMMA 1, PER I LOTTI 1, 2 E 3, E DELL’ARTICOLO 108, COMMA 3, PER I LOTTI 4 E 5, PER FORNITURA DI STRUMENTAZIONI E MATERIALE NECESSARI ALL’ALLESTIMENTO DI UN LABORATORIO SCIENTIFICO PRESSO IL DIPARTIMENTO DI SCIENZE CHIMICHE – UNIVERSITA’ FEDERICO II DI NAPOLI",
-  "ente": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
-  "pubblicato": "2026-12-10T07:00:00.654+00:00",
-  "scadenza": "2027-01-18T11:00:00.000+00:00",
-  "importo": 527900.2000000001,
-  "cig": [
-   "BE2879E3EF",
-   "BE2879F4C2",
-   "BE287A0595",
-   "BE287A1668",
-   "BE287A273B"
-  ],
-  "cpv": [
-   "Agitatori e accessori",
-   "Apparecchi congelatori",
-   "Centrifughe",
-   "Cromatografi",
-   "Spettrometri di massa"
-  ],
-  "luoghi": [
-   "NAPOLI"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BE2879E3EF",
-    "descrizione": "6935454 - lotto 1 - sistemi cromatografici ad alta prestazione",
-    "cpv": "Spettrometri di massa",
-    "importo": 225060.04,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18+01:00",
-    "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   },
-   {
-    "cig": "BE2879F4C2",
-    "descrizione": "6935454 - lotto 2 -Sistemi cromatografici a bassa prestazione",
-    "cpv": "Cromatografi",
-    "importo": 42060.04,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18+01:00",
-    "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   },
-   {
-    "cig": "BE287A0595",
-    "descrizione": "6935454 - lotto 3 -Centrifughe da laboratorio",
-    "cpv": "Centrifughe",
-    "importo": 164060.04,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18+01:00",
-    "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   },
-   {
-    "cig": "BE287A1668",
-    "descrizione": "6935454 - lotto 4 - Apparecchi congelatori",
-    "cpv": "Apparecchi congelatori",
-    "importo": 55560.04,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18+01:00",
-    "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   },
-   {
-    "cig": "BE287A273B",
-    "descrizione": "6935454 - lotto 5 - Piccole apparecchiature da laboratorio",
-    "cpv": "Agitatori e accessori",
-    "importo": 41160.04,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18+01:00",
-    "link": "https://www.unina.it/it/w/dsc_erc_2026",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://www.unina.it/it/w/dsc_erc_2026",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4996b74b-c4d5-410e-96bd-de99983a6a25",
-  "regione": "Campania",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": true
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 90,
+   "motivo": "Accordo quadro per servizi di eventi e di comunicazione: gara mista pertinente."
+  }
  }
 ]
