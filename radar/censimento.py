@@ -70,32 +70,63 @@ def _leggi_csv(testo):
     return list(csv.DictReader(io.StringIO(testo), dialect=dialetto))
 
 
-def comuni_ipa(S, mappa, regioni):
+IPA_DIRETTI = [
+    "https://indicepa.gov.it/ipa-dati/datastore/dump/d09adf99-dc10-4349-8c53-27b1e5aa97b6?format=csv",
+    "https://www.indicepa.gov.it/ipa-dati/datastore/dump/d09adf99-dc10-4349-8c53-27b1e5aa97b6?format=csv",
+]
+
+
+def _slug(nome, sep=""):
+    n = istat.norm(nome).lower()
+    return sep.join(n.split())
+
+
+def _da_ipa(S, mappa, regioni):
     risorse = _risorse_csv(S)
-    progresso.segna(f"IPA risorse CSV: {[(r['pacchetto'], r['nome']) for r in risorse][:8]}", forza=True)
-    scelta = next((r for r in risorse if (r["nome"] or "").strip().lower() in ("enti", "elenco enti")), None) \
-        or next((r for r in risorse if "enti" in (r["nome"] or "").lower()), None) or (risorse[0] if risorse else None)
-    if not scelta:
-        raise RuntimeError("nessun CSV IPA trovato")
-    t = S.get(scelta["url"], timeout=180)
-    t.raise_for_status()
-    righe = _leggi_csv(t.content.decode("utf-8", "replace"))
-    if not righe:
-        raise RuntimeError("CSV IPA vuoto")
-    chiavi = list(righe[0].keys())
-    k_den = next(k for k in chiavi if "denominazione" in k.lower())
-    k_sito = next((k for k in chiavi if "sito" in k.lower()), None)
-    progresso.segna(f"IPA: {len(righe)} enti, colonne: {chiavi[:20]}", forza=True)
-    out = []
-    for r in righe:
-        den = (r.get(k_den) or "").strip()
-        if not den.lower().startswith("comune di "):
+    urls = [r["url"] for r in risorse if "enti" in (r["nome"] or "").lower()] + IPA_DIRETTI
+    for url in urls:
+        try:
+            t = S.get(url, timeout=120)
+            progresso.segna(f"IPA {url[:90]} -> {t.status_code} {len(t.content)} byte", forza=True)
+            if t.status_code != 200 or len(t.content) < 10000:
+                continue
+            righe = _leggi_csv(t.content.decode("utf-8", "replace"))
+            chiavi = list(righe[0].keys())
+            k_den = next(k for k in chiavi if "denominazione" in k.lower())
+            k_sito = next((k for k in chiavi if "sito" in k.lower()), None)
+            out = []
+            for r in righe:
+                den = (r.get(k_den) or "").strip()
+                if den.lower().startswith("comune di "):
+                    nome = den[10:].strip()
+                    reg = mappa.get(istat.norm(nome))
+                    if reg in regioni:
+                        out.append({"comune": nome, "regione": reg, "provincia": istat.PROVINCE.get(istat.norm(nome)),
+                                    "sito": (r.get(k_sito) or "").strip() if k_sito else "", "origine": "IPA"})
+            if out:
+                return out
+        except Exception as e:  # noqa: BLE001
+            progresso.segna(f"IPA {url[:90]} errore {e.__class__.__name__}", forza=True)
+    return []
+
+
+def comuni_ipa(S, mappa, regioni):
+    out = _da_ipa(S, mappa, regioni)
+    if out:
+        return out
+    progresso.segna("IPA non disponibile: uso elenco ISTAT e indirizzi standard", forza=True)
+    for nome_norm, reg in mappa.items():
+        if reg not in regioni:
             continue
-        nome = den[10:].strip()
-        reg = mappa.get(istat.norm(nome))
-        if reg in regioni:
-            out.append({"comune": nome, "regione": reg, "provincia": istat.PROVINCE.get(istat.norm(nome)),
-                        "sito": (r.get(k_sito) or "").strip() if k_sito else ""})
+        sigla = (istat.PROVINCE.get(nome_norm) or "").lower()
+        a, b = _slug(nome_norm), _slug(nome_norm, "-")
+        cand = []
+        for slug in dict.fromkeys([a, b]):
+            if sigla:
+                cand += [f"https://www.comune.{slug}.{sigla}.it", f"https://comune.{slug}.{sigla}.it"]
+            cand += [f"https://www.comune.{slug}.it", f"https://comune.{slug}.it"]
+        out.append({"comune": nome_norm.title(), "regione": reg, "provincia": sigla.upper(),
+                    "sito": "", "candidati": cand, "origine": "ISTAT+schema"})
     return out
 
 
@@ -117,17 +148,24 @@ def analizza(c):
     S = requests.Session()
     S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
     url = c.get("sito") or ""
-    if not url:
+    candidati = ([url if url.startswith("http") else "https://" + url] if url else []) + (c.get("candidati") or [])
+    if not candidati:
         return {**c, "stato": "senza sito"}
-    if not url.startswith("http"):
-        url = "https://" + url
-    try:
-        stato, finale, html = _scarica(S, url)
-    except Exception:  # noqa: BLE001
-        try:
-            stato, finale, html = _scarica(S, url.replace("https://", "http://"))
-        except Exception as e:  # noqa: BLE001
-            return {**c, "stato": "irraggiungibile", "errore": e.__class__.__name__}
+    stato = finale = html = None
+    errore = None
+    for u in candidati:
+        for prova in (u, u.replace("https://", "http://")):
+            try:
+                stato, finale, html = _scarica(S, prova)
+                if stato == 200:
+                    break
+            except Exception as e:  # noqa: BLE001
+                errore = e.__class__.__name__
+        if stato == 200:
+            break
+    c = {k: v for k, v in c.items() if k != "candidati"}
+    if stato is None:
+        return {**c, "stato": "irraggiungibile", "errore": errore}
     low = html.lower()
     software = [k for k, firme in FIRME.items() if any(f in low for f in firme)]
     albo, gare = [], []
@@ -161,7 +199,6 @@ def esegui(S, mappa, regioni, log=print):
                 progresso.segna(f"Censimento: {len(risultati)}/{len(comuni)} siti analizzati")
     except Exception:  # noqa: BLE001
         progresso.segna("Censimento: tempo massimo raggiunto", forza=True)
-    fatti = {id(futuri[f]) for f in futuri if f.done()}
     for f, c in futuri.items():
         if not f.done():
             risultati.append({**c, "stato": "tempo scaduto"})
