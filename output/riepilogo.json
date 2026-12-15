@@ -1,14 +1,14 @@
 {
-  "eseguito": "2026-12-15T13:51:18.336098+00:00",
+  "eseguito": "2026-12-15T14:01:53.542103+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
   ],
   "atti_anac_italia": 6178,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 384,
-  "mepa_rdo_regioni_o_nd": 345,
-  "nelle_7_regioni": 2892,
+  "mepa_rdo_aperte_italia": 386,
+  "mepa_rdo_regioni_o_nd": 347,
+  "nelle_7_regioni": 2894,
   "candidati_prefiltro": 2322,
   "filtro_ai": "ok",
   "ai_in_attesa": 20,
@@ -98,5 +98,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 247
+  "secondi": 192
 }

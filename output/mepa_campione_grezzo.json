@@ -65,6 +65,25 @@
     "categoriaPortale": []
   },
   {
+    "idBando": "dc2d0380b5e65cbb",
+    "titoloBando": "AFFIDAMENTO DELLA FORNITURA A LOTTO UNICO DI PINZE DA BIOPSIA MONOUSO OCCORRENTE ALLA S.C. GASTROENTEROLOGIA ED ENDOSCOPIA DIGESTIVA DELL’ASLCN2 PER UN PERIODO DI 24 MESI, PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 C. 1 lett e) DEL D.LGS 36/2023 E S.M.I. E DEL REGOLAMENTO AZIENDALE PER L’ACQUISIZIONE DI SERVIZI E FORNITURE DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA COMUNITARIA.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "27000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "ASL.CN2 ALBA-BRA",
+    "descrizioneEnte": "ASL.CN2 ALBA-BRA",
+    "dataPubblicazione": 1797289200000,
+    "dataScadenzaBando": 1798628400000,
+    "categoria": [],
+    "numeroRdo": "7030042",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "171613544b578912",
     "titoloBando": "Acquisto armadio di sicurezza aspirato per prodotti infiammabili Type 90",
     "descrizioneBando": "",
@@ -87,33 +106,6 @@
         "id": null,
         "descrizione": "Arredi, complementi ed elettrodomestici  ",
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/arredi_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "d5768b6f6dca5910",
-    "titoloBando": "Comune di Maniace (CT) - Regimentazione acque impluvi nella zona Martello - I Stralcio.",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "1143268,15",
-    "stazioneAppaltante": null,
-    "enteCommittente": "COMUNE DI MANIACE",
-    "descrizioneEnte": "COMUNE DI MANIACE",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1798542000000,
-    "categoria": [
-      "Lavori di manutenzione e opere pubbliche"
-    ],
-    "numeroRdo": "7029264",
-    "riassuntoBando": "Lavori",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Lavori di manutenzione e opere pubbliche",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/lavori_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
