@@ -114,17 +114,22 @@ def main():
         # RdO aperte: tengo quelle delle 7 regioni e quelle con regione non riconosciuta
         if rec["regione"] in config.REGIONI or rec["regione"] is None:
             rec["segnali"], rec["esclusioni"] = prefiltro(rec)
+            titolo = (rec.get("titolo") or "").lower() + " " + (rec.get("descrizione") or "").lower()
+            if not any(f in titolo for f in config.MEPA_FORTI):
+                rec["segnali"] = []
             rec["aperto"] = True
             nelle_regioni.append(rec)
             mepa_regioni += 1
 
     candidati = sorted([r for r in nelle_regioni if r["segnali"] and not r["esclusioni"]], key=_ordine)
+    print(f"MEPA candidati dopo pre-filtro: {sum(1 for r in candidati if r['fonte'].startswith('MEPA'))}")
     print(f"Nelle 7 regioni (ANAC + MEPA): {len(nelle_regioni)}, candidati dopo pre-filtro: {len(candidati)}")
 
     cache = carica_json(CACHE_AI, {})
     stato_ai, in_attesa = "ok", 0
     try:
-        in_attesa = ai.classifica(candidati, cache, salva=lambda: salva(CACHE_AI, cache, indent=0))
+        in_attesa = ai.classifica(candidati, cache, salva=lambda: salva(CACHE_AI, cache, indent=0),
+                                  tempo_max=max(120, 75 * 60 - (time.time() - t0)))
     except ai.ErroreAI as e:
         stato_ai = f"errore: {e}"
         print("  AI " + stato_ai)

@@ -37,3 +37,12 @@ ESCLUSIONI = [
     "trasporto scolastico", "formazione del personale", "eventi avversi", "eventi sismici",
     "evento sismico", "eventi meteo", "eventi calamitosi", "evento calamitoso",
 ]
+
+# Per le RdO MEPA (tutta Italia, titoli brevi) servono segnali forti nel titolo
+MEPA_FORTI = [
+    "event", "animazion", "spettacol", "intratteniment", "festival", "concert", "scenograf",
+    "artisti di strada", "natal", "capodanno", "carnevale", "gonfiabil", "service audio",
+    "impianto audio", "impianti audio", "audio e luci", "audio-luci", "palco", "convention",
+    "congress", "cerimoni", "premiazion", "rassegna", "manifestazion", "allestimento di event",
+    "allestimenti per event", "segreteria organizzativa", "street marketing", "promozione turistica",
+]

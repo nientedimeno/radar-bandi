@@ -11,7 +11,7 @@ def _pagina(sessione, n, per_pagina):
     corpo = {"isArchive": False, "idt": "", "orderBy": {"campo": "dataPubblicazione", "verso": "desc"},
              "paginazione": {"pagina": n, "itemPagina": per_pagina},
              "strumento": [{"id": "RDO", "label": "RDO APERTE"}], "categoria": [], "stato": [], "tempo": {}}
-    r = sessione.post(SERVIZIO, json=corpo, timeout=90, headers=INTEST)
+    r = sessione.post(SERVIZIO, json=corpo, timeout=45, headers=INTEST)
     r.raise_for_status()
     j = r.json()
     payload = j.get("payload") or {}
@@ -21,11 +21,19 @@ def _pagina(sessione, n, per_pagina):
     return payload.get("elencoBandi") or [], totale
 
 
-def leggi_rdo(sessione, per_pagina=50, max_pagine=60, log=print):
+def leggi_rdo(sessione, per_pagina=50, max_pagine=40, tempo_max=8 * 60, log=print):
     tutti, visti = [], set()
     totale = None
+    t0 = time.time()
     for n in range(1, max_pagine + 1):
-        elenco, tot = _pagina(sessione, n, per_pagina)
+        if time.time() - t0 > tempo_max:
+            log("MEPA: tempo massimo di lettura raggiunto")
+            break
+        try:
+            elenco, tot = _pagina(sessione, n, per_pagina)
+        except Exception as e:  # noqa: BLE001
+            log(f"MEPA pagina {n}: {e}")
+            break
         totale = totale or tot
         nuovi = [b for b in elenco if b.get("idBando") not in visti]
         for b in nuovi:
@@ -33,6 +41,7 @@ def leggi_rdo(sessione, per_pagina=50, max_pagine=60, log=print):
         tutti.extend(nuovi)
         if not nuovi or len(elenco) < per_pagina or (totale and len(tutti) >= int(totale)):
             break
+        log(f"  MEPA pagina {n}: {len(elenco)} RdO")
         time.sleep(0.5)
     log(f"MEPA RdO aperte lette: {len(tutti)} (totale dichiarato: {totale})")
     return tutti
