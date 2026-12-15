@@ -1,5 +1,5 @@
 {
-  "eseguito": "2026-12-15T09:37:27.891477+00:00",
+  "eseguito": "2026-12-15T09:58:34.701903+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
@@ -8,26 +8,27 @@
   "nelle_7_regioni": 2547,
   "candidati_prefiltro": 2305,
   "filtro_ai": "ok",
-  "opportunita_aperte": 2,
-  "mercato_affidamenti_pertinenti": 674,
-  "scartati_dall_ai": 779,
+  "ai_in_attesa": 60,
+  "opportunita_aperte": 4,
+  "mercato_affidamenti_pertinenti": 1127,
+  "scartati_dall_ai": 1114,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
     "Campania": 0,
-    "Lazio": 2,
+    "Lazio": 4,
     "Molise": 0,
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 41,
-    "Basilicata": 26,
-    "Calabria": 42,
-    "Campania": 210,
-    "Lazio": 225,
-    "Molise": 22,
-    "Puglia": 108
+    "Abruzzo": 61,
+    "Basilicata": 51,
+    "Calabria": 72,
+    "Campania": 349,
+    "Lazio": 389,
+    "Molise": 36,
+    "Puglia": 169
   },
   "ricerche_troncate": [],
   "conteggi_ricerche": {
@@ -90,5 +91,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 2367
+  "secondi": 1200
 }

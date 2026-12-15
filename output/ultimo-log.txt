@@ -2,102 +2,52 @@ Periodo: 2026-11-15 -> 2026-12-15
 Comuni ISTAT caricati: 7890
 Atti unici raccolti in Italia: 6178
 Nelle 7 regioni: 2547, candidati dopo pre-filtro: 2305
-  AI: 0 gia in cache, 2305 da valutare
-  AI blocco 1/93 fatto
-  AI blocco 2/93 fatto
-  AI blocco 3/93 fatto
+  AI: 1455 gia in cache, 850 da valutare
+  AI blocco 1/43 fatto (23s)
+  AI blocco 2/43 fatto (43s)
   AI blocco 3: risposta non valida (risposta senza JSON), salto
-  AI blocco 5/93 fatto
-  AI blocco 6/93 fatto
-  AI blocco 7/93 fatto
-  AI blocco 8/93 fatto
-  AI blocco 9/93 fatto
-  AI blocco 10/93 fatto
-  AI blocco 10: risposta non valida (risposta senza JSON), salto
-  AI blocco 12/93 fatto
-  AI blocco 13/93 fatto
-  AI blocco 14/93 fatto
-  AI blocco 14: risposta non valida (risposta senza JSON), salto
-  AI blocco 16/93 fatto
-  AI blocco 16: risposta non valida (risposta senza JSON), salto
-  AI blocco 18/93 fatto
-  AI blocco 18: risposta non valida (risposta senza JSON), salto
-  AI blocco 20/93 fatto
-  AI blocco 20: risposta non valida (risposta senza JSON), salto
-  AI blocco 22/93 fatto
-  AI blocco 22: risposta non valida (risposta senza JSON), salto
-  AI blocco 23: risposta non valida (risposta senza JSON), salto
-  AI blocco 24: risposta non valida (risposta senza JSON), salto
-  AI blocco 26/93 fatto
-  AI blocco 26: risposta non valida (risposta senza JSON), salto
-  AI blocco 28/93 fatto
-  AI blocco 28: risposta non valida (risposta senza JSON), salto
-  AI blocco 29: risposta non valida (risposta senza JSON), salto
-  AI blocco 31/93 fatto
-  AI blocco 31: risposta non valida (risposta senza JSON), salto
-  AI blocco 32: risposta non valida (risposta senza JSON), salto
-  AI blocco 33: risposta non valida (risposta senza JSON), salto
-  AI blocco 34: risposta non valida (risposta senza JSON), salto
-  AI blocco 36/93 fatto
-  AI blocco 37/93 fatto
-  AI blocco 37: risposta non valida (risposta senza JSON), salto
-  AI blocco 38: risposta non valida (risposta senza JSON), salto
+  AI blocco 4/43 fatto (88s)
+  AI blocco 5/43 fatto (111s)
+  AI blocco 6/43 fatto (132s)
+  AI blocco 7/43 fatto (152s)
+  AI blocco 8/43 fatto (172s)
+  AI blocco 9/43 fatto (190s)
+  AI blocco 10/43 fatto (207s)
+  AI blocco 11/43 fatto (226s)
+  AI blocco 12/43 fatto (243s)
+  AI blocco 13/43 fatto (262s)
+  AI blocco 14/43 fatto (282s)
+  AI blocco 15/43 fatto (302s)
+  AI blocco 16/43 fatto (323s)
+  AI blocco 17/43 fatto (340s)
+  AI blocco 18/43 fatto (361s)
+  AI blocco 19/43 fatto (383s)
+  AI blocco 20/43 fatto (405s)
+  AI blocco 21/43 fatto (422s)
+  AI blocco 22/43 fatto (442s)
+  AI blocco 23/43 fatto (462s)
+  AI blocco 24/43 fatto (480s)
+  AI blocco 25/43 fatto (501s)
+  AI blocco 26/43 fatto (521s)
+  AI blocco 27: risposta non valida (risposta senza JSON), salto
+  AI blocco 28/43 fatto (562s)
+  AI blocco 29/43 fatto (582s)
+  AI blocco 30/43 fatto (604s)
+  AI blocco 31/43 fatto (623s)
+  AI blocco 32/43 fatto (643s)
+  AI blocco 33/43 fatto (662s)
+  AI blocco 34/43 fatto (680s)
+  AI blocco 35/43 fatto (700s)
+  AI blocco 36/43 fatto (721s)
+  AI blocco 37/43 fatto (743s)
+  AI blocco 38/43 fatto (761s)
   AI blocco 39: risposta non valida (risposta senza JSON), salto
-  AI blocco 41/93 fatto
-  AI blocco 42/93 fatto
-  AI blocco 43/93 fatto
-  AI blocco 43: risposta non valida (risposta senza JSON), salto
-  AI blocco 45/93 fatto
-  AI blocco 46/93 fatto
-  AI blocco 46: risposta non valida (risposta senza JSON), salto
-  AI blocco 47: risposta non valida (risposta senza JSON), salto
-  AI blocco 49/93 fatto
-  AI blocco 49: risposta non valida (risposta senza JSON), salto
-  AI blocco 50: risposta non valida (risposta senza JSON), salto
-  AI blocco 51: risposta non valida (risposta senza JSON), salto
-  AI blocco 52: risposta non valida (risposta senza JSON), salto
-  AI blocco 53: risposta non valida (risposta senza JSON), salto
-  AI blocco 54: risposta non valida (risposta senza JSON), salto
-  AI blocco 56/93 fatto
-  AI blocco 57/93 fatto
-  AI blocco 58/93 fatto
-  AI blocco 59/93 fatto
-  AI blocco 60/93 fatto
-  AI blocco 61/93 fatto
-  AI blocco 62/93 fatto
-  AI blocco 63/93 fatto
-  AI blocco 64/93 fatto
-  AI blocco 65/93 fatto
-  AI blocco 66/93 fatto
-  AI blocco 67/93 fatto
-  AI blocco 68/93 fatto
-  AI blocco 69/93 fatto
-  AI blocco 70/93 fatto
-  AI blocco 71/93 fatto
-  AI blocco 72/93 fatto
-  AI blocco 73/93 fatto
-  AI blocco 74/93 fatto
-  AI blocco 74: risposta non valida (risposta senza JSON), salto
-  AI blocco 75: risposta non valida (risposta senza JSON), salto
-  AI blocco 76: risposta non valida (risposta senza JSON), salto
-  AI blocco 78/93 fatto
-  AI blocco 79/93 fatto
-  AI blocco 80/93 fatto
-  AI blocco 81/93 fatto
-  AI blocco 82/93 fatto
-  AI blocco 82: risposta non valida (risposta senza JSON), salto
-  AI blocco 84/93 fatto
-  AI blocco 84: risposta non valida (risposta senza JSON), salto
-  AI blocco 86/93 fatto
-  AI blocco 87/93 fatto
-  AI blocco 88/93 fatto
-  AI blocco 89/93 fatto
-  AI blocco 90/93 fatto
-  AI blocco 91/93 fatto
-  AI blocco 91: risposta non valida (risposta senza JSON), salto
-  AI blocco 93/93 fatto
+  AI blocco 40/43 fatto (806s)
+  AI blocco 41/43 fatto (822s)
+  AI blocco 42/43 fatto (842s)
+  AI blocco 43/43 fatto (852s)
 {
-  "eseguito": "2026-12-15T09:37:27.891477+00:00",
+  "eseguito": "2026-12-15T09:58:34.701903+00:00",
   "periodo": [
     "2026-11-15",
     "2026-12-15"
@@ -106,27 +56,28 @@ Nelle 7 regioni: 2547, candidati dopo pre-filtro: 2305
   "nelle_7_regioni": 2547,
   "candidati_prefiltro": 2305,
   "filtro_ai": "ok",
-  "opportunita_aperte": 2,
-  "mercato_affidamenti_pertinenti": 674,
-  "scartati_dall_ai": 779,
+  "ai_in_attesa": 60,
+  "opportunita_aperte": 4,
+  "mercato_affidamenti_pertinenti": 1127,
+  "scartati_dall_ai": 1114,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
     "Campania": 0,
-    "Lazio": 2,
+    "Lazio": 4,
     "Molise": 0,
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 41,
-    "Basilicata": 26,
-    "Calabria": 42,
-    "Campania": 210,
-    "Lazio": 225,
-    "Molise": 22,
-    "Puglia": 108
+    "Abruzzo": 61,
+    "Basilicata": 51,
+    "Calabria": 72,
+    "Campania": 349,
+    "Lazio": 389,
+    "Molise": 36,
+    "Puglia": 169
   },
   "ricerche_troncate": [],
-  "secondi": 2367
+  "secondi": 1200
 }

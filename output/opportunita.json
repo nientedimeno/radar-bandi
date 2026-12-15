@@ -51,6 +51,108 @@
   }
  },
  {
+  "id": "anac-08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P1_16",
+  "titolo": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+  "descrizione": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+  "ente": "ACI SPORT SOCIETA' PER AZIONI",
+  "pubblicato": "2026-12-04T07:00:00.134+00:00",
+  "scadenza": "2027-01-05T17:00:00.000+00:00",
+  "importo": 3500000.0,
+  "cig": [
+   "BE19FFAC04"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE19FFAC04",
+    "descrizione": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 3500000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": "2027-01-05+01:00",
+    "link": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 55,
+   "motivo": "Organizzazione di evento sportivo di grande portata, fuori dal core ma attinente."
+  }
+ },
+ {
+  "id": "anac-6715024b-c36a-48f8-ae22-a2d6c456c65d",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P1_16",
+  "titolo": "SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
+  "descrizione": "PROCEDURA TELEMATICA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON DUE OPERATORI ECONOMICI, AI SENSI DELL’ARTICOLO 59, COMMA 4, LETTERA A), DEL D.LGS. 36/2023, AVENTE AD OGGETTO IL SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
+  "ente": "SPORT E SALUTE S.P.A.",
+  "pubblicato": "2026-11-25T07:00:00.497+00:00",
+  "scadenza": "2027-01-07T11:00:00.000+00:00",
+  "importo": 10881600.0,
+  "cig": [
+   "BDEEC93BD2"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di mostre, fiere e congressi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BDEEC93BD2",
+    "descrizione": "Servizio di noleggio di allestimenti temporanei per eventi, anche di carattere non sportivo",
+    "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+    "importo": 10881600.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": "2027-01-07+01:00",
+    "link": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "allestiment",
+   "congress"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 65,
+   "motivo": "Noleggio allestimenti temporanei per eventi, anche non sportivi, su tutto il territorio."
+  }
+ },
+ {
   "id": "anac-0285bc1a-d594-4fc6-8dec-651425c8b797",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "BANDI",
