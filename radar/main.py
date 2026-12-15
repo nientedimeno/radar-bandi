@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from radar import ai, anac, config, istat, mepa
+from radar import ai, anac, config, istat, main_censimento, mepa
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -33,7 +33,7 @@ def regione_di(rec, mappa):
             r = mappa.get(ente[len(prefisso):].strip())
             if r:
                 return r
-    return None
+    return istat.regione_da_nome_ente(rec.get("ente"), mappa)
 
 
 def prefiltro(rec):
@@ -75,6 +75,7 @@ def main():
 
     mappa = istat.carica(S)
     print(f"Comuni ISTAT caricati: {len(mappa)}")
+    main_censimento.esegui(S, mappa)
 
     # --- ANAC
     grezzi, conteggi, troncati = {}, {}, []
