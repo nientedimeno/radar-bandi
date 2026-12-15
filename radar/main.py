@@ -1,4 +1,4 @@
-"""Radar bandi - esecuzione: raccolta ANAC, filtro regioni e pre-filtro di settore."""
+"""Radar bandi - esecuzione: raccolta ANAC, filtro regioni, pre-filtro, filtro AI, mercato."""
 import json
 import os
 import time
@@ -6,7 +6,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from radar import anac, config, istat
+from radar import ai, anac, config, istat, mepa
 
 S = requests.Session()
 S.headers.update({
@@ -16,6 +16,7 @@ S.headers.update({
 })
 
 GIORNI = int(os.environ.get("RADAR_GIORNI", "30"))
+CACHE_AI = "output/ai_cache.json"
 
 
 def regione_di(rec, mappa):
@@ -41,6 +42,19 @@ def prefiltro(rec):
     return pos, escl
 
 
+def carica_json(percorso, vuoto):
+    try:
+        with open(percorso, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:  # noqa: BLE001
+        return vuoto
+
+
+def salva(percorso, dati, indent=1):
+    with open(percorso, "w", encoding="utf-8") as f:
+        json.dump(dati, f, ensure_ascii=False, indent=indent)
+
+
 def main():
     t0 = time.time()
     os.makedirs("output", exist_ok=True)
@@ -61,54 +75,69 @@ def main():
         conteggi[f"{tipo}:{valore}"] = len(res)
         for a in res:
             grezzi[a.get("idAvviso")] = a
-        print(f"  {tipo} '{valore}': {len(res)}")
     print(f"Atti unici raccolti in Italia: {len(grezzi)}")
 
     record = [anac.normalizza(a) for a in grezzi.values()]
-    nelle_regioni, senza_regione = [], 0
+    nelle_regioni = []
     for rec in record:
-        reg = regione_di(rec, mappa)
-        rec["regione"] = reg
-        if reg is None:
-            senza_regione += 1
-        if reg in config.REGIONI:
-            pos, escl = prefiltro(rec)
-            rec["segnali"], rec["esclusioni"] = pos, escl
+        rec["regione"] = regione_di(rec, mappa)
+        if rec["regione"] in config.REGIONI:
+            rec["segnali"], rec["esclusioni"] = prefiltro(rec)
             rec["aperto"] = anac.aperto(rec)
             nelle_regioni.append(rec)
+    candidati = [r for r in nelle_regioni if r["segnali"] and not r["esclusioni"]]
+    print(f"Nelle 7 regioni: {len(nelle_regioni)}, candidati dopo pre-filtro: {len(candidati)}")
 
-    opportunita = [r for r in nelle_regioni if r["aperto"] and r["segnali"] and not r["esclusioni"]]
-    intelligence = [r for r in nelle_regioni if not r["aperto"] and r["segnali"] and not r["esclusioni"]]
-    scartati = [r for r in nelle_regioni if r["esclusioni"] or not r["segnali"]]
-    opportunita.sort(key=lambda r: r.get("scadenza") or "9999")
+    # Filtro AI
+    cache = carica_json(CACHE_AI, {})
+    stato_ai = "ok"
+    try:
+        ai.classifica(candidati, cache)
+    except ai.ErroreAI as e:
+        stato_ai = f"non disponibile: {e}"
+        print("  AI " + stato_ai)
+        for r in candidati:
+            r["ai"] = cache.get(r["id"])
+    salva(CACHE_AI, cache, indent=0)
 
-    tipologie = {}
-    for r in nelle_regioni:
-        tipologie[r.get("tipologia")] = tipologie.get(r.get("tipologia"), 0) + 1
+    def pertinente(r):
+        return (r.get("ai") or {}).get("pertinente") if r.get("ai") else stato_ai != "ok"
+
+    opportunita = sorted([r for r in candidati if r["aperto"] and pertinente(r)],
+                         key=lambda r: r.get("scadenza") or "9999")
+    mercato = sorted([r for r in candidati if not r["aperto"] and pertinente(r)],
+                     key=lambda r: r.get("pubblicato") or "", reverse=True)
+    scartati_ai = [r for r in candidati if r.get("ai") and not r["ai"].get("pertinente")]
+
+    # Diagnostica MEPA (temporanea)
+    try:
+        salva("output/diag_mepa.json", mepa.diagnostica(S), indent=2)
+    except Exception as e:  # noqa: BLE001
+        print("diag mepa:", e)
 
     riepilogo = {
         "eseguito": datetime.now(timezone.utc).isoformat(),
         "periodo": [inizio.isoformat(), fine.isoformat()],
         "atti_italia": len(record),
-        "senza_regione": senza_regione,
         "nelle_7_regioni": len(nelle_regioni),
+        "candidati_prefiltro": len(candidati),
+        "filtro_ai": stato_ai,
         "opportunita_aperte": len(opportunita),
-        "affidamenti_e_altri_atti_del_settore": len(intelligence),
-        "scartati_prefiltro": len(scartati),
-        "per_regione": {reg: sum(1 for r in opportunita if r["regione"] == reg) for reg in sorted(config.REGIONI)},
-        "tipologie_nelle_regioni": tipologie,
+        "mercato_affidamenti_pertinenti": len(mercato),
+        "scartati_dall_ai": len(scartati_ai),
+        "opportunita_per_regione": {g: sum(1 for r in opportunita if r["regione"] == g) for g in sorted(config.REGIONI)},
+        "mercato_per_regione": {g: sum(1 for r in mercato if r["regione"] == g) for g in sorted(config.REGIONI)},
         "ricerche_troncate": troncati,
         "conteggi_ricerche": conteggi,
         "secondi": round(time.time() - t0),
     }
-    with open("output/riepilogo.json", "w", encoding="utf-8") as f:
-        json.dump(riepilogo, f, ensure_ascii=False, indent=2)
-    with open("output/opportunita.json", "w", encoding="utf-8") as f:
-        json.dump(opportunita, f, ensure_ascii=False, indent=1)
-    with open("output/settore_altri_atti.json", "w", encoding="utf-8") as f:
-        json.dump(intelligence, f, ensure_ascii=False, indent=1)
-    with open("output/scartati_campione.json", "w", encoding="utf-8") as f:
-        json.dump(scartati[:150], f, ensure_ascii=False, indent=1)
+    salva("output/riepilogo.json", riepilogo, indent=2)
+    salva("output/opportunita.json", opportunita)
+    salva("output/mercato.json", mercato)
+    salva("output/scartati_ai_campione.json", scartati_ai[:200])
+    for vecchio in ("output/settore_altri_atti.json", "output/scartati_campione.json"):
+        if os.path.exists(vecchio):
+            os.remove(vecchio)
     print(json.dumps({k: v for k, v in riepilogo.items() if k != "conteggi_ricerche"}, ensure_ascii=False, indent=2))
 
 
