@@ -1,31 +1,6 @@
-Periodo: 2026-11-15 -> 2026-12-15
+Periodo: 2026-11-16 -> 2026-12-16
 Comuni ISTAT caricati: 7890
-Censimento Comuni: avvio
-14:48:57 UTC  IPA https://indicepa.gov.it/ipa-dati/datastore/dump/d09adf99-dc10-4349-8c53-27b1e5aa97b6?forma -> 200 7369090 byte
-14:48:57 UTC  Comuni nelle regioni: 2147
-14:49:04 UTC  Censimento: 100/2147 siti analizzati
-14:49:13 UTC  Censimento: 200/2147 siti analizzati
-14:49:23 UTC  Censimento: 300/2147 siti analizzati
-14:49:31 UTC  Censimento: 400/2147 siti analizzati
-14:49:40 UTC  Censimento: 500/2147 siti analizzati
-14:49:47 UTC  Censimento: 600/2147 siti analizzati
-14:49:55 UTC  Censimento: 700/2147 siti analizzati
-14:50:03 UTC  Censimento: 800/2147 siti analizzati
-14:50:12 UTC  Censimento: 900/2147 siti analizzati
-14:50:22 UTC  Censimento: 1000/2147 siti analizzati
-14:50:33 UTC  Censimento: 1100/2147 siti analizzati
-14:50:41 UTC  Censimento: 1200/2147 siti analizzati
-14:50:49 UTC  Censimento: 1300/2147 siti analizzati
-14:50:57 UTC  Censimento: 1400/2147 siti analizzati
-14:51:06 UTC  Censimento: 1500/2147 siti analizzati
-14:51:14 UTC  Censimento: 1600/2147 siti analizzati
-14:51:22 UTC  Censimento: 1700/2147 siti analizzati
-14:51:29 UTC  Censimento: 1800/2147 siti analizzati
-14:51:36 UTC  Censimento: 1900/2147 siti analizzati
-14:51:43 UTC  Censimento: 2000/2147 siti analizzati
-14:51:51 UTC  Censimento: 2100/2147 siti analizzati
-14:52:05 UTC  Censimento finito in 191s
-Censimento Comuni: {"comuni": 2147, "siti_raggiungibili": 1915, "con_link_albo": 1496, "per_regione": {"Calabria": 396, "Campania": 548, "Lazio": 377, "Puglia": 256, "Basilicata": 130, "Molise": 136, "Abruzzo": 304}, "software": {"traspare": 1813, "design_comuni_italia": 1629, "halley": 699, "servizionline": 501, "wordpress": 483, "municipium": 287, "hypersic_apkappa": 164, "tuttogare": 111, "asmel": 52, "gazzetta_amministrativa": 47, "maggioli_portaleappalti": 37, "jcitygov": 36, "isweb": 34, "studiok": 32, "drupal": 27, "civilia": 26, "joomla": 15, "net4market": 10, "cloud_ap": 1}, "stati": {"irraggiungibile": 142, "200": 1915, "403": 69, "senza sito": 6, "404": 7, "400": 5, "503": 2, "500": 1}, "secondi": 191, "timestamp": 1797346325.9453433}
+Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 6178
   MEPA pagina 1: 50 RdO
   MEPA pagina 2: 50 RdO
@@ -34,22 +9,22 @@ ANAC: atti unici raccolti in Italia: 6178
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
   MEPA pagina 7: 50 RdO
-MEPA RdO aperte lette: 387 (totale dichiarato: 387)
+MEPA RdO aperte lette: 385 (totale dichiarato: 385)
 MEPA candidati dopo pre-filtro: 15
-Nelle 7 regioni (ANAC + MEPA): 2865, candidati dopo pre-filtro: 2321
+Nelle 7 regioni (ANAC + MEPA): 2867, candidati dopo pre-filtro: 2321
   AI: 2301 gia in cache, 20 da valutare
   AI blocco 1: risposta non valida (risposta senza JSON), salto
 {
-  "eseguito": "2026-12-15T14:55:27.954248+00:00",
+  "eseguito": "2026-12-16T06:11:54.113343+00:00",
   "periodo": [
-    "2026-11-15",
-    "2026-12-15"
+    "2026-11-16",
+    "2026-12-16"
   ],
   "atti_anac_italia": 6178,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 387,
-  "mepa_rdo_regioni_o_nd": 314,
-  "nelle_7_regioni": 2865,
+  "mepa_rdo_aperte_italia": 385,
+  "mepa_rdo_regioni_o_nd": 316,
+  "nelle_7_regioni": 2867,
   "candidati_prefiltro": 2321,
   "filtro_ai": "ok",
   "ai_in_attesa": 20,
@@ -78,5 +53,5 @@ Nelle 7 regioni (ANAC + MEPA): 2865, candidati dopo pre-filtro: 2321
     "Puglia": 174
   },
   "ricerche_troncate": [],
-  "secondi": 395
+  "secondi": 229
 }
