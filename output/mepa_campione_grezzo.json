@@ -1,59 +1,75 @@
 [
   {
-    "idBando": "f81edc77fed98d27",
-    "titoloBando": "188-26 KIT TI GUIDO PLUS",
+    "idBando": "dd489f8a7950c73a",
+    "titoloBando": "ACCORDO QUADRO PER L’AFFIDAMENTO DEL SERVIZIO DI RITIRO, TRASPORTO E DISTRUZIONE CERTIFICATA DI DOCUMENTAZIONE D’ARCHIVIO (DURATA 36 MESI)",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "4027,92",
+    "valore": "21500",
     "stazioneAppaltante": null,
-    "enteCommittente": "ASL SALERNO",
-    "descrizioneEnte": "ASL SALERNO",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1797845400000,
-    "categoria": [],
-    "numeroRdo": "7029741",
-    "riassuntoBando": "Beni",
+    "enteCommittente": "I.N.R.C.A. - PRESIDIO DI CASATENOVO",
+    "descrizioneEnte": "I.N.R.C.A. - PRESIDIO DI CASATENOVO",
+    "dataPubblicazione": 1797375600000,
+    "dataScadenzaBando": 1798720200000,
+    "categoria": [
+      "Rifiuti"
+    ],
+    "numeroRdo": "7038086",
+    "riassuntoBando": "Servizi",
     "statoBando": null,
-    "categorieMerceologiche": [],
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Rifiuti",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/rifiuti_Sfondato.svg"
+      }
+    ],
     "categoriaPortale": []
   },
   {
-    "idBando": "94db9fe2ca6e17cc",
-    "titoloBando": "ACQUISTO SISTEMA INTEGRATO PER VIDEO-STROBOSCOPIA COMPLETA DI STRUMENTAZIONE ENDOSCOPICA",
+    "idBando": "115f238d382e4dd3",
+    "titoloBando": "APPALTO DEL SERVIZIO TRIENNALE DI CUSTODIA, MANUTENZIONE, CONDUZIONE E CONTROLLO DEGLI IMPIANTI DI   SOLLEVAMENTO E DEI DEPURATORI DI PROPRIETA’ COMUNALE",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "60000",
+    "valore": "153200",
     "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA OSPEDALIERO-UNIVERSITARIA RENATO DULBECCO",
-    "descrizioneEnte": "AZIENDA OSPEDALIERO-UNIVERSITARIA RENATO DULBECCO",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1799665200000,
-    "categoria": [],
-    "numeroRdo": "7028411",
-    "riassuntoBando": "Beni",
+    "enteCommittente": "COMUNE DI RIACE",
+    "descrizioneEnte": "COMUNE DI RIACE",
+    "dataPubblicazione": 1797375600000,
+    "dataScadenzaBando": 1800264600000,
+    "categoria": [
+      "Lavori di manutenzione e opere pubbliche"
+    ],
+    "numeroRdo": "7023910",
+    "riassuntoBando": "Lavori",
     "statoBando": null,
-    "categorieMerceologiche": [],
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Lavori di manutenzione e opere pubbliche",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/lavori_Sfondato.svg"
+      }
+    ],
     "categoriaPortale": []
   },
   {
-    "idBando": "64e52fa01e404c9d",
-    "titoloBando": "AFFIDAMENTO DELLA FORNITURA A LOTTO UNICO DI FARINA PER PAIFICAZIONE E FARINE VARIE OCCORRENTE ALLA CUCINA DELL’OSPEDALE “MICHELE E PIETRO FERRERO” DI VERDUNO PER UN PERIODO DI MESI 36. PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 COMMA 1 LETTERA E) DEL D.LGS. 36/2023 E DEL REGOLAMENTO AZIENDALE PER L’ACQUISIZIONE E GESTIONE DI LAVORI, SERVIZI E FORNITURE DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA COMUNITARIA.",
+    "idBando": "10eb8128b7272413",
+    "titoloBando": "Affidamento del servizio di refezione scolastica per le scuole dell’infanzia primaria e secondaria di primo grado  del Comune di Ficulle per il periodo dal 1° marzo 2027 al 30 giugno 2028",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "99300",
+    "valore": "6",
     "stazioneAppaltante": null,
-    "enteCommittente": "ASL.CN2 ALBA-BRA",
-    "descrizioneEnte": "ASL.CN2 ALBA-BRA",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1798628400000,
+    "enteCommittente": "COMUNE DI FICULLE",
+    "descrizioneEnte": "COMUNE DI FICULLE",
+    "dataPubblicazione": 1797375600000,
+    "dataScadenzaBando": 1800485940000,
     "categoria": [
       "Alimenti, ristorazione e buoni pasto"
     ],
-    "numeroRdo": "7025340",
-    "riassuntoBando": "Beni",
+    "numeroRdo": "7013880",
+    "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
       {
@@ -65,49 +81,49 @@
     "categoriaPortale": []
   },
   {
-    "idBando": "dc2d0380b5e65cbb",
-    "titoloBando": "AFFIDAMENTO DELLA FORNITURA A LOTTO UNICO DI PINZE DA BIOPSIA MONOUSO OCCORRENTE ALLA S.C. GASTROENTEROLOGIA ED ENDOSCOPIA DIGESTIVA DELL’ASLCN2 PER UN PERIODO DI 24 MESI, PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 C. 1 lett e) DEL D.LGS 36/2023 E S.M.I. E DEL REGOLAMENTO AZIENDALE PER L’ACQUISIZIONE DI SERVIZI E FORNITURE DI IMPORTO INFERIORE ALLE SOGLIE DI RILEVANZA COMUNITARIA.",
+    "idBando": "465db1c6700746c6",
+    "titoloBando": "Consultazione preventivi per un eventuale Servizio di impaginazione e grafica della Rivista Aeronautica. (ACQUISTI 114109)",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "27000",
+    "valore": "12925",
     "stazioneAppaltante": null,
-    "enteCommittente": "ASL.CN2 ALBA-BRA",
-    "descrizioneEnte": "ASL.CN2 ALBA-BRA",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1798628400000,
-    "categoria": [],
-    "numeroRdo": "7030042",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "171613544b578912",
-    "titoloBando": "Acquisto armadio di sicurezza aspirato per prodotti infiammabili Type 90",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "4000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL CASERTA",
-    "descrizioneEnte": "ASL CASERTA",
-    "dataPubblicazione": 1797289200000,
-    "dataScadenzaBando": 1798110000000,
+    "enteCommittente": "MINISTERO DELLA DIFESA",
+    "descrizioneEnte": "MINISTERO DELLA DIFESA",
+    "dataPubblicazione": 1797375600000,
+    "dataScadenzaBando": 1798009200000,
     "categoria": [
-      "Arredi, complementi ed elettrodomestici  "
+      "Editoria, Eventi e Comunicazione"
     ],
-    "numeroRdo": "7029169",
-    "riassuntoBando": "Beni",
+    "numeroRdo": "7034796",
+    "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
       {
         "id": null,
-        "descrizione": "Arredi, complementi ed elettrodomestici  ",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/arredi_Sfondato.svg"
+        "descrizione": "Editoria, Eventi e Comunicazione",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/editoriaEtc_Sfondato.svg"
       }
     ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "abfb7ae62cc9a0af",
+    "titoloBando": "DIRICTER 2026_139_ PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI BANDO, AI SENSI DELL’ART ART. 50, COMMA 1, LETT. E), DEL DECRETO LEGISLATIVO N. 36 DEL 31.03.2023, PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO, AI SENSI DELL'ART. 59 DEL D.LGS. N. 36/2023, DELLA DURATA DI 24 MESI, PROROGABILE DI ULTERIORI 12 MESI, AVENTE AD OGGETTO IL SERVIZIO DI SUPPORTO ALLA BREVETTAZIONE CONSISTENTE NELLA CONSULENZA BREVETTUALE, NELLA STESURA E NEL DEPOSITO DI BREVETTI DELL'UNIVERSITÀ DEGLI STUDI DI CAGLIARI.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "210000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "UNIVERSITA' DEGLI STUDI DI CAGLIARI",
+    "descrizioneEnte": "UNIVERSITA' DEGLI STUDI DI CAGLIARI",
+    "dataPubblicazione": 1797375600000,
+    "dataScadenzaBando": 1800014400000,
+    "categoria": [],
+    "numeroRdo": "6662304",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]

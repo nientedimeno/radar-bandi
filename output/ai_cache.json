@@ -13816,5 +13816,755 @@
 "categoria": "scenografie_tecnica",
 "punteggio": 70,
 "motivo": "Allestimento strutture e tecnologie per eventi, coerente con scenografie e audio-luci del profilo"
+},
+"mepa-465db1c6700746c6": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Impaginazione e grafica editoriale di rivista, nessuna attività di evento."
+},
+"mepa-418b973c33bfb34e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Organizzazione di una scuola di formazione tecnica, formazione esclusa."
+},
+"anac-f8611992-f7f9-4230-b1af-5899ad1f7973": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 90,
+"motivo": "Animazione per bambini nel villaggio natalizio, attività centrale del profilo."
+},
+"anac-e10c5b1d-eef6-42fd-8bae-d0da6bcac60f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Probabile animazione territoriale di ente agricolo, esclusa dalle regole."
+},
+"anac-7260acae-5c20-45d6-95e0-4f201a073eb7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Probabile animazione territoriale di ente agricolo, esclusa dalle regole."
+},
+"anac-2f2aae0e-89ad-46bf-acc1-3780e4d3d009": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 80,
+"motivo": "Eventi promozionali natalizi e intrattenimento in piazza, in linea con il profilo."
+},
+"anac-e4856c54-2396-44bd-8094-5be1e20a9ded": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 85,
+"motivo": "Organizzazione evento con allestimento, intrattenimento musicale e catering, gara mista."
+},
+"anac-3d8420d1-9249-46f5-9a3b-793c55bdb96c": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 80,
+"motivo": "Spettacolo di intrattenimento per il Capodanno in piazza."
+},
+"anac-049a360d-80f9-44a9-8181-f7fdbc2e33ce": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 75,
+"motivo": "Intrattenimento musicale per festeggiamenti patronali, attività di spettacolo."
+},
+"anac-a4d45ac1-0046-4418-9125-88818eafc29d": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 60,
+"motivo": "Progetto con percorsi gastronomici, musica e tradizioni, gara mista."
+},
+"anac-b7a7001a-61c0-420a-8295-684341e1de0e": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"motivo": "Affidamento di singolo spettacolo, informazione di mercato."
+},
+"anac-6a9722fb-4f25-4749-a176-f36a73c91c5c": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 90,
+"motivo": "Organizzazione e realizzazione di eventi festivi con spettacoli natalizi."
+},
+"anac-e08c7a27-5caa-4ae4-aa2b-4efc2c32cccb": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 55,
+"motivo": "Spettacolo pirotecnico per Capodanno, pirotecnica non esplicita nel profilo."
+},
+"anac-9c9ca603-65b1-432a-9464-4f9213d8fc80": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"motivo": "Affidamento di singolo spettacolo teatrale di artista, informazione di mercato."
+},
+"anac-f1a7579f-15df-4f18-89ed-660f612a6c5b": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 85,
+"motivo": "Organizzazione e realizzazione di festival musicale e performativo natalizio."
+},
+"anac-09fa6103-fffc-45d5-8e98-36fcc579c784": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Incarico per sicurezza sul lavoro, servizi di ingegneria esclusi."
+},
+"anac-1e7dd6d8-cd3e-4057-82fa-e407c54f7d9c": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 65,
+"motivo": "Rappresentazione di singolo spettacolo teatrale, informazione di mercato."
+},
+"anac-4eb0328c-4f7b-4302-91d7-c9047c222f2e": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 60,
+"motivo": "Installazione e gestione di attrazioni viaggianti per bambini, affine ai servizi viaggianti."
+},
+"anac-d9c9f5ce-e012-4966-8a89-bd3b16461be7": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"motivo": "Organizzazione di spettacolo musicale in auditorium, informazione di mercato."
+},
+"anac-45bd327e-368b-41be-b1c1-e2eb59013f50": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 75,
+"motivo": "Affidamento di spettacolo natalizio e concerto augurale."
+},
+"anac-f5539619-3213-491c-b5ae-6112d7dfcd01": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"motivo": "Affidamento di spettacolo e concerto specifici, informazione di mercato su singoli artisti"
+},
+"anac-69776602-7e81-448d-a855-4938939a8a91": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"motivo": "Oggetto generico natalizio, probabile organizzazione eventi; verificare capitolato"
+},
+"anac-0a88ac88-49f4-4028-a0e6-50bce86056dc": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 65,
+"motivo": "Acquisto di spettacoli aerei con droni luminosi, affine agli spettacoli offerti"
+},
+"anac-40bb4f81-1791-417b-882c-0d0bbc684413": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"motivo": "Oggetto generico natalizio, probabile organizzazione eventi; verificare capitolato"
+},
+"anac-e9cda656-c2e7-4027-a627-dc97fd03cc48": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"motivo": "Affidamento di un singolo concerto per serata natalizia, informazione di mercato"
+},
+"anac-f20b520f-a075-4f0f-84ce-08ae0e7dbf91": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 80,
+"motivo": "Chapiteaux e spettacoli per eventi natalizi, allestimento combinato con spettacoli"
+},
+"anac-69a2263f-ccd3-4b12-b1ac-1fe1c1c50df5": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"motivo": "Service audio luci per spettacoli di fine anno, core del profilo tecnico"
+},
+"anac-2a583970-6565-4d11-ac31-832a737aa89b": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 85,
+"motivo": "Allestimento luci combinato con organizzazione di eventi natalizi"
+},
+"anac-c07c49fa-6784-4e33-b4ff-f50370232f7b": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Organizzazione di evento pubblico di fine anno, attivita centrale del profilo"
+},
+"anac-b336dca3-958c-495c-9359-2e9f2da03966": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo servizio catering per eventi, esplicitamente escluso dal profilo"
+},
+"anac-820071e9-24b8-4c05-8bc6-85610dea1835": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Servizi di ingegneria e architettura, non attinenti agli eventi"
+},
+"anac-7fc5d46e-c02e-4164-9db1-f60a639ab462": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 85,
+"motivo": "Servizi tecnici e organizzativi per evento natalizio con componente luminosa"
+},
+"anac-ff89646a-2c60-48ff-a9e9-8d9e4ad3903d": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Gestione e organizzazione completa di evento pubblico di fine anno"
+},
+"anac-2904367d-7bac-489f-9037-0c01424c3d34": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Servizi di ingegneria e architettura, non attinenti agli eventi"
+},
+"anac-20f0df90-c755-42b4-9f73-e56c451cb6f4": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 88,
+"motivo": "Gestione, organizzazione e realizzazione di evento tradizionale pubblico"
+},
+"anac-838ae594-5bcf-4ede-a39b-7f5a419582de": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 70,
+"motivo": "Segreteria organizzativa di evento, servizio esplicitamente incluso nel profilo"
+},
+"anac-521a93c3-ee14-4a6b-b52a-b168cb45f2d6": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Progetto di educazione all'affettivita, servizio educativo escluso dal profilo"
+},
+"anac-55c0ed37-7e95-4a17-83f3-1b4a6d66bf50": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 60,
+"motivo": "Allestimenti per fiere ed eventi, affini a scenografie e allestimenti del profilo"
+},
+"anac-123b3265-562e-4ee1-9e82-882ade6c1b83": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Servizi tecnici di supporto al RUP per verifica progettuale, servizi di ingegneria"
+},
+"anac-ab3e06a9-6468-4174-ac7a-bd73ec16cce2": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 80,
+"motivo": "Allestimenti funzionali per eventi natalizi, attinenti a scenografie ed eventi"
+},
+"anac-d55ddb13-2a9b-4f2d-93f0-367dc7589269": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Organizzazione di iniziativa e cartellone di eventi metropolitani per un comune"
+},
+"anac-8f72cdf6-0bb3-4812-8d71-0227fb0eec62": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 85,
+"motivo": "Organizzazione e gestione integrata di concerti ed eventi con enogastronomia"
+},
+"anac-8a4c9ee2-4b66-4c69-8c0e-0067c7a7298c": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"motivo": "Servizio di solo catering, escluso dal profilo"
+},
+"anac-05db24cd-6e86-45d5-95e6-1083e18fdfa6": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Fornitura di gadget, non organizzazione o servizio di evento"
+},
+"anac-002fda1e-3dad-4f99-814f-5ef64f2e618d": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 75,
+"motivo": "Gara mista: allestimenti per eventi, luminarie e comunicazione"
+},
+"anac-15ca266d-f546-4a43-8658-a6cfff8510ed": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"motivo": "Villaggio di Natale scenografico, rientra in villaggi tematici e eventi natalizi"
+},
+"anac-cd2ec13c-f5bc-4d1a-acb4-a807e5bc2356": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 85,
+"motivo": "Realizzazione di eventi culturali per iniziativa comunale"
+},
+"anac-59f2e83e-a761-483c-86a1-4eae08be92ac": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi"
+},
+"anac-ae03a493-bc25-4ac8-b27c-ee8018a48a11": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 60,
+"motivo": "Gara mista: realizzazione editoriale, stampa e organizzazione di eventi"
+},
+"anac-7b61baac-e922-4ecd-a97a-fa9c5aa93074": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"motivo": "Servizio prevalente di ufficio stampa e comunicazione, eventi solo accessori"
+},
+"anac-b37120c6-2389-4984-b177-8223af3c06cd": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Sola installazione di addobbi e luminarie natalizie"
+},
+"anac-e1c5f641-b13b-4d43-95e5-b2b0c06d96d1": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 75,
+"motivo": "Concerto di singolo artista, informazione di mercato sullo spettacolo"
+},
+"anac-d617b9b1-3f6c-4190-82ac-d736ae14c224": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"motivo": "Organizzazione e realizzazione di programma di eventi natalizi"
+},
+"anac-df790d65-5215-437d-8cc0-ba269b834c53": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 88,
+"motivo": "Produzione completa di prestazioni artistiche per cinque eventi musicali"
+},
+"anac-c512cfd8-3be8-4151-9dcc-3f75199bd574": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 70,
+"motivo": "Coordinamento e gestione ospiti di festival, con relazioni media"
+},
+"anac-bd0d015f-0e8a-4447-a6a3-f090bc2c0ae3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Viaggio di istruzione scolastico, non organizzazione di eventi"
+},
+"anac-a8b8f73c-1be2-4f14-be4e-5ec440a0be90": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 85,
+"motivo": "Esibizioni artistiche per festival jazz, attività del profilo"
+},
+"anac-7fa88663-f650-4538-bfec-77056b81365f": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 95,
+"motivo": "Organizzazione di festival musicale jazz, core del profilo"
+},
+"anac-e981b4be-eb92-4e3e-a8d8-abbb7d7d4a2a": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 70,
+"motivo": "Realizzazione di festival culturale, con possibile organizzazione eventi"
+},
+"anac-6592fb83-6572-4020-9eff-ca11dcfdfaa7": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 75,
+"motivo": "Concerto pop in piazza, informazione di mercato sullo spettacolo"
+},
+"anac-04e457e4-725b-48af-826e-cb88d3e5bdc2": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"motivo": "Concerto di un singolo spettacolo: informazione di mercato."
+},
+"anac-4f603558-b8ff-4719-99e4-de407bb2ef0e": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 65,
+"motivo": "Realizzazione di un concerto orchestrale: spettacolo musicale, informazione di mercato."
+},
+"anac-7ec6847e-8794-4aeb-b5f4-36088744ee27": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 80,
+"motivo": "Concerti natalizi dentro una manifestazione: eventi e spettacolo, forte attinenza."
+},
+"anac-f3bd84fb-1a95-430a-b336-17da58e34d34": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Oggetto poco chiaro, non risulta un evento organizzato."
+},
+"anac-0d2cb485-fe78-4e2a-8c93-f04cc449534d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Omaggistica alimentare, fornitura non legata a eventi."
+},
+"anac-55470c20-38c0-4385-a1f7-ff1cf660b3a8": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 70,
+"motivo": "Manifestazione natalizia: eventi e animazione probabilmente inclusi."
+},
+"anac-56f1e308-e47b-44aa-9b0f-8556bfc723d8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"motivo": "Confezionamento pacchi regalo: fornitura di beni non legata a eventi."
+},
+"anac-7357fb90-2b57-4493-a667-aa4945ac7005": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 60,
+"motivo": "Evento natalizio per famiglie: animazione probabile, oggetto sintetico."
+},
+"anac-982926bc-1631-4f12-a49f-c0126d1d2ede": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 85,
+"motivo": "Organizzazione e realizzazione di manifestazione concertistica natalizia."
+},
+"anac-d8312e63-e9b7-4746-b868-6014db7845af": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Uscita didattica scolastica, non evento del profilo."
+},
+"anac-c02ae1a1-1437-400d-893f-58f10418d816": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"motivo": "Solo produzione video, nessun evento o animazione esplicitamente incluso."
+},
+"anac-fee0a2ef-472c-48a0-b2c6-701bea232f2c": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Fornitura audio per campus natalizio: servizio educativo, escluso."
+},
+"anac-c7451d5f-c221-4390-9323-de46849fd38f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo noleggio e posa di luminarie, nessun evento incluso."
+},
+"anac-bc0058b1-a626-47f4-b714-4cd12b09bf66": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"motivo": "Solo noleggio e installazione luminarie, nessun evento incluso."
+},
+"anac-a92d7b76-d2eb-4c9b-8c39-60066cc6ad30": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"motivo": "Acquisto card natalizie, fornitura non legata a eventi."
+},
+"anac-0292ef87-cc05-4661-89e9-07c2648b5905": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo fornitura luminarie, nessun evento incluso."
+},
+"anac-df932c14-0c8c-44f6-ba8c-beb4f7629109": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo fornitura luminarie, nessun evento incluso."
+},
+"anac-d6be2d7e-1958-4c03-be0d-0eb70a869980": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"motivo": "Solo allestimento luminarie, nessun evento incluso."
+},
+"anac-47fe8dfe-1104-4fb7-b659-a0319aba4d5a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"motivo": "Solo noleggio e installazione luminarie, nessun evento incluso."
+},
+"anac-aace035b-e274-40c1-8072-ec492c77ef97": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 50,
+"motivo": "Luminarie più scenografie artistiche: scenografie nel profilo, verificare."
+},
+"anac-8c926942-e548-4bfd-bd66-e0ef6ca29343": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo noleggio e installazione luminarie natalizie, nessun evento o animazione."
+},
+"anac-45084728-c309-47e8-ade5-ea4de9a7fe56": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo fornitura e posa luminarie natalizie, nessun evento o spettacolo."
+},
+"anac-c3555825-0e4e-46b8-a737-cd7669d4252e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo noleggio luminarie natalizie, nessun evento o spettacolo associato."
+},
+"anac-837aa92d-d4d9-4881-a3af-eb70282da2f7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Noleggio, installazione e manutenzione luminarie artistiche, senza componente eventi."
+},
+"anac-1326c9ac-ca64-4c56-886d-e37eeeafb7f0": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"motivo": "Solo noleggio addobbi natalizi, nessun evento o animazione."
+},
+"anac-605e2c41-5536-4a44-82f2-88f923d4e784": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 90,
+"motivo": "Format musicale e contest per Capodanno, ideale per organizzazione evento musicale."
+},
+"anac-0e390dd1-026b-4259-b347-240aa71cee94": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 85,
+"motivo": "Capodanno in piazza: evento pubblico con spettacoli e intrattenimento, coerente col profilo."
+},
+"anac-a95a8dce-a51f-4a1d-8d7e-b1277152df47": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Verifica strutturale di capannoni, servizio tecnico di ingegneria."
+},
+"anac-ae98ba00-324b-41c7-817d-09b2ccb00c92": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 40,
+"motivo": "Fornitura di tessuti per scenografie teatrali, legame debole con l'organizzazione eventi."
+},
+"anac-a3e6a86a-c841-4994-a70e-9bce84da172e": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 75,
+"motivo": "Allestimento per roadshow America's Cup, evento promozionale con scenografia."
+},
+"anac-42d3e932-3fd1-448d-9dfa-cc84f08bf73f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Fornitura di personal computer, non legata a eventi."
+},
+"anac-18042ea2-ba28-4c4d-b599-a838bed5e563": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Movimentazione e trasporto reperti archeologici, logistica museale e non evento."
+},
+"anac-a91e61ee-c4d5-4bea-a35c-ec393224f08d": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"motivo": "Allestimento stand per fiera internazionale, attività di scenografia e allestimento."
+},
+"anac-fdf8520a-a0c1-4c64-b2d8-5c4224238966": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 65,
+"motivo": "Allestimento di mostra culturale, attività scenografica per evento espositivo."
+},
+"anac-fecf8499-8bde-4788-a643-971668b851e7": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"motivo": "Allestimento stand per azioni di valorizzazione in evento internazionale."
+},
+"anac-714a36ca-abb6-4e5b-a267-49b8515ea1c9": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 65,
+"motivo": "Allestimento scenografico di mostra, attività di allestimento per eventi culturali."
+},
+"anac-705009fb-78cf-4817-8c91-c24318e50f65": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 60,
+"motivo": "Servizi organizzativi e allestimento per progetto, componente evento presente."
+},
+"anac-f6226c43-f4f4-4c71-8098-03dcc5a9eeb1": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"motivo": "Allestimento stand per presentazione in evento internazionale, attività di allestimento."
+},
+"anac-fe2593fe-c1f5-4079-9e90-a1baee3e909b": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 80,
+"motivo": "Allestimenti e noleggio materiale per presentazione istituzionale, evento organizzato."
+},
+"anac-8aee7d88-f6aa-4169-a282-b9f82d423cb6": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 85,
+"motivo": "Organizzazione manifestazioni, allestimenti e animazione, con componente di ricerca culturale."
+},
+"anac-49f32b2e-f24a-4346-b374-886c57628202": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"motivo": "Fornitura e installazione allestimenti per biblioteca e archivio, non legata a eventi."
+},
+"anac-f252ad39-a520-4a8b-af24-c990d7b3e580": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 12,
+"motivo": "Sola fornitura di medaglie, bene non legato all'organizzazione di eventi."
+},
+"anac-2717fd4c-441c-46ab-bdd7-0dcfd0ddaf99": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 75,
+"motivo": "Rassegna natalizia con concorso e servizi di elaborazione grafica e tipografia."
+},
+"anac-d709585c-fe87-45df-8ea2-971b328c4584": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"motivo": "Solo luminarie natalizie, senza eventi, animazione o spettacoli nell'affidamento."
+},
+"anac-078ffa1f-cca6-410d-aaa0-6cb1ebc86bb3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"motivo": "Solo installazione di luminarie festive, pur nell'ambito di un progetto culturale."
+},
+"anac-9cd118d9-7e6b-4727-bf35-67581f0aaf4f": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 50,
+"motivo": "Impiego di orchestra per opera lirica, informazione di mercato su spettacolo acquistato."
+},
+"anac-32bb3e84-9ce4-4fb7-927b-26ea29c3d595": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 82,
+"motivo": "Service tecnico audio-luci per rassegna musicale e tesi di laurea."
+},
+"anac-527b609d-aa2c-48f6-9e2b-f3eceaf421b7": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 70,
+"motivo": "Programma di eventi natalizi cittadini, oggetto generico ma coerente col profilo."
+},
+"anac-789539fe-d384-4b39-92e4-cbe44a80b374": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 75,
+"motivo": "Noleggio e allestimento impianti audio e luci per villaggio natalizio tematico."
+},
+"anac-6bc5803a-d406-4a73-89a1-2448f60e308b": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Oggetto ambiguo, sembra servizio di pasti o tavola natalizia senza organizzazione evento."
+},
+"anac-4c274223-8bee-4ae9-a41f-4d1a0548b38a": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 65,
+"motivo": "Service natalizio, probabilmente tecnico audio-luci per eventi; oggetto molto generico."
+},
+"anac-44af67af-4ba1-472f-b6c1-65d9b83716f7": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 70,
+"motivo": "Ideazione e fornitura materiale promozionale natalizio, comunicazione e promozione turistica."
+},
+"anac-d405c170-0e10-4b72-99bb-9cb56823f537": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 68,
+"motivo": "Noleggio e montaggio casette per villaggio natalizio tematico."
+},
+"anac-c9919a40-eb91-46ce-bdf6-adb49ed504fc": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"motivo": "Semplice allestimento decorativo natalizio, senza evento o animazione, come luminarie."
+},
+"anac-855fd4aa-593c-4568-b939-91145f8fcd71": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 28,
+"motivo": "Semplice allestimento decorativo natalizio, senza evento o animazione."
+},
+"anac-c3e72197-79cc-4cbc-95e0-2d5bb3f0741e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 35,
+"motivo": "Attrezzature per attivita progettuali giovanili, non chiaramente eventi; possibile ambito socio-educativo."
+},
+"anac-c33072a8-f46b-4788-98e6-f72304e5ce5b": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 55,
+"motivo": "Concorso di idee con location e servizi evento, incluso anche un lotto di formazione."
+},
+"anac-da70a93e-44bb-4c83-b79d-cc0da1933ee6": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 60,
+"motivo": "Contenuti e tecnologie per stanza immersiva di una mostra, allestimento audio-video."
+},
+"anac-6cf6bfb5-a1b5-46e3-ac2e-8ee7b3cf45bd": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 80,
+"motivo": "Organizzazione di evento promozionale istituzionale all'estero."
+},
+"anac-00d83b09-2ef3-4bda-98e9-9cc4c54bc66a": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 95,
+"motivo": "Organizzazione integrata di evento istituzionale a Roma, coerente con il profilo."
+},
+"anac-1904b95e-d07c-4242-8236-d6f4511009aa": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"motivo": "Sponsorizzazione con visibilità pubblicitaria, non organizzazione dell'evento."
+},
+"anac-f680e2c4-55e4-4bd9-8718-0229d7e2e754": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 70,
+"motivo": "Evento su tradizioni locali con piatti tipici: organizzazione evento e possibile catering."
+},
+"anac-8eaf235f-d376-4d79-aa65-8a60f3b60b79": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 80,
+"motivo": "Progettazione e allestimento di spazi espositivi per maxi eventi istituzionali e orientamento."
+},
+"anac-8de5a95f-bda4-4357-80d9-075daec035db": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"motivo": "Sondaggio per forniture di ripristino forestale, non legato a eventi."
+},
+"anac-4b7562e9-2c29-4c92-ab71-0c10740e57aa": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 85,
+"motivo": "Organizzazione e promozione di eventi natalizi cittadini, con componente comunicativa."
 }
 }

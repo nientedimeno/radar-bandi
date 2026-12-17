@@ -1,7 +1,7 @@
-Periodo: 2026-11-16 -> 2026-12-16
+Periodo: 2026-11-17 -> 2026-12-17
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
-ANAC: atti unici raccolti in Italia: 6178
+ANAC: atti unici raccolti in Italia: 6212
   MEPA pagina 1: 50 RdO
   MEPA pagina 2: 50 RdO
   MEPA pagina 3: 50 RdO
@@ -9,31 +9,37 @@ ANAC: atti unici raccolti in Italia: 6178
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
   MEPA pagina 7: 50 RdO
-MEPA RdO aperte lette: 385 (totale dichiarato: 385)
-MEPA candidati dopo pre-filtro: 15
-Nelle 7 regioni (ANAC + MEPA): 2867, candidati dopo pre-filtro: 2321
-  AI: 2301 gia in cache, 20 da valutare
-  AI blocco 1: risposta non valida (risposta senza JSON), salto
+MEPA RdO aperte lette: 378 (totale dichiarato: 378)
+MEPA candidati dopo pre-filtro: 14
+Nelle 7 regioni (ANAC + MEPA): 2885, candidati dopo pre-filtro: 2345
+  AI: 2220 gia in cache, 125 da valutare
+  AI blocco 1/7 fatto (20s)
+  AI blocco 2/7 fatto (37s)
+  AI blocco 3/7 fatto (54s)
+  AI blocco 4/7 fatto (73s)
+  AI blocco 5/7 fatto (89s)
+  AI blocco 6/7 fatto (111s)
+  AI blocco 7/7 fatto (120s)
 {
-  "eseguito": "2026-12-16T06:11:54.113343+00:00",
+  "eseguito": "2026-12-17T06:15:54.477235+00:00",
   "periodo": [
-    "2026-11-16",
-    "2026-12-16"
+    "2026-11-17",
+    "2026-12-17"
   ],
-  "atti_anac_italia": 6178,
+  "atti_anac_italia": 6212,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 385,
-  "mepa_rdo_regioni_o_nd": 316,
-  "nelle_7_regioni": 2867,
-  "candidati_prefiltro": 2321,
+  "mepa_rdo_aperte_italia": 378,
+  "mepa_rdo_regioni_o_nd": 307,
+  "nelle_7_regioni": 2885,
+  "candidati_prefiltro": 2345,
   "filtro_ai": "ok",
-  "ai_in_attesa": 20,
+  "ai_in_attesa": 0,
   "opportunita_aperte": 4,
   "opportunita_per_fonte": {
     "ANAC pubblicita legale": 4
   },
-  "mercato_affidamenti_pertinenti": 1152,
-  "scartati_dall_ai": 1145,
+  "mercato_affidamenti_pertinenti": 1204,
+  "scartati_dall_ai": 1137,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -44,14 +50,14 @@ Nelle 7 regioni (ANAC + MEPA): 2867, candidati dopo pre-filtro: 2321
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 63,
-    "Basilicata": 51,
-    "Calabria": 73,
-    "Campania": 355,
-    "Lazio": 400,
-    "Molise": 36,
-    "Puglia": 174
+    "Abruzzo": 67,
+    "Basilicata": 55,
+    "Calabria": 76,
+    "Campania": 368,
+    "Lazio": 407,
+    "Molise": 44,
+    "Puglia": 187
   },
   "ricerche_troncate": [],
-  "secondi": 229
+  "secondi": 294
 }
