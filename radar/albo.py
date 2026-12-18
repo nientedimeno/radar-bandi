@@ -94,21 +94,50 @@ def segnali(testo):
     return pos, escl
 
 
+PERCORSI = ["albo-pretorio", "albo-pretorio-online", "albo_pretorio", "albopretorio", "albo",
+            "it/albo-pretorio", "pagina/albo-pretorio"]
+
+
 def leggi_comune(c):
     S = requests.Session()
     S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
     esito = {"comune": c["comune"], "regione": c["regione"], "provincia": c.get("provincia"),
              "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
-    if not esito["albo"]:
+    tentativi = list(c.get("albo") or [])[:3]
+    if not tentativi and c.get("url_finale"):
+        base = c["url_finale"].rstrip("/") + "/"
+        tentativi = [urljoin(base, p) for p in PERCORSI]
+        esito["dominio"] = "nessuno (percorsi standard)"
+    if not tentativi:
         esito["stato"] = "albo non trovato"
         return esito
-    try:
-        stato, pagina, righe = _leggi_albo(S, esito["albo"])
-    except Exception as e:  # noqa: BLE001
-        esito["stato"] = "errore " + e.__class__.__name__
+    stato = pagina = None
+    righe = []
+    for u in tentativi:
+        try:
+            s2, p2, r2 = _leggi_albo(S, u)
+        except Exception as e:  # noqa: BLE001
+            esito["errore"] = e.__class__.__name__
+            continue
+        if len(_con_date(r2)) > len(_con_date(righe)) or pagina is None:
+            stato, pagina, righe = s2, p2, r2
+            esito["albo"] = u
+        if len(_con_date(righe)) >= 3:
+            break
+    if pagina is None:
+        esito["stato"] = "errore " + esito.get("errore", "")
         return esito
     esito.update(stato=stato, pagina=pagina, righe=len(righe), righe_con_data=len(_con_date(righe)))
+    if esito["righe_con_data"] < 3:
+        try:
+            _, _, html = _scarica(S, pagina)
+            esito["campione"] = {"testo": _testo(html)[:2500],
+                                 "link": [(urljoin(pagina, h), _testo(t)[:60]) for h, t in ANCORE.findall(html)][:60],
+                                 "script": re.findall(r'<script[^>]+src="([^"]+)"', html)[:10],
+                                 "iframe": re.findall(r'<iframe[^>]+src="([^"]+)"', html)[:5]}
+        except Exception:  # noqa: BLE001
+            pass
     for r in righe:
         pos, escl = segnali(r["testo"])
         if pos and not escl:
@@ -189,7 +218,15 @@ def esegui(regioni, log=print):
         "secondi": round(time.time() - t0),
     }
     with open("output/albi_copertura.json", "w", encoding="utf-8") as f:
-        json.dump([{k: v for k, v in e.items() if k != "pertinenti"} | {"n_pertinenti": len(e.get("pertinenti") or [])}
-                   for e in esiti], f, ensure_ascii=False, indent=1)
+        json.dump([{k: v for k, v in e.items() if k not in ("pertinenti", "campione")}
+                   | {"n_pertinenti": len(e.get("pertinenti") or [])} for e in esiti], f, ensure_ascii=False, indent=1)
+    campioni, conta = [], Counter()
+    for e in esiti:
+        if e.get("campione") and conta[e.get("dominio")] < 4:
+            conta[e.get("dominio")] += 1
+            campioni.append({"comune": e["comune"], "dominio": e.get("dominio"), "pagina": e.get("pagina"),
+                             "albo": e.get("albo"), **e["campione"]})
+    with open("output/albi_campioni.json", "w", encoding="utf-8") as f:
+        json.dump(campioni, f, ensure_ascii=False, indent=1)
     progresso.segna(f"Albi: finito, {len(letti)}/{len(comuni)} letti bene, {len(recs)} righe del settore", forza=True)
     return recs, riepilogo

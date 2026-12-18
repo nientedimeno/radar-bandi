@@ -32,7 +32,11 @@ def chiama(prompt, max_tokens=6000, log=print):
                 time.sleep(8 * (tentativo + 1))
                 continue
             if r.status_code == 200:
-                return "".join(b.get("text", "") for b in r.json().get("content", []))
+                j = r.json()
+                testo = "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text")
+                if j.get("stop_reason") not in ("end_turn", "stop_sequence"):
+                    log(f"  AI stop_reason={j.get('stop_reason')} ({len(testo)} caratteri)")
+                return testo
             ultimo = f"{modello}: {r.status_code} {r.text[:300]}"
             if r.status_code in (429, 500, 502, 503, 529):
                 attesa = int(r.headers.get("retry-after") or 0) or 15 * (tentativo + 1)
@@ -64,6 +68,23 @@ def _scheda(rec):
     }
 
 
+def _prompt(blocco):
+    return (
+        "Sei l'analista gare di un'agenzia eventi. Per ogni atto pubblico qui sotto decidi se e pertinente "
+        "al profilo aziendale, applicando le regole.\n\nPROFILO:\n" + PROFILO + "\n\nREGOLE:\n" + REGOLE +
+        "\n\nCategorie ammesse: " + ", ".join(CATEGORIE) +
+        "\n\nRispondi SOLO con un array JSON valido (niente testo prima o dopo), un oggetto per atto, "
+        'nello stesso ordine, con i campi: {"id": str, "pertinente": bool, "categoria": str, '
+        '"punteggio": int 0-100 (quanto e adatto a Nientedimeno), "opportunita": bool (true se l\'atto invita '
+        'operatori economici a partecipare ed e quindi ancora un\'occasione: bando, avviso pubblico, manifestazione '
+        'd\'interesse, indagine di mercato, avviso esplorativo, RdO; false se e un affidamento, una determina, '
+        'un\'aggiudicazione, una liquidazione o un esito gia conclusi), "motivo": str (max 15 parole, in italiano, '
+        'senza virgolette doppie)}.\n\nATTI:\n' +
+        json.dumps([_scheda(r) for r in blocco], ensure_ascii=False)
+    )
+
+
+
 def classifica(record, cache, salva=None, dimensione=20, tempo_max=55 * 60, log=print):
     """Aggiunge rec['ai'] a ogni record. Salva la cache dopo ogni blocco; si ferma dopo tempo_max secondi.
     Restituisce il numero di atti rimasti da valutare."""
@@ -71,34 +92,29 @@ def classifica(record, cache, salva=None, dimensione=20, tempo_max=55 * 60, log=
     da_fare = [r for r in record if r["id"] not in cache]
     log(f"  AI: {len(record) - len(da_fare)} gia in cache, {len(da_fare)} da valutare")
     blocchi = (len(da_fare) + dimensione - 1) // dimensione
+    def valuta(blocco, profondita=0):
+        try:
+            esiti = _estrai_json(chiama(_prompt(blocco), log=log))
+        except ErroreAI:
+            raise
+        except Exception as e:  # noqa: BLE001
+            if len(blocco) > 1 and profondita < 2:
+                meta = len(blocco) // 2
+                log(f"  AI: risposta non valida ({e}), riprovo in due meta da {meta}")
+                valuta(blocco[:meta], profondita + 1)
+                valuta(blocco[meta:], profondita + 1)
+            else:
+                log(f"  AI: risposta non valida ({e}) anche su blocco piccolo, salto {len(blocco)} atti")
+            return
+        for e in esiti:
+            if isinstance(e, dict) and e.get("id") and isinstance(e.get("pertinente"), bool):
+                cache[e["id"]] = {k: e.get(k) for k in ("pertinente", "categoria", "punteggio", "opportunita", "motivo")}
+
     for n, i in enumerate(range(0, len(da_fare), dimensione), start=1):
         if time.time() - t0 > tempo_max:
             log("  AI: tempo massimo raggiunto, riprendo al prossimo giro")
             break
-        blocco = da_fare[i:i + dimensione]
-        prompt = (
-            "Sei l'analista gare di un'agenzia eventi. Per ogni atto pubblico qui sotto decidi se e pertinente "
-            "al profilo aziendale, applicando le regole.\n\nPROFILO:\n" + PROFILO + "\n\nREGOLE:\n" + REGOLE +
-            "\n\nCategorie ammesse: " + ", ".join(CATEGORIE) +
-            "\n\nRispondi SOLO con un array JSON valido (niente testo prima o dopo), un oggetto per atto, "
-            'nello stesso ordine, con i campi: {"id": str, "pertinente": bool, "categoria": str, '
-            '"punteggio": int 0-100 (quanto e adatto a Nientedimeno), "opportunita": bool (true se l\'atto invita '
-            'operatori economici a partecipare ed e quindi ancora un\'occasione: bando, avviso pubblico, manifestazione '
-            'd\'interesse, indagine di mercato, avviso esplorativo, RdO; false se e un affidamento, una determina, '
-            'un\'aggiudicazione, una liquidazione o un esito gia conclusi), "motivo": str (max 15 parole, in italiano, '
-            'senza virgolette doppie)}.\n\nATTI:\n' +
-            json.dumps([_scheda(r) for r in blocco], ensure_ascii=False)
-        )
-        try:
-            esiti = _estrai_json(chiama(prompt, log=log))
-        except ErroreAI:
-            raise
-        except Exception as e:  # noqa: BLE001
-            log(f"  AI blocco {n}: risposta non valida ({e}), salto")
-            continue
-        for e in esiti:
-            if isinstance(e, dict) and e.get("id") and isinstance(e.get("pertinente"), bool):
-                cache[e["id"]] = {k: e.get(k) for k in ("pertinente", "categoria", "punteggio", "opportunita", "motivo")}
+        valuta(da_fare[i:i + dimensione])
         if salva:
             salva()
         log(f"  AI blocco {n}/{blocchi} fatto ({round(time.time() - t0)}s)")
