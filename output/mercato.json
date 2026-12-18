@@ -1,72 +1,5 @@
 [
  {
-  "id": "albo-cc5fba8629781736",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 384 Mittente UFFICIO TECNICO Tipo DETERMINE DIRIGENZIALI Oggetto Procedura di affidamento diretto art. 50 comma 1 lettera b) del D. Lgs. n. 36/2023, per realizzazione di spettacolo musicale per il giorno 29.12.2026 nel Comune di Letino. CIG: BE58254C9F Numero atto 29 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 384 Mittente UFFICIO TECNICO Tipo Determine Dirigenziali Oggetto Procedura di affidamento diretto art. 50 comma 1 lettera b) del D. Lgs. n. 36/2023, per realizzazione di spettacolo musicale per il giorno ",
-  "descrizione": "",
-  "ente": "Comune di Letino",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Letino"
-  ],
-  "lotti": [],
-  "link_documenti": "https://letino.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=3786",
-  "link_anac": null,
-  "albo": "https://letino.halleyweb.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "opportunita": false,
-   "motivo": "Affidamento diretto di uno spettacolo musicale, informazione di mercato."
-  }
- },
- {
-  "id": "albo-d009d5b7387a9f3f",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 560 Mittente SERVIZIO AMMINISTRATIVO-AA.GG.-DEMOGRAFICO Tipo DETERMINAZIONI Oggetto INIZIATIVE NATALIZIE 2026/2027 - AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023, DEL SERVIZIO DI ORGANIZZAZIONE EVENTO NATALIZIO \"VILLAGGIO DI BABBO NATALE\" DEL 20/12/2026 IN FAVORE DI \"BUTTERFLY EVENTS\" P. IVA 03321800603 - IN ESECUZIONE DELLA D.G.C. N. 75 DEL 29/10/2026 E CON IMPEGNO E IMPUTAZIONE SUL FINANZIAMENTO DI CUI ALLA D.G.C. N. 77 DEL 23/11/2026 (AVVISO \"CRESCERE NEI PICCOLI COMUNI 2026\" - CPC2026) - CIG:BDB944243D - CUP: J89I26003830001 Numero a",
-  "descrizione": "",
-  "ente": "Comune di Pratella",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2026-12-15",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pratella"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.halleyweb.com/c061064/mc/mc_p_dettaglio.php?id_pubbl=5263",
-  "link_anac": null,
-  "albo": "https://www.halleyweb.com/c061064/mc/mc_p_ricerca.php?servizio=&sto=1",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 92,
-   "opportunita": false,
-   "motivo": "Organizzazione del Villaggio di Babbo Natale affidata a terzi, attività centrale del profilo."
-  }
- },
- {
   "id": "anac-e157262f-8af3-4d78-85e5-50b9edc3d84e",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -117,6 +50,60 @@
    "punteggio": 85,
    "opportunita": false,
    "motivo": "Realizzazione di tour di eventi festivi e musicali con artisti"
+  }
+ },
+ {
+  "id": "anac-e1455b28-7b29-4aad-be90-e0651c7e879d",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento collaborazione artistica alla società Ariosi Management per gran gala di capodanno",
+  "descrizione": "Affidamento collaborazione artistica alla società Ariosi Management per gran gala di capodanno",
+  "ente": "COMUNE DI SALERNO",
+  "pubblicato": "2026-12-18T07:00:00.996+00:00",
+  "scadenza": null,
+  "importo": 30000.0,
+  "cig": [
+   "BE59592DAF"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SALERNO"
+  ],
+  "aggiudicatari": [
+   "Ariosi Management Sagl"
+  ],
+  "lotti": [
+   {
+    "cig": "BE59592DAF",
+    "descrizione": "Affidamento collaborazione artistica alla società Ariosi Management per gran gala di capodanno",
+    "cpv": null,
+    "importo": 30000.0,
+    "luogo_istat": "SALERNO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://albofornitori.comune.salerno.it/PortaleAppalti/it/procedure/codice/G10118",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Ariosi Management Sagl"
+    ]
+   }
+  ],
+  "link_documenti": "https://albofornitori.comune.salerno.it/PortaleAppalti/it/procedure/codice/G10118",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/e1455b28-7b29-4aad-be90-e0651c7e879d",
+  "regione": "Campania",
+  "segnali": [
+   "capodanno",
+   "gala"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 80,
+   "opportunita": false,
+   "motivo": "Collaborazione artistica per gran gala di Capodanno, evento di spettacolo."
   }
  },
  {
@@ -172,6 +159,59 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Organizzazione di giornate di cartellone natalizio di eventi"
+  }
+ },
+ {
+  "id": "anac-65e449c0-3969-4731-82bb-38172d28bc14",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "ACQUITO SERVIZIO ORGANIZZAZIONE CONGRESSO TOSCA",
+  "descrizione": "ACQUITO SERVIZIO ORGANIZZAZIONE CONGRESSO TOSCA",
+  "ente": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
+  "pubblicato": "2026-12-18T07:00:00.966+00:00",
+  "scadenza": null,
+  "importo": 9955.0,
+  "cig": [
+   "BE5E52F0A2"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "NAPOLI"
+  ],
+  "aggiudicatari": [
+   "MICROTECH S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE5E52F0A2",
+    "descrizione": "ACQUITO SERVIZIO ORGANIZZAZIONE CONGRESSO TOSCA",
+    "cpv": null,
+    "importo": 9955.0,
+    "luogo_istat": "NAPOLI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3552b2d38a300a9f",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "MICROTECH S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3552b2d38a300a9f",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/65e449c0-3969-4731-82bb-38172d28bc14",
+  "regione": "Campania",
+  "segnali": [
+   "congress"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Organizzazione di congresso, attività di event management per convegni."
   }
  },
  {
@@ -756,6 +796,57 @@
    "punteggio": 75,
    "opportunita": false,
    "motivo": "Realizzazione di cartellone di eventi metropolitani, sezione I"
+  }
+ },
+ {
+  "id": "anac-7e55ee90-24bf-497c-bb58-8ea07debe5ce",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "codice_scheda": "M2",
+  "titolo": "SERVIZI CN DICEMBRE",
+  "descrizione": "SERVIZI CN DICEMBRE",
+  "ente": "FEDERAZIONE NAZIONALE COLLEGI IPASVI",
+  "pubblicato": "2026-12-18T07:00:00.748+00:00",
+  "scadenza": null,
+  "importo": null,
+  "cig": [
+   "BE2B216FC7"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE2B216FC7",
+    "descrizione": "SERVIZI CN DICEMBRE",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": null,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/802acdc94ecc6ef6",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/802acdc94ecc6ef6",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7e55ee90-24bf-497c-bb58-8ea07debe5ce",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "CPV di organizzazione eventi, ma oggetto generico; modifica contrattuale già conclusa."
   }
  },
  {
@@ -1405,6 +1496,61 @@
   }
  },
  {
+  "id": "anac-794c63df-d9cf-4f78-8888-df84d48ef0f3",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "AD2_25",
+  "titolo": "servizio di promozione territoriale  - allestimento area comunale",
+  "descrizione": "servizio di promozione territoriale  - allestimento area comunale",
+  "ente": "COMUNE DI CERCEMAGGIORE",
+  "pubblicato": "2026-12-18T07:00:00.537+00:00",
+  "scadenza": null,
+  "importo": 16400.0,
+  "cig": [
+   "BE583BA410"
+  ],
+  "cpv": [
+   "Servizi promozionali"
+  ],
+  "luoghi": [
+   "CERCEMAGGIORE"
+  ],
+  "aggiudicatari": [
+   "G.L. SERVIZI SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE583BA410",
+    "descrizione": "servizio di promozione territoriale  - allestimento area comunale",
+    "cpv": "Servizi promozionali",
+    "importo": 16400.0,
+    "luogo_istat": "CERCEMAGGIORE",
+    "luogo_nuts": "Campobasso",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/01364941203da72a",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "G.L. SERVIZI SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/01364941203da72a",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/794c63df-d9cf-4f78-8888-df84d48ef0f3",
+  "regione": "Molise",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Promozione territoriale con allestimento di area comunale, attività mista; esito concluso."
+  }
+ },
+ {
   "id": "anac-37cd3961-ce36-4c34-af40-5447b285a50a",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -1455,6 +1601,59 @@
    "punteggio": 60,
    "opportunita": false,
    "motivo": "Affidamento di un singolo spettacolo di artista, informazione di mercato."
+  }
+ },
+ {
+  "id": "anac-3dc80557-5eb0-4fe5-a78f-f8b18df8f810",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Allestimento in esterno Vinitaly and the City in Wine",
+  "descrizione": "Allestimento in esterno Vinitaly and the City in Wine",
+  "ente": "A.R.S.A.C.-AZIENDA REGIONALE PER LO SVILUPPO DELL'AGRICOLTURA CAL ABRESE",
+  "pubblicato": "2026-12-18T07:00:00.527+00:00",
+  "scadenza": null,
+  "importo": 140000.0,
+  "cig": [
+   "BE4F793BC4"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "COSENZA"
+  ],
+  "aggiudicatari": [
+   "BACKSPACE S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE4F793BC4",
+    "descrizione": "Allestimento in esterno Vinitaly and the City in Wine",
+    "cpv": null,
+    "importo": 140000.0,
+    "luogo_istat": "COSENZA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/afe6c057e018af98",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "BACKSPACE S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/afe6c057e018af98",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3dc80557-5eb0-4fe5-a78f-f8b18df8f810",
+  "regione": "Calabria",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Allestimento in esterno per evento fieristico Vinitaly and the City in Wine."
   }
  },
  {
@@ -1891,6 +2090,59 @@
   }
  },
  {
+  "id": "anac-3ac43872-5357-4b59-83d9-e363511365ea",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio di progettazione e allestimento della mostra “Dionysus in Pompeii: the Thiasos and the Banquet” presso l'IIC di Londra",
+  "descrizione": "Servizio di progettazione e allestimento della mostra “Dionysus in Pompeii: the Thiasos and the Banquet” presso l'IIC di Londra",
+  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
+  "pubblicato": "2026-12-18T07:00:00.407+00:00",
+  "scadenza": null,
+  "importo": 14950.0,
+  "cig": [
+   "BE5D596181"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "Petrucci Allestimenti S.r.l."
+  ],
+  "lotti": [
+   {
+    "cig": "BE5D596181",
+    "descrizione": "Servizio di progettazione e allestimento della mostra “Dionysus in Pompeii: the Thiasos and the Banquet” presso l'IIC di Londra",
+    "cpv": null,
+    "importo": 14950.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://maeci.traspare.com/announcements/98829",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Petrucci Allestimenti S.r.l."
+    ]
+   }
+  ],
+  "link_documenti": "https://maeci.traspare.com/announcements/98829",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3ac43872-5357-4b59-83d9-e363511365ea",
+  "regione": "Lazio",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Progettazione e allestimento di mostra culturale, attività vicina alle scenografie."
+  }
+ },
+ {
   "id": "anac-8553c276-f883-4d43-ba4a-56c770ce81cb",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -2209,6 +2461,60 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Service audio luci per concerti jazz, attrezzatura tecnica di evento; affidamento concluso."
+  }
+ },
+ {
+  "id": "anac-dc840f43-2c11-45b6-9811-ab046477703e",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "RDA 113 - Servizio di allestimento",
+  "descrizione": "RDA 113 - Servizio di allestimento",
+  "ente": "AUTOSTRADE DELLO STATO S.P.A.",
+  "pubblicato": "2026-12-18T07:00:00.322+00:00",
+  "scadenza": null,
+  "importo": 26988.0,
+  "cig": [
+   "BE57B6EB46"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "GRUPPO MP SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE57B6EB46",
+    "descrizione": "Servizio di progettazione, fornitura e realizzazione degli allestimenti per evento Istituzionale di Autostrade dello Stato S.p.A.",
+    "cpv": null,
+    "importo": 26988.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://portaleacquisti.autostradestato.it/tender-esiti/dettaglio/3",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "GRUPPO MP SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://portaleacquisti.autostradestato.it/tender-esiti/dettaglio/3",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/dc840f43-2c11-45b6-9811-ab046477703e",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 80,
+   "opportunita": false,
+   "motivo": "Progettazione, fornitura e realizzazione allestimenti per evento istituzionale."
   }
  },
  {
@@ -2531,6 +2837,57 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Organizzazione di evento natalizio con spettacolo a tema musicale"
+  }
+ },
+ {
+  "id": "anac-52274991-b4f0-40bc-b947-6897b1edfc6b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "A2_29",
+  "titolo": "Affidamento delle prestazioni artistiche per la realizzazione del progetto laboratoriale, drammaturgico, coreutico e registico Sogno di volare, per gli anni 2026 2028",
+  "descrizione": "Affidamento delle prestazioni artistiche per la realizzazione del progetto laboratoriale, drammaturgico, coreutico e registico Sogno di volare, per gli anni 2026 2028",
+  "ente": "PARCO ARCHEOLOGICO DI POMPEI",
+  "pubblicato": "2026-12-18T07:00:00.228+00:00",
+  "scadenza": null,
+  "importo": 749000.0,
+  "cig": [
+   "B92F1AC75F"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi culturali"
+  ],
+  "luoghi": [
+   "POMPEI"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "B92F1AC75F",
+    "descrizione": "Accordo quadro Sogno di volare",
+    "cpv": "Servizi di organizzazione di eventi culturali",
+    "importo": 749000.0,
+    "luogo_istat": "POMPEI",
+    "luogo_nuts": "Napoli",
+    "termine": null,
+    "link": null,
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/52274991-b4f0-40bc-b947-6897b1edfc6b",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Prestazioni artistiche drammaturgiche e coreutiche per spettacolo; esito già assegnato."
   }
  },
  {
@@ -2962,6 +3319,113 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Manifestazioni ed eventi combinati con promozione turistica, quindi gara mista; affidamento concluso."
+  }
+ },
+ {
+  "id": "anac-d2179d43-6885-42d3-a542-ae8c86c92941",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "DGC N. 198/2026. MANIFESTAZIONI \"WE ARE IN TRULLI - AUTUNNO/INVERNO 2026/2027\". MANIFESTAZIONE Capodanno 2027 - Associazione Sciamn - DETERMINAZIONE A CONTRARRE, AFFIDAMENTO DIRETTO E ASSUNZIONE DEL RELATIVO IMPEGNO DI SPESA.",
+  "descrizione": "DGC N. 198/2026. MANIFESTAZIONI \"WE ARE IN TRULLI - AUTUNNO/INVERNO 2026/2027\". MANIFESTAZIONE Capodanno 2027 - Associazione Sciamn - DETERMINAZIONE A CONTRARRE, AFFIDAMENTO DIRETTO E ASSUNZIONE DEL RELATIVO IMPEGNO DI SPESA.",
+  "ente": "UNIONE DEI COMUNI MONTEDORO",
+  "pubblicato": "2026-12-18T07:00:00.029+00:00",
+  "scadenza": null,
+  "importo": 25000.0,
+  "cig": [
+   "BE5EC2C4F5"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ALBEROBELLO"
+  ],
+  "aggiudicatari": [
+   "ASSOCIAZIONE CULTURALE SCIAMN FEST"
+  ],
+  "lotti": [
+   {
+    "cig": "BE5EC2C4F5",
+    "descrizione": "DGC N. 198/2026. MANIFESTAZIONI \"WE ARE IN TRULLI - AUTUNNO/INVERNO 2026/2027\". MANIFESTAZIONE Capodanno 2027 - Associazione Sciamn - DETERMINAZIONE A CONTRARRE, AFFIDAMENTO DIRETTO E ASSUNZIONE DEL RELATIVO IMPEGNO DI SPESA.",
+    "cpv": null,
+    "importo": 25000.0,
+    "luogo_istat": "ALBEROBELLO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://montedoro.traspare.com/announcements/32151",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ASSOCIAZIONE CULTURALE SCIAMN FEST"
+    ]
+   }
+  ],
+  "link_documenti": "https://montedoro.traspare.com/announcements/32151",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d2179d43-6885-42d3-a542-ae8c86c92941",
+  "regione": "Puglia",
+  "segnali": [
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Affidamento diretto per manifestazione di Capodanno 2027, evento con spettacolo."
+  }
+ },
+ {
+  "id": "anac-9bdfdeb6-9429-4c43-9dbd-ebe488890adb",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "piano di comunicazione per manifestazioni natalizie e Capodanno",
+  "descrizione": "piano di comunicazione per manifestazioni natalizie e Capodanno",
+  "ente": "COMUNE DI LECCE",
+  "pubblicato": "2026-12-18T07:00:00.018+00:00",
+  "scadenza": null,
+  "importo": 25000.0,
+  "cig": [
+   "BE5E6ABA35"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "LECCE"
+  ],
+  "aggiudicatari": [
+   "T.A. FORMAT S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE5E6ABA35",
+    "descrizione": "piano di comunicazione per manifestazioni natalizie e Capodanno",
+    "cpv": null,
+    "importo": 25000.0,
+    "luogo_istat": "LECCE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://lecce.tuttogare.it/gare/dettaglio.php?codice=2750",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "T.A. FORMAT S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://lecce.tuttogare.it/gare/dettaglio.php?codice=2750",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9bdfdeb6-9429-4c43-9dbd-ebe488890adb",
+  "regione": "Puglia",
+  "segnali": [
+   "natal",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "marketing_esperienziale",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Piano di comunicazione dedicato a manifestazioni natalizie e Capodanno, collegato agli eventi."
   }
  },
  {
@@ -5038,6 +5502,113 @@
   }
  },
  {
+  "id": "anac-08299fa0-b3a7-4948-9adf-5dedfe0f1d6d",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D.Lgs. n. 36/2023, della attuazione dell’iniziativa OVUM l’esperience nel cuore più antico di Napoli, un viaggio in realtà virtuale all’interno di Caste dell’Ovo, da realizzarsi presso la Sala Italia di Castel dell’Ovo dal 27 dicembre 2026 all’8 gennaio 2027, nell’ambito del Progetto Napoli:tra Arte e Musica, incluso nel Cartellone degli Eventi Metropolitani 2026/2027 e finanziato da Città Metropolitana di Napoli.",
+  "descrizione": "affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D.Lgs. n. 36/2023, della attuazione dell’iniziativa OVUM l’esperience nel cuore più antico di Napoli, un viaggio in realtà virtuale all’interno di Caste dell’Ovo, da realizzarsi presso la Sala Italia di Castel dell’Ovo dal 27 dicembre 2026 all’8 gennaio 2027, nell’ambito del Progetto Napoli:tra Arte e Musica, incluso nel Cartellone degli Eventi Metropolitani 2026/2027 e finanziato da Città Metropolitana di Napoli.",
+  "ente": "COMUNE DI NAPOLI",
+  "pubblicato": "2026-12-17T07:00:00.293+00:00",
+  "scadenza": null,
+  "importo": 135000.0,
+  "cig": [
+   "BE50B1B9E6"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "NAPOLI"
+  ],
+  "aggiudicatari": [
+   "ARTLED SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE50B1B9E6",
+    "descrizione": "affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D.Lgs. n. 36/2023, della attuazione dell’iniziativa OVUM l’esperience nel cuore più antico di Napoli, un viaggio in realtà virtuale all’interno di Caste dell’Ovo, da realizzarsi presso la Sala Italia di Castel dell’Ovo dal 27 dicembre 2026 all’8 gennaio 2027, nell’ambito del Progetto Napoli:tra Arte e Musica, incluso nel Cartellone degli Eventi Metropolitani 2026/2027 e finanziato da Città Metropolitana di Napoli.",
+    "cpv": null,
+    "importo": 135000.0,
+    "luogo_istat": "NAPOLI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9a0fcc46c25ee5a7",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ARTLED SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9a0fcc46c25ee5a7",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/08299fa0-b3a7-4948-9adf-5dedfe0f1d6d",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "cartellone"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Esperienza immersiva in realtà virtuale nel cartellone eventi metropolitani; affidamento diretto già assegnato."
+  }
+ },
+ {
+  "id": "anac-6aa11c4f-9c57-4fac-8e00-2bc9d2c41ad1",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Manifestazione di interesse per l’acquisizione di proposte progettuali e preventivi di spesa finalizzata all’affidamento diretto, ai sensi del D.Lgs. 36/2023 art. 50, comma 1, lett. B), dei servizi per la realizzazione dell’evento sportivo inclusivo “2 PROABILE DAY” nel giorno 27 dicembre 2026.",
+  "descrizione": "Manifestazione di interesse per l’acquisizione di proposte progettuali e preventivi di spesa finalizzata all’affidamento diretto, ai sensi del D.Lgs. 36/2023 art. 50, comma 1, lett. B), dei servizi per la realizzazione dell’evento sportivo inclusivo “2 PROABILE DAY” nel giorno 27 dicembre 2026.",
+  "ente": "ROMA CAPITALE",
+  "pubblicato": "2026-12-17T07:00:00.288+00:00",
+  "scadenza": null,
+  "importo": 8032.79,
+  "cig": [
+   "BE568C6600"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "ACSD H2O EVENTI"
+  ],
+  "lotti": [
+   {
+    "cig": "BE568C6600",
+    "descrizione": "Manifestazione di interesse per l’acquisizione di proposte progettuali e preventivi di spesa finalizzata all’affidamento diretto, ai sensi del D.Lgs. 36/2023 art. 50, comma 1, lett. B), dei servizi per la realizzazione dell’evento sportivo inclusivo “2 PROABILE DAY” nel giorno 27 dicembre 2026.",
+    "cpv": null,
+    "importo": 8032.79,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/66161",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ACSD H2O EVENTI"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/66161",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6aa11c4f-9c57-4fac-8e00-2bc9d2c41ad1",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 72,
+   "opportunita": true,
+   "motivo": "Manifestazione di interesse per la realizzazione di un evento sportivo inclusivo con servizi organizzativi."
+  }
+ },
+ {
   "id": "anac-07f599f9-37c0-4d74-9e78-9aa1db6926af",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -5877,141 +6448,6 @@
    "categoria": "marketing_esperienziale",
    "punteggio": 55,
    "motivo": "Comunicazione e divulgazione di un evento sportivo, marketing collegato."
-  }
- },
- {
-  "id": "albo-cdabaa05a12d4072",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo DETERMINAZIONI Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZIONE DELLA SPESA. Numero atto 137 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo Determinazioni Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZ",
-  "descrizione": "",
-  "ente": "Comune di Bellosguardo",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Bellosguardo"
-  ],
-  "lotti": [],
-  "link_documenti": "http://asmez.halley.it/c065015/mc/mc_p_dettaglio.php?id_pubbl=10536",
-  "link_anac": null,
-  "albo": "http://asmez.halley.it/c065015/mc/mc_p_ricerca.php?x=e659b648b5bee8d0fe6a8483bd1133b4&",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 55,
-   "opportunita": false,
-   "motivo": "Contributo per realizzazione di festival artistico, già assegnato e liquidato."
-  }
- },
- {
-  "id": "albo-6e7ffd78db44a0ee",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 901 Mittente AREA SERVIZI ALLA PERSONA Tipo DETERMINE Oggetto Concessione di un contributo economico alla Pro Loco di Limatola per la realizzazione del Concerto di Natale 2026 . Impegno di spesa Numero atto 161 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027 Documento Allegati 2 Numero pubblicazione 901 Mittente AREA SERVIZI ALLA PERSONA Tipo Determine Oggetto Concessione di un contributo economico alla Pro Loco di Limatola per la realizzazione del Concerto di Natale 2026 . Impegno di spesa Numero atto 161 Data atto 17/12/2026 Data inizio 18/12/2026 Data f",
-  "descrizione": "",
-  "ente": "Comune di Limatola",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Limatola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://limatola.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=5727",
-  "link_anac": null,
-  "albo": "https://limatola.halleyweb.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "concert",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 60,
-   "opportunita": false,
-   "motivo": "Contributo alla Pro Loco per concerto di Natale, già assegnato."
-  }
- },
- {
-  "id": "albo-7cd302a64463d7b5",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 1525 Mittente Comune di Teverola Tipo DETERMINAZIONI Oggetto Decisione a contrarre e contestuale affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. n. 36/2023, del servizio di organizzazione, realizzazione e gestione di eventi nell'ambito del progetto \"Luci della Città - Magia, Tradizione ed Eccellenze Locali\" - Edizione Natale 2026/2027 - Trattativa Diretta MePA n. 7030717. Impegno di spesa Numero atto 356 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 2 Numero pubblicazione 1525 Mittente Comune di Teverola Tipo ",
-  "descrizione": "",
-  "ente": "Comune di Teverola",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Teverola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.teverola.ce.it/c061092/mc/mc_p_dettaglio.php?id_pubbl=8806",
-  "link_anac": null,
-  "albo": "https://www.comune.teverola.ce.it/c061092/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 85,
-   "opportunita": false,
-   "motivo": "Organizzazione e gestione di eventi natalizi con affidamento diretto su MePA."
-  }
- },
- {
-  "id": "albo-557a004a1e39faa2",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 1524 Mittente Comune di Teverola Tipo DETERMINAZIONI Oggetto Decisione a contrarre e affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. n. 36/2023, del servizio di animazione e intrattenimento nell'ambito della manifestazione \"XMAS Sports Games\", III edizione, in programma il 27 dicembre 2026. Approvazione preventivo e contestuale impegno di spesa. Operatore economico: Sponsi Animazione di Ilaria Severino. Numero atto 355 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 2 Numero pubblicazione 1524 Mittente Comune di",
-  "descrizione": "",
-  "ente": "Comune di Teverola",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Teverola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.teverola.ce.it/c061092/mc/mc_p_dettaglio.php?id_pubbl=8805",
-  "link_anac": null,
-  "albo": "https://www.comune.teverola.ce.it/c061092/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "animazion",
-   "intratteniment"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 88,
-   "opportunita": false,
-   "motivo": "Servizio di animazione e intrattenimento per manifestazione, affidamento diretto."
   }
  },
  {
@@ -9392,6 +9828,141 @@
    "categoria": "animazione_intrattenimento",
    "punteggio": 75,
    "motivo": "Intrattenimento musicale per festeggiamenti patronali, attività di spettacolo."
+  }
+ },
+ {
+  "id": "albo-e3fc0202ff389540",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "42984 16/12/2026 1463 2203 DETERMINA N.1463 DEL 16/12/2026 - SECONDA UNITA' ORGANIZZATIVA : D.G.C. n. 75 del 13/05/2026. Iniziativa di interesse pubblico denominata Concerti al Borgo 2026, promossa dall'Associazione Cure della Strada APS. Presa d'atto della rendicontazione e liquidazione del contributo economico concesso. DETERMINE F.D. II^ U.O. 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sant 'Agnello",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant 'Agnello"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Liquidazione contributo per rassegna di concerti già svolta: evento musicale, esito concluso."
+  }
+ },
+ {
+  "id": "albo-9f4776da79153bad",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "42979 16/12/2026 1464 2198 DETERMINA N.1464 DEL 16/12/2026 - SECONDA UNITA' ORGANIZZATIVA : Rassegna Eventi Natalizi 2026/2027 - Affidamento diretto art. 50 c.1 lett. b) D.Lgs. 36/2023 in favore dell'Associazione La Buona Musica - Concerto Sorrento ADR Romeo Barbaro Ensemble - Decisione a contrarre e impegno di spesa - CIG: BE5211087F DETERMINE F.D. II^ U.O. 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sant 'Agnello",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant 'Agnello"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "concert",
+   "\\bnatal",
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di singolo concerto di ensemble musicale: informazione di mercato."
+  }
+ },
+ {
+  "id": "albo-ee4a4ca80ca1425b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "42976 16/12/2026 1465 2195 DETERMINA N.1465 DEL 16/12/2026 - SECONDA UNITA' ORGANIZZATIVA : Progetto Viviamo il Natale 2026/2027. Liquidazione della prima tranche, a titolo di anticipazione del 50%, del contributo economico concesso alla APS PROLOCO SANT'AGNELLO DETERMINE F.D. II^ U.O. 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sant 'Agnello",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant 'Agnello"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 45,
+   "opportunita": false,
+   "motivo": "Liquidazione contributo per progetto natalizio; contenuti degli eventi non specificati."
+  }
+ },
+ {
+  "id": "albo-2564265988e63d4f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Affidamento per la realizzazione del progetto natalizio 'Missione Natale'. Assunzione impegno di spesa. CIG: BE51D2D367. Affisso il 18 Dic 2026 Fino al 02 Gen 2027 Stato: In pubblicazione Numero pubblicazione: 1127 Tipologia: Determine Atto Numero: 771 del 16/12/2026 Emittente: Comune di San Salvatore Telesino Organo/responsabile: Responsabile di Servizio (Area Affari Generali) Mostra dettagli pubblicazione",
+  "descrizione": "",
+  "ente": "Comune di San Salvatore Telesino",
+  "pubblicato": "2026-12-16",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Salvatore Telesino"
+  ],
+  "lotti": [],
+  "link_documenti": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo/8477",
+  "link_anac": null,
+  "albo": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Affidamento progetto natalizio: probabile animazione, ma attività non dettagliate."
   }
  },
  {
@@ -13879,61 +14450,26 @@
   }
  },
  {
-  "id": "albo-4941595346502f5d",
+  "id": "albo-b1dd7bdcb0b9b012",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 614 Mittente Non definito Tipo DETERMINAZIONI Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero atto 58 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 614 Mittente Tipo Determinazioni Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero a",
+  "titolo": "Delibera di Giunta 130 15/12/2026 Manifestazioni Natale 2026-Atto di indirizzo. -",
   "descrizione": "",
-  "ente": "Comune di Villanova del Battista",
+  "ente": "Comune di Giffoni Sei Casali",
   "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-30",
+  "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Villanova del Battista"
+   "Giffoni Sei Casali"
   ],
   "lotti": [],
-  "link_documenti": "https://villanovadelbattista.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=8196",
+  "link_documenti": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
   "link_anac": null,
-  "albo": "https://villanovadelbattista.halleyweb.it/mc/mc_p_ricerca.php",
+  "albo": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
   "regione": "Campania",
   "segnali": [
-   "concert",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "opportunita": false,
-   "motivo": "Affidamento diretto di un singolo coro per concerto natalizio, informazione di mercato."
-  }
- },
- {
-  "id": "albo-77ac7774c0bb72e2",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo DETERMINAZIONI Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo Determinazioni Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Sorbo Serpico",
-  "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorbo Serpico"
-  ],
-  "lotti": [],
-  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2591",
-  "link_anac": null,
-  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
    "\\bnatal"
   ],
   "esclusioni": [],
@@ -13943,41 +14479,76 @@
    "categoria": "animazione_intrattenimento",
    "punteggio": 40,
    "opportunita": false,
-   "motivo": "Contributo a eventi natalizi per bambini e ragazzi, non affidamento diretto di servizi."
+   "motivo": "Atto di indirizzo su manifestazioni natalizie: contenuto generico, nessun invito diretto."
   }
  },
  {
-  "id": "albo-b9be0e5d40435092",
+  "id": "albo-e86c0246c9976ad8",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo DELIBERA DI GIUNTA Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 1 Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo Delibera Di Giunta Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
+  "titolo": "54026 15/12/2026 1480 2660 DETERMINA N.1480 DEL 15/12/2026 - SETTORE PIANIFICAZIONE URBANISTICA E SUAP: ATTUAZIONE DELLA DELIBERAZIONE DELLA COMMISSIONE STRAORDINARIA N. 46 DEL 26/11/2026 (PROGRAMMA NATALE A PAGANI 2026/2027 DETERMINAZIONE DI SUSSISTENZA DEI PRESUPPOSTI DI INDIFFERIBILE URGENZA E PREVALENTE INTERESSE PUBBLICO PER L'AVVIO IMMEDIATO DELLE ATTIVITÀ E IL RILASCIO DEI TITOLI ABILITATIVI SUAP AI SENSI DEGLI ARTT. 88, COMMA 4-BIS, E 92, COMMA 3, DEL D.LGS. 159/2011 E DELL'ART. 100 DEL D.LGS. 267/2000, SOTTO CONDIZIONE RISOLUTIVA ESPRESSA DETERMINAZIONI UFFICIO SEGRETERIA GENERALE 16/",
   "descrizione": "",
-  "ente": "Comune di Sorbo Serpico",
+  "ente": "Comune di Pagani",
   "pubblicato": "2026-12-15",
   "scadenza": "2026-12-30",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Sorbo Serpico"
+   "Pagani"
   ],
   "lotti": [],
-  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2589",
+  "link_documenti": "https://portale.comunedipagani.it/cmspagani/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "link_anac": null,
-  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
+  "albo": "https://portale.comunedipagani.it/cmspagani/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "regione": "Campania",
   "segnali": [
-   "animazion",
    "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 55,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 35,
    "opportunita": false,
-   "motivo": "Delibera di approvazione calendario di iniziative natalizie e animazione, atto di programmazione."
+   "motivo": "Programma Natale con titoli SUAP urgenti: attività specifiche poco chiare, verifica necessaria."
+  }
+ },
+ {
+  "id": "albo-ed3e4434544a06a4",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "42978 15/12/2026 1452 2197 DETERMINA N.1452 DEL 15/12/2026 - SECONDA UNITA' ORGANIZZATIVA : Rassegna Eventi Natalizi 2026/2027 - Affidamento diretto art. 50 c. 1 lett. b) D.Lgs 36/2023 in favore della ditta individuale Belmonte Raffaella - spettacolo Teatro dei Burattini MERCURIO - Decisione a contrarre e impegno di spesa - CIG: BE4A880AB7 DETERMINE F.D. II^ U.O. 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sant 'Agnello",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant 'Agnello"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "spettacol",
+   "\\bnatal",
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Acquisto di un singolo spettacolo teatrale per rassegna natalizia; affidamento gia assegnato."
   }
  },
  {
@@ -18126,74 +18697,6 @@
   }
  },
  {
-  "id": "albo-9764fe01e30279a9",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 684 Mittente SETTORE AMMINISTRATIVO Tipo DETERMINAZIONI Oggetto Concessione contributo economico alla Pro Loco per manifestazioni natalizie 2026 Numero atto 174 Data atto 14/12/2026 Data inizio 14/12/2026 Data fine 29/12/2026 Documento Allegati 0 Numero pubblicazione 684 Mittente SETTORE AMMINISTRATIVO Tipo Determinazioni Oggetto Concessione contributo economico alla Pro Loco per manifestazioni natalizie 2026 Numero atto 174 Data atto 14/12/2026 Data inizio 14/12/2026 Data fine 29/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Colle Sannita",
-  "pubblicato": "2026-12-14",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Colle Sannita"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.collesannita.bn.it/mc/mc_p_dettaglio.php?id_pubbl=7467",
-  "link_anac": null,
-  "albo": "https://www.comune.collesannita.bn.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 45,
-   "opportunita": false,
-   "motivo": "Contributo a Pro Loco per manifestazioni natalizie, eventi di Natale."
-  }
- },
- {
-  "id": "albo-b7d31865ead8aabe",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 1611 Mittente SETTORE 1 - AFFARI ISTITUZIONALI Tipo DETERMINAZIONE Oggetto Liquidazione fattura FPA 8/26 del 14/12/2026 in favore di Logos Cooperativa Sociale per il servizio di animazione \"Natale al Casale 2026\" - CIG BE0EAEC2CC. Numero atto 210 Data atto 15/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 3 Numero pubblicazione 1611 Mittente SETTORE 1 - AFFARI ISTITUZIONALI Tipo Determinazione Oggetto Liquidazione fattura FPA 8/26 del 14/12/2026 in favore di Logos Cooperativa Sociale per il servizio di animazione \"Natale al Casale 2026\" - CIG BE0EAE",
-  "descrizione": "",
-  "ente": "Comune di San Giorgio del Sannio",
-  "pubblicato": "2026-12-14",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Giorgio del Sannio"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.halleyweb.com/c062058/mc/mc_p_dettaglio.php?id_pubbl=15947",
-  "link_anac": null,
-  "albo": "https://www.halleyweb.com/c062058/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "animazion",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 70,
-   "opportunita": false,
-   "motivo": "Liquidazione per servizio di animazione natalizia, affine al profilo."
-  }
- },
- {
   "id": "albo-d54a707d822c42d4",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -18224,39 +18727,6 @@
    "punteggio": 35,
    "opportunita": false,
    "motivo": "Liquidazione contributo ad associazione per manifestazione estiva, evento concluso."
-  }
- },
- {
-  "id": "albo-36b735335ca9eca9",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 374 Mittente UFFICIO TECNICO Tipo DETERMINE DIRIGENZIALI Oggetto Festival della Fondazione STABAT 2026, evento a carattere internazionale svoltosi nei giorni 23, 24, 25 e 26 luglio 2026 a Letino. Liquidazione alla Fondazione STABAT del contributo regionale assegnato. CUP: E69I26001390002 Numero atto 26 Data atto 12/12/2026 Data inizio 12/12/2026 Data fine 27/12/2026 Documento Allegati 0 Numero pubblicazione 374 Mittente UFFICIO TECNICO Tipo Determine Dirigenziali Oggetto Festival della Fondazione STABAT 2026, evento a carattere internazionale svoltosi nei giorni 23, 24, 25",
-  "descrizione": "",
-  "ente": "Comune di Letino",
-  "pubblicato": "2026-12-12",
-  "scadenza": "2026-12-27",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Letino"
-  ],
-  "lotti": [],
-  "link_documenti": "https://letino.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=3776",
-  "link_anac": null,
-  "albo": "https://letino.halleyweb.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 45,
-   "opportunita": false,
-   "motivo": "Liquidazione contributo per festival internazionale già svolto; atto concluso."
   }
  },
  {
@@ -31700,6 +32170,39 @@
   }
  },
  {
+  "id": "albo-8dc2acf9e996d8ae",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20206 09/12/2026 1344 1988 DETERMINA N.1344 DEL 09/12/2026 - AREA SERVIZI ALLA PERSONA: AFFIDAMENTO SERVIZIO CATERING, ALLESTIMENTO E INTRATTENIMENTO EVENTO DEL 23 DICEMBRE 2026 DEL FORUM DEI GIOVANI, IMPEGNO DI SPESA ED AFFIDAMENTO INCARICO CIG BE2E994AF2. Determinazioni Atti Ufficio Istruzione e Cultura 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "intratteniment"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Gara mista: catering, allestimento e intrattenimento per evento; affidamento gia concluso."
+  }
+ },
+ {
   "id": "albo-4ff932a4a371153a",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -38315,7 +38818,7 @@
    "Camigliano"
   ],
   "lotti": [],
-  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;ABcgqkKFshp7EowCXq&lowbar;BLTntMq8Frln8Ty5DJsdCRIBKaG3tI7SIFnGoUkGMchR8b7CZaQxLovckar&lowbar;pwsCBRHvzONH0bclcxEfbW5UiDcsysYwZRBuYjmU3x5OGhRR8RdfQaUYs-kovamGHI5lHvkUvnPyh4&lowbar;JePHGsCIoD6fvnC3uQT&lowbar;1CdniFoW8fykFfXnup&lowbar;KlMKN5rm2YP38aCWR3lLC6TSRvM40tKhzDZVpI",
+  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;BRlqG0gqhc5KDQB5rE8MlU8tzCBhl1dsxE6KZ0uZq8gIu4tGWgyGOzpKDfsM7M&lowbar;Rmli8W44wr40gQtJ5EMnz6n&lowbar;Z0jLiHoPWlL9Q5TrHndXA-SzJq3OtAdFFsWh4Q4GntmnMgxAqT0abFvu8WExAxa&lowbar;ym6h2CPpj3-IEcssBrHPRzaVRGYzzPyNQ7pAeALIckabjOf7IbTG4qSx&lowbar;VbinYI6ZcHxSvXQquK&lowbar;BN36aepw",
   "link_anac": null,
   "albo": "https://servizionline.asmecal.it/camigliano/?page_id=35624",
   "regione": "Campania",
@@ -38330,40 +38833,6 @@
    "punteggio": 50,
    "opportunita": false,
    "motivo": "Progetto natalizio affidato a cooperativa; natura dei servizi non dettagliata, da verificare"
-  }
- },
- {
-  "id": "albo-046c6a386aca68f0",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 826 Mittente COMUNE DI VENTICANO Tipo DETERMINAZIONI Oggetto Programma \"XMAS 2026.\" Allestimento \"La casa di Babbo Natale\".Impegno di spesa a favore della Società Azzurra Spettacoli s.r.l.per la manifestazione del 27 Dicembre 2026. Numero atto 200 Data atto 04/12/2026 Data inizio 10/12/2026 Data fine 25/12/2026 Documento Allegati 2 Numero pubblicazione 826 Mittente COMUNE DI VENTICANO Tipo Determinazioni Oggetto Programma \"XMAS 2026.\" Allestimento \"La casa di Babbo Natale\".Impegno di spesa a favore della Società Azzurra Spettacoli s.r.l.per la manifestazione del 27 Dicembr",
-  "descrizione": "",
-  "ente": "Comune di Venticano",
-  "pubblicato": "2026-12-04",
-  "scadenza": "2026-12-25",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Venticano"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.halleyweb.com/c064116/mc/mc_p_dettaglio.php?id_pubbl=8866",
-  "link_anac": null,
-  "albo": "http://www.halleyweb.com/c064116/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 80,
-   "opportunita": false,
-   "motivo": "Allestimento La casa di Babbo Natale con spettacolo, affidato a società di spettacoli"
   }
  },
  {
@@ -42205,36 +42674,37 @@
   }
  },
  {
-  "id": "albo-7f5ec0c33ff4ca12",
+  "id": "albo-90de66406beac10c",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 632 Mittente UFFICIO SEGRETERIA Tipo DELIBERA Oggetto APPROVAZIONE DEL PROGETTO DENOMINATO AILANO - MUSICA SOTTO LE STELLE - RADUNO BANDISTICO E FESTIVAL DELLA MUSICA POPOLARE - FINANZIAMENTO DI CUI ALL'ALLEGATO 3 ALLA NOTA INTEGRATIVA RECANTE ASSESTAMENTO DEL BILANCIO DI PREVISIONE 2026/2028 - TABELLA INTERVENTI FINANZIATI, PAG. 170, DELLA LEGGE REGIONALE DELLA CAMPANIA N. 6 DEL 30 LUGLIO 2026, PUBBLICATA SUL B.U.R.C. N. 41 DEL 30 LUGLIO 2026. INTEGRAZIONE DELLE RISORSE MEDIANTE COMPARTECIPAZIONE COMUNALE E APPROVAZIONE DEL QUADRO ECONOMICO COMPLESSIVO DI  13.200,00. Num",
+  "titolo": "20100 03/12/2026 1323 1882 DETERMINA N.1323 DEL 03/12/2026 - AREA SERVIZI ALLA PERSONA: AFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE E GESTIONE EVENTI NATALIZI DELL’ENTE 2026 IMPEGNO DI SPESA ED AFFIDAMENTO INCARICO CIG BE1B4C43E1. Determinazioni Atti Ufficio Istruzione e Cultura 07/12/2026 22/12/2026",
   "descrizione": "",
-  "ente": "Comune di Ailano",
+  "ente": "Comune di Giffoni Valle Piana",
   "pubblicato": "2026-12-03",
-  "scadenza": "2026-12-18",
+  "scadenza": "2026-12-22",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Ailano"
+   "Giffoni Valle Piana"
   ],
   "lotti": [],
-  "link_documenti": "https://www.comune.ailano.ce.it/mc/mc_p_dettaglio.php?id_pubbl=9884",
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "link_anac": null,
-  "albo": "https://www.comune.ailano.ce.it/mc/mc_p_ricerca.php",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "regione": "Campania",
   "segnali": [
-   "festival"
+   "\\beventi?\\b",
+   "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 80,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 90,
    "opportunita": false,
-   "motivo": "Approvazione progetto di festival della musica popolare e raduno bandistico con quadro economico"
+   "motivo": "Affidamento diretto di organizzazione e gestione eventi natalizi comunali, gia concluso"
   }
  },
  {
@@ -45304,6 +45774,173 @@
    "categoria": "animazione_intrattenimento",
    "punteggio": 55,
    "motivo": "Pista da pattinaggio e giostra natalizia: attrazioni di animazione, ma senza organizzazione di eventi esplicita."
+  }
+ },
+ {
+  "id": "albo-808ea9d8d9f088f6",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20089 02/12/2026 231 1871 Delibera: Giunta Comunale N.231 DEL 02/12/2026: APPROVAZIONE CALENDARIO EVENTI NATALIZI 2026. Delibere di Giunta Atti Ufficio Istruzione e Cultura 03/12/2026 18/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-02",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Delibera di giunta sul calendario eventi natalizi, informazione di mercato senza invito"
+  }
+ },
+ {
+  "id": "albo-c8765e83ff654bbb",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20087 02/12/2026 229 1869 Delibera: Giunta Comunale N.229 DEL 02/12/2026: EVENTO BABBO NATALE AL VOLO, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 03/12/2026 18/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-02",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Solo concessione di patrocinio gratuito a evento natalizio per bambini"
+  }
+ },
+ {
+  "id": "albo-a3b523a258ddea46",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20085 02/12/2026 227 1867 Delibera: Giunta Comunale N.227 DEL 02/12/2026: CONCERTO DI FINE ANNO 2026 IC DON MILANI-LINGUITI, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 03/12/2026 18/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-02",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 30,
+   "opportunita": false,
+   "motivo": "Solo patrocinio a concerto scolastico, nessun affidamento a operatori"
+  }
+ },
+ {
+  "id": "albo-eaca6e139eff52c6",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20084 02/12/2026 226 1866 Delibera: Giunta Comunale N.226 DEL 02/12/2026: CONCERTO DELL’IMMACOLATA 2026, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 03/12/2026 18/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-02",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Solo patrocinio a concerto dell'Immacolata, nessun affidamento a operatori"
+  }
+ },
+ {
+  "id": "albo-2b1f5824a8c7ec9f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20083 02/12/2026 225 1865 Delibera: Giunta Comunale N.225 DEL 02/12/2026: CONCERTO DI CAPODANNO 2026, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 03/12/2026 18/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-02",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "concert",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 45,
+   "opportunita": false,
+   "motivo": "Solo patrocinio a concerto di Capodanno, nessun affidamento a operatori"
   }
  },
  {
@@ -52374,6 +53011,39 @@
    "categoria": "animazione_intrattenimento",
    "punteggio": 75,
    "motivo": "Realizzazione di eventi natalizi: attività di organizzazione eventi del profilo."
+  }
+ },
+ {
+  "id": "albo-450f1dc5608ea825",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "42897 27/11/2026 187 2116 Delibera: Giunta Comunale N.187 DEL 27/11/2026: ATTO DI INDIRIZZO PER L'INSERIMENTO NEL PROGRAMMA NATALIZIO 2026/2027 DELLE PROPOSTE PROGETTUALI APPROVATE CON DETERMINAZIONE DIRIGENZIALE N. 193/2026 E APPROVAZIONE CALENDARIO DELIBERE SEGRETARIO COMUNALE 04/12/2026 19/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Sant 'Agnello",
+  "pubblicato": "2026-11-27",
+  "scadenza": "2026-12-19",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant 'Agnello"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Atto di indirizzo su programma natalizio con proposte gia approvate, nessun invito"
   }
  },
  {
@@ -68113,107 +68783,103 @@
   }
  },
  {
-  "id": "albo-6cb7c037cf69479c",
+  "id": "albo-8e8f6b96915bd0cb",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 385 Mittente UFFICIO TECNICO Tipo DETERMINE DIRIGENZIALI Oggetto POC CAMPANIA 2014 - 2020: LINEA STRATEGICA \"RIGENERAZIONE URBANA, POLITICHE PER IL TURISMO E CULTURA\" PROGRAMMA DI PERCORSI TURISTICO-CULTURALI, NATURALISTICI ED ENOGASTRONOMICI PER LA PROMOZIONE TURISTICA DELLA CAMPANIA. LUOGHI FUORI LUOGO FESTIVAL DELL'UTOPIA\" PERIODO OTTOBRE 2021 - DICEMBRE 2022. LIQUIDAZIONE PRESTAZIONI per intrattenimento musicale a San Gregorio Matese. CUP E49I22000450001 CIG Z8A376369A Numero atto 23 Data atto 20/04/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 ",
+  "titolo": "2018/0000895 IMPEGNO DI SPESA MANIFESTAZIONE \"BALCONI FIORITI\" PREMIAZIONE 557 Determinazioni 18/06/2018 03/07/2018",
   "descrizione": "",
-  "ente": "Comune di Letino",
-  "pubblicato": "2026-04-20",
-  "scadenza": "2027-01-01",
+  "ente": "Comune di Bellizzi",
+  "pubblicato": "2018-06-18",
+  "scadenza": "2018-07-03",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Letino"
+   "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://letino.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=3787",
+  "link_documenti": "https://storico.comune.bellizzi.sa.it/relataAffissione.php?atto=2371",
   "link_anac": null,
-  "albo": "https://letino.halleyweb.it/mc/mc_p_ricerca.php",
+  "albo": "https://storico.comune.bellizzi.sa.it/albo-pretorio-storico.php",
   "regione": "Campania",
   "segnali": [
-   "intratteniment",
-   "festival",
-   "promozione turistica",
-   "musical"
+   "premiazion"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 62,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 60,
    "opportunita": false,
-   "motivo": "Liquidazione per intrattenimento musicale nell'ambito di un festival, prestazione conclusa."
+   "motivo": "Manifestazione con premiazione: organizzazione evento istituzionale nel profilo; impegno di spesa già assunto."
   }
  },
  {
-  "id": "albo-0e65967d7d60038b",
+  "id": "albo-9f6a3402ccff1c8f",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 659 Mittente UFFICIO AMMINISTRATIVO Tipo DETERMINA Oggetto POC Campania 2014-2020. DGR n. 176 del 04/04/2023. Programma di percorsi turistici di tipo culturale, naturalistico ed enogastronomico per la promozione turistica della Campania. Periodo \"Giugno 2023 - Maggio 2024\". progetto \"BORGHI DIVINI\" viaggio nella storia 5.0\".- LIQUIDAZIONE Servizio piano di comunicazione (escluso stampe), organizzazione eventi e spettacoli artistici CUP E69I24000050003 Numero atto 245 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027 Documento Allegati 1 Numero pubblicazione ",
+  "titolo": "2018/0000682 CARNEVALE 2018 - LIQUIDAZIONE PRESTAZIONE IN FAVORE DI MUSIC MASTER AGENCY DA BATTIPAGLIA CIG Z382239106. 414 COMUNE DI BELLIZZI Determinazioni 16/05/2018 31/05/2018",
   "descrizione": "",
-  "ente": "Comune di Formicola",
-  "pubblicato": "2023-04-04",
-  "scadenza": "2027-01-02",
+  "ente": "Comune di Bellizzi",
+  "pubblicato": "2018-05-16",
+  "scadenza": "2018-05-31",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Formicola"
+   "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.halleyweb.com/c061035/mc/mc_p_dettaglio.php?id_pubbl=3828",
+  "link_documenti": "https://storico.comune.bellizzi.sa.it/relataAffissione.php?atto=2068",
   "link_anac": null,
-  "albo": "https://www.halleyweb.com/c061035/mc/mc_p_ricerca.php",
+  "albo": "https://storico.comune.bellizzi.sa.it/albo-pretorio-storico.php",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b",
-   "spettacol",
-   "promozione turistica"
+   "carnevale"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 72,
+   "categoria": "festival_spettacolo",
+   "punteggio": 60,
    "opportunita": false,
-   "motivo": "Liquidazione per comunicazione, organizzazione eventi e spettacoli: gara mista pertinente."
+   "motivo": "Liquidazione per prestazione artistica di agenzia nell'ambito del Carnevale comunale."
   }
  },
  {
-  "id": "albo-9a560318d7622b8a",
+  "id": "albo-c8550b2ec8255b83",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 421 Mittente UFFICIO RAGIONERIA Tipo DETERMINAZIONI Oggetto POC CAMPANIA 2014/2020 -Progetto \" E' TEMPO DI MIGRARE. I BORGHI DELLA TRANSUMANZA E DEL PATRIMONIO UNESCO\" - DECRETO R.C. N. 410 DEL 16/07/2021 - CUP B39I22001450001 CIG Z8F3770DB1Liquidazione saldo servizi di ALLESTIMENTO EVENTI Numero atto 49 Data atto 11/12/2026 Registro generale 185 Data registro generale 11/12/2026 Data inizio 11/12/2026 Data fine 26/12/2026 Documento Allegati 0 Numero pubblicazione 421 Mittente UFFICIO RAGIONERIA Tipo Determinazioni Oggetto POC CAMPANIA 2014/2020 -Progetto \" E' TEMPO DI MIG",
+  "titolo": "2018/0000670 Liquidazione contributo rassegna \"Natale..in citt 405 Determinazioni 15/05/2018 30/05/2018",
   "descrizione": "",
-  "ente": "Comune di Zungoli",
-  "pubblicato": "2021-07-16",
-  "scadenza": "2026-12-26",
+  "ente": "Comune di Bellizzi",
+  "pubblicato": "2018-05-15",
+  "scadenza": "2018-05-30",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Zungoli"
+   "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://zungoli.halleyweb.it/c064120/mc/mc_p_dettaglio.php?id_pubbl=7140",
+  "link_documenti": "https://storico.comune.bellizzi.sa.it/relataAffissione.php?atto=2054",
   "link_anac": null,
-  "albo": "https://zungoli.halleyweb.it/c064120/mc/mc_p_ricerca.php?noHeaderFooter=1&amp;multiente=c064120",
+  "albo": "https://storico.comune.bellizzi.sa.it/albo-pretorio-storico.php",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b"
+   "\\bnatal",
+   "rassegna"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 68,
+   "categoria": "festival_spettacolo",
+   "punteggio": 50,
    "opportunita": false,
-   "motivo": "Liquidazione saldo per allestimento eventi, attività legata agli eventi."
+   "motivo": "Liquidazione contributo per rassegna natalizia, evento culturale; non è un servizio di gara."
   }
  }
 ]
