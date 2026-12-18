@@ -82,7 +82,10 @@ def classifica(record, cache, salva=None, dimensione=20, tempo_max=55 * 60, log=
             "\n\nCategorie ammesse: " + ", ".join(CATEGORIE) +
             "\n\nRispondi SOLO con un array JSON valido (niente testo prima o dopo), un oggetto per atto, "
             'nello stesso ordine, con i campi: {"id": str, "pertinente": bool, "categoria": str, '
-            '"punteggio": int 0-100 (quanto e adatto a Nientedimeno), "motivo": str (max 15 parole, in italiano, '
+            '"punteggio": int 0-100 (quanto e adatto a Nientedimeno), "opportunita": bool (true se l\'atto invita '
+            'operatori economici a partecipare ed e quindi ancora un\'occasione: bando, avviso pubblico, manifestazione '
+            'd\'interesse, indagine di mercato, avviso esplorativo, RdO; false se e un affidamento, una determina, '
+            'un\'aggiudicazione, una liquidazione o un esito gia conclusi), "motivo": str (max 15 parole, in italiano, '
             'senza virgolette doppie)}.\n\nATTI:\n' +
             json.dumps([_scheda(r) for r in blocco], ensure_ascii=False)
         )
@@ -95,7 +98,7 @@ def classifica(record, cache, salva=None, dimensione=20, tempo_max=55 * 60, log=
             continue
         for e in esiti:
             if isinstance(e, dict) and e.get("id") and isinstance(e.get("pertinente"), bool):
-                cache[e["id"]] = {k: e.get(k) for k in ("pertinente", "categoria", "punteggio", "motivo")}
+                cache[e["id"]] = {k: e.get(k) for k in ("pertinente", "categoria", "punteggio", "opportunita", "motivo")}
         if salva:
             salva()
         log(f"  AI blocco {n}/{blocchi} fatto ({round(time.time() - t0)}s)")

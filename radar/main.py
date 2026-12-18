@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from radar import ai, anac, config, istat, main_censimento, mepa
+from radar import ai, albo, anac, config, istat, main_censimento, mepa
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -102,7 +102,16 @@ def main():
         stato_mepa = f"errore: {e}"
         print("MEPA " + stato_mepa)
 
-    nelle_regioni = []
+    # --- Albi pretori dei Comuni
+    regioni_albi = {x.strip() for x in os.environ.get("ALBO_REGIONI", "Campania").split(",") if x.strip()}
+    albo_rec, riep_albi = [], {}
+    try:
+        albo_rec, riep_albi = albo.esegui(regioni_albi)
+    except Exception as e:  # noqa: BLE001
+        riep_albi = {"errore": str(e)[:300]}
+        print("Albi errore:", e)
+
+    nelle_regioni = list(albo_rec)
     for rec in record:
         rec["regione"] = regione_di(rec, mappa)
         if rec["regione"] in config.REGIONI:
@@ -142,10 +151,20 @@ def main():
     def pertinente(r):
         return True if r.get("ai") is None else bool(r["ai"].get("pertinente"))
 
-    opportunita = sorted([r for r in candidati if r["aperto"] and pertinente(r)],
-                         key=lambda r: r.get("scadenza") or "9999")
-    mercato = sorted([r for r in candidati if not r["aperto"] and r.get("ai") and r["ai"].get("pertinente")],
-                     key=lambda r: r.get("pubblicato") or "", reverse=True)
+    def e_opportunita(r):
+        if r["fonte"] == "Albo pretorio":
+            return pertinente(r) and (r.get("ai") is None or bool(r["ai"].get("opportunita")))
+        return r["aperto"] and pertinente(r)
+
+    def e_mercato(r):
+        if not (r.get("ai") and r["ai"].get("pertinente")):
+            return False
+        if r["fonte"] == "Albo pretorio":
+            return not r["ai"].get("opportunita")
+        return not r["aperto"]
+
+    opportunita = sorted([r for r in candidati if e_opportunita(r)], key=lambda r: r.get("scadenza") or "9999")
+    mercato = sorted([r for r in candidati if e_mercato(r)], key=lambda r: r.get("pubblicato") or "", reverse=True)
     scartati_ai = [r for r in candidati if r.get("ai") and not r["ai"].get("pertinente")]
 
     riepilogo = {
@@ -159,6 +178,7 @@ def main():
         "candidati_prefiltro": len(candidati),
         "filtro_ai": stato_ai,
         "ai_in_attesa": in_attesa,
+        "albi": riep_albi,
         "opportunita_aperte": len(opportunita),
         "opportunita_per_fonte": {f: sum(1 for r in opportunita if r["fonte"] == f) for f in {r["fonte"] for r in opportunita}},
         "mercato_affidamenti_pertinenti": len(mercato),

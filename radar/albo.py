@@ -1,0 +1,195 @@
+"""Lettore generico degli albi pretori comunali.
+
+Per ogni Comune apre la pagina dell'albo trovata dal censimento, se serve segue un link
+verso l'elenco degli atti, estrae le righe (oggetto, date, link) e tiene quelle con
+segnali del settore eventi. La valutazione finale la fa il filtro AI."""
+import hashlib
+import json
+import re
+import time
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from urllib.parse import urljoin, urlparse
+
+import requests
+
+from radar import config, progresso
+from radar.censimento import UA, _famiglia, _scarica
+
+TEMPO_TOTALE = 15 * 60
+DATA = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b")
+BLOCCHI = re.compile(r"<(tr|li|article)\b[^>]*>(.*?)</\1>", re.I | re.S)
+HREF = re.compile(r'href\s*=\s*["\']([^"\'#]+)["\']', re.I)
+ANCORE = re.compile(r'<a\b[^>]*?href\s*=\s*["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', re.I | re.S)
+SEGUI = re.compile(r"albo|consulta|elenco|atti in pubblicazione|pubblicazioni|in corso|visualizza|ricerca atti", re.I)
+
+SETTORE = [re.compile(p) for p in [
+    r"\beventi?\b", r"animazion", r"spettacol", r"intratteniment", r"festival", r"concert",
+    r"scenograf", r"artisti di strada", r"\bnatal", r"capodanno", r"carnevale", r"gonfiabil",
+    r"service audio", r"impiant\w* (audio|di amplificazione)", r"amplificazione", r"luminari",
+    r"\bpalco", r"convention", r"congress", r"cerimoni", r"premiazion", r"rassegna",
+    r"manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)", r"segreteria organizzativa",
+    r"street marketing", r"promozione turistica", r"notte bianca", r"\bparata", r"musical",
+    r"teatral", r"\bdj\b", r"\bband\b", r"\bfuochi\b", r"\bsagra", r"estate (in|a|20)",
+]]
+
+
+def _testo(html):
+    t = re.sub(r"<(script|style)\b.*?</\1>", " ", html, flags=re.I | re.S)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = (t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&#39;", "'").replace("&quot;", '"')
+          .replace("&agrave;", "a").replace("&egrave;", "e").replace("&eacute;", "e").replace("&igrave;", "i")
+          .replace("&ograve;", "o").replace("&ugrave;", "u").replace("&rsquo;", "'"))
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _righe(html, base):
+    out = []
+    for _, blocco in BLOCCHI.findall(html):
+        if "<tr" in blocco.lower() or "<li" in blocco.lower():
+            continue  # contenitore: le righe interne vengono lette a parte
+        testo = _testo(blocco)
+        if not (25 <= len(testo) <= 1500):
+            continue
+        link = [urljoin(base, h.strip()) for h in HREF.findall(blocco)]
+        date = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
+        out.append({"testo": testo, "link": link[:3], "date": date})
+    return out
+
+
+def _con_date(righe):
+    return [r for r in righe if r["date"]]
+
+
+def _leggi_albo(S, url):
+    stato, finale, html = _scarica(S, url)
+    righe = _righe(html, finale)
+    pagina = finale
+    if len(_con_date(righe)) < 3:
+        # pagina di ingresso: provo a seguire un link verso l'elenco
+        candidati = []
+        for href, t in ANCORE.findall(html):
+            tt = _testo(t)
+            if SEGUI.search(tt) or SEGUI.search(href):
+                u = urljoin(finale, href.strip())
+                if u != finale and u.startswith("http") and not u.lower().endswith((".pdf", ".p7m", ".doc", ".docx")):
+                    candidati.append(u)
+        for u in list(dict.fromkeys(candidati))[:3]:
+            try:
+                s2, f2, h2 = _scarica(S, u)
+            except Exception:  # noqa: BLE001
+                continue
+            r2 = _righe(h2, f2)
+            if len(_con_date(r2)) > len(_con_date(righe)):
+                righe, pagina, stato = r2, f2, s2
+            if len(_con_date(righe)) >= 3:
+                break
+    return stato, pagina, righe
+
+
+def segnali(testo):
+    t = testo.lower()
+    pos = [p.pattern for p in SETTORE if p.search(t)]
+    escl = [e for e in config.ESCLUSIONI if e in t]
+    return pos, escl
+
+
+def leggi_comune(c):
+    S = requests.Session()
+    S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
+    esito = {"comune": c["comune"], "regione": c["regione"], "provincia": c.get("provincia"),
+             "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
+             "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
+    if not esito["albo"]:
+        esito["stato"] = "albo non trovato"
+        return esito
+    try:
+        stato, pagina, righe = _leggi_albo(S, esito["albo"])
+    except Exception as e:  # noqa: BLE001
+        esito["stato"] = "errore " + e.__class__.__name__
+        return esito
+    esito.update(stato=stato, pagina=pagina, righe=len(righe), righe_con_data=len(_con_date(righe)))
+    for r in righe:
+        pos, escl = segnali(r["testo"])
+        if pos and not escl:
+            esito["pertinenti"].append({**r, "segnali": pos})
+    return esito
+
+
+def record(esito, r):
+    chiave = hashlib.sha1((esito["comune"] + "|" + r["testo"][:300]).encode()).hexdigest()[:16]
+    date = r.get("date") or []
+
+    def iso(d):
+        g, m, a = d.split("/")
+        return f"{a}-{m}-{g}"
+
+    return {
+        "id": "albo-" + chiave,
+        "fonte": "Albo pretorio",
+        "tipologia": "ATTO_ALBO_PRETORIO",
+        "titolo": r["testo"][:600],
+        "descrizione": "",
+        "ente": "Comune di " + esito["comune"],
+        "pubblicato": iso(date[0]) if date else None,
+        "scadenza": iso(date[-1]) if len(date) > 1 else None,
+        "importo": None, "cig": [], "cpv": [], "luoghi": [esito["comune"]], "lotti": [],
+        "link_documenti": (r.get("link") or [esito.get("pagina") or esito["albo"]])[0],
+        "link_anac": None,
+        "albo": esito.get("pagina") or esito["albo"],
+        "regione": esito["regione"],
+        "segnali": r.get("segnali") or [],
+        "esclusioni": [],
+        "aperto": True,
+    }
+
+
+def esegui(regioni, log=print):
+    t0 = time.time()
+    try:
+        with open("output/comuni.json", encoding="utf-8") as f:
+            comuni = [c for c in json.load(f) if c.get("regione") in regioni and c.get("stato") == 200]
+    except Exception as e:  # noqa: BLE001
+        progresso.segna(f"Albi: censimento non disponibile ({e})", forza=True)
+        return [], {}
+    progresso.segna(f"Albi: {len(comuni)} Comuni da leggere ({', '.join(sorted(regioni))})", forza=True)
+    esiti = []
+    ex = ThreadPoolExecutor(max_workers=32)
+    futuri = {ex.submit(leggi_comune, c): c for c in comuni}
+    try:
+        for f in as_completed(futuri, timeout=TEMPO_TOTALE):
+            try:
+                esiti.append(f.result())
+            except Exception as e:  # noqa: BLE001
+                esiti.append({"comune": futuri[f]["comune"], "stato": "errore " + str(e)[:60], "righe": 0,
+                              "righe_con_data": 0, "pertinenti": []})
+            if len(esiti) % 100 == 0:
+                progresso.segna(f"Albi: {len(esiti)}/{len(comuni)} letti")
+    except Exception:  # noqa: BLE001
+        progresso.segna("Albi: tempo massimo raggiunto", forza=True)
+    ex.shutdown(wait=False, cancel_futures=True)
+    recs = []
+    for e in esiti:
+        for r in e.get("pertinenti") or []:
+            recs.append(record(e, r))
+    letti = [e for e in esiti if e.get("righe_con_data", 0) >= 3]
+    per_dominio = {}
+    for e in esiti:
+        d = e.get("dominio") or "nessuno"
+        x = per_dominio.setdefault(d, {"comuni": 0, "letti": 0})
+        x["comuni"] += 1
+        x["letti"] += 1 if e.get("righe_con_data", 0) >= 3 else 0
+    riepilogo = {
+        "comuni": len(comuni),
+        "albi_letti_bene": len(letti),
+        "albi_con_poche_righe": sum(1 for e in esiti if 0 < e.get("righe_con_data", 0) < 3),
+        "albi_vuoti_o_errore": sum(1 for e in esiti if e.get("righe_con_data", 0) == 0),
+        "righe_del_settore": len(recs),
+        "per_dominio": dict(sorted(per_dominio.items(), key=lambda kv: -kv[1]["comuni"])),
+        "secondi": round(time.time() - t0),
+    }
+    with open("output/albi_copertura.json", "w", encoding="utf-8") as f:
+        json.dump([{k: v for k, v in e.items() if k != "pertinenti"} | {"n_pertinenti": len(e.get("pertinenti") or [])}
+                   for e in esiti], f, ensure_ascii=False, indent=1)
+    progresso.segna(f"Albi: finito, {len(letti)}/{len(comuni)} letti bene, {len(recs)} righe del settore", forza=True)
+    return recs, riepilogo
