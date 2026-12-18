@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from radar import ai, albo, anac, config, istat, main_censimento, mepa
+from radar import ai, albo, anac, config, istat, main_censimento, mepa, sonda
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -73,6 +73,10 @@ def main():
     inizio = fine - timedelta(days=GIORNI)
     print(f"Periodo: {inizio} -> {fine}")
 
+    try:
+        sonda.esegui()
+    except Exception as e:  # noqa: BLE001
+        print(f"Sonda: errore {e}")
     mappa = istat.carica(S)
     print(f"Comuni ISTAT caricati: {len(mappa)}")
     main_censimento.esegui(S, mappa)

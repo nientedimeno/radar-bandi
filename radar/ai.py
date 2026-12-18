@@ -15,7 +15,7 @@ class ErroreAI(RuntimeError):
     pass
 
 
-def chiama(prompt, max_tokens=6000, log=print):
+def chiama(prompt, max_tokens=16000, log=print):
     chiave = os.environ.get("ANTHROPIC_API_KEY")
     if not chiave:
         raise ErroreAI("ANTHROPIC_API_KEY non impostata nei Secrets")

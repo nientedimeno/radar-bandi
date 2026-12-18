@@ -4,6 +4,9 @@ Per ogni Comune apre la pagina dell'albo trovata dal censimento, se serve segue 
 verso l'elenco degli atti, estrae le righe (oggetto, date, link) e tiene quelle con
 segnali del settore eventi. La valutazione finale la fa il filtro AI."""
 import hashlib
+import html as _html
+import os
+import threading
 import json
 import re
 import time
@@ -34,6 +37,43 @@ SETTORE = [re.compile(p) for p in [
 ]]
 
 
+# Al massimo 2 richieste contemporanee per fornitore (Halley, Urbi...): il primo giro a 32 thread
+# ha fatto scattare i blocchi dei server condivisi.
+_SEMAFORI = {}
+_LOCK = threading.Lock()
+
+
+def _host(url):
+    h = urlparse(url).netloc.lower()
+    fam = _famiglia(h)
+    return h if fam == "sito del comune" else fam
+
+
+def _get(S, url):
+    url = _html.unescape(url)
+    chiave = _host(url)
+    with _LOCK:
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+    for tentativo in range(2):
+        with sem:
+            try:
+                ris = _scarica(S, url)
+                time.sleep(0.3)
+                return ris
+            except (requests.ConnectionError, requests.Timeout):
+                if tentativo:
+                    raise
+        time.sleep(4)
+
+
+def _ritocca(url):
+    """Corregge gli indirizzi noti che portano a una pagina ponte."""
+    url = _html.unescape(url)
+    if "redirect.html?F=MC09" in url:  # Halley e-gov: il ponte porta all'albo standard
+        return urljoin(url, "/mc/mc_p_ricerca.php")
+    return url
+
+
 def _testo(html):
     t = re.sub(r"<(script|style)\b.*?</\1>", " ", html, flags=re.I | re.S)
     t = re.sub(r"<[^>]+>", " ", t)
@@ -62,7 +102,7 @@ def _con_date(righe):
 
 
 def _leggi_albo(S, url):
-    stato, finale, html = _scarica(S, url)
+    stato, finale, html = _get(S, url)
     righe = _righe(html, finale)
     pagina = finale
     if len(_con_date(righe)) < 3:
@@ -71,12 +111,12 @@ def _leggi_albo(S, url):
         for href, t in ANCORE.findall(html):
             tt = _testo(t)
             if SEGUI.search(tt) or SEGUI.search(href):
-                u = urljoin(finale, href.strip())
+                u = _ritocca(urljoin(finale, href.strip()))
                 if u != finale and u.startswith("http") and not u.lower().endswith((".pdf", ".p7m", ".doc", ".docx")):
                     candidati.append(u)
         for u in list(dict.fromkeys(candidati))[:3]:
             try:
-                s2, f2, h2 = _scarica(S, u)
+                s2, f2, h2 = _get(S, u)
             except Exception:  # noqa: BLE001
                 continue
             r2 = _righe(h2, f2)
@@ -104,7 +144,7 @@ def leggi_comune(c):
     esito = {"comune": c["comune"], "regione": c["regione"], "provincia": c.get("provincia"),
              "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
-    tentativi = list(c.get("albo") or [])[:3]
+    tentativi = list(dict.fromkeys(_ritocca(u) for u in (c.get("albo") or [])))[:3]
     if not tentativi and c.get("url_finale"):
         base = c["url_finale"].rstrip("/") + "/"
         tentativi = [urljoin(base, p) for p in PERCORSI]
@@ -131,7 +171,7 @@ def leggi_comune(c):
     esito.update(stato=stato, pagina=pagina, righe=len(righe), righe_con_data=len(_con_date(righe)))
     if esito["righe_con_data"] < 3:
         try:
-            _, _, html = _scarica(S, pagina)
+            _, _, html = _get(S, pagina)
             esito["campione"] = {"testo": _testo(html)[:2500],
                                  "link": [(urljoin(pagina, h), _testo(t)[:60]) for h, t in ANCORE.findall(html)][:60],
                                  "script": re.findall(r'<script[^>]+src="([^"]+)"', html)[:10],
