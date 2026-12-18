@@ -1,5 +1,108 @@
 [
  {
+  "id": "anac-13ca7528-b753-45b0-82f3-41e297a0a5fe",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P2_16",
+  "titolo": "Cartellone degli Eventi Metropolitani 2026-2027 – Sezione 1, evento “Marigliano di Luce”. Noleggio, montaggio, manutenzione e smontaggio di due installazioni luminose natalizie/artistiche. Determinazione a contrarre, avvio di RdO aperta sulla piattaforma TuttoGare per affidamento diretto ex art. 50, comma 1, lett. b), D.Lgs. n. 36/2023 e prenotazione di spesa. CUP D99I26001800005 –",
+  "descrizione": "Cartellone degli Eventi Metropolitani 2026-2027 – Sezione 1, evento “Marigliano di Luce”. Noleggio, montaggio, manutenzione e smontaggio di due installazioni luminose natalizie/artistiche. Determinazione a contrarre, avvio di RdO aperta sulla piattaforma TuttoGare per affidamento diretto ex art. 50, comma 1, lett. b), D.Lgs. n. 36/2023 e prenotazione di spesa. CUP D99I26001800005 –",
+  "ente": "COMUNE DI MARIGLIANO",
+  "pubblicato": "2026-12-17T07:00:00.950+00:00",
+  "scadenza": "2026-12-18T11:00:00.000+00:00",
+  "importo": 6557.38,
+  "cig": [
+   "BE56F495A7"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "MARIGLIANO"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE56F495A7",
+    "descrizione": "Cartellone degli Eventi Metropolitani 2026-2027 – Sezione 1, evento “Marigliano di Luce”. Noleggio, montaggio, manutenzione e smontaggio di due installazioni luminose natalizie/artistiche. Determinazione a contrarre, avvio di RdO aperta sulla piattaforma TuttoGare per affidamento diretto ex art. 50, comma 1, lett. b), D.Lgs. n. 36/2023 e prenotazione di spesa. CUP D99I26001800005 –",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 6557.38,
+    "luogo_istat": "MARIGLIANO",
+    "luogo_nuts": null,
+    "termine": "2026-12-18T12:00:00+01:00",
+    "link": "https://cucagenziaareanolana.tuttogare.it/gare/dettaglio.php?codice=2107",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://cucagenziaareanolana.tuttogare.it/gare/dettaglio.php?codice=2107",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/13ca7528-b753-45b0-82f3-41e297a0a5fe",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "natal",
+   "cartellone",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "motivo": "Solo noleggio e installazione di luminarie natalizie, senza eventi o animazione."
+  }
+ },
+ {
+  "id": "anac-7fa90b93-59ea-4e86-ad58-29395696a6b3",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P1_16",
+  "titolo": "C.U.C. MATINO-PARABITA. CENTRO DI COSTO COMUNE DI PARABITA. PROCEDURA APERTA, AI SENSI DELL'ART. 71 DEL D. LGS. 36/2023 E TELEMATICA \", PER L&#8217;AFFIDAMENTO DELLA FORNITURA E ALLESTIMENTO DI ARREDI DIDATTICI INNOVATIVI PER I PLESSI SCOLASTICI DI VIA BERTA E VIA DOTT. GABRIELE FERRARI. PROGRAMMA NAZIONALE &#8220;PN SCUOLA E COMPETENZE 2021-2027&#8221; (FESR). CUP F54D25008600007",
+  "descrizione": "Fornitura arredi",
+  "ente": "CENTRALE UNICA DI COMMITTENZA MATINO E PARABITA",
+  "pubblicato": "2026-12-17T07:00:00.996+00:00",
+  "scadenza": "2026-12-31T08:00:00.000+00:00",
+  "importo": 314000.0,
+  "cig": [
+   "BE4BC24FF2"
+  ],
+  "cpv": [
+   "Arredo scolastico"
+  ],
+  "luoghi": [
+   "PARABITA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE4BC24FF2",
+    "descrizione": "PROCEDURA APERTA DELLA FORNITURA DI ARREDI DIDATTICI INNOVATIVI, ai sensi dell&#8217;articolo 29, comma 3, del decreto legge 7 maggio 2024, n. 60, convertito, con modificazioni, dalla legge 4 luglio 2024, n. 95, nell&#8217;ambito del Programma Nazionale &#8220;PN Scuola e competenze&#8221; 2021-2027, in attuazione del regolamento (UE) n. 2021/1060 per le regioni c.d. &#8220;meno sviluppate&#8221; &#8211; prot. n. 22870 del 03.02.2026Fornitura e allestimento di arredi didattici innovativi per la scuola dell&#8217;infanzia e i servizi educativi 0&#8211;6 di Via Berta e per l&#8217;asilo nido e le sezioni Primavera di Via Dott. Gabriele Ferrari.",
+    "cpv": "Arredo scolastico",
+    "importo": 314000.0,
+    "luogo_istat": "PARABITA",
+    "luogo_nuts": "Lecce",
+    "termine": "2026-12-31+02:00",
+    "link": "https://cucmatinoparabita.tuttogare.it/gare/dettaglio.php?codice=613",
+    "natura": "Forniture",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://cucmatinoparabita.tuttogare.it/gare/dettaglio.php?codice=613",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7fa90b93-59ea-4e86-ad58-29395696a6b3",
+  "regione": "Puglia",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "motivo": "Fornitura di arredi scolastici, non legata a eventi."
+  }
+ },
+ {
   "id": "mepa-465db1c6700746c6",
   "fonte": "MEPA RdO aperte",
   "tipologia": "RDO_APERTA_MEPA",
@@ -597,6 +700,1846 @@
    "categoria": "nessuna",
    "punteggio": 0,
    "motivo": "Rassegna stampa e report di monitoraggio, senza componente eventi."
+  }
+ },
+ {
+  "id": "anac-129eb666-1f47-4d49-834b-b019457c078c",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "acquisto 800 sacche per evento di fine anno a carattere solidale",
+  "descrizione": "acquisto 800 sacche per evento di fine anno a carattere solidale",
+  "ente": "QUARTIER GENERALE GUARDIA DI FINANZA",
+  "pubblicato": "2026-12-17T07:00:00.986+00:00",
+  "scadenza": null,
+  "importo": 24647.0,
+  "cig": [
+   "BE52E788AC"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "X.POINT"
+  ],
+  "lotti": [
+   {
+    "cig": "BE52E788AC",
+    "descrizione": "acquisto 800 sacche per evento di fine anno a carattere solidale",
+    "cpv": null,
+    "importo": 24647.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/c033b38816c33a2f",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "X.POINT"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/c033b38816c33a2f",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/129eb666-1f47-4d49-834b-b019457c078c",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "motivo": "Acquisto sacche per evento solidale, fornitura di beni non organizzativa."
+  }
+ },
+ {
+  "id": "anac-308803b7-d2b2-4901-9560-25375637d25a",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento diretto per il servizio di assicurazione partecipanti evento",
+  "descrizione": "Affidamento diretto per il servizio di assicurazione partecipanti evento",
+  "ente": "SPORT E SALUTE S.P.A.",
+  "pubblicato": "2026-12-17T07:00:00.491+00:00",
+  "scadenza": null,
+  "importo": 6600.0,
+  "cig": [
+   "BE53033640"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "\"AON S.P.A. INSURANCE & REINSURANCE BROKERS \" \". LA SOCIETA' POTR A' AGGIUNGERE ALLA DENOMINAZIONE SOCIALE LA DICITURA \"SOCIETA' BENEFIT\" O, IN FO RMA ABBREVIATA, \"SB\"."
+  ],
+  "lotti": [
+   {
+    "cig": "BE53033640",
+    "descrizione": "Affidamento diretto per il servizio di assicurazione partecipanti evento",
+    "cpv": null,
+    "importo": 6600.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.sportesalute.eu/societa-trasparente/bandi-di-gara-e-contratti/affidamenti-diretti/2026.html",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "\"AON S.P.A. INSURANCE & REINSURANCE BROKERS \" \". LA SOCIETA' POTR A' AGGIUNGERE ALLA DENOMINAZIONE SOCIALE LA DICITURA \"SOCIETA' BENEFIT\" O, IN FO RMA ABBREVIATA, \"SB\"."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.sportesalute.eu/societa-trasparente/bandi-di-gara-e-contratti/affidamenti-diretti/2026.html",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/308803b7-d2b2-4901-9560-25375637d25a",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Assicurazione dei partecipanti, servizio non incluso nel profilo."
+  }
+ },
+ {
+  "id": "anac-3fc022f6-15fe-4a01-a11b-e1d92437b2af",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "W.P. 5 Cibo: L'Area Sud della Basilicata Senza frontiere -  evento locale",
+  "descrizione": "W.P. 5 Cibo: L'Area Sud della Basilicata Senza frontiere -  evento locale",
+  "ente": "LA CITTADELLA DEL SAPERE S.R.L.",
+  "pubblicato": "2026-12-17T07:00:00.387+00:00",
+  "scadenza": null,
+  "importo": 15000.0,
+  "cig": [
+   "BE54DFDB6B"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "LAURIA"
+  ],
+  "aggiudicatari": [
+   "SLOW FOOD ITALIA APS"
+  ],
+  "lotti": [
+   {
+    "cig": "BE54DFDB6B",
+    "descrizione": "W.P. 5 Cibo: L'Area Sud della Basilicata Senza frontiere -  evento locale",
+    "cpv": null,
+    "importo": 15000.0,
+    "luogo_istat": "LAURIA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129090",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "SLOW FOOD ITALIA APS"
+    ]
+   }
+  ],
+  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129090",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3fc022f6-15fe-4a01-a11b-e1d92437b2af",
+  "regione": "Basilicata",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 30,
+   "motivo": "Progetto territoriale sul cibo, oggetto dell'evento locale poco chiaro."
+  }
+ },
+ {
+  "id": "anac-b83099ab-2217-45a5-b2d9-d9ff367d9843",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio di ristorazione per evento istituzionale CRI Campania",
+  "descrizione": "Servizio di ristorazione per evento istituzionale CRI Campania",
+  "ente": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA - ORAGANIZZAZIONE DI VOLONTARIATO",
+  "pubblicato": "2026-12-17T07:00:00.001+00:00",
+  "scadenza": null,
+  "importo": 14000.0,
+  "cig": [
+   "BE575A65F2"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "BENEVENTO"
+  ],
+  "aggiudicatari": [
+   "Antum Hotel S.r.l."
+  ],
+  "lotti": [
+   {
+    "cig": "BE575A65F2",
+    "descrizione": "Servizio di ristorazione per evento istituzionale CRI Campania",
+    "cpv": null,
+    "importo": 14000.0,
+    "luogo_istat": "BENEVENTO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://cri.it/campania/hestia-front/comitato-trasparente/",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Antum Hotel S.r.l."
+    ]
+   }
+  ],
+  "link_documenti": "https://cri.it/campania/hestia-front/comitato-trasparente/",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b83099ab-2217-45a5-b2d9-d9ff367d9843",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Solo servizio di ristorazione, catering escluso dal profilo."
+  }
+ },
+ {
+  "id": "anac-dba5b7ca-8121-490f-8095-99006ab7b743",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "RDA_20260310 GADGET PER EVENTI PROBEN 3",
+  "descrizione": "RDA_20260310 GADGET PER EVENTI PROBEN 3",
+  "ente": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
+  "pubblicato": "2026-12-17T07:00:00.966+00:00",
+  "scadenza": null,
+  "importo": 8196.0,
+  "cig": [
+   "BE51CEEF66"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "NAPOLI"
+  ],
+  "aggiudicatari": [
+   "pcs srl"
+  ],
+  "lotti": [
+   {
+    "cig": "BE51CEEF66",
+    "descrizione": "RDA_20260310 GADGET PER EVENTI PROBEN 3",
+    "cpv": null,
+    "importo": 8196.0,
+    "luogo_istat": "NAPOLI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/57caea2787fb1ffd",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "pcs srl"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/57caea2787fb1ffd",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/dba5b7ca-8121-490f-8095-99006ab7b743",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "motivo": "Fornitura di gadget per eventi, non legata all'organizzazione."
+  }
+ },
+ {
+  "id": "anac-d63fdf1a-394a-401b-b480-c971bf766b57",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "SERVIZIO CATERING PER N. 2 EVENTI PRESSO 9 STORMO GRAZZANISE",
+  "descrizione": "SERVIZIO CATERING PER N. 2 EVENTI PRESSO 9 STORMO GRAZZANISE",
+  "ente": "COMANDO 9 STORMO F. BARACCA GRAZZANISE",
+  "pubblicato": "2026-12-17T07:00:00.572+00:00",
+  "scadenza": null,
+  "importo": 18900.0,
+  "cig": [
+   "BE55E4E266"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "GRAZZANISE"
+  ],
+  "aggiudicatari": [
+   "TRADIZIONE SCALA SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
+  ],
+  "lotti": [
+   {
+    "cig": "BE55E4E266",
+    "descrizione": "SERVIZIO CATERING PER N. 2 EVENTI PRESSO 9 STORMO GRAZZANISE",
+    "cpv": null,
+    "importo": 18900.0,
+    "luogo_istat": "GRAZZANISE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/a4d6766d4bc852a1",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "TRADIZIONE SCALA SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/a4d6766d4bc852a1",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d63fdf1a-394a-401b-b480-c971bf766b57",
+  "regione": "Campania",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "motivo": "Solo catering per due eventi, servizio pasti escluso."
+  }
+ },
+ {
+  "id": "anac-19c9b960-bf47-4f34-87fb-d05575e2ad04",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "ALLESTIMENTO LUMINARIE FESTIVITA' NATALIZIE COMUNE DI RIGNANO GARGANICO",
+  "descrizione": "ALLESTIMENTO LUMINARIE FESTIVITA' NATALIZIE COMUNE DI RIGNANO GARGANICO",
+  "ente": "CUC GARGANO SUD",
+  "pubblicato": "2026-12-17T07:00:00.293+00:00",
+  "scadenza": null,
+  "importo": 7377.05,
+  "cig": [
+   "BE431FCD5A"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "RIGNANO GARGANICO"
+  ],
+  "aggiudicatari": [
+   "GS LUMINARIE ED EVENTI SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE431FCD5A",
+    "descrizione": "ALLESTIMENTO LUMINARIE FESTIVITA' NATALIZIE COMUNE DI RIGNANO GARGANICO ",
+    "cpv": null,
+    "importo": 7377.05,
+    "luogo_istat": "RIGNANO GARGANICO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://suagarganosud.traspare.com/announcements/1657",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "GS LUMINARIE ED EVENTI SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://suagarganosud.traspare.com/announcements/1657",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/19c9b960-bf47-4f34-87fb-d05575e2ad04",
+  "regione": "Puglia",
+  "segnali": [
+   "natal",
+   "allestiment",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Sola fornitura e allestimento di luminarie, escluso dal profilo."
+  }
+ },
+ {
+  "id": "anac-d2f4edbd-cf94-4d5f-ac3a-51d4487faf30",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio di catering in occasione degli auguri di Natale 2026 del Presidente del Consiglio di Stato",
+  "descrizione": "Servizio di catering in occasione degli auguri di Natale 2026 del Presidente del Consiglio di Stato",
+  "ente": "CONSIGLIO DI STATO",
+  "pubblicato": "2026-12-17T07:00:00.186+00:00",
+  "scadenza": null,
+  "importo": 5700.0,
+  "cig": [
+   "BE516B5CD1"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "BAR FORTINI ANGELO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE516B5CD1",
+    "descrizione": "Servizio di catering in occasione degli auguri di Natale 2026 del Presidente del Consiglio di Stato",
+    "cpv": null,
+    "importo": 5700.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/07b07071fc466b0b",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "BAR FORTINI ANGELO"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/07b07071fc466b0b",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d2f4edbd-cf94-4d5f-ac3a-51d4487faf30",
+  "regione": "Lazio",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "motivo": "Solo servizio di catering per auguri natalizi, nessuna organizzazione evento"
+  }
+ },
+ {
+  "id": "anac-77a53577-cef4-46f3-8405-f19a9d38cb8b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Cena conviviale Natalizio",
+  "descrizione": "Cena conviviale Natalizio",
+  "ente": "ENTE NAZIONALE PREVIDENZA E ASSISTENZA PER I CONSULENTI DEL LAVORO - E.N.P.A.C.L. -",
+  "pubblicato": "2026-12-17T07:00:00.869+00:00",
+  "scadenza": null,
+  "importo": 19000.0,
+  "cig": [
+   "BD92759014"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "Bar Banqueting S.r.l"
+  ],
+  "lotti": [
+   {
+    "cig": "BD92759014",
+    "descrizione": "Cena conviviale Natalizio",
+    "cpv": null,
+    "importo": 19000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://adepp-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G12484",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Bar Banqueting S.r.l"
+    ]
+   }
+  ],
+  "link_documenti": "https://adepp-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G12484",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/77a53577-cef4-46f3-8405-f19a9d38cb8b",
+  "regione": "Lazio",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "motivo": "Cena conviviale senza indicazione di organizzazione evento: servizio pasti"
+  }
+ },
+ {
+  "id": "anac-87c9c24d-2b90-40bf-8d59-f39e51cc250b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "[DUP]Acquisto buoni virtuali per i dipendenti come omaggio natalizio",
+  "descrizione": "[DUP]Acquisto buoni virtuali per i dipendenti come omaggio natalizio",
+  "ente": "PESCARA MULTISERVICE S.R.L.",
+  "pubblicato": "2026-12-17T07:00:00.681+00:00",
+  "scadenza": null,
+  "importo": 26267.0,
+  "cig": [
+   "BE55FFE6E4"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "PESCARA"
+  ],
+  "aggiudicatari": [
+   "360 welfare srl"
+  ],
+  "lotti": [
+   {
+    "cig": "BE55FFE6E4",
+    "descrizione": "Acquisto buoni virtuali per i dipendenti come omaggio natalizio",
+    "cpv": null,
+    "importo": 26267.0,
+    "luogo_istat": "PESCARA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://pescaramultiservice.acquistitelematici.it/tender-esiti/dettaglio/129",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "360 welfare srl"
+    ]
+   }
+  ],
+  "link_documenti": "https://pescaramultiservice.acquistitelematici.it/tender-esiti/dettaglio/129",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/87c9c24d-2b90-40bf-8d59-f39e51cc250b",
+  "regione": "Abruzzo",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 2,
+   "motivo": "Acquisto buoni virtuali come omaggio ai dipendenti: fornitura non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-47875b0a-0368-4836-8c37-3dc0b422125b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "servizio organizzazione soggiorno sociale natalizio ultrasessantacinquenni residenti a San Cipriano d'Aversa",
+  "descrizione": "servizio organizzazione soggiorno sociale natalizio ultrasessantacinquenni residenti a San Cipriano d'Aversa",
+  "ente": "COMUNE DI SAN CIPRIANO D'AVERSA",
+  "pubblicato": "2026-12-17T07:00:00.395+00:00",
+  "scadenza": null,
+  "importo": 14350.0,
+  "cig": [
+   "BE54A95BD2"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "SAN CIPRIANO D'AVERSA"
+  ],
+  "aggiudicatari": [
+   "OHANA TRAVEL SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE54A95BD2",
+    "descrizione": "servizio organizzazione soggiorno sociale natalizio ultrasessantacinquenni residenti a San Cipriano d'Aversa",
+    "cpv": null,
+    "importo": 14350.0,
+    "luogo_istat": "SAN CIPRIANO D'AVERSA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/58caedf2a544b7bd",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "OHANA TRAVEL SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/58caedf2a544b7bd",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/47875b0a-0368-4836-8c37-3dc0b422125b",
+  "regione": "Campania",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "motivo": "Soggiorno sociale per anziani: servizio socio-assistenziale, non organizzazione evento"
+  }
+ },
+ {
+  "id": "anac-a6386a14-84ad-4acd-bac0-33177e2d9f27",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "noleggio luminarie natalizie",
+  "descrizione": "noleggio luminarie natalizie",
+  "ente": "COMUNE DI PETTORANELLO DI MOLISE",
+  "pubblicato": "2026-12-17T07:00:00.964+00:00",
+  "scadenza": null,
+  "importo": 9999.0,
+  "cig": [
+   "BE536F8C5C"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "PETTORANELLO DEL MOLISE"
+  ],
+  "aggiudicatari": [
+   "LUMINARIE C.V. DI CICCHINO VINCENZO SOCIETA' A RESPONSABILITA' LI MITATA"
+  ],
+  "lotti": [
+   {
+    "cig": "BE536F8C5C",
+    "descrizione": "noleggio luminarie natalizie",
+    "cpv": null,
+    "importo": 9999.0,
+    "luogo_istat": "PETTORANELLO DEL MOLISE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ef7fa45de50e631f",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "LUMINARIE C.V. DI CICCHINO VINCENZO SOCIETA' A RESPONSABILITA' LI MITATA"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ef7fa45de50e631f",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a6386a14-84ad-4acd-bac0-33177e2d9f27",
+  "regione": "Molise",
+  "segnali": [
+   "natal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Solo noleggio luminarie natalizie senza eventi o spettacoli associati"
+  }
+ },
+ {
+  "id": "anac-de74c774-96bb-4031-b0f8-36d06f268cad",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "POC MOLISE 2014-2020 - ASSE 5 AMBIENTE, CULTURA E TURISMO - INIZIATIVE DI PROMOZIONE TERRITORIALE. AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, DELLA FORNITURA DI N. 21 LUMINARIE NATALIZIE ARTISTICHE. IMPEGNO DI SPESA. CUP: D54J26001400002.",
+  "descrizione": "POC MOLISE 2014-2020 - ASSE 5 AMBIENTE, CULTURA E TURISMO - INIZIATIVE DI PROMOZIONE TERRITORIALE. AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, DELLA FORNITURA DI N. 21 LUMINARIE NATALIZIE ARTISTICHE. IMPEGNO DI SPESA. CUP: D54J26001400002.",
+  "ente": "COMUNE DI MACCHIA VALFORTORE",
+  "pubblicato": "2026-12-17T07:00:00.897+00:00",
+  "scadenza": null,
+  "importo": 8550.0,
+  "cig": [
+   "BE569E52D8"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "MACCHIA VALFORTORE"
+  ],
+  "aggiudicatari": [
+   "META LUX S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE569E52D8",
+    "descrizione": "POC MOLISE 2014-2020 - ASSE 5 AMBIENTE, CULTURA E TURISMO - INIZIATIVE DI PROMOZIONE TERRITORIALE. AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, DELLA FORNITURA DI N. 21 LUMINARIE NATALIZIE ARTISTICHE. IMPEGNO DI SPESA. CUP: D54J26001400002.",
+    "cpv": null,
+    "importo": 8550.0,
+    "luogo_istat": "MACCHIA VALFORTORE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129160",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "META LUX S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129160",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/de74c774-96bb-4031-b0f8-36d06f268cad",
+  "regione": "Molise",
+  "segnali": [
+   "natal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "motivo": "Sola fornitura di luminarie natalizie artistiche senza eventi"
+  }
+ },
+ {
+  "id": "anac-e21f7f74-8e0a-4782-8f86-2e5f9f0ec139",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "NOLEGGIO DI LUMINARIE NATALIZIE E  ALLESTIMENTI LUMINOSI DECORATIVI, COMPRENSIVO DEL SERVIZIO DI MONTAGGIO  E SMONTAGGIO",
+  "descrizione": "NOLEGGIO DI LUMINARIE NATALIZIE E  ALLESTIMENTI LUMINOSI DECORATIVI, COMPRENSIVO DEL SERVIZIO DI MONTAGGIO  E SMONTAGGIO",
+  "ente": "COMUNE DI PROCIDA",
+  "pubblicato": "2026-12-17T07:00:00.717+00:00",
+  "scadenza": null,
+  "importo": 14754.1,
+  "cig": [
+   "BDFF8B944D"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "PROCIDA"
+  ],
+  "aggiudicatari": [
+   "SOCIETA ACQUA PROCIDA S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDFF8B944D",
+    "descrizione": " NOLEGGIO DI LUMINARIE NATALIZIE E  ALLESTIMENTI LUMINOSI DECORATIVI, COMPRENSIVO DEL SERVIZIO DI MONTAGGIO  E SMONTAGGIO",
+    "cpv": null,
+    "importo": 14754.1,
+    "luogo_istat": "PROCIDA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://procida.traspare.com/announcements/124",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "SOCIETA ACQUA PROCIDA S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://procida.traspare.com/announcements/124",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/e21f7f74-8e0a-4782-8f86-2e5f9f0ec139",
+  "regione": "Campania",
+  "segnali": [
+   "natal",
+   "allestiment",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Solo noleggio e montaggio luminarie natalizie senza eventi o animazione"
+  }
+ },
+ {
+  "id": "anac-24feb4c3-700e-4db8-b083-41d65e2ba555",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "AD2_26",
+  "titolo": "FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA “LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027” CUP D89I26002280005.",
+  "descrizione": "FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA “LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027” CUP D89I26002280005.",
+  "ente": "COMUNE DI PIEDIMONTE MATESE",
+  "pubblicato": "2026-12-17T07:00:00.526+00:00",
+  "scadenza": null,
+  "importo": 10600.0,
+  "cig": [
+   "BE529E632A"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "PIEDIMONTE MATESE"
+  ],
+  "aggiudicatari": [
+   "FRANZINI AMERICO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE529E632A",
+    "descrizione": "FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA “LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027” CUP D89I26002280005.",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 10600.0,
+    "luogo_istat": "PIEDIMONTE MATESE",
+    "luogo_nuts": "Caserta",
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/25d78c5ed3a36b3a",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "FRANZINI AMERICO"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/25d78c5ed3a36b3a",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/24feb4c3-700e-4db8-b083-41d65e2ba555",
+  "regione": "Campania",
+  "segnali": [
+   "event",
+   "natal",
+   "luminari",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "motivo": "Sola fornitura e installazione luminarie; CPV eventi non corrisponde al contenuto"
+  }
+ },
+ {
+  "id": "anac-369aca39-267a-4507-ab23-3907830be248",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "(POC) Molise 2014-2020 – Asse 5 “Ambiente, Cultura e Turismo” – Affidamento della fornitura e dei servizi di allestimento, installazione, manutenzione e smontaggio di luminarie natalizie e materiale decorativo.",
+  "descrizione": "(POC) Molise 2014-2020 – Asse 5 “Ambiente, Cultura e Turismo” – Affidamento della fornitura e dei servizi di allestimento, installazione, manutenzione e smontaggio di luminarie natalizie e materiale decorativo.",
+  "ente": "COMUNE DI DURONIA",
+  "pubblicato": "2026-12-17T07:00:00.511+00:00",
+  "scadenza": null,
+  "importo": 16393.44,
+  "cig": [
+   "BE55A8B7B3"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "DURONIA"
+  ],
+  "aggiudicatari": [
+   "Ditta individuale"
+  ],
+  "lotti": [
+   {
+    "cig": "BE55A8B7B3",
+    "descrizione": "(POC) Molise 2014-2020 – Asse 5 “Ambiente, Cultura e Turismo” – Affidamento della fornitura e dei servizi di allestimento, installazione, manutenzione e smontaggio di luminarie natalizie e materiale decorativo.",
+    "cpv": null,
+    "importo": 16393.44,
+    "luogo_istat": "DURONIA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://duronia.traspare.com/announcements/290",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Ditta individuale"
+    ]
+   }
+  ],
+  "link_documenti": "https://duronia.traspare.com/announcements/290",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/369aca39-267a-4507-ab23-3907830be248",
+  "regione": "Molise",
+  "segnali": [
+   "natal",
+   "allestiment",
+   "luminari",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Fornitura e installazione di luminarie natalizie e materiale decorativo: solo luci"
+  }
+ },
+ {
+  "id": "anac-447ac4a3-635d-4dfb-ac04-5bd08da4692a",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "SERVIZIO DI ALLESTIMENTO DELLE LUMINARIE NATALIZIE NELLE AREE DEL TERRITORIO COMUNALE",
+  "descrizione": "SERVIZIO DI ALLESTIMENTO DELLE LUMINARIE NATALIZIE NELLE AREE DEL TERRITORIO COMUNALE",
+  "ente": "COMUNE DI ACRI",
+  "pubblicato": "2026-12-17T07:00:00.441+00:00",
+  "scadenza": null,
+  "importo": 20480.0,
+  "cig": [
+   "BE55105BCB"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ACRI"
+  ],
+  "aggiudicatari": [
+   "ILLUMINAL ART SRLS"
+  ],
+  "lotti": [
+   {
+    "cig": "BE55105BCB",
+    "descrizione": "SERVIZIO DI ALLESTIMENTO DELLE LUMINARIE NATALIZIE NELLE AREE DEL TERRITORIO COMUNALE",
+    "cpv": null,
+    "importo": 20480.0,
+    "luogo_istat": "ACRI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4c5366b5432d52bc",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "ILLUMINAL ART SRLS"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4c5366b5432d52bc",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/447ac4a3-635d-4dfb-ac04-5bd08da4692a",
+  "regione": "Calabria",
+  "segnali": [
+   "natal",
+   "allestiment",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "motivo": "Solo allestimento di luminarie natalizie sul territorio comunale"
+  }
+ },
+ {
+  "id": "anac-dcd4142d-43ee-4081-9212-c70095f4bcc6",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Ideazione, realizzazione ed installazione luminarie natalizie anno 2026",
+  "descrizione": "Ideazione, realizzazione ed installazione luminarie natalizie anno 2026",
+  "ente": "COMUNE MONTEFALCONE NEL SANNIO",
+  "pubblicato": "2026-12-17T07:00:00.382+00:00",
+  "scadenza": null,
+  "importo": 8900.0,
+  "cig": [
+   "BE542AA319"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "MONTEFALCONE NEL SANNIO"
+  ],
+  "aggiudicatari": [
+   "VENDITTI LUMINARIE S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE542AA319",
+    "descrizione": "Ideazione, realizzazione ed installazione luminarie natalizie anno 2026",
+    "cpv": null,
+    "importo": 8900.0,
+    "luogo_istat": "MONTEFALCONE NEL SANNIO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128608",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "VENDITTI LUMINARIE S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128608",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/dcd4142d-43ee-4081-9212-c70095f4bcc6",
+  "regione": "Molise",
+  "segnali": [
+   "natal",
+   "luminari",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "motivo": "Ideazione e installazione di sole luminarie natalizie senza eventi"
+  }
+ },
+ {
+  "id": "anac-51b6b486-8778-4d0f-a371-2066275412f0",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Organizzazione e realizzazione di attività ricreative e di socializzazione in occasione delle festività natalizie all’interno delle otto CSAQ-Case Sociali delle Persone Anziane e del Quartiere del Municipio Roma XIII Aurelio.",
+  "descrizione": "Organizzazione e realizzazione di attività ricreative e di socializzazione in occasione delle festività natalizie all’interno delle otto CSAQ-Case Sociali delle Persone Anziane e del Quartiere del Municipio Roma XIII Aurelio.",
+  "ente": "ROMA CAPITALE",
+  "pubblicato": "2026-12-17T07:00:00.246+00:00",
+  "scadenza": null,
+  "importo": 12704.91,
+  "cig": [
+   "BE52E36237"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "Eureka società cooperativa sociale"
+  ],
+  "lotti": [
+   {
+    "cig": "BE52E36237",
+    "descrizione": "Organizzazione e realizzazione di attività ricreative e di socializzazione in occasione delle festività natalizie all’interno delle otto CSAQ-Case Sociali delle Persone Anziane e del Quartiere del Municipio Roma XIII Aurelio.",
+    "cpv": null,
+    "importo": 12704.91,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/67638",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Eureka società cooperativa sociale"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/67638",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/51b6b486-8778-4d0f-a371-2066275412f0",
+  "regione": "Lazio",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 40,
+   "motivo": "Attivita ricreative e socializzazione per anziani: assimilabile ad animazione socio-educativa"
+  }
+ },
+ {
+  "id": "anac-50c6c12d-5937-4d4e-8835-a0e5b1186f2b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "SERVIZIO DI PROGETTAZIONE E  INSTALLAZIONE DI LUMINARIE NATALIZIE NEL MUNICIPIO ROMA VI DELLE TORRI",
+  "descrizione": "SERVIZIO DI PROGETTAZIONE E  INSTALLAZIONE DI LUMINARIE NATALIZIE NEL MUNICIPIO ROMA VI DELLE TORRI",
+  "ente": "ROMA CAPITALE",
+  "pubblicato": "2026-12-17T07:00:00.214+00:00",
+  "scadenza": null,
+  "importo": 9836.07,
+  "cig": [
+   "BE536DF7BC"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "KOLOR EVENTS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
+  ],
+  "lotti": [
+   {
+    "cig": "BE536DF7BC",
+    "descrizione": "SERVIZIO DI PROGETTAZIONE E  INSTALLAZIONE DI LUMINARIE NATALIZIE NEL MUNICIPIO ROMA VI DELLE TORRI",
+    "cpv": null,
+    "importo": 9836.07,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.comune.roma.it/web/it/amministrazione-trasparente-atti-relativi-alle-procedure-per-laffidamento-di-appalti-pubblici.page",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "KOLOR EVENTS SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.comune.roma.it/web/it/amministrazione-trasparente-atti-relativi-alle-procedure-per-laffidamento-di-appalti-pubblici.page",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/50c6c12d-5937-4d4e-8835-a0e5b1186f2b",
+  "regione": "Lazio",
+  "segnali": [
+   "natal",
+   "luminari",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Progettazione e installazione di luminarie natalizie: solo luci, nessun evento"
+  }
+ },
+ {
+  "id": "anac-b0191851-c88b-4bb7-a247-96e58a10f3a8",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Piantumazione di piantine fiorite sul territorio comunale per le festività natalizie 2026",
+  "descrizione": "Piantumazione di piantine fiorite sul territorio comunale per le festività natalizie 2026",
+  "ente": "COMUNE DI POSITANO",
+  "pubblicato": "2026-12-17T07:00:00.168+00:00",
+  "scadenza": null,
+  "importo": 8050.0,
+  "cig": [
+   "BE542B8EA3"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "POSITANO"
+  ],
+  "aggiudicatari": [
+   "POSAFLORABIO DI RIANNA MARCO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE542B8EA3",
+    "descrizione": "Piantumazione di piantine fiorite sul territorio comunale per le festività natalizie 2026",
+    "cpv": null,
+    "importo": 8050.0,
+    "luogo_istat": "POSITANO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/faa47f7538ed8b79",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "POSAFLORABIO DI RIANNA MARCO"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/faa47f7538ed8b79",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b0191851-c88b-4bb7-a247-96e58a10f3a8",
+  "regione": "Campania",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 3,
+   "motivo": "Piantumazione di piantine fiorite: fornitura di beni non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-b0e35680-3a2b-4012-9bd6-08e5d1016296",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Acquisto panettoni in occasione delle festività natalizie",
+  "descrizione": "Acquisto panettoni in occasione delle festività natalizie",
+  "ente": "CONSORZIO GENERALE DI BONIFICA DEL BACINO INF. DEL VOLTURNO",
+  "pubblicato": "2026-12-17T07:00:00.011+00:00",
+  "scadenza": null,
+  "importo": 5798.0,
+  "cig": [
+   "BE56CABCBE"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CASERTA"
+  ],
+  "aggiudicatari": [
+   "MARICAN RESORT SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE56CABCBE",
+    "descrizione": "Acquisto panettoni in occasione delle festività natalizie",
+    "cpv": null,
+    "importo": 5798.0,
+    "luogo_istat": "CASERTA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.consbiv.it",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "MARICAN RESORT SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.consbiv.it",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b0e35680-3a2b-4012-9bd6-08e5d1016296",
+  "regione": "Campania",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 2,
+   "motivo": "Acquisto panettoni natalizi: fornitura di beni non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-58586671-70cb-4060-8e6f-4c91a5194ce5",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Omaggi natalizi aziendali",
+  "descrizione": "Omaggi natalizi aziendali",
+  "ente": "ENTE NAZIONALE PREVIDENZA E ASSISTENZA PER I CONSULENTI DEL LAVORO - E.N.P.A.C.L. -",
+  "pubblicato": "2026-12-17T07:00:00.368+00:00",
+  "scadenza": null,
+  "importo": 6889.92,
+  "cig": [
+   "BDF8F96158"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "MASI WINE EXPERIENCE S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BDF8F96158",
+    "descrizione": "Omaggi natalizi aziendali\r\n",
+    "cpv": null,
+    "importo": 6889.92,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://adepp-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G12673",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "MASI WINE EXPERIENCE S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://adepp-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G12673",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/58586671-70cb-4060-8e6f-4c91a5194ce5",
+  "regione": "Lazio",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "motivo": "Fornitura di omaggi natalizi aziendali, non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-92d81789-a718-457c-9ae6-d5e2bf21761f",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Servizio catering in occasione scambio auguri natalizi presso il Circolo Ufficiali del 61° Stormo per il 21.12.2026",
+  "descrizione": "Servizio catering in occasione scambio auguri natalizi presso il Circolo Ufficiali del 61° Stormo per il 21.12.2026",
+  "ente": "AERONAUTICA MILITARE 61 STORMO",
+  "pubblicato": "2026-12-17T07:00:00.180+00:00",
+  "scadenza": null,
+  "importo": 2454.55,
+  "cig": [
+   "BE55B8ED6D"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "GALATINA"
+  ],
+  "aggiudicatari": [
+   "BANQUETING VIRIDIS S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE55B8ED6D",
+    "descrizione": "Servizio catering in occasione scambio auguri natalizi presso il Circolo Ufficiali del 61° Stormo per il 21.12.2026",
+    "cpv": null,
+    "importo": 2454.55,
+    "luogo_istat": "GALATINA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/46e953225e467950",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "BANQUETING VIRIDIS S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/46e953225e467950",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/92d81789-a718-457c-9ae6-d5e2bf21761f",
+  "regione": "Puglia",
+  "segnali": [
+   "natal"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "motivo": "Solo servizio catering per scambio auguri, senza organizzazione dell'evento"
+  }
+ },
+ {
+  "id": "anac-8ccff532-540f-4fbe-b3fd-6c821886992e",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "attività di sicurezza, coordinamento, gestione emergenze   capannoni carnevale ,  verifica strutturale ed impiantistica dei carri , controllo aree di lavorazione",
+  "descrizione": "attività di sicurezza, coordinamento, gestione emergenze   capannoni carnevale ,  verifica strutturale ed impiantistica dei carri , controllo aree di lavorazione",
+  "ente": "COMUNE DI MASSAFRA",
+  "pubblicato": "2026-12-17T07:00:00.897+00:00",
+  "scadenza": null,
+  "importo": 27000.0,
+  "cig": [
+   "BD77CC386D"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "MASSAFRA"
+  ],
+  "aggiudicatari": [
+   "DETTOLI LEONARDO"
+  ],
+  "lotti": [
+   {
+    "cig": "BD77CC386D",
+    "descrizione": "attività di sicurezza, coordinamento, gestione emergenze   capannoni carnevale ,  verifica strutturale ed impiantistica dei carri , controllo aree di lavorazione  ",
+    "cpv": null,
+    "importo": 27000.0,
+    "luogo_istat": "MASSAFRA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://massafra.traspare.com/announcements/810",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "DETTOLI LEONARDO"
+    ]
+   }
+  ],
+  "link_documenti": "https://massafra.traspare.com/announcements/810",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8ccff532-540f-4fbe-b3fd-6c821886992e",
+  "regione": "Puglia",
+  "segnali": [
+   "carnevale"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "motivo": "Sicurezza e verifiche tecniche di strutture e carri, non organizzazione evento"
+  }
+ },
+ {
+  "id": "anac-28c551a6-9699-4b80-812f-b5d238e425d1",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Fornitura Subaru Crosstrek allestimento P.L. Torremaggiore",
+  "descrizione": "Fornitura Subaru Crosstrek allestimento P.L. Torremaggiore",
+  "ente": "COMUNE DI TORREMAGGIORE",
+  "pubblicato": "2026-12-17T07:00:00.994+00:00",
+  "scadenza": null,
+  "importo": 35890.78,
+  "cig": [
+   "BE54CB089F"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "TORREMAGGIORE"
+  ],
+  "aggiudicatari": [
+   "SUBARU ITALIA SPA"
+  ],
+  "lotti": [
+   {
+    "cig": "BE54CB089F",
+    "descrizione": "Fornitura Subaru Crosstrek allestimento P.L. Torremaggiore",
+    "cpv": null,
+    "importo": 35890.78,
+    "luogo_istat": "TORREMAGGIORE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "SUBARU ITALIA SPA"
+    ]
+   }
+  ],
+  "link_documenti": "https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/28c551a6-9699-4b80-812f-b5d238e425d1",
+  "regione": "Puglia",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 3,
+   "motivo": "Fornitura di veicolo con allestimento, non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-8e962e83-21ad-42ad-9e3a-dbd98e083d90",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Fornitura materiali e posa in opera per allestimento vasi urbani sul territorio comunale. Decisione a contrarre e affidamento diretto ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs. 31 marzo 2023, n. 36, in favore dell’Azienda Florovivaistica De Iaco Alessandro da Alliste (LE)",
+  "descrizione": "Fornitura materiali e posa in opera per allestimento vasi urbani sul territorio comunale. Decisione a contrarre e affidamento diretto ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs. 31 marzo 2023, n. 36, in favore dell’Azienda Florovivaistica De Iaco Alessandro da Alliste (LE)",
+  "ente": "COMUNE DI ALLISTE",
+  "pubblicato": "2026-12-17T07:00:00.965+00:00",
+  "scadenza": null,
+  "importo": 5327.87,
+  "cig": [
+   "BE55A0591E"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ALLISTE"
+  ],
+  "aggiudicatari": [
+   "DE IACO ALESSANDRO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE55A0591E",
+    "descrizione": "Fornitura materiali e posa in opera per allestimento vasi urbani sul territorio comunale. Decisione a contrarre e affidamento diretto ai sensi dell’art. 50, comma 1, lett. b) del D. Lgs. 31 marzo 2023, n. 36, in favore dell’Azienda Florovivaistica De Iaco Alessandro da Alliste (LE)",
+    "cpv": null,
+    "importo": 5327.87,
+    "luogo_istat": "ALLISTE",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://alliste.tuttogare.it/gare/dettaglio.php?codice=394",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "DE IACO ALESSANDRO"
+    ]
+   }
+  ],
+  "link_documenti": "https://alliste.tuttogare.it/gare/dettaglio.php?codice=394",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8e962e83-21ad-42ad-9e3a-dbd98e083d90",
+  "regione": "Puglia",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "motivo": "Fornitura e posa di vasi urbani florovivaistici, arredo urbano"
+  }
+ },
+ {
+  "id": "anac-1367d0ea-5123-476b-8a56-b85c7bb3c552",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Acquisto strumentazione laboratorio per allestimento stanza cellule",
+  "descrizione": "Acquisto strumentazione laboratorio per allestimento stanza cellule",
+  "ente": "UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA'",
+  "pubblicato": "2026-12-17T07:00:00.857+00:00",
+  "scadenza": null,
+  "importo": 36040.0,
+  "cig": [
+   "BE5103A3C7"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "MICRO LAB EQUIPMENT SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE5103A3C7",
+    "descrizione": "Acquisto strumentazione laboratorio per allestimento stanza cellule",
+    "cpv": null,
+    "importo": 36040.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4ee97bf1f9828566",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "MICRO LAB EQUIPMENT SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4ee97bf1f9828566",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1367d0ea-5123-476b-8a56-b85c7bb3c552",
+  "regione": "Lazio",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 2,
+   "motivo": "Acquisto strumentazione di laboratorio, non legata a eventi"
+  }
+ },
+ {
+  "id": "anac-9518f9af-afd6-46ab-b055-243364cb393f",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Fornitura con posa in opera (inclusi progettazione, sviluppo, realizzazione, programmazione, taratura, collaudo, formazione, trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell'ambito dell'intervento “Basilicata Medievale” (lotto funzionale del progetto “Fantastico Medioevo”).",
+  "descrizione": "Fornitura con posa in opera (inclusi progettazione, sviluppo, realizzazione, programmazione, taratura, collaudo, formazione, trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell'ambito dell'intervento “Basilicata Medievale” (lotto funzionale del progetto “Fantastico Medioevo”).",
+  "ente": "FONDAZIONE DI PARTECIPAZIONE MATERA - BASILICATA 2019",
+  "pubblicato": "2026-12-17T07:00:00.750+00:00",
+  "scadenza": null,
+  "importo": 105525.0,
+  "cig": [
+   "BE57446378"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "MATERA"
+  ],
+  "aggiudicatari": [
+   "VIDEOSOUND SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE57446378",
+    "descrizione": "Fornitura con posa in opera (inclusi progettazione, sviluppo, realizzazione, programmazione, taratura, collaudo, formazione, trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell'ambito dell'intervento “Basilicata Medievale” (lotto funzionale del progetto “Fantastico Medioevo”).",
+    "cpv": null,
+    "importo": 105525.0,
+    "luogo_istat": "MATERA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/797cbc54dd886778",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "VIDEOSOUND SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/797cbc54dd886778",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9518f9af-afd6-46ab-b055-243364cb393f",
+  "regione": "Basilicata",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "motivo": "Allestimenti museali permanenti, non riconducibili a eventi"
+  }
+ },
+ {
+  "id": "anac-3542ff48-b7fa-4bc8-a111-aa84851ce4c8",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Implementazione degli allestimenti e degli arredi nell’immobile destinato a biblioteca.",
+  "descrizione": "Implementazione degli allestimenti e degli arredi nell’immobile destinato a biblioteca.",
+  "ente": "COMUNE DI CAMPAGNANO DI ROMA",
+  "pubblicato": "2026-12-17T07:00:00.675+00:00",
+  "scadenza": null,
+  "importo": 21300.0,
+  "cig": [
+   "BE5140CAD7"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CAMPAGNANO DI ROMA"
+  ],
+  "aggiudicatari": [
+   "DUENOVECINQUESETTE S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE5140CAD7",
+    "descrizione": "Implementazione degli allestimenti e degli arredi nell’immobile destinato a biblioteca.",
+    "cpv": null,
+    "importo": 21300.0,
+    "luogo_istat": "CAMPAGNANO DI ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/fa220a31ab8fc363",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "DUENOVECINQUESETTE S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/fa220a31ab8fc363",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3542ff48-b7fa-4bc8-a111-aa84851ce4c8",
+  "regione": "Lazio",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 3,
+   "motivo": "Allestimento e arredi di biblioteca, non legati a eventi"
+  }
+ },
+ {
+  "id": "anac-d5661ca1-dd0f-48c5-a0f3-cabad40ba875",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento diretto del Servizio di “FORNITURA CON POSA IN OPERA DI ALLESTIMENTI PER PALAZZO MASSIMO” - Programmazione finanziata ai sensi del Bilancio di Previsione (Annualità 2026)",
+  "descrizione": "Affidamento diretto del Servizio di “FORNITURA CON POSA IN OPERA DI ALLESTIMENTI PER PALAZZO MASSIMO” - Programmazione finanziata ai sensi del Bilancio di Previsione (Annualità 2026)",
+  "ente": "MUSEO NAZIONALE ROMANO - MINISTERO DELLA CULTURA",
+  "pubblicato": "2026-12-17T07:00:00.260+00:00",
+  "scadenza": null,
+  "importo": 17100.0,
+  "cig": [
+   "BE56CF8C49"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "TENSOCIELO- UNIPERSONALE  S.R.L."
+  ],
+  "lotti": [
+   {
+    "cig": "BE56CF8C49",
+    "descrizione": "Affidamento diretto del Servizio di “FORNITURA CON POSA IN OPERA DI ALLESTIMENTI PER PALAZZO MASSIMO” - Programmazione finanziata ai sensi del Bilancio di Previsione (Annualità 2026)",
+    "cpv": null,
+    "importo": 17100.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9aedd6f910d5ee48",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "TENSOCIELO- UNIPERSONALE  S.R.L."
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9aedd6f910d5ee48",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d5661ca1-dd0f-48c5-a0f3-cabad40ba875",
+  "regione": "Lazio",
+  "segnali": [
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "motivo": "Fornitura e posa allestimenti permanenti di museo, non eventi"
+  }
+ },
+ {
+  "id": "anac-eb283498-5c22-4a7e-b06d-c962b9a1afce",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Rassegna Stampa 2027",
+  "descrizione": "Rassegna Stampa 2027",
+  "ente": "MINISTERO DELL'ISTRUZIONE",
+  "pubblicato": "2026-12-17T07:00:00.856+00:00",
+  "scadenza": null,
+  "importo": 63000.0,
+  "cig": [
+   "BE56AA9496"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "MEDIA PRESS SRL UNIPERSONALE"
+  ],
+  "lotti": [
+   {
+    "cig": "BE56AA9496",
+    "descrizione": "Rassegna Stampa 2027",
+    "cpv": null,
+    "importo": 63000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1742-del-09-dicembre-2026",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "MEDIA PRESS SRL UNIPERSONALE"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1742-del-09-dicembre-2026",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/eb283498-5c22-4a7e-b06d-c962b9a1afce",
+  "regione": "Lazio",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "motivo": "Servizio di rassegna stampa, monitoraggio media non legato a eventi"
+  }
+ },
+ {
+  "id": "anac-8b030eef-872a-4bb7-989d-b3e5a92851ef",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023, del “Servizio di rassegna stampa telematica per le esigenze del Policlinico Tor Vergata per un periodo di tre anni”",
+  "descrizione": "Affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023, del “Servizio di rassegna stampa telematica per le esigenze del Policlinico Tor Vergata per un periodo di tre anni”",
+  "ente": "A.O.U. POLICLINICO TOR VERGATA",
+  "pubblicato": "2026-12-17T07:00:00.574+00:00",
+  "scadenza": null,
+  "importo": 26850.0,
+  "cig": [
+   "BE5483FE55"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "MIMESI SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE5483FE55",
+    "descrizione": "Affidamento diretto, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023, del “Servizio di rassegna stampa telematica per le esigenze del Policlinico Tor Vergata per un periodo di tre anni”",
+    "cpv": null,
+    "importo": 26850.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://dati.anticorruzione.it/superset/dashboard/appalti/",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "MIMESI SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://dati.anticorruzione.it/superset/dashboard/appalti/",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8b030eef-872a-4bb7-989d-b3e5a92851ef",
+  "regione": "Lazio",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 3,
+   "motivo": "Servizio di rassegna stampa telematica, non legato a eventi"
+  }
+ },
+ {
+  "id": "anac-9fbec8b5-2e79-457e-aa4e-21d3bf46d581",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Acquisto delle luminarie decorative ed artistiche. POC Molise 2014-2020 – Asse 5 «Ambiente, Cultura e Turismo» .",
+  "descrizione": "Acquisto delle luminarie decorative ed artistiche. POC Molise 2014-2020 – Asse 5 «Ambiente, Cultura e Turismo» .",
+  "ente": "COMUNE DI CASTELMAURO",
+  "pubblicato": "2026-12-17T07:00:00.413+00:00",
+  "scadenza": null,
+  "importo": 9000.0,
+  "cig": [
+   "BE5698539F"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CASTELMAURO"
+  ],
+  "aggiudicatari": [
+   "MR DI MOLINARO ROBERTO"
+  ],
+  "lotti": [
+   {
+    "cig": "BE5698539F",
+    "descrizione": "Acquisto delle luminarie decorative ed artistiche. POC Molise 2014-2020 – Asse 5 «Ambiente, Cultura e Turismo» .",
+    "cpv": null,
+    "importo": 9000.0,
+    "luogo_istat": "CASTELMAURO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129161",
+    "natura": "Forniture",
+    "aggiudicatari": [
+     "MR DI MOLINARO ROBERTO"
+    ]
+   }
+  ],
+  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129161",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9fbec8b5-2e79-457e-aa4e-21d3bf46d581",
+  "regione": "Molise",
+  "segnali": [
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "motivo": "Sola acquisto di luminarie decorative, senza eventi o animazione"
+  }
+ },
+ {
+  "id": "anac-613b181c-0d3c-47e3-9b1f-938702d13c22",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "l’acquisizione dei servizi catering e noleggio sala per l’organizzazione dell’evento “Vinitaly Asia Roadshow 2026 - Thailand”, nell’ambito dell’iniziativa: T1 INCOMING A VINITALY 2026 E AZIONI COLLATERALI - INTEGRAZIONE VERONA ITALIA DAL 10/12/2025 A",
+  "descrizione": "l’acquisizione dei servizi catering e noleggio sala per l’organizzazione dell’evento “Vinitaly Asia Roadshow 2026 - Thailand”, nell’ambito dell’iniziativa: T1 INCOMING A VINITALY 2026 E AZIONI COLLATERALI - INTEGRAZIONE VERONA ITALIA DAL 10/12/2025 A",
+  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
+  "pubblicato": "2026-12-17T07:00:00.122+00:00",
+  "scadenza": null,
+  "importo": 9310.0,
+  "cig": [
+   "BDF05C45B6"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [
+   "TIANG CHIRATHIVAT REAL ESTATE CO., LTD. (Branch 11)"
+  ],
+  "lotti": [
+   {
+    "cig": "BDF05C45B6",
+    "descrizione": "l’acquisizione dei servizi catering e noleggio sala per l’organizzazione dell’evento “Vinitaly Asia Roadshow 2026 - Thailand”, nell’ambito dell’iniziativa: T1 INCOMING A VINITALY 2026 E AZIONI COLLATERALI - INTEGRAZIONE VERONA ITALIA DAL 10/12/2025 A",
+    "cpv": null,
+    "importo": 9310.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://ice.traspare.com/announcements/18652",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "TIANG CHIRATHIVAT REAL ESTATE CO., LTD. (Branch 11)"
+    ]
+   }
+  ],
+  "link_documenti": "https://ice.traspare.com/announcements/18652",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/613b181c-0d3c-47e3-9b1f-938702d13c22",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "motivo": "Oggetto principale catering e noleggio sala, esclusi dal profilo; organizzazione evento non acquisita"
   }
  },
  {
@@ -8333,1971 +10276,6 @@
    "categoria": "nessuna",
    "punteggio": 15,
    "motivo": "Sola fornitura e posa di luminarie natalizie, senza eventi o animazione."
-  }
- },
- {
-  "id": "anac-296a741e-9b62-416d-a1df-56a9f1ea83dc",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Richiesta di offerta tramite la piattaforma TuttoGare – Campagna Natale 2026",
-  "descrizione": "Richiesta di offerta tramite la piattaforma TuttoGare – Campagna Natale 2026",
-  "ente": "IN LIGURIA AGENZIA REGIONALE PROMOZIONE TURISTICA DELLA LIGURIA",
-  "pubblicato": "2026-12-11T07:00:00.120+00:00",
-  "scadenza": null,
-  "importo": 10000.0,
-  "cig": [
-   "BE3A949E90"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Sport Network Srl"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3A949E90",
-    "descrizione": "Richiesta di offerta tramite la piattaforma TuttoGare – Campagna Natale 2026",
-    "cpv": null,
-    "importo": 10000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://agenziainliguria.tuttogare.it/gare/dettaglio.php?codice=870",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Sport Network Srl"
-    ]
-   }
-  ],
-  "link_documenti": "https://agenziainliguria.tuttogare.it/gare/dettaglio.php?codice=870",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/296a741e-9b62-416d-a1df-56a9f1ea83dc",
-  "regione": "Lazio",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 30,
-   "motivo": "Campagna promozionale generica, senza evidenza di eventi o attivita esperienziali."
-  }
- },
- {
-  "id": "anac-1dc238cf-0d2d-4581-9c05-3eb39d6dfe32",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "cena natale casale Tor di Quinto",
-  "descrizione": "cena natale casale Tor di Quinto",
-  "ente": "FEDERAZIONE ITALIANA DELL'ATLETICA LEGGERA",
-  "pubblicato": "2026-12-11T07:00:00.033+00:00",
-  "scadenza": null,
-  "importo": 5500.0,
-  "cig": [
-   "BE3829E5A9"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "casale tor di quinto"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3829E5A9",
-    "descrizione": "cena natale casale Tor di Quinto",
-    "cpv": null,
-    "importo": 5500.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://fidal.acquistitelematici.it/tender-esiti/dettaglio/5817",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "casale tor di quinto"
-    ]
-   }
-  ],
-  "link_documenti": "https://fidal.acquistitelematici.it/tender-esiti/dettaglio/5817",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1dc238cf-0d2d-4581-9c05-3eb39d6dfe32",
-  "regione": "Lazio",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Solo cena natalizia, servizio di catering senza organizzazione evento."
-  }
- },
- {
-  "id": "anac-71699cce-9989-4896-a22f-548277685c1d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Sponsorizzazione allestimento Giardino di Natale (piante ornamentali e alberi ecologici, proiezioni natalizie) in Piazza del Ferrarese",
-  "descrizione": "Sponsorizzazione allestimento Giardino di Natale (piante ornamentali e alberi ecologici, proiezioni natalizie) in Piazza del Ferrarese",
-  "ente": "COMUNE DI BARI",
-  "pubblicato": "2026-12-11T07:00:00.028+00:00",
-  "scadenza": null,
-  "importo": 8000.0,
-  "cig": [
-   "BE357D789B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "GAROFOLI"
-  ],
-  "lotti": [
-   {
-    "cig": "BE357D789B",
-    "descrizione": "Sponsorizzazione allestimento Giardino di Natale (piante ornamentali e alberi ecologici, proiezioni natalizie) in Piazza del Ferrarese",
-    "cpv": null,
-    "importo": 8000.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/NATALE 2026 SPONS 7",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "GAROFOLI"
-    ]
-   }
-  ],
-  "link_documenti": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/NATALE 2026 SPONS 7",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/71699cce-9989-4896-a22f-548277685c1d",
-  "regione": "Puglia",
-  "segnali": [
-   "natal",
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 30,
-   "motivo": "Sponsorizzazione di giardino con piante ornamentali, prevalenza non legata a eventi."
-  }
- },
- {
-  "id": "anac-b612dbe7-6607-46ad-a0a6-adb55cfadb5e",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio Assistenza e conduzione laboratori del gusto-show cooking e laboratori didattici per bambini a Rieti e Viterbo nel periodo natalizio - 8 dicembre 2026 - 6 gennaio 2027 - CUP J88H26000430002",
-  "descrizione": "Servizio Assistenza e conduzione laboratori del gusto-show cooking e laboratori didattici per bambini a Rieti e Viterbo nel periodo natalizio - 8 dicembre 2026 - 6 gennaio 2027 - CUP J88H26000430002",
-  "ente": "CAMERA DI COMMERCIO INDUSTRIA ARTIGIANATO AGRICOLTURA DI RIETI-VITERBO",
-  "pubblicato": "2026-12-11T07:00:00.484+00:00",
-  "scadenza": null,
-  "importo": 20491.8,
-  "cig": [
-   "BE3875CF79"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "VITERBO"
-  ],
-  "aggiudicatari": [
-   "slow food viterbo e tuscia"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3875CF79",
-    "descrizione": "Servizio Assistenza e conduzione laboratori del gusto-show cooking e laboratori didattici per bambini a Rieti e Viterbo nel periodo natalizio - 8 dicembre 2026 - 6 gennaio 2027 - CUP J88H26000430002",
-    "cpv": null,
-    "importo": 20491.8,
-    "luogo_istat": "VITERBO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/1d4657446dc3e7ea",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "slow food viterbo e tuscia"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/1d4657446dc3e7ea",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b612dbe7-6607-46ad-a0a6-adb55cfadb5e",
-  "regione": "Lazio",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "motivo": "Laboratori didattici e show cooking: servizi educativi e laboratoriali."
-  }
- },
- {
-  "id": "anac-d18d856f-6b5f-460c-9871-afb44c9dfcaf",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Noleggio e installazione luminarie natalizie",
-  "descrizione": "Noleggio e installazione luminarie natalizie",
-  "ente": "COMUNE DI PESCHE",
-  "pubblicato": "2026-12-11T07:00:00.947+00:00",
-  "scadenza": null,
-  "importo": 7786.88,
-  "cig": [
-   "BE37371FA5"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "PESCHE"
-  ],
-  "aggiudicatari": [
-   "LUMINARIE DE VINCENZI SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BE37371FA5",
-    "descrizione": "Noleggio e installazione luminarie natalizie",
-    "cpv": null,
-    "importo": 7786.88,
-    "luogo_istat": "PESCHE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/d5ece931b521b9bf",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LUMINARIE DE VINCENZI SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/d5ece931b521b9bf",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d18d856f-6b5f-460c-9871-afb44c9dfcaf",
-  "regione": "Molise",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio e installazione di luminarie, senza eventi."
-  }
- },
- {
-  "id": "anac-82befae2-db11-4b78-8b58-c8b4a36dad14",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie  per le festività natalizie anno 2026.",
-  "descrizione": "affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie  per le festività natalizie anno 2026.",
-  "ente": "COMUNE DI TRANI",
-  "pubblicato": "2026-12-11T07:00:00.866+00:00",
-  "scadenza": null,
-  "importo": 73360.66,
-  "cig": [
-   "BE373C65CD"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "TRANI"
-  ],
-  "aggiudicatari": [
-   "ILLUMINARIE G.M.G DESIGN SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BE373C65CD",
-    "descrizione": "affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie  per le festività natalizie anno 2026.",
-    "cpv": null,
-    "importo": 73360.66,
-    "luogo_istat": "TRANI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunetrani-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01313",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ILLUMINARIE G.M.G DESIGN SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://comunetrani-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01313",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/82befae2-db11-4b78-8b58-c8b4a36dad14",
-  "regione": "Puglia",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio, installazione e smontaggio di luminarie, senza eventi."
-  }
- },
- {
-  "id": "anac-def0f220-fe5e-445a-ae2c-9fc41ff761b1",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FORNITURA E POSA IN OPERA DI LUMINARIE NATALIZIE 2026-2027",
-  "descrizione": "FORNITURA E POSA IN OPERA DI LUMINARIE NATALIZIE 2026-2027",
-  "ente": "COMUNE DI CASTELLUCCIO SUP.RE",
-  "pubblicato": "2026-12-11T07:00:00.854+00:00",
-  "scadenza": null,
-  "importo": 5737.0,
-  "cig": [
-   "BE1DDA5FDB"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CASTELLUCCIO SUPERIORE"
-  ],
-  "aggiudicatari": [
-   "NAUTILUS DI FRANCESCO ARBIA"
-  ],
-  "lotti": [
-   {
-    "cig": "BE1DDA5FDB",
-    "descrizione": "FORNITURA E POSA IN OPERA DI LUMINARIE NATALIZIE 2026-2027",
-    "cpv": null,
-    "importo": 5737.0,
-    "luogo_istat": "CASTELLUCCIO SUPERIORE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7f54e0e7d23a107d",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "NAUTILUS DI FRANCESCO ARBIA"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7f54e0e7d23a107d",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/def0f220-fe5e-445a-ae2c-9fc41ff761b1",
-  "regione": "Basilicata",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Fornitura e posa di luminarie, senza eventi o spettacoli."
-  }
- },
- {
-  "id": "anac-e6923384-2548-48e3-b2a6-978996779e02",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FORNITURA, INSTALLAZIONE, MONTAGGIO E SMONTAGGIO LUMINARIE NATALIZIE 2026 - 2027",
-  "descrizione": "FORNITURA, INSTALLAZIONE, MONTAGGIO E SMONTAGGIO LUMINARIE NATALIZIE 2026 - 2027",
-  "ente": "COMUNE DI GIUGLIANO IN CAMPANIA",
-  "pubblicato": "2026-12-11T07:00:00.779+00:00",
-  "scadenza": null,
-  "importo": 109020.43,
-  "cig": [
-   "BDF5141136"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GIUGLIANO IN CAMPANIA"
-  ],
-  "aggiudicatari": [
-   "Criscuolo srl"
-  ],
-  "lotti": [
-   {
-    "cig": "BDF5141136",
-    "descrizione": "FORNITURA, INSTALLAZIONE, MONTAGGIO E SMONTAGGIO LUMINARIE NATALIZIE 2026 - 2027",
-    "cpv": null,
-    "importo": 109020.43,
-    "luogo_istat": "GIUGLIANO IN CAMPANIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://gare.comune.giugliano.na.it/announcements/78",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "Criscuolo srl"
-    ]
-   }
-  ],
-  "link_documenti": "https://gare.comune.giugliano.na.it/announcements/78",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/e6923384-2548-48e3-b2a6-978996779e02",
-  "regione": "Campania",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Fornitura, installazione e smontaggio di luminarie, senza eventi."
-  }
- },
- {
-  "id": "anac-d6c0ae20-3c87-4082-b8b7-571261eeba97",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "AFFIDAMENTO DEL SERVIZIO DI FORNITURA, POSA IN OPERA, MANUTENZIONE E SMONTAGGIO DELLE LUMINARIE NATALIZIE DEL CENTRO STORICO  PROGRAMMAZIONE NATALIZIA 2026.2027 (NATALE TERAMANO 2026)",
-  "descrizione": "AFFIDAMENTO DEL SERVIZIO DI FORNITURA, POSA IN OPERA, MANUTENZIONE E SMONTAGGIO DELLE LUMINARIE NATALIZIE DEL CENTRO STORICO  PROGRAMMAZIONE NATALIZIA 2026.2027 (NATALE TERAMANO 2026)",
-  "ente": "COMUNE DI TERAMO",
-  "pubblicato": "2026-12-11T07:00:00.778+00:00",
-  "scadenza": null,
-  "importo": 77000.0,
-  "cig": [
-   "BE3911771F"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "TERAMO"
-  ],
-  "aggiudicatari": [
-   "MASTRILLI SILVANO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3911771F",
-    "descrizione": "AFFIDAMENTO DEL SERVIZIO DI FORNITURA, POSA IN OPERA, MANUTENZIONE E SMONTAGGIO DELLE LUMINARIE NATALIZIE DEL CENTRO STORICO  PROGRAMMAZIONE NATALIZIA 2026.2027 (NATALE TERAMANO 2026)",
-    "cpv": null,
-    "importo": 77000.0,
-    "luogo_istat": "TERAMO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/38496874faf547d3",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MASTRILLI SILVANO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/38496874faf547d3",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d6c0ae20-3c87-4082-b8b7-571261eeba97",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 18,
-   "motivo": "Solo luminarie del centro storico; il nome 'programmazione natalizia' non indica eventi nell'oggetto."
-  }
- },
- {
-  "id": "anac-a8725366-9c7f-425e-9db4-ffabb134c5ea",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Lavori per installazione temporanea di luminarie natalizie nelle frazioni comunali anno 2026",
-  "descrizione": "Lavori per installazione temporanea di luminarie natalizie nelle frazioni comunali anno 2026",
-  "ente": "COMUNE DI CROGNALETO",
-  "pubblicato": "2026-12-11T07:00:00.742+00:00",
-  "scadenza": null,
-  "importo": 10000.0,
-  "cig": [
-   "BE356EB5DB"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CROGNALETO"
-  ],
-  "aggiudicatari": [
-   "MASTRILLI SILVANO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE356EB5DB",
-    "descrizione": "Lavori per installazione temporanea di luminarie natalizie nelle frazioni comunali anno 2026",
-    "cpv": null,
-    "importo": 10000.0,
-    "luogo_istat": "CROGNALETO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/50563b98bf839c11",
-    "natura": "Lavori",
-    "aggiudicatari": [
-     "MASTRILLI SILVANO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/50563b98bf839c11",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a8725366-9c7f-425e-9db4-ffabb134c5ea",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 3,
-   "motivo": "Lavori di installazione di luminarie, esclusi dal profilo."
-  }
- },
- {
-  "id": "anac-23ef227d-4ca3-4fc3-aa2b-771b1b2a62dc",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Fornitura di n. 250 panettoni per strenne Natalizie Leucopetra SpA",
-  "descrizione": "Fornitura di n. 250 panettoni per strenne Natalizie Leucopetra SpA",
-  "ente": "LEUCOPETRA S.P.A.",
-  "pubblicato": "2026-12-11T07:00:00.729+00:00",
-  "scadenza": null,
-  "importo": 5000.0,
-  "cig": [
-   "BE3638B0FE"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ERCOLANO"
-  ],
-  "aggiudicatari": [
-   "GE.MA. SRLS "
-  ],
-  "lotti": [
-   {
-    "cig": "BE3638B0FE",
-    "descrizione": "Fornitura di n. 250 panettoni per strenne Natalizie Leucopetra SpA",
-    "cpv": null,
-    "importo": 5000.0,
-    "luogo_istat": "ERCOLANO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://bgc2024.spa33.it/LEUCOPETRA/BGC2024/LOT_20261210_1796897454012465/APP_20261210_1796897454012465",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "GE.MA. SRLS "
-    ]
-   }
-  ],
-  "link_documenti": "https://bgc2024.spa33.it/LEUCOPETRA/BGC2024/LOT_20261210_1796897454012465/APP_20261210_1796897454012465",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/23ef227d-4ca3-4fc3-aa2b-771b1b2a62dc",
-  "regione": "Campania",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 2,
-   "motivo": "Fornitura di panettoni per strenne, bene non legato a eventi."
-  }
- },
- {
-  "id": "anac-b055706f-35e3-453e-900f-95fd2fb4ee2d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Fornitura urgente di nr. 415 strenne alimentari natalizie oltre nr. 24 panettoni per personale in forza al Comando Regionale Molise.",
-  "descrizione": "Fornitura urgente di nr. 415 strenne alimentari natalizie oltre nr. 24 panettoni per personale in forza al Comando Regionale Molise.",
-  "ente": "COMANDO REGIONALE MOLISE GUARDIA DI FINANZA - UFFICIO AMMINISTRAZIONE",
-  "pubblicato": "2026-12-11T07:00:00.656+00:00",
-  "scadenza": null,
-  "importo": 14196.72,
-  "cig": [
-   "BE39C0C1E3"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CAMPOBASSO"
-  ],
-  "aggiudicatari": [
-   "AZIENDA AGRICOLA \"SAN SALVATORE\" DI PAGANO GIUSEPPE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE39C0C1E3",
-    "descrizione": "Fornitura urgente di nr. 415 strenne alimentari natalizie oltre nr. 24 panettoni per personale in forza al Comando Regionale Molise.",
-    "cpv": null,
-    "importo": 14196.72,
-    "luogo_istat": "CAMPOBASSO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ec8674272123e467",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "AZIENDA AGRICOLA \"SAN SALVATORE\" DI PAGANO GIUSEPPE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ec8674272123e467",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b055706f-35e3-453e-900f-95fd2fb4ee2d",
-  "regione": "Molise",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 2,
-   "motivo": "Fornitura di strenne alimentari e panettoni, bene non legato a eventi."
-  }
- },
- {
-  "id": "anac-7d224a93-eb69-4258-935b-49504ef1c9c3",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FORNITURA DI LUMINARIE NATALIZIE 2026",
-  "descrizione": "FORNITURA DI LUMINARIE NATALIZIE 2026",
-  "ente": "COMUNE DI ACQUAVIVA COLLECROCE",
-  "pubblicato": "2026-12-11T07:00:00.514+00:00",
-  "scadenza": null,
-  "importo": 11950.0,
-  "cig": [
-   "BE365CEEC8"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ACQUAVIVA COLLECROCE"
-  ],
-  "aggiudicatari": [
-   "META LUX SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE365CEEC8",
-    "descrizione": "FORNITURA DI LUMINARIE NATALIZIE 2026",
-    "cpv": null,
-    "importo": 11950.0,
-    "luogo_istat": "ACQUAVIVA COLLECROCE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9ba62f31830b3fc2",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "META LUX SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9ba62f31830b3fc2",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7d224a93-eb69-4258-935b-49504ef1c9c3",
-  "regione": "Molise",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Fornitura di luminarie natalizie, senza eventi o spettacoli."
-  }
- },
- {
-  "id": "anac-56429be1-f200-42f1-a904-d20fccb97e11",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FESTIVITA’ NATALIZIE ANNO 2026-2027 - SERVIZIO DI NOLEGGIO, INSTALLAZIONE E MANUTENZIONE DELLE LUMINARIE.",
-  "descrizione": "FESTIVITA’ NATALIZIE ANNO 2026-2027 - SERVIZIO DI NOLEGGIO, INSTALLAZIONE E MANUTENZIONE DELLE LUMINARIE.",
-  "ente": "COMUNE DI LECCE",
-  "pubblicato": "2026-12-11T07:00:00.511+00:00",
-  "scadenza": null,
-  "importo": 107400.0,
-  "cig": [
-   "BDAB4295D7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "LECCE"
-  ],
-  "aggiudicatari": [
-   "MARIANOLIGHT  di Mariano Lucio Massimo"
-  ],
-  "lotti": [
-   {
-    "cig": "BDAB4295D7",
-    "descrizione": "FESTIVITA’ NATALIZIE ANNO 2026-2027 - SERVIZIO DI NOLEGGIO, INSTALLAZIONE E MANUTENZIONE DELLE LUMINARIE.",
-    "cpv": null,
-    "importo": 107400.0,
-    "luogo_istat": "LECCE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://lecce.tuttogare.it/gare/dettaglio.php?codice=2569",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MARIANOLIGHT  di Mariano Lucio Massimo"
-    ]
-   }
-  ],
-  "link_documenti": "https://lecce.tuttogare.it/gare/dettaglio.php?codice=2569",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/56429be1-f200-42f1-a904-d20fccb97e11",
-  "regione": "Puglia",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio, installazione e manutenzione di luminarie, senza eventi."
-  }
- },
- {
-  "id": "anac-a28d5bd6-916d-4ed7-b4f2-29af6d989112",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Sponsorizzazione arredi, illuminazioni LED, bordure del giardino, esterno pergola natalizia, proiezioni natalizie",
-  "descrizione": "Sponsorizzazione arredi, illuminazioni LED, bordure del giardino, esterno pergola natalizia, proiezioni natalizie",
-  "ente": "COMUNE DI BARI",
-  "pubblicato": "2026-12-11T07:00:00.508+00:00",
-  "scadenza": null,
-  "importo": 33000.0,
-  "cig": [
-   "BE35AEF630"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "DIRELLO SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE35AEF630",
-    "descrizione": "Sponsorizzazione arredi, illuminazioni LED, bordure del giardino, esterno pergola natalizia, proiezioni natalizie ",
-    "cpv": null,
-    "importo": 33000.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/NATALE 2026 SPONS 8",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "DIRELLO SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/NATALE 2026 SPONS 8",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a28d5bd6-916d-4ed7-b4f2-29af6d989112",
-  "regione": "Puglia",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Sponsorizzazione di arredi e illuminazioni decorative, non organizzazione di eventi."
-  }
- },
- {
-  "id": "anac-c10ee180-09ee-476f-966a-864ade001aa6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "LUMINARIE FESTIVITA' NATALIZIE 2026",
-  "descrizione": "LUMINARIE FESTIVITA' NATALIZIE 2026",
-  "ente": "COMUNE DI VASTO",
-  "pubblicato": "2026-12-11T07:00:00.502+00:00",
-  "scadenza": null,
-  "importo": 28000.0,
-  "cig": [
-   "BE376FEDC7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "VASTO"
-  ],
-  "aggiudicatari": [
-   "LUMINARIE DE VINCENZI SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BE376FEDC7",
-    "descrizione": "LUMINARIE FESTIVITA' NATALIZIE 2026",
-    "cpv": null,
-    "importo": 28000.0,
-    "luogo_istat": "VASTO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/537ca7938139ba7d",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LUMINARIE DE VINCENZI SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/537ca7938139ba7d",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c10ee180-09ee-476f-966a-864ade001aa6",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi o animazione."
-  }
- },
- {
-  "id": "anac-c77e57e4-e140-4d9d-ad59-43dec1b98ba8",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "acquisto e noleggio luminarie natalizie",
-  "descrizione": "acquisto e noleggio luminarie natalizie",
-  "ente": "COMUNE DI SGURGOLA",
-  "pubblicato": "2026-12-11T07:00:00.492+00:00",
-  "scadenza": null,
-  "importo": 5900.0,
-  "cig": [
-   "BE35300A26"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SGURGOLA"
-  ],
-  "aggiudicatari": [
-   "META LUX SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE35300A26",
-    "descrizione": "acquisto e noleggio luminarie natalizie",
-    "cpv": null,
-    "importo": 5900.0,
-    "luogo_istat": "SGURGOLA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9a4fd6344c75bc0f",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "META LUX SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9a4fd6344c75bc0f",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c77e57e4-e140-4d9d-ad59-43dec1b98ba8",
-  "regione": "Lazio",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Solo acquisto e noleggio di luminarie natalizie, senza componente eventistica."
-  }
- },
- {
-  "id": "anac-1f3a7946-6d10-44dc-a1da-fa7846809e2d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento servizio di noleggio montaggio e smontaggio luminarie natalizie 2026 2027 Comune di Salandra",
-  "descrizione": "Affidamento servizio di noleggio montaggio e smontaggio luminarie natalizie 2026 2027 Comune di Salandra",
-  "ente": "COMUNE DI SALANDRA",
-  "pubblicato": "2026-12-11T07:00:00.459+00:00",
-  "scadenza": null,
-  "importo": 6147.25,
-  "cig": [
-   "BE34F806C0"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SALANDRA"
-  ],
-  "aggiudicatari": [
-   "SONORA SERVICE 2.0 S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BE34F806C0",
-    "descrizione": "Affidamento servizio di noleggio montaggio e smontaggio luminarie natalizie 2026 2027 Comune di Salandra",
-    "cpv": null,
-    "importo": 6147.25,
-    "luogo_istat": "SALANDRA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e1c52e8554d6e750",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "SONORA SERVICE 2.0 S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e1c52e8554d6e750",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1f3a7946-6d10-44dc-a1da-fa7846809e2d",
-  "regione": "Basilicata",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Solo noleggio, montaggio e smontaggio di luminarie natalizie."
-  }
- },
- {
-  "id": "anac-dc029874-9491-4227-aace-3bceb3da61bf",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento del servizio di predisposizione allacci elettrici e nolo proiettori led  per le manifestazioni natalizie 2026/2027",
-  "descrizione": "Affidamento del servizio di predisposizione allacci elettrici e nolo proiettori led  per le manifestazioni natalizie 2026/2027",
-  "ente": "COMUNE DI CEGLIE MESSAPICA",
-  "pubblicato": "2026-12-11T07:00:00.421+00:00",
-  "scadenza": null,
-  "importo": 9500.0,
-  "cig": [
-   "BE3881AC45"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CEGLIE MESSAPICA"
-  ],
-  "aggiudicatari": [
-   "LEO PASQUALE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3881AC45",
-    "descrizione": "Affidamento del servizio di predisposizione allacci elettrici e nolo proiettori led  per le manifestazioni natalizie 2026/2027",
-    "cpv": null,
-    "importo": 9500.0,
-    "luogo_istat": "CEGLIE MESSAPICA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "http://halleyweb.com/ceglie/eg0/EGBANDI.HBL?bando=1186",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LEO PASQUALE"
-    ]
-   }
-  ],
-  "link_documenti": "http://halleyweb.com/ceglie/eg0/EGBANDI.HBL?bando=1186",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/dc029874-9491-4227-aace-3bceb3da61bf",
-  "regione": "Puglia",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "motivo": "Allacci elettrici e noleggio proiettori LED; non vi è organizzazione di eventi."
-  }
- },
- {
-  "id": "anac-8f9d1f9d-e8ba-46e7-a351-960a50558712",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento del servizio di noleggio, installazione, manutenzione e rimozione delle luminarie natalizie festività 2026",
-  "descrizione": "Affidamento del servizio di noleggio, installazione, manutenzione e rimozione delle luminarie natalizie festività 2026",
-  "ente": "COMUNE DI BELLOSGUARDO",
-  "pubblicato": "2026-12-11T07:00:00.399+00:00",
-  "scadenza": null,
-  "importo": 11964.0,
-  "cig": [
-   "BE3A2EBD72"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BELLOSGUARDO"
-  ],
-  "aggiudicatari": [
-   "MAFFIA PIETRO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3A2EBD72",
-    "descrizione": "Affidamento del servizio di noleggio, installazione, manutenzione e rimozione delle luminarie natalizie festività 2026",
-    "cpv": null,
-    "importo": 11964.0,
-    "luogo_istat": "BELLOSGUARDO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4cd15ae27bad23f4",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MAFFIA PIETRO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4cd15ae27bad23f4",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8f9d1f9d-e8ba-46e7-a351-960a50558712",
-  "regione": "Campania",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio, installazione e manutenzione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-1ca71ec9-5e00-4c5a-9b62-480782c169a5",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "INSTALLAZIONE LUMINARIE NATALIZIE 2026",
-  "descrizione": "INSTALLAZIONE LUMINARIE NATALIZIE 2026",
-  "ente": "COMUNE DI BACOLI",
-  "pubblicato": "2026-12-11T07:00:00.379+00:00",
-  "scadenza": null,
-  "importo": 12292.62,
-  "cig": [
-   "BE38BD3EB5"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BACOLI"
-  ],
-  "aggiudicatari": [
-   "LUMINARIE DE FILIPPO SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE38BD3EB5",
-    "descrizione": "INSTALLAZIONE LUMINARIE NATALIZIE 2026",
-    "cpv": null,
-    "importo": 12292.62,
-    "luogo_istat": "BACOLI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/6e7cf7bf031ca658",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LUMINARIE DE FILIPPO SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/6e7cf7bf031ca658",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1ca71ec9-5e00-4c5a-9b62-480782c169a5",
-  "regione": "Campania",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Sola installazione di luminarie natalizie, senza componente eventistica."
-  }
- },
- {
-  "id": "anac-7240e6a8-b22f-4818-a564-9dacb9dc59ef",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "noleggio sculture natalizie autoportanti con illuminazione",
-  "descrizione": "noleggio sculture natalizie autoportanti con illuminazione",
-  "ente": "COMUNE DI CASTEL MADAMA",
-  "pubblicato": "2026-12-11T07:00:00.367+00:00",
-  "scadenza": null,
-  "importo": 5737.7,
-  "cig": [
-   "BE3B0019F5"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CASTEL MADAMA"
-  ],
-  "aggiudicatari": [
-   "LIGHT PROJECT GLOBAL SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3B0019F5",
-    "descrizione": "noleggio sculture natalizie autoportanti con illuminazione",
-    "cpv": null,
-    "importo": 5737.7,
-    "luogo_istat": "CASTEL MADAMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/bb9590fd7a25ff79",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "LIGHT PROJECT GLOBAL SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/bb9590fd7a25ff79",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7240e6a8-b22f-4818-a564-9dacb9dc59ef",
-  "regione": "Lazio",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "motivo": "Noleggio di sculture luminose decorative, non legate all'organizzazione di eventi."
-  }
- },
- {
-  "id": "anac-d8083c4a-865a-4963-bc41-3be779627e5f",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie sul territorio comunale per le festività 2026/2027",
-  "descrizione": "Noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie sul territorio comunale per le festività 2026/2027",
-  "ente": "AMMINISTRAZIONE COMUNALE DI GIULIANOVA",
-  "pubblicato": "2026-12-11T07:00:00.355+00:00",
-  "scadenza": null,
-  "importo": 25000.0,
-  "cig": [
-   "BE3841C0E7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GIULIANOVA"
-  ],
-  "aggiudicatari": [
-   "Luminarie Canella s.n.c."
-  ],
-  "lotti": [
-   {
-    "cig": "BE3841C0E7",
-    "descrizione": "Noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie sul territorio comunale per le festività 2026/2027",
-    "cpv": null,
-    "importo": 25000.0,
-    "luogo_istat": "GIULIANOVA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://giulianova.tuttogare.it/gare/dettaglio.php?codice=89825",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Luminarie Canella s.n.c."
-    ]
-   }
-  ],
-  "link_documenti": "https://giulianova.tuttogare.it/gare/dettaglio.php?codice=89825",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d8083c4a-865a-4963-bc41-3be779627e5f",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio e manutenzione di luminarie natalizie, senza eventi o animazione."
-  }
- },
- {
-  "id": "anac-49f79e59-8a83-40d8-9cee-66e06b0edc40",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "installazione luminarie natalizie anno 2026",
-  "descrizione": "installazione luminarie natalizie anno 2026",
-  "ente": "COMUNE GIFFONI VALLE PIANA",
-  "pubblicato": "2026-12-11T07:00:00.261+00:00",
-  "scadenza": null,
-  "importo": 11474.26,
-  "cig": [
-   "BE36E4AF2C"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GIFFONI VALLE PIANA"
-  ],
-  "aggiudicatari": [
-   "\"Addobbi Gubitosi\" di Gubitosi Elia & C.- s.n.c."
-  ],
-  "lotti": [
-   {
-    "cig": "BE36E4AF2C",
-    "descrizione": "installazione luminarie natalizie anno 2026",
-    "cpv": null,
-    "importo": 11474.26,
-    "luogo_istat": "GIFFONI VALLE PIANA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127491",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "\"Addobbi Gubitosi\" di Gubitosi Elia & C.- s.n.c."
-    ]
-   }
-  ],
-  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127491",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/49f79e59-8a83-40d8-9cee-66e06b0edc40",
-  "regione": "Campania",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Sola installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-8c11f80a-6850-45ef-98c6-2e2d6185b35e",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Richiesta di preventivo / Lettera di invito per l’affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie per l’anno 2026, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023",
-  "descrizione": "Richiesta di preventivo / Lettera di invito per l’affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie per l’anno 2026, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023",
-  "ente": "COMUNE DI POSTIGLIONE",
-  "pubblicato": "2026-12-11T07:00:00.252+00:00",
-  "scadenza": null,
-  "importo": 8114.75,
-  "cig": [
-   "BE387D4284"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "POSTIGLIONE"
-  ],
-  "aggiudicatari": [
-   "D'AQUINO SRL UNIPERSONALE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE387D4284",
-    "descrizione": "Richiesta di preventivo / Lettera di invito per l’affidamento diretto del servizio di noleggio, installazione, manutenzione e smontaggio delle luminarie natalizie per l’anno 2026, ai sensi dell’art. 50, comma 1, lett. b) del D.Lgs. n. 36/2023",
-    "cpv": null,
-    "importo": 8114.75,
-    "luogo_istat": "POSTIGLIONE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126683",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "D'AQUINO SRL UNIPERSONALE"
-    ]
-   }
-  ],
-  "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126683",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8c11f80a-6850-45ef-98c6-2e2d6185b35e",
-  "regione": "Campania",
-  "segnali": [
-   "event",
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio, installazione e smontaggio di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-d1f7a078-4345-432e-a470-38da3dca1087",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di montaggio, noleggio e smontaggio di luminarie natalizie in Cutro e nelle frazioni di San Leonardo e Steccato",
-  "descrizione": "Servizio di montaggio, noleggio e smontaggio di luminarie natalizie in Cutro e nelle frazioni di San Leonardo e Steccato",
-  "ente": "COMUNE DI CUTRO",
-  "pubblicato": "2026-12-11T07:00:00.228+00:00",
-  "scadenza": null,
-  "importo": 22845.98,
-  "cig": [
-   "BE35750933"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CUTRO"
-  ],
-  "aggiudicatari": [
-   "FP SERVICE SRLs"
-  ],
-  "lotti": [
-   {
-    "cig": "BE35750933",
-    "descrizione": "Servizio di montaggio, noleggio e smontaggio di luminarie natalizie in Cutro e nelle frazioni di San Leonardo e Steccato",
-    "cpv": null,
-    "importo": 22845.98,
-    "luogo_istat": "CUTRO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b4bf6f4cdf6b360e",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "FP SERVICE SRLs"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b4bf6f4cdf6b360e",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d1f7a078-4345-432e-a470-38da3dca1087",
-  "regione": "Calabria",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Montaggio, noleggio e smontaggio di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-a39204c4-3c75-4948-833a-2d197dd364f6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento servizio di noleggio, installazione, manutenzione e rimozione di luminarie natalizie",
-  "descrizione": "Affidamento servizio di noleggio, installazione, manutenzione e rimozione di luminarie natalizie",
-  "ente": "COMUNE DI TOCCO DA CASAURIA",
-  "pubblicato": "2026-12-11T07:00:00.203+00:00",
-  "scadenza": null,
-  "importo": 5700.0,
-  "cig": [
-   "BE3972670C"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "TOCCO DA CASAURIA"
-  ],
-  "aggiudicatari": [
-   "mammarella luminarie"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3972670C",
-    "descrizione": "Affidamento servizio di noleggio, installazione, manutenzione e rimozione di luminarie natalizie",
-    "cpv": null,
-    "importo": 5700.0,
-    "luogo_istat": "TOCCO DA CASAURIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/1f555f34ce01b24b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "mammarella luminarie"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/1f555f34ce01b24b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a39204c4-3c75-4948-833a-2d197dd364f6",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio, installazione e rimozione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-06e289fc-4a08-44bd-9fca-b006ec90f5f0",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento servizio di installazione luminarie natalizie anno 2026",
-  "descrizione": "Affidamento servizio di installazione luminarie natalizie anno 2026",
-  "ente": "COMUNE DI SAN SEBASTIANO AL VESUVIO",
-  "pubblicato": "2026-12-11T07:00:00.200+00:00",
-  "scadenza": null,
-  "importo": 9400.0,
-  "cig": [
-   "BE39F23EA0"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SAN SEBASTIANO AL VESUVIO"
-  ],
-  "aggiudicatari": [
-   "LUMINARIE CESARANO GAETANO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE39F23EA0",
-    "descrizione": "Affidamento servizio di installazione luminarie natalizie anno 2026",
-    "cpv": null,
-    "importo": 9400.0,
-    "luogo_istat": "SAN SEBASTIANO AL VESUVIO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4771b0833be4a34f",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LUMINARIE CESARANO GAETANO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/4771b0833be4a34f",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/06e289fc-4a08-44bd-9fca-b006ec90f5f0",
-  "regione": "Campania",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Sola installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-b24edd99-8120-49b0-b37a-92e2ca5fe70f",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "AFFIDAMENTO  SERVIZIO NOLEGGIO ED INSTALLAZIONE DELLE LUMINARIE PER LE FESTIVITÀ NATALIZIE 2026/2027",
-  "descrizione": "AFFIDAMENTO  SERVIZIO NOLEGGIO ED INSTALLAZIONE DELLE LUMINARIE PER LE FESTIVITÀ NATALIZIE 2026/2027",
-  "ente": "COMUNE DI SAN FERDINANDO",
-  "pubblicato": "2026-12-11T07:00:00.162+00:00",
-  "scadenza": null,
-  "importo": 8000.0,
-  "cig": [
-   "BE34BD0BBB"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SAN FERDINANDO"
-  ],
-  "aggiudicatari": [
-   "LA LUMINARIA DI DOUMBIA ABDOULAYE"
-  ],
-  "lotti": [
-   {
-    "cig": "BE34BD0BBB",
-    "descrizione": "AFFIDAMENTO  SERVIZIO NOLEGGIO ED INSTALLAZIONE DELLE LUMINARIE PER LE FESTIVITÀ NATALIZIE 2026/2027",
-    "cpv": null,
-    "importo": 8000.0,
-    "luogo_istat": "SAN FERDINANDO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7132002f356585c2",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LA LUMINARIA DI DOUMBIA ABDOULAYE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7132002f356585c2",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/b24edd99-8120-49b0-b37a-92e2ca5fe70f",
-  "regione": "Calabria",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio ed installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-35208a56-d9df-4f00-8780-52d5aa500aa3",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "IMPEGNO DI SPESA PER LA FORNITURA, IL TRASPORTO, IL MONTAGGIO, L'INSTALLAZIONE, LA MANUTENZIONE, L'ASSISTENZA E LO SMONTAGGIO DELLE LUMINARIE NATALIZIE 2026",
-  "descrizione": "IMPEGNO DI SPESA PER LA FORNITURA, IL TRASPORTO, IL MONTAGGIO, L'INSTALLAZIONE, LA MANUTENZIONE, L'ASSISTENZA E LO SMONTAGGIO DELLE LUMINARIE NATALIZIE 2026",
-  "ente": "COMUNE DI SANNICANDRO DI BARI",
-  "pubblicato": "2026-12-11T07:00:00.099+00:00",
-  "scadenza": null,
-  "importo": 8196.0,
-  "cig": [
-   "BE39708E48"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SANNICANDRO DI BARI"
-  ],
-  "aggiudicatari": [
-   "ARTLUX SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE39708E48",
-    "descrizione": "IMPEGNO DI SPESA PER LA FORNITURA, IL TRASPORTO, IL MONTAGGIO, L'INSTALLAZIONE, LA MANUTENZIONE, L'ASSISTENZA E LO SMONTAGGIO DELLE LUMINARIE NATALIZIE 2026",
-    "cpv": null,
-    "importo": 8196.0,
-    "luogo_istat": "SANNICANDRO DI BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9211d767af25994b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ARTLUX SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9211d767af25994b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/35208a56-d9df-4f00-8780-52d5aa500aa3",
-  "regione": "Puglia",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Fornitura, montaggio e smontaggio di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-9bb9f778-39c1-4e41-bbc0-bdb188be9837",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE AL CASTELLO DUCALE E NEL CENTRO STORICO. Affidamento diretto ai sensi dell’art.50, comma 1, lettera b) del D. Lgs. 31.03.2023, n.36, nel testo in vigore. Sondaggio di Mercato. Richiesta di disponibilità ed offerta.",
-  "descrizione": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE AL CASTELLO DUCALE E NEL CENTRO STORICO. Affidamento diretto ai sensi dell’art.50, comma 1, lettera b) del D. Lgs. 31.03.2023, n.36, nel testo in vigore. Sondaggio di Mercato. Richiesta di disponibilità ed offerta.",
-  "ente": "COMUNE DI CRECCHIO",
-  "pubblicato": "2026-12-11T07:00:00.060+00:00",
-  "scadenza": null,
-  "importo": 11979.0,
-  "cig": [
-   "BE3AE34D86"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CRECCHIO"
-  ],
-  "aggiudicatari": [
-   "LORENZO SCARINCI SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BE3AE34D86",
-    "descrizione": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE AL CASTELLO DUCALE E NEL CENTRO STORICO. Affidamento diretto ai sensi dell’art.50, comma 1, lettera b) del D. Lgs. 31.03.2023, n.36, nel testo in vigore. Sondaggio di Mercato. Richiesta di disponibilità ed offerta.",
-    "cpv": null,
-    "importo": 11979.0,
-    "luogo_istat": "CRECCHIO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://app.albofornitori.it/alboeproc/albo_cuccrecchioeorsogna",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LORENZO SCARINCI SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://app.albofornitori.it/alboeproc/albo_cuccrecchioeorsogna",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9bb9f778-39c1-4e41-bbc0-bdb188be9837",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "motivo": "Noleggio ed installazione di luminarie natalizie, senza componente eventistica."
-  }
- },
- {
-  "id": "anac-89261f35-57df-4a5f-8427-ca2facc2c7f6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Attività di servizio di noleggio, installazione, manutenzione e smontaggio di luminarie e decori luminosi natalizi   festività 2026/2027   Abriola, Tintiera e Arioso",
-  "descrizione": "Attività di servizio di noleggio, installazione, manutenzione e smontaggio di luminarie e decori luminosi natalizi   festività 2026/2027   Abriola, Tintiera e Arioso",
-  "ente": "COMUNE DI ABRIOLA",
-  "pubblicato": "2026-12-11T07:00:00.071+00:00",
-  "scadenza": null,
-  "importo": 7920.0,
-  "cig": [
-   "BE34677202"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ABRIOLA"
-  ],
-  "aggiudicatari": [
-   "CARLUCCI MARIA ASSUNTA"
-  ],
-  "lotti": [
-   {
-    "cig": "BE34677202",
-    "descrizione": "Attività di servizio di noleggio, installazione, manutenzione e smontaggio di luminarie e decori luminosi natalizi   festività 2026/2027   Abriola, Tintiera e Arioso",
-    "cpv": null,
-    "importo": 7920.0,
-    "luogo_istat": "ABRIOLA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0e6fbac0b578d42b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "CARLUCCI MARIA ASSUNTA"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0e6fbac0b578d42b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/89261f35-57df-4a5f-8427-ca2facc2c7f6",
-  "regione": "Basilicata",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 12,
-   "motivo": "Noleggio, installazione e manutenzione di luminarie natalizi, senza eventi."
-  }
- },
- {
-  "id": "anac-7a95c9fd-6f0f-49ed-a16a-4d88b5972534",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "SERVIZI TECNICI DI PROGETTAZIONE ESECUTIVA, D.LL., CSP/CSP, CRE, APE NONCHÉ SERVIZI CONNESSI DI PROGETTAZIONE IN UNICO LIVELLO DI FORNITURE E SERVIZI PER IL “PROGETTO DI ACCESSIBILITÀ, FRUIZIONE E ALLESTIMENTO DEI SERVIZI ESPOSITIVI DEL MUSEO ARCHEOL",
-  "descrizione": "SERVIZI TECNICI DI PROGETTAZIONE ESECUTIVA, D.LL., CSP/CSP, CRE, APE NONCHÉ SERVIZI CONNESSI DI PROGETTAZIONE IN UNICO LIVELLO DI FORNITURE E SERVIZI PER IL “PROGETTO DI ACCESSIBILITÀ, FRUIZIONE E ALLESTIMENTO DEI SERVIZI ESPOSITIVI DEL MUSEO ARCHEOL",
-  "ente": "COMUNE DI ORDONA",
-  "pubblicato": "2026-12-11T07:00:00.916+00:00",
-  "scadenza": null,
-  "importo": 91740.73,
-  "cig": [
-   "BE3AADECC8"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ORDONA"
-  ],
-  "aggiudicatari": [
-   "Arklab S.r.l."
-  ],
-  "lotti": [
-   {
-    "cig": "BE3AADECC8",
-    "descrizione": "SERVIZI TECNICI DI PROGETTAZIONE ESECUTIVA, D.LL., CSP/CSP, CRE, APE NONCHÉ SERVIZI CONNESSI DI PROGETTAZIONE IN UNICO LIVELLO DI FORNITURE E SERVIZI PER IL “PROGETTO DI ACCESSIBILITÀ, FRUIZIONE E ALLESTIMENTO DEI SERVIZI ESPOSITIVI DEL MUSEO ARCHEOL",
-    "cpv": null,
-    "importo": 91740.73,
-    "luogo_istat": "ORDONA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://cucrealisiti.traspare.com/announcements/1677",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Arklab S.r.l."
-    ]
-   }
-  ],
-  "link_documenti": "https://cucrealisiti.traspare.com/announcements/1677",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7a95c9fd-6f0f-49ed-a16a-4d88b5972534",
-  "regione": "Puglia",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "motivo": "Servizi tecnici di progettazione e direzione lavori, esclusi dal profilo."
-  }
- },
- {
-  "id": "anac-bc967721-8e93-4b38-b283-c15991bc85d3",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "POC Molise 2014-2020 Asse 5 Ambiente, Cultura e Turismo: Allestimento multimediale della sala museale per la valorizzazione della Basilica romanica di San Giorgio Martire e la promozione del patrimonio delle chiese romaniche molisane -CUP: J49I26002480002",
-  "descrizione": "POC Molise 2014-2020 Asse 5 Ambiente, Cultura e Turismo: Allestimento multimediale della sala museale per la valorizzazione della Basilica romanica di San Giorgio Martire e la promozione del patrimonio delle chiese romaniche molisane -CUP: J49I26002480002",
-  "ente": "COMUNE DI PETRELLA TIFERNINA",
-  "pubblicato": "2026-12-11T07:00:00.289+00:00",
-  "scadenza": null,
-  "importo": 16393.44,
-  "cig": [
-   "BE36552876"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "PETRELLA TIFERNINA"
-  ],
-  "aggiudicatari": [
-   "MEDUSA SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE36552876",
-    "descrizione": "POC Molise 2014-2020 Asse 5 Ambiente, Cultura e Turismo: Allestimento multimediale della sala museale per la valorizzazione della Basilica romanica di San Giorgio Martire e la promozione del patrimonio delle chiese romaniche molisane -CUP: J49I26002480002",
-    "cpv": null,
-    "importo": 16393.44,
-    "luogo_istat": "PETRELLA TIFERNINA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/32babad802958c53",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "MEDUSA SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/32babad802958c53",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/bc967721-8e93-4b38-b283-c15991bc85d3",
-  "regione": "Molise",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "motivo": "Allestimento multimediale permanente di sala museale, non legato a eventi."
-  }
- },
- {
-  "id": "anac-3a9d192a-a161-4fdd-a499-23d71dd22dde",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento degli asili nido e delle scuole dell'Infanzia attraverso l'acquisto di arredi e attrezzature didattiche coerenti con gli obiettivi educativi della fascia di età 0-6 anni affidamento servizi di progettazione e direzione esecuzione.",
-  "descrizione": "Allestimento degli asili nido e delle scuole dell'Infanzia attraverso l'acquisto di arredi e attrezzature didattiche coerenti con gli obiettivi educativi della fascia di età 0-6 anni affidamento servizi di progettazione e direzione esecuzione.",
-  "ente": "COMUNE DI GRISOLIA",
-  "pubblicato": "2026-12-11T07:00:00.287+00:00",
-  "scadenza": null,
-  "importo": 24063.93,
-  "cig": [
-   "BE37F889BA"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GRISOLIA"
-  ],
-  "aggiudicatari": [
-   "Architetto"
-  ],
-  "lotti": [
-   {
-    "cig": "BE37F889BA",
-    "descrizione": "Allestimento degli asili nido e delle scuole dell'Infanzia attraverso l'acquisto di arredi e attrezzature didattiche coerenti con gli obiettivi educativi della fascia di età 0-6 anni affidamento servizi di progettazione e direzione esecuzione.",
-    "cpv": null,
-    "importo": 24063.93,
-    "luogo_istat": "GRISOLIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://cuc-altotirrenocosentino.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00612",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Architetto"
-    ]
-   }
-  ],
-  "link_documenti": "https://cuc-altotirrenocosentino.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00612",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3a9d192a-a161-4fdd-a499-23d71dd22dde",
-  "regione": "Calabria",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 3,
-   "motivo": "Acquisto arredi e attrezzature didattiche per asili e scuole."
-  }
- },
- {
-  "id": "anac-9516e358-67f9-48f5-88c8-4e6da16cf38d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Fornitura con posa in opera (inclusi trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell’ambito dell’intervento \"Basilicata Medievale\"  \"Fantastico Medioevo\"",
-  "descrizione": "Fornitura con posa in opera (inclusi trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell’ambito dell’intervento \"Basilicata Medievale\"  \"Fantastico Medioevo\"",
-  "ente": "FONDAZIONE DI PARTECIPAZIONE MATERA - BASILICATA 2019",
-  "pubblicato": "2026-12-11T07:00:00.317+00:00",
-  "scadenza": null,
-  "importo": 106982.0,
-  "cig": [
-   "BE33A51B8B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "MATERA"
-  ],
-  "aggiudicatari": [
-   "BARBERINI ALLESTIMENTI S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BE33A51B8B",
-    "descrizione": "Fornitura con posa in opera (inclusi trasporto, montaggio finale e collegamenti elettrici) degli allestimenti polimediali permanenti presso il Castello di Lagopesole Potenza (PZ), nell’ambito dell’intervento \"Basilicata Medievale\"  \"Fantastico Medioevo\"",
-    "cpv": null,
-    "importo": 106982.0,
-    "luogo_istat": "MATERA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/6af9c22053a8490d",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "BARBERINI ALLESTIMENTI S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/6af9c22053a8490d",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9516e358-67f9-48f5-88c8-4e6da16cf38d",
-  "regione": "Basilicata",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "motivo": "Allestimenti polimediali permanenti per castello, non legati a un evento."
-  }
- },
- {
-  "id": "anac-0198b1fe-0043-4287-9989-a04fbf6767ad",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Fornitura di un servizio annuale di monitoraggio e rassegna stampa",
-  "descrizione": "Fornitura di un servizio annuale di monitoraggio e rassegna stampa",
-  "ente": "MINISTERO INTERNO DIPARTIMENTO DELLA P.S.",
-  "pubblicato": "2026-12-11T07:00:00.969+00:00",
-  "scadenza": null,
-  "importo": 17170.0,
-  "cig": [
-   "BE385682E0"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "L'ECO DELLA STAMPA  "
-  ],
-  "lotti": [
-   {
-    "cig": "BE385682E0",
-    "descrizione": "Fornitura di un servizio annuale di monitoraggio e rassegna stampa",
-    "cpv": null,
-    "importo": 17170.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ee802351132d9910",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "L'ECO DELLA STAMPA  "
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/ee802351132d9910",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/0198b1fe-0043-4287-9989-a04fbf6767ad",
-  "regione": "Lazio",
-  "segnali": [
-   "rassegna"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "motivo": "Servizio di monitoraggio e rassegna stampa: non legato agli eventi."
   }
  }
 ]
