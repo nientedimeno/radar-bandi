@@ -73,49 +73,57 @@
     "categoriaPortale": []
   },
   {
-    "idBando": "e353d2bc850c4ddc",
-    "titoloBando": "Distributori automatici Questura di Viterbo, Polizia Stradale Viterbo, Commissariato Tarquinia.",
+    "idBando": "76f6860574e6b77f",
+    "titoloBando": "CONVENZIONE ANNUALE 2027 MANUTENZIONE IMPIANTI TERMO-IDRAULICI E DI RISCALDAMENTO VENEZIA S.M.M. , SAT E BASE NAVALE",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "13650",
+    "valore": "12000",
     "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELL'INTERNO",
-    "descrizioneEnte": "MINISTERO DELL'INTERNO",
+    "enteCommittente": "MINISTERO DELLA GIUSTIZIA",
+    "descrizioneEnte": "MINISTERO DELLA GIUSTIZIA",
     "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1797937200000,
+    "dataScadenzaBando": 1798532160000,
     "categoria": [
-      "Alimenti, ristorazione e buoni pasto"
+      "Gestione degli Immobili"
     ],
-    "numeroRdo": "7001655",
+    "numeroRdo": "7044852",
     "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
       {
         "id": null,
-        "descrizione": "Alimenti, ristorazione e buoni pasto",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
+        "descrizione": "Gestione degli Immobili",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
   },
   {
-    "idBando": "673cf034c5fff05a",
-    "titoloBando": "FORNITURA DI SET ANESTESIA EPIDURALE PER LE ESIGENZE DELL’U.O. ANESTESIA E RIANIMAZIONE AST DI MACERATA",
+    "idBando": "91c08a3f49842dc6",
+    "titoloBando": "CONVENZIONE ANNUALE ANNO 2027 SERVIZIO DI CONDUZIONE IMPIANTI TECNOLOGICI ( TV; IMP.ELETTRICO; ECC.) C.C. VENEZIA S.M.M., SAT E BASE NAVALE.",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "39920",
+    "valore": "14000",
     "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA SANITARIA TERRITORIALE DI MACERATA",
-    "descrizioneEnte": "AZIENDA SANITARIA TERRITORIALE DI MACERATA",
+    "enteCommittente": "MINISTERO DELLA GIUSTIZIA",
+    "descrizioneEnte": "MINISTERO DELLA GIUSTIZIA",
     "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1798110000000,
-    "categoria": [],
-    "numeroRdo": "7041329",
-    "riassuntoBando": "Beni",
+    "dataScadenzaBando": 1798531440000,
+    "categoria": [
+      "Gestione degli Immobili"
+    ],
+    "numeroRdo": "7048156",
+    "riassuntoBando": "Servizi",
     "statoBando": null,
-    "categorieMerceologiche": [],
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Gestione degli Immobili",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
+      }
+    ],
     "categoriaPortale": []
   }
 ]

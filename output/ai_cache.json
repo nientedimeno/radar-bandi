@@ -16969,5 +16969,677 @@
 "punteggio": 15,
 "opportunita": false,
 "motivo": "Testo promozionale generico, nessun affidamento o atto identificabile"
+},
+"albo-816280a1ea94e460": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità e sosta, non affidamento di attività di evento."
+},
+"albo-48c5d0c7299eb272": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Affidamento di eventi natalizi in tour con promozione radiofonica, quindi gara mista."
+},
+"albo-1405ca5e00ff4d0c": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 30,
+"opportunita": false,
+"motivo": "Contributo economico a manifestazione natalizia già svolta, non affidamento di servizi."
+},
+"albo-17275fe2c71fad9e": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 90,
+"opportunita": false,
+"motivo": "Organizzazione e realizzazione di manifestazioni natalizie con servizi di sicurezza e aree."
+},
+"albo-283e9bc5b565d317": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Ordinanza di disciplina della circolazione stradale, non attività di evento."
+},
+"albo-0d712ed0f47ae9b7": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Affidamento di un singolo artista per evento musicale natalizio."
+},
+"albo-dd5c943becf6528e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Ordinanza di divieto di transito e sosta, non attività di evento."
+},
+"albo-ca5bbd2df63f2d61": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Allacciamenti elettrici, lavori di impiantistica non legati direttamente all'evento."
+},
+"albo-fb153a91d7185e11": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Affidamento diretto per la realizzazione di due concerti nel progetto turistico."
+},
+"albo-1c46f908a898a423": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"opportunita": false,
+"motivo": "Delibera di giunta su eventi da inserire nel cartellone natalizio comunale."
+},
+"albo-a610c1cbf2d232a3": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Affidamento di recital musicale con supporto service audio luci per evento natalizio."
+},
+"albo-568289f504b08da3": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Impegno di spesa per service audio e luci per spettacolo teatrale."
+},
+"albo-174f3e08b86b9dcb": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Noleggio teatro per festival jazz, attività legata al festival musicale."
+},
+"albo-bc8a1dba8dc45461": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Affidamento diretto di esibizione artistica per festival jazz."
+},
+"albo-209f3ab39281849a": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Impegno di spesa per spettacolo musicale delle festività natalizie."
+},
+"albo-751d0c0fc96ac0f3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità e sosta per villaggio di Natale, non affidamento."
+},
+"albo-dd71f97ef8a2dffa": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Ordinanza di divieto di transito e sosta, non attività di evento."
+},
+"albo-cfd7874aeb95484f": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Liquidazione di contributo per visita teatralizzata, esito già concluso."
+},
+"albo-d4d451d2f71897c9": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Patrocinio per spettacolo scolastico interno, attività educativa non affidata."
+},
+"albo-7eae607314847507": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Ordinanza su mercato straordinario, non attività di evento."
+},
+"albo-8407e21c7c82638e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"opportunita": false,
+"motivo": "Ordinanza di viabilita e sosta per mercatini, non organizzazione di eventi."
+},
+"albo-afbce444892450a0": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Affidamento di un singolo artista per spettacolo di marionette, gia concluso."
+},
+"albo-4228e4296bd8b72e": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"opportunita": false,
+"motivo": "Supporto logistico per eventi natalizi, delibera di giunta su istanza, non invito."
+},
+"albo-0f8a235651bfd3ef": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 78,
+"opportunita": false,
+"motivo": "Affidamento diretto per organizzazione di un concerto di Natale, gia aggiudicato."
+},
+"albo-5bc4cd67a9ec4d6d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"opportunita": false,
+"motivo": "Ordinanza di viabilita per manifestazioni natalizie, non affidamento di servizi evento."
+},
+"albo-d68249358d67fa84": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Delibera di indirizzo per concerto di un gruppo musicale, non invito a operatori."
+},
+"albo-6c212f67272d77fe": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 62,
+"opportunita": false,
+"motivo": "Programma di iniziative ricreative e culturali natalizie, atto di indirizzo approvato."
+},
+"albo-87b1de47646ef06a": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Affidamento diretto di rassegna di spettacoli natalizi a una societa, gia determinato."
+},
+"albo-264a4aac177fa038": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"opportunita": false,
+"motivo": "Ordinanza di viabilita per manifestazioni natalizie, non organizzazione di eventi."
+},
+"albo-38781bacf6d2d5d0": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 12,
+"opportunita": false,
+"motivo": "Impegno per ospitalita buffet, servizio di catering non incluso nel profilo."
+},
+"albo-32a839d614f10b50": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Lavori di ripristino idrogeologico, stato avanzamento lavori."
+},
+"albo-73b193c988c50b44": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Impegno di spesa per diritti SIAE, pagamento non affidamento di servizi evento."
+},
+"albo-aac24edfe7130a35": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Impegno di spesa per diritti SIAE, pagamento non affidamento di servizi evento."
+},
+"albo-9255fa894fb515b6": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 88,
+"opportunita": false,
+"motivo": "Affidamento per DiVino Jazz Festival, festival musicale gia aggiudicato via RdO."
+},
+"albo-479fce78f2dbabfe": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Affidamento servizio di assistenza e supporto eventi, determina gia conclusa."
+},
+"albo-c1ce08aae88e6223": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 22,
+"opportunita": false,
+"motivo": "Iniziative per minori nell'ambito di programma socio-educativo, affidato a Pro Loco."
+},
+"albo-501c5ed021d528d3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Acquisto di calze per bambini, fornitura di beni non legata a eventi."
+},
+"albo-77d5625f5a5db2b1": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 58,
+"opportunita": false,
+"motivo": "Affidamento diretto di un concerto a un'accademia, gia determinato."
+},
+"albo-79b897b1eeea4cd1": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 58,
+"opportunita": false,
+"motivo": "Affidamento diretto di un concerto gospel a un'associazione, gia determinato."
+},
+"albo-933c62c9737a7221": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Liquidazione per servizio di efficientamento energetico, non attinente agli eventi."
+},
+"albo-4a4ce5cd20a3bc22": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 90,
+"opportunita": false,
+"motivo": "Affidamento diretto di animazione e intrattenimento per evento natalizio, già assegnato."
+},
+"albo-77063a9d46ec4623": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Sola installazione di luminarie natalizie, senza eventi, animazione o spettacoli."
+},
+"albo-8f20bd227c680b0c": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Liquidazione di contributo a comitato per festa, non affidamento di servizi."
+},
+"albo-7cfe5ac531d5f3a7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Fornitura di panettoni per scuole, non legata a eventi."
+},
+"albo-e8ae324801c6a1fb": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità per pomeriggio di animazione, nessun affidamento di servizi."
+},
+"albo-fd12e0c0a6625e0b": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Delibera di programma delle manifestazioni natalizie, senza dettagli di affidamenti; informativa."
+},
+"albo-950285a653d360d8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Sola fornitura di luminarie natalizie tramite trattativa diretta su MEPA."
+},
+"albo-4c67cdeda6f87ba9": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Conferimento di attestati di benemerenza, senza affidamento di organizzazione evento."
+},
+"albo-b97547d97a5d9ea3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Patrocinio e occupazione di suolo per iniziative natalizie, nessun affidamento di servizi."
+},
+"albo-5a139af3ca075c62": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Affidamento diretto di servizio artistico-musicale per evento natalizio, già assegnato."
+},
+"albo-e1d88132c9710a91": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Sola fornitura di luminarie natalizie, senza eventi o spettacoli."
+},
+"albo-d54de51e78c02933": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Solo fornitura e allestimento di buffet, catering senza organizzazione dell'evento."
+},
+"albo-3d73e5eeb1473fce": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 80,
+"opportunita": false,
+"motivo": "Affidamento di servizio artistico-musicale per parata natalizia con gruppo bandistico."
+},
+"albo-dcce6ddeed1a9c39": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Liquidazione fattura per organizzazione e realizzazione di evento inaugurale natalizio."
+},
+"albo-7e127298afc52504": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Decisione a contrarre per sola fornitura di luminarie natalizie."
+},
+"albo-64465c6e8a5a1cd6": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Affidamento di service audio, luci e supporto operativo per evento natalizio."
+},
+"albo-81d9e414b3a2e3f4": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"opportunita": false,
+"motivo": "Copertura assicurativa RCT per uso di palazzo, non servizio di organizzazione eventi."
+},
+"albo-9e5f12b03413e8ce": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 90,
+"opportunita": false,
+"motivo": "Affidamento diretto a società di eventi per evento Incontro con le principesse."
+},
+"albo-e3828a077e497270": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"opportunita": true,
+"motivo": "Luminarie con videomapping artistico, componente spettacolo; consultazione aperta su MEPA."
+},
+"albo-ea184bc5336fdac5": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 80,
+"opportunita": true,
+"motivo": "Avviso di manifestazione di interesse per soggetti attuatori di parate natalizie, scadenza 20/12/2026."
+},
+"albo-870051d9fb68bf8a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità per una parata; nessun affidamento di servizi evento."
+},
+"albo-a256d754ee13f5d3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità per una parata; nessun affidamento di servizi evento."
+},
+"albo-654811c11d0738ae": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Calendario eventi natalizi approvato; possibili affidamenti futuri, ma atto di giunta."
+},
+"albo-66d458d7a2e0701b": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Luminarie con videomapping artistico: componente spettacolare oltre al semplice noleggio luci."
+},
+"albo-c3f3d73692c4ba59": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Solo concessione di patrocinio e logo; nessun affidamento di servizi."
+},
+"albo-73991352dfb0db7d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Fornitura di abeti naturali, bene non legato alla organizzazione di eventi."
+},
+"albo-50b2429e85b3dea7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Affidamento diretto solo per controlli e assistenza tecnica alle luminarie."
+},
+"albo-78d750f8fee6ffa0": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Accordo quadro per organizzazione eventi e piano di comunicazione; già affidato."
+},
+"albo-93fd8fa344ed53b0": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Presa d'atto di festival già svolto e contributo; nessuna occasione di gara."
+},
+"albo-f11ff7e46a501caf": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Indirizzi e quadro economico per eventi natalizi; atto di giunta, non un invito."
+},
+"albo-2a867f4d74b27aeb": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Solo allestimento di luminarie natalizie, senza eventi o spettacoli."
+},
+"albo-1a0a3ec7ad2d3164": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Affidamento diretto di service audio e luci per evento; già assegnato."
+},
+"albo-b79b8e374dc67c11": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 50,
+"opportunita": false,
+"motivo": "Ratifica di variazione di bilancio per programma di eventi natalizi."
+},
+"albo-3233f48e52658278": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Affidamento diretto di un concerto gospel; singolo spettacolo, già assegnato."
+},
+"albo-37d7e42858bd9a36": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Affidamento e liquidazione di service audio/video per eventi istituzionali."
+},
+"albo-b22cd2d08e98aebd": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Liquidazione per iniziative di integrazione sociale, non evento del profilo."
+},
+"albo-d00313cd98ae331d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Liquidazione per showcooking e laboratori, non riconducibili ai servizi del profilo."
+},
+"albo-6530ee68bb7e556b": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Ordinanza di divieto di fuochi d'artificio; nessun affidamento."
+},
+"albo-9289888bad8e6216": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Liquidazione per servizi ricreativi e artistici con service audio e luci."
+},
+"albo-9a340df3bc66af02": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Progetto di videosorveglianza, completamente estraneo agli eventi."
+},
+"albo-7d52d112bed0a331": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Ordinanza di circolazione stradale, non affidamento di servizi di evento."
+},
+"albo-932a4bdca4754fe5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Ordinanza di circolazione stradale, non affidamento di servizi di evento."
+},
+"albo-d94ad0271a85a851": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Fornitura di prodotti tipici alimentari, affidamento già concluso."
+},
+"albo-e88d564019d61197": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Atto di indirizzo su aree per giostrine, regolamentazione urbanistica e non affidamento."
+},
+"albo-b520edf88a402a25": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Determina su contributi per eventi di diritto, non attività del profilo."
+},
+"albo-e5fa48f7a225212d": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Concessione di patrocinio, non affidamento di organizzazione evento."
+},
+"albo-58959cc03c8d35b9": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Liquidazione di stato avanzamento lavori su struttura, lavori pubblici."
+},
+"albo-3132c8fe41bb58bf": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Patrocinio a villaggio natalizio, senza affidamento di servizi di organizzazione."
+},
+"albo-e56ed272db0a2fc8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Concessione di patrocinio a evento musicale, non affidamento."
+},
+"albo-3d964ee14f9aa703": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Liquidazione competenze di commissione di gara, non attinente al profilo."
+},
+"albo-6d6d4308ea7f6aa7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Concessione di patrocinio a manifestazione, non affidamento."
+},
+"albo-d8576ef9a36902a5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Autorizzazione all'uso di piazze, non invito a operatori economici."
+},
+"albo-3abc89d5b4765e26": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Concessione di patrocinio a sagra, non affidamento di servizi."
+},
+"albo-296255510e9ef0b4": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Presa d'atto di cessione crediti e gestione, non attinente agli eventi."
+},
+"albo-2f238db493254180": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Liquidazione noleggio palco e gazebi per evento, affidamento concluso."
+},
+"albo-9383156d19278538": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 80,
+"opportunita": false,
+"motivo": "Piano di comunicazione, organizzazione eventi e spettacoli, liquidazione di acconto."
 }
 }
