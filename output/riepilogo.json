@@ -1,101 +1,200 @@
 {
-  "eseguito": "2026-12-18T06:13:21.921126+00:00",
+  "eseguito": "2026-12-18T11:33:30.339090+00:00",
   "periodo": [
     "2026-11-18",
     "2026-12-18"
   ],
-  "atti_anac_italia": 6218,
+  "atti_anac_italia": 6544,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 374,
-  "mepa_rdo_regioni_o_nd": 299,
-  "nelle_7_regioni": 2885,
-  "candidati_prefiltro": 2354,
+  "mepa_rdo_aperte_italia": 343,
+  "mepa_rdo_regioni_o_nd": 269,
+  "nelle_7_regioni": 3080,
+  "candidati_prefiltro": 2569,
   "filtro_ai": "ok",
-  "ai_in_attesa": 20,
-  "opportunita_aperte": 4,
+  "ai_in_attesa": 60,
+  "albi": {
+    "comuni": 528,
+    "albi_letti_bene": 133,
+    "albi_con_poche_righe": 33,
+    "albi_vuoti_o_errore": 362,
+    "righe_del_settore": 127,
+    "per_dominio": {
+      "sito del comune": {
+        "comuni": 211,
+        "letti": 75
+      },
+      "nessuno": {
+        "comuni": 166,
+        "letti": 0
+      },
+      "trasparenza-valutazione-merito.it": {
+        "comuni": 39,
+        "letti": 2
+      },
+      "halleyweb.it": {
+        "comuni": 27,
+        "letti": 24
+      },
+      "urbi.it": {
+        "comuni": 17,
+        "letti": 0
+      },
+      "soluzionipa.it": {
+        "comuni": 12,
+        "letti": 0
+      },
+      "halleyweb.com": {
+        "comuni": 12,
+        "letti": 12
+      },
+      "hypersicapp.net": {
+        "comuni": 10,
+        "letti": 8
+      },
+      "asmenet.it": {
+        "comuni": 8,
+        "letti": 6
+      },
+      "halleyegov.it": {
+        "comuni": 6,
+        "letti": 0
+      },
+      "halley.it": {
+        "comuni": 5,
+        "letti": 3
+      },
+      "publisys.it": {
+        "comuni": 2,
+        "letti": 0
+      },
+      "portaleservizipa.it": {
+        "comuni": 2,
+        "letti": 2
+      },
+      "cstsistemisud.it": {
+        "comuni": 2,
+        "letti": 0
+      },
+      "albofornitori.it": {
+        "comuni": 2,
+        "letti": 0
+      },
+      "235.138:90": {
+        "comuni": 1,
+        "letti": 0
+      },
+      "asmecal.it": {
+        "comuni": 1,
+        "letti": 1
+      },
+      "151.91:90": {
+        "comuni": 1,
+        "letti": 0
+      },
+      "datamanagementitalia.it": {
+        "comuni": 1,
+        "letti": 0
+      },
+      "nuvolapalitalsoft.it": {
+        "comuni": 1,
+        "letti": 0
+      },
+      "app": {
+        "comuni": 1,
+        "letti": 0
+      },
+      "trasparenzapa.it": {
+        "comuni": 1,
+        "letti": 0
+      }
+    },
+    "secondi": 28
+  },
+  "opportunita_aperte": 45,
   "opportunita_per_fonte": {
+    "Albo pretorio": 41,
     "ANAC pubblicita legale": 4
   },
-  "mercato_affidamenti_pertinenti": 1204,
-  "scartati_dall_ai": 1126,
+  "mercato_affidamenti_pertinenti": 1300,
+  "scartati_dall_ai": 1204,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
-    "Campania": 0,
+    "Campania": 41,
     "Lazio": 4,
     "Molise": 0,
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 65,
-    "Basilicata": 52,
-    "Calabria": 77,
-    "Campania": 373,
-    "Lazio": 407,
-    "Molise": 46,
-    "Puglia": 184
+    "Abruzzo": 71,
+    "Basilicata": 56,
+    "Calabria": 86,
+    "Campania": 427,
+    "Lazio": 417,
+    "Molise": 48,
+    "Puglia": 195
   },
   "ricerche_troncate": [],
   "conteggi_ricerche": {
-    "kw:animazione": 210,
-    "kw:intrattenimento": 87,
-    "kw:spettacolo": 444,
-    "kw:spettacoli": 191,
+    "kw:animazione": 226,
+    "kw:intrattenimento": 90,
+    "kw:spettacolo": 488,
+    "kw:spettacoli": 205,
     "kw:organizzazione eventi": 61,
-    "kw:organizzazione di eventi": 12,
-    "kw:evento": 508,
-    "kw:eventi": 1283,
-    "kw:festival": 240,
-    "kw:concerto": 238,
-    "kw:concerti": 58,
+    "kw:organizzazione di eventi": 13,
+    "kw:evento": 539,
+    "kw:eventi": 1343,
+    "kw:festival": 251,
+    "kw:concerto": 251,
+    "kw:concerti": 68,
     "kw:artisti di strada": 8,
     "kw:buskers": 2,
-    "kw:natale": 997,
-    "kw:natalizio": 196,
-    "kw:natalizie": 1111,
-    "kw:natalizi": 319,
-    "kw:capodanno": 146,
-    "kw:carnevale": 49,
-    "kw:notte bianca": 8,
+    "kw:natale": 1044,
+    "kw:natalizio": 201,
+    "kw:natalizie": 1151,
+    "kw:natalizi": 326,
+    "kw:capodanno": 160,
+    "kw:carnevale": 54,
+    "kw:notte bianca": 9,
     "kw:scenografia": 10,
-    "kw:scenografie": 21,
-    "kw:allestimento": 956,
-    "kw:allestimenti": 269,
-    "kw:service audio": 35,
-    "kw:impianto audio": 40,
+    "kw:scenografie": 24,
+    "kw:allestimento": 995,
+    "kw:allestimenti": 277,
+    "kw:service audio": 39,
+    "kw:impianto audio": 41,
     "kw:service luci": 2,
     "kw:gonfiabili": 5,
     "kw:street marketing": 0,
     "kw:guerrilla marketing": 0,
     "kw:marketing esperienziale": 0,
-    "kw:convention": 25,
-    "kw:congresso": 16,
+    "kw:convention": 26,
+    "kw:congresso": 18,
     "kw:premiazione": 4,
-    "kw:cerimonia": 33,
+    "kw:cerimonia": 36,
     "kw:cena di gala": 5,
-    "kw:rassegna": 182,
+    "kw:rassegna": 186,
     "kw:parata": 3,
-    "kw:villaggio di natale": 24,
-    "kw:luminarie": 1118,
+    "kw:villaggio di natale": 25,
+    "kw:luminarie": 1152,
     "kw:segreteria organizzativa": 18,
-    "kw:estate": 107,
-    "kw:cartellone": 50,
-    "kw:installazione artistica": 3,
-    "cpv:79952000": 102,
-    "cpv:79952100": 9,
-    "cpv:79953000": 2,
+    "kw:estate": 115,
+    "kw:cartellone": 52,
+    "kw:installazione artistica": 4,
+    "cpv:79952000": 109,
+    "cpv:79952100": 11,
+    "cpv:79953000": 3,
     "cpv:79954000": 1,
     "cpv:79950000": 22,
     "cpv:79951000": 0,
     "cpv:79956000": 14,
-    "cpv:79342200": 0,
-    "cpv:92000000": 28,
-    "cpv:92300000": 7,
-    "cpv:92312000": 7,
+    "cpv:79342200": 1,
+    "cpv:92000000": 29,
+    "cpv:92300000": 9,
+    "cpv:92312000": 8,
     "cpv:92331210": 3,
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 306
+  "secondi": 470
 }
