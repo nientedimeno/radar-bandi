@@ -3429,6 +3429,39 @@
   }
  },
  {
+  "id": "albo-3b6e30d19d40156d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "54054 18/12/2026 1511 2688 DETERMINA N.1511 DEL 18/12/2026 - SETTORE AFFARI GENERALI, CULTURA E TRIBUTI: NATALE A PAGANI 2026/2027 ESIBIZIONE E SFILATA DELLA FANFARA DELLA POLIZIA DI STATO DEL 10 DICEMBRE 2026. LIQUIDAZIONE DELLA FATTURA N. 2815 DEL 10/12/2026 DI HI CAVA COOPERATIVA A R.L. TRATTATIVA DIRETTA MEPA N. 6973341. CIG BE18D850D6 DETERMINAZIONI UFFICIO SEGRETERIA GENERALE 18/12/2026 01/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pagani",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pagani"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale.comunedipagani.it/cmspagani/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://portale.comunedipagani.it/cmspagani/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Esibizione fanfara della Polizia per Natale a Pagani; liquidazione fattura già conclusa."
+  }
+ },
+ {
   "id": "anac-6185286b-9b97-4adf-bbeb-c45fa9381ad7",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -9831,6 +9864,39 @@
   }
  },
  {
+  "id": "albo-3849c0f7d2e7e730",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36086 16/12/2026 2004 2754 DETERMINA N.2004 DEL 16/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE51371AEE - CUP F69I26000540006 PROGETTO L’ARTE E L’ISOLA. LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027 - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT.B) DEL D.LGS. N. 36/2023 ALLA DITTA MP MANAGEMENT DI DOMENICO PISANO PER REALIZZAZIONE VILLAGGIO DI BABBO NATALE VOCE A 1 DETERMINE UFFICIO SEGRETERIA 16/12/2026 31/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Realizzazione villaggio di Babbo Natale: villaggio tematico natalizio, affidamento diretto già determinato."
+  }
+ },
+ {
   "id": "albo-e3fc0202ff389540",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -14450,6 +14516,40 @@
   }
  },
  {
+  "id": "albo-04aa31e1c37937c8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36076 15/12/2026 1996 2744 DETERMINA N.1996 DEL 15/12/2026 - SETTORE 1: AMMINISTRAZIONE: MANIFESTAZIONI NATALIZIE 2026/2027- SERATA DANZANTE OVER 60 DEL 17/12/2026 - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO AI SENSI DELL’ART. 2229 E SS. DEL C.C. A DANIELA ROCCHI CIG: BE4A50E2E0 CLARISSA FERRIGNO CIG: BE4A7B20BB DETERMINE UFFICIO SEGRETERIA 15/12/2026 30/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 65,
+   "opportunita": false,
+   "motivo": "Serata danzante natalizia per over 60: intrattenimento evento, incarico diretto già determinato."
+  }
+ },
+ {
   "id": "albo-b1dd7bdcb0b9b012",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -18694,6 +18794,74 @@
    "categoria": "festival_spettacolo",
    "punteggio": 55,
    "motivo": "Contributo per presenza italiana in festival musicale internazionale."
+  }
+ },
+ {
+  "id": "albo-a2f98e905284dbf7",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3396 2026 Determinazione 1831 2026 14/12/2026 ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE Eventi natalizi 2026/2027. Determina di impegno di spesa. 17/12/2026 01/01/2027 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-14",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Eventi natalizi 2026/2027: impegno di spesa, oggetto generico, affidamento probabilmente già concluso."
+  }
+ },
+ {
+  "id": "albo-d2b218a046bc57c6",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3382 2026 Determinazione 1824 2026 14/12/2026 ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE REGIONE CAMPANIA. DGR 616/2024 PIANO STRATEGICO CULTURA E TURISMO PER LE ANNUALIT&Agrave; 2024 E 2025. INTERVENTI CULTURALI DA REALIZZARE NEI COMUNI NON CAPOLUOGO. PROGETTO EBOLI CULT. CUP H29I25000130002. MUSICA PALCO D AUTORE, RASSEGNA INTERNAZIONALE DI MUSICA CLASSICA. LIQUIDAZIONE SALDO SU ANNUALIT&Agrave; 2026 15/12/2026 30/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-14",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\bpalco",
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 65,
+   "opportunita": false,
+   "motivo": "Rassegna internazionale di musica classica: festival musicale, liquidazione saldo di finanziamento regionale."
   }
  },
  {
@@ -23157,6 +23325,139 @@
    "categoria": "spettacolo",
    "punteggio": 60,
    "motivo": "Prestazione artistica per concerto all'estero: affidamento di spettacolo."
+  }
+ },
+ {
+  "id": "albo-04276fde7076bbcd",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36038 11/12/2026 1963 2706 DETERMINA N.1963 DEL 11/12/2026 - SETTORE 1: AMMINISTRAZIONE: II EDIZIONE ANACAPRI. SGUARDI TEATRALI 2026 IMPEGNO E LIQUIDAZIONE SPESE BALZANI CRISTINA DETERMINE UFFICIO SEGRETERIA 11/12/2026 26/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Impegno e liquidazione spese per la rassegna teatrale Sguardi Teatrali 2026."
+  }
+ },
+ {
+  "id": "albo-bef5016ecbdba525",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3381 2026 Determinazione 1814 2026 11/12/2026 ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE Contributo straordinario a favore degli eventi Eboli citta Sveva e Movieboli. Impegno di spesa. 15/12/2026 30/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 35,
+   "opportunita": false,
+   "motivo": "Contributo straordinario a eventi cittadini di terzi: finanziamento, non affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-59fa7707255c089e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3348 2026 Delibera di Giunta 296 2026 11/12/2026 ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE Eventi natalizi 2026/2027. Concessione patrocinio, occupazione suolo pubblico, utilizzo energia elettrica e adempimenti. 15/12/2026 30/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 35,
+   "opportunita": false,
+   "motivo": "Eventi natalizi: solo patrocinio, suolo pubblico ed energia, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-70418037f10156e3",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3223 2026 11/12/2026 26/12/2026 DETERMINA AREA SOCIALE N° 2157/281 del 11/12/26 Oggetto: LIQUIDAZIONE PRIMO STATO DI AVANZAMENTO DELLE ATTIVITA (SAL) IN FAVORE DI A.I.C.S. ASSOCIAZIONE ITALIANA CULTURA SPORT COMITATO PROVINCIALE NAPOLI APS. PROCEDURA DI CO-PROGETTAZIONE AI SENSI DELL ART. 55, COMMA 3, DEL D.LGS. N. 117/2017 REALIZZAZIONE DEL PROGETTO NUCERIA TEATRO FESTIVAL - SECONDA EDIZIONE . - CUP: H49I26000540002 - CIG: BC8258F3D0. AREA SOCIALE",
+  "descrizione": "",
+  "ente": "Comune di Nocera Superiore",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nocera Superiore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=41449&amp;RicCro=1&amp;CE=ncrsprr814",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ncrsprr814",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Liquidazione SAL co-progettazione Nuceria Teatro Festival seconda edizione: progetto teatrale."
   }
  },
  {
@@ -28274,6 +28575,39 @@
   }
  },
  {
+  "id": "albo-56622317b1a28d44",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3331 2026 Determinazione 1771 2026 10/12/2026 GOVERNO DEL TERRITORIO - SUE - SUAP E SVILUPPO ECONOMICO Decisione a contrarre: affidamento del servizio di fornitura, installazione, gestione, manutenzione e successivo smontaggio dell'impianto di filodiffusione natalizia nelle aree di Piazza Porta Dogana, Piazza della Repubblica e Viale Amendola - Festivita natalizie 2026/2027. Ditta All Music Service. CIG BE22E782A0. Presa d'atto delle collaborazioni gratuite per la fornitura dei contenuti audio. 14/12/2026 29/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-10",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Filodiffusione natalizia nelle piazze con contenuti audio: animazione musicale, ditta già individuata."
+  }
+ },
+ {
   "id": "albo-44f4156c16d20a57",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -32170,6 +32504,106 @@
   }
  },
  {
+  "id": "albo-740f8f15bee93276",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36023 09/12/2026 1948 2691 DETERMINA N.1948 DEL 09/12/2026 - SETTORE 1: AMMINISTRAZIONE: II EDIZIONE DELLA RASSEGNA ANACAPRI. SGUARDI TEATRALI 2026. LIQUIDAZIONE ALLA SIAE MANDATARIA DI CAPRI DETERMINE UFFICIO SEGRETERIA 09/12/2026 24/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna",
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Liquidazione a SIAE mandataria per rassegna Sguardi Teatrali: spettacolo teatrale, esito concluso."
+  }
+ },
+ {
+  "id": "albo-d5404ab931ab3d5e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36021 09/12/2026 1946 2689 DETERMINA N.1946 DEL 09/12/2026 - SETTORE 1: AMMINISTRAZIONE: II EDIZIONE ANACAPRI. SGUARDI TEATRALI 2026 IMPEGNO E LIQUIDAZIONE SPESE DI VIAGGIO A LUPI MARTINA DETERMINE UFFICIO SEGRETERIA 09/12/2026 24/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Rimborso spese di viaggio per artista di Sguardi Teatrali: correlato alla rassegna teatrale."
+  }
+ },
+ {
+  "id": "albo-d975780872c3286a",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36020 09/12/2026 261 2688 Delibera: Giunta Comunale N.261 DEL 09/12/2026: APPROVAZIONE PROGRAMMA III EDIZIONE RASSEGNA CINEMATOGRAFICA - INDIRIZZI AL RESPONSABILE SETTORE AMMINISTRAZIONE DELIBERE DI GIUNTA UFFICIO SEGRETERIA 09/12/2026 24/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Delibera di indirizzo su programma di rassegna cinematografica, nessun invito a operatori"
+  }
+ },
+ {
   "id": "albo-8dc2acf9e996d8ae",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -34610,6 +35044,75 @@
    "categoria": "scenografie_tecnica",
    "punteggio": 45,
    "motivo": "Allestimento stand istituzionale fieristico; non e organizzazione di evento proprio."
+  }
+ },
+ {
+  "id": "albo-a0275691ed97426b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36008 07/12/2026 1939 2676 DETERMINA N.1939 DEL 07/12/2026 - SETTORE 1: AMMINISTRAZIONE: II EDIZIONE DELLA RASSEGNA ANACAPRI. SGUARDI TEATRALI 2026 - SPETTACOLO DANNATE SALVATRICI DEL 25/11/2026 LIQUIDAZIONE A MARTINA LUPI CIG BDD3AC3D82 DETERMINE UFFICIO SEGRETERIA 07/12/2026 22/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-07",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "rassegna",
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Liquidazione per singolo spettacolo teatrale nell'ambito di una rassegna"
+  }
+ },
+ {
+  "id": "albo-5a16ddb00e178d37",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36006 07/12/2026 1937 2674 DETERMINA N.1937 DEL 07/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG B7063F2DE5 SERVIZIO DI ALLESTIMENTO E ASSISTENZA DEGLI IMPIANTI AUDIO, LUCI E TECNOLOGICI, PER EVENTI PROGRAMMATI E PATROCINATI DALL’AMMINISTRAZIONE LIQUIDAZIONE ALLA ELETTROCLIMA DI DOMENICO CARIDDI DETERMINE UFFICIO SEGRETERIA 07/12/2026 22/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-07",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "impiant\\w* (audio|di amplificazione)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Liquidazione per allestimento e assistenza audio, luci e tecnologici per eventi"
   }
  },
  {
@@ -38818,7 +39321,7 @@
    "Camigliano"
   ],
   "lotti": [],
-  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;BRlqG0gqhc5KDQB5rE8MlU8tzCBhl1dsxE6KZ0uZq8gIu4tGWgyGOzpKDfsM7M&lowbar;Rmli8W44wr40gQtJ5EMnz6n&lowbar;Z0jLiHoPWlL9Q5TrHndXA-SzJq3OtAdFFsWh4Q4GntmnMgxAqT0abFvu8WExAxa&lowbar;ym6h2CPpj3-IEcssBrHPRzaVRGYzzPyNQ7pAeALIckabjOf7IbTG4qSx&lowbar;VbinYI6ZcHxSvXQquK&lowbar;BN36aepw",
+  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;mGVF1G7vxl0RYy5IxcyxXelpL0qT8bi6rJ-TyyvhLbHXiMDjfTZsupkAuYNUpaXx8ej2MNeBBb6fhu5nxJgV9jT-tJIyqJ3auON-bczvqeBBWHVLmQbT3oKzpiwH-zXiwjUG&lowbar;8uevTKB5x&lowbar;IbExTnKP4pAX3gB1y6eVdM&lowbar;utdBZmNG&lowbar;iK29kU1j2zYFVoOtt35XlWyWDMoJ9M57ou3mWgZ4olB8t-d3C8bh1R4aJxC4",
   "link_anac": null,
   "albo": "https://servizionline.asmecal.it/camigliano/?page_id=35624",
   "regione": "Campania",

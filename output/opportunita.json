@@ -348,38 +348,5 @@
    "opportunita": true,
    "motivo": "Avviso contributi ad associazioni per manifestazioni turistiche e culturali, non appalto"
   }
- },
- {
-  "id": "albo-a9bd261d3daecbf3",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Avviso pubblico per la manifestazione di interesse per l’organizzazione di mercatini natalizi nel Comune di Pompei in occasione delle festività natalizie",
-  "descrizione": "",
-  "ente": "Comune di Pompei",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pompei"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.pompei.na.it/it/news/avviso-pubblico-per-la-manifestazione-di-interesse-per-lorganizzazione-di-mercatini-natalizi-nel-comune-di-pompei-in-occasione-delle-festivita-natalizie",
-  "link_anac": null,
-  "albo": "https://www.comune.pompei.na.it/it/news/aggiornamento-albo-avvocati-dell-ente-novembre-2026",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 70,
-   "opportunita": true,
-   "motivo": "Manifestazione di interesse per organizzare mercatini natalizi, evento di Natale."
-  }
  }
 ]

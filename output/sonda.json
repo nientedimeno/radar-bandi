@@ -1,0 +1,73 @@
+[
+ {
+  "url": "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=889",
+  "errore": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='arianoirpino.trasparenza-valutazione-merito.it', port=443): Max retries exceeded with url: /web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&"
+ },
+ {
+  "url": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201264",
+  "errore": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='asp.urbi.it', port=443): Max retries exceeded with url: /urbi/progs/urp/ur1ME001.sto?DB_NAME=n201264 (Caused by ConnectTimeoutError(<HTTPSConnection(host='asp.urbi.it', port=443) at 0x7fb54e3c5a60>, 'Connection to asp.urbi.it timed out. (connec"
+ },
+ {
+  "url": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "stato": 403,
+  "finale": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "intestazioni": {
+   "Content-type": "text/html; charset=\"utf-8\""
+  },
+  "html": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\">\r\n  <head>\r\n    <title>Request denied by WatchGuard HTTP Proxy</title> \r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: Arial, Helvetica, Verdana, Sans-Serif;\r\n        font-size: small;            \r\n        font-weight: normal;            \r\n        color: #000000;\r\n      }\r\n      div {            \r\n        margin-left: auto;            \r\n        margin-right: auto;            \r\n        text-align: center;\r\n      }\r\n      .box {          \r\n        width: 600px;\r\n        background-color: #F2F2F2;            \r\n        border-left: solid 1px #C2C2C2;            \r\n        border-right: solid 1px #C2C2C2;            \r\n        vertical-align: middle;\r\n        padding: 20px 10px 20px 10px;\r\n      }\r\n      p {\r\n        text-align: left;\r\n      }\r\n      .red {\r\n        font-weight: bold;\r\n        color: Red;\r\n        text-align: center;\r\n      }\r\n      .band {            \r\n        height: 20px;\r\n        color: White;\r\n        background: #333333;\r\n        width: 600px;\r\n        border-left: solid 1px #333333;\r\n        border-right: solid 1px #333333;\r\n        padding: 3px 10px 0px 10px;\r\n      }\r\n      div#wrap {\r\n        margin-top: 50px;\r\n      }\r\n    </style>\r\n  </head>\r\n  <body> \r\n    <div id=\"wrap\">\r\n      <div class=\"band\"></div>\r\n      <div class=\"box\" style=\"word-wrap:break-word;\">\r\n        <p class=\"red\">Request denied by WatchGuard HTTP Proxy.</p>\r\n        <p><b> Reason: </b> request URL denied rule='*.php*' </p>\r\n        <p>Please contact your administrator for assistance.</p>\r\n        <p>More Details:</p>\r\n        <p><b>Method:</b> GET</p>\r\n        <p><b>Host:</b> grottaminarda.halleyegov.it</p>\r\n        <p><b>Path:</b> /mc/mc_p_ricerca.php</p> \r\n      </div>\r\n      <div class=\"band\">WatchGuard Technologies, Inc.</div>\r\n    </div>\r\n  \r\n</body>\r\n</html>"
+ },
+ {
+  "url": "https://www.halleyweb.com/c064009/mc/mc_p_ricerca.php",
+  "errore": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+ },
+ {
+  "url": "https://melito.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "stato": 403,
+  "finale": "https://melito.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "intestazioni": {
+   "Date": "Fri, 18 Dec 2026 11:50:06 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "1484",
+   "Connection": "close",
+   "Cache-Control": "no-store",
+   "x-azure-ref": "20261218T115006Z-15d5594b8b7rkxmmhC1YVR1uxg00000006t000000000821z",
+   "X-Cache": "CONFIG_NOCACHE"
+  },
+  "html": "<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>\n<html xmlns='http://www.w3.org/1999/xhtml'>\n\n<head>\n    <meta content='text/html; charset=utf-8' http-equiv='content-type' />\n    <style type='text/css'>\n        body {\n            font-family: Arial;\n            margin-left: 40px;\n        }\n\n        img {\n            border: 0 none;\n        }\n\n        #content {\n            margin-left: auto;\n            margin-right: auto\n        }\n\n        #message h1 {\n            font-size: 24px;\n            font-weight: normal;\n            color: #000000;\n            margin: 34px 0px 0px 0px\n        }\n\n        #message h2 {\n            font-size: 20px;\n            font-weight: normal;\n            color: #000000;\n            margin: 34px 0px 0px 0px\n        }\n\n        #message p {\n            font-size: 16px;\n            color: #000000;\n            margin: 8px 0px 0px 0px\n        }\n\n        #message hr {\n            margin: 15px 0px\n        }\n\n        #errorref {\n            font-size: 11px;\n            color: #737373;\n            margin-top: 41px\n        }\n    </style>\n    <title>Service unavailable</title>\n</head>\n\n<body>\n    <div id='content'>\n        <div id='message'>\n            <h2>The request is blocked.</h2>\n        </div>\n        <div id='errorref'>\n            <span>20261218T115006Z-15d5594b8b7rkxmmhC1YVR1uxg00000006t000000000821z            </span>\n        </div>\n    </div>\n</body>\n</html>\n"
+ },
+ {
+  "url": "https://www.comune.airola.bn.it/",
+  "stato": 200,
+  "finale": "https://www.comune.airola.bn.it/",
+  "intestazioni": {
+   "Date": "Fri, 18 Dec 2026 11:50:07 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "175",
+   "Connection": "keep-alive",
+   "Server": "Apache",
+   "X-Frame-Options": "SAMEORIGIN",
+   "X-Content-Type-Options": "nosniff",
+   "Referrer-Policy": "strict-origin-when-cross-origin",
+   "Strict-Transport-Security": "max-age=15768000; includeSubDomains; preload",
+   "Last-Modified": "Wed, 29 Jan 2025 09:11:49 GMT",
+   "Accept-Ranges": "bytes"
+  },
+  "html": "<html>\n  <head>\n    <title>Comune di Airola</title>\n    <meta http-equiv=\"refresh\" content=\"0;URL=https://www.comune.airola.bn.it/sito/\">\n  </head>\n  <body>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://api.ipify.org?format=json",
+  "stato": 200,
+  "finale": "https://api.ipify.org/?format=json",
+  "intestazioni": {
+   "Date": "Fri, 18 Dec 2026 11:50:07 GMT",
+   "Content-Type": "application/json",
+   "Content-Length": "21",
+   "Connection": "keep-alive",
+   "Server": "cloudflare",
+   "Vary": "Origin",
+   "cf-cache-status": "DYNAMIC",
+   "CF-RAY": "a6bdf2b71fe7acc8-PDX"
+  },
+  "html": "{\"ip\":\"3.42.157.126\"}"
+ }
+]

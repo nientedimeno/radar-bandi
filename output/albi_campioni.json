@@ -1,28 +1,5 @@
 [
  {
-  "comune": "Apollosa",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.apollosa.bn.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://servizi.comune.apollosa.bn.it/openweb/albo/albo_pretorio.php",
-  "testo": "Service unavailable The request is blocked. 20261218T114238Z-er16cb9d74cmflxvhC1SJCrsk800000005fg000000002nb1",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Redirect",
-  "link": [],
-  "script": [
-   "https://servizi.comune.albanella.sa.it/assets/js/menu_slim.js",
-   "https://servizi.comune.albanella.sa.it/assets/js/scripts.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Avella",
   "dominio": "sito del comune",
   "pagina": "https://servizi.comune.avella.av.it/openweb/albo/albo_pretorio.php",
@@ -33,290 +10,33 @@
   "iframe": []
  },
  {
-  "comune": "Anacapri",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&amp;S=200",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&amp;S=200",
-  "testo": "Servizi per cittadini - Comune di Anacapri Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Sito istituzionale Avatar utente ACCEDI Comune di Anacapri Anacapri Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Altri Enti Sito istituzionale Tutti i servizi Home / Servizi online / Cittadini / Albo pretorio Ulteriori informazioni sul servizio In evidenza Ulteriori informazioni Esplora le categorie dei servizi online Comune di Anacapri Cittadini Albo pretorio Atti amministrativi Trasparenza Servizi scolastici Altri Enti Servizi anagrafici Servizi scolastici Informazioni e contatti Comune di Anacapri Via Caprile n. 30 80071 ANACAPRI (NA) CF: 00511550634 P.IVA: 00511550634 Telefono: 0818387111 PEC: protocollo.comunedianacapri@pec.it https://www.comune.anacapri.na.it/it Informativa privacy Powered by APKAPPA s.r.l. Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://www.comune.anacapri.na.it/it/privacy",
-    "Cookie Policy"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/",
-    "Comune di Anacapri Anacapri"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listautenti.aspx?U=3",
-    "Altri Enti"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it",
-    "Home"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it",
-    "Comune di Anacapri"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=1&S=1000",
-    "Servizi scolastici"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=3&S=3100",
-    "Servizi anagrafici"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/listaservizi.aspx?U=3&S=3500",
-    "Servizi scolastici"
-   ],
-   [
-    "mailto:protocollo.comunedianacapri@pec.it",
-    "PEC: protocollo.comunedianacapri@pec.it"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it",
-    "https://www.comune.anacapri.na.it/it"
-   ],
-   [
-    "https://www.comune.anacapri.na.it/it/privacy",
-    "Informativa privacy"
-   ],
-   [
-    "http://www.apsystems.it",
-    "Powered by APKAPPA s.r.l."
-   ]
-  ],
-  "script": [
-   "/cmsanacapri/script/common.js",
-   "/cmsanacapri/assets/externals/easepick.min.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apktools.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apklocaldb.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkinputs.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkatom.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkform.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkmodals.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkoutputs.js?v=202612131516",
-   "/cmsanacapri/assets/scripts/apkcontainers.js?v=202612131516"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Airola",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.airola.bn.it/albo-pretorio",
-  "albo": "https://www.comune.airola.bn.it/albo-pretorio",
-  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Apice",
+  "comune": "Apollosa",
   "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
-  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
-  "testo": "Redirect",
-  "link": [],
-  "script": [
-   "https://www.comune.apice.bn.it/assets/js/menu_slim.js",
-   "https://www.comune.apice.bn.it/assets/js/hkallax.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Arienzo",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.arienzo.ce.it/albo-pretorio",
-  "albo": "https://www.comune.arienzo.ce.it/albo-pretorio",
-  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "pagina": "https://servizi.comune.apollosa.bn.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://servizi.comune.apollosa.bn.it/openweb/albo/albo_pretorio.php",
+  "testo": "Service unavailable The request is blocked. 20261218T115346Z-15d5594b8b7pb5rlhC1YVRa5e40000000b6g00000000a42y",
   "link": [],
   "script": [],
   "iframe": []
  },
  {
-  "comune": "Avellino",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.avellino.it/albo-pretorio",
-  "albo": "https://www.comune.avellino.it/albo-pretorio",
-  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "comune": "Agropoli",
+  "dominio": "sito del comune",
+  "pagina": "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
+  "albo": "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
+  "testo": "Un momento, per favore… Loader Attendi che la tua richiesta venga verificata…",
   "link": [],
   "script": [],
   "iframe": []
  },
  {
-  "comune": "Angri",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.angri.sa.it/albo-pretorio",
-  "albo": "https://www.comune.angri.sa.it/albo-pretorio",
-  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "comune": "Amorosi",
+  "dominio": "sito del comune",
+  "pagina": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "albo": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "testo": "Un momento, per favore… Loader Attendi che la tua richiesta venga verificata…",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Baiano",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://baiano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://baiano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "Service unavailable The request is blocked. 20261218T114240Z-er16cb9d74c8nq78hC1SJC66sc000000068000000000378c",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Ariano Irpino",
-  "dominio": "trasparenza-valutazione-merito.it",
-  "pagina": "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "albo": "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "testo": "Pubblicità Legale --> --> --> Accedi Regione Campania Comune di Ariano Irpino Ricerca Cerca nel sito Amministrazione Trasparente dal 05/05/2023 Pubblicità Legale Amministrazione Trasparente fino al 04/05/2023 Home / Pubblicità Legale Pubblicità Legale Front Page Albo Amministrazione trasparente Albo pretorio Albo pretorio Storico atti Storico atti Numero accessi totali: ~ Comune di Ariano Irpino Recapiti e contatti Sede: Piazza Plebiscito, 1, 83031 Ariano Irpino (AV) Codice fiscale: 81000350645 Partita IVA: 00281220640 Telefono: +39 0825875100 E-mail: segretariogenerale@comunediariano.it PEC: protocollo.arianoirpino@asmepec.it Seguici su Note legali Privacy policy Chiudi menu Albo pretorio Storico atti Skip to main",
-  "link": [
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/c/portal/login?p_l_id=45325",
-    "Accedi"
-   ],
-   [
-    "http://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comune.ariano-irpino.av.it",
-    ""
-   ],
-   [
-    "https://www.comune.ariano-irpino.av.it",
-    "Comune di Ariano Irpino"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/risultati-ricerca",
-    "Ricerca"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza",
-    "Home /"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=889",
-    "Albo pretorio"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Albo pretorio"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=891",
-    "Storico atti"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Storico atti"
-   ],
-   [
-    "https://www.comune.ariano-irpino.av.it",
-    ""
-   ],
-   [
-    "https://www.comune.ariano-irpino.av.it",
-    "Comune di Ariano Irpino"
-   ],
-   [
-    "mailto:segretariogenerale@comunediariano.it",
-    "segretariogenerale@comunediariano.it"
-   ],
-   [
-    "mailto:protocollo.arianoirpino@asmepec.it",
-    "protocollo.arianoirpino@asmepec.it"
-   ],
-   [
-    "https://www.facebook.com/comunediarianoirpinopaginaufficiale",
-    ""
-   ],
-   [
-    "https://twitter.com/cittadiariano",
-    ""
-   ],
-   [
-    "https://www.youtube.com/user/Cittadiariano",
-    ""
-   ],
-   [
-    "http://notelegali.comune-online.it/",
-    "Note legali"
-   ],
-   [
-    "https://informativaprivacy.comune-online.it",
-    "Privacy policy"
-   ],
-   [
-    "javascript:void(0)",
-    "Chiudi menu"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=889",
-    "Albo pretorio"
-   ],
-   [
-    "https://arianoirpino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=891",
-    "Storico atti"
-   ]
-  ],
-  "script": [
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-italia.bundle.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/splide.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.validate.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery-ui-1.12.0.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.countdown.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ui.datepicker-it.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ajaxfileupload.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.steps.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.bootgrid.min.js",
-   "https://arianoirpino.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-datepicker.min.js"
-  ],
   "iframe": []
  },
  {
@@ -578,217 +298,53 @@
   "iframe": []
  },
  {
-  "comune": "Barano D'Ischia",
-  "dominio": "urbi.it",
-  "pagina": "https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=n1201247&areaAttiva=1",
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=n1201247&areaAttiva=1",
-  "testo": "Home Page Servizi On Line Ente superiore non disponibile Accedi all'area personale BARANO D'ISCHIA COMUNE BARANO D'ISCHIA Nascondi la navigazione Amministrazione NovitÃ Servizi Vivere il Comune Home / Servizi On Line Attendere prego... Titolo Home Servizi On Line Pagina Standard eIDAS Accedi al Servizio Richiesta iscrizione Servizi OnLine solo per cittadini EUROPEI Accedi al Servizio Albo Pretorio Albo Pretorio Accedi al Servizio Consultazione Atti Deliberativi Accedi al Servizio Pagamenti On Line Servizio di Pagamento PagoPA Accedi al Servizio Pagamenti Spontanei Accedi al Servizio Sportello Demografico Collegati a ANPR Accedi al Servizio Autocertificazione Accedi al Servizio Consulta i tuoi dati anagrafici Accedi al Servizio Variazione del titolo di studio Accedi al Servizio Variazione della professione Accedi al Servizio Richiesta certificati anagrafici per i propri familiari Accedi al Servizio Richiesta certificati anagrafici per deleganti Accedi al Servizio Richiesta certificati anagrafici per altri soggetti Accedi al Servizio SUAP On Line Avvio procedimento SUAP Accedi al Servizio Consulta lo stato dei tuoi procedimenti SUAP Accedi al Servizio Servizio SUAP - Modulistica OnLine Accedi al Servizio Delibera Approvazione Tariffe Suap Accedi al Servizio Tariffe Suap Accedi al Servizio Diritti Registrazione ASL Accedi al Servizio SUE On Line Avvio Telematico SUE Accedi al Servizio Consulta lo stato dei tuoi procedimenti Accedi al Servizio Modulistica Telematica SUE Accedi al Servizio Servizi a domanda individuale Iscrizione ai servizi a domanda Accedi al Servizio Disdetta Pasti Accedi al Servizio Consulta le tue posizioni Accedi al Servizio Trasparenza, valutazione e merito Bandi di Gara e Contratti DLgs 36/2023 Accedi al Servizio Amministrazione Trasparente (DLGS 33/2013) Accedi al Servizio Provvedimenti Accedi al Servizio Istanze On Line Modulistica Istanze on-line Accedi al Servizio Portale dei Procedimenti Accedi al Servizio Prenotazione Appuntamenti Accedi al Servizio Avvio Istanze on-line Accedi al Servizio Consultazione Istanze on-line Accedi al Servizio AREA SERVIZI SCOLASTICI - CEDOLE LIBRARIE MANUALE PROCEDURA Registrazione Libraio Accedi al Servizio MANUALE PROCEDURA Consultazione Prenotazioni Cedole - LIBRERIA Accedi al Servizio MANUALE PROCEDURA Visione e Prenotazione Cedole - GENITORI Accedi al Servizio Invia BARANO D'ISCHIA COMUNE BARANO D'ISCHIA Contatti BARANO D'ISCHIA Via Corrado Buono, 21 Telefono 081906721 Email/Posta Elettronica Certi",
-  "link": [
-   [
-    "https://www.comune.barano.na.it/",
-    "BARANO D'ISCHIA COMUNE BARANO D'ISCHIA"
-   ],
-   [
-    "https://www.comune.barano.na.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.barano.na.it/novita/",
-    "NovitÃ"
-   ],
-   [
-    "https://www.comune.barano.na.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.barano.na.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Home"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1ED001.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=1&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1DE001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=2&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR200.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR201.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=3&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://www.anpr.interno.it/servizi-al-cittadino/?w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN002.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN005.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=4",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN006.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=5",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN007.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=6",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1AN008.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=7",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR017.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=4&w3cbt_LandingPage_Servizio=8",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=5&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU004.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=5&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU005.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=5&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://test.padawb.it/barano/DELIBERA%20DI%20G.M.%2013-2011_TARIFFE%20SUAP.pdf",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://pa-centro.it/solbarano/DIRITTI%20ISTRUTTORI%20COMUNE.pdf",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://pa-centro.it/solbarano/DIRITTI%20REGISTRAZIONE%20ASL.pdf",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE001.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE002.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE003.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR003.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SE004.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SE001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=7&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR038.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=8&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR023.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=8&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PR005.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR101.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR068.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=9&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PR003.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PR004.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1CE001.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=10&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1CE002.sto?DB_NAME=n1201247&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=10&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1CE003.sto?DB_NAME=n1201247&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://www.comune.barano.na.it/",
-    "BARANO D'ISCHIA COMUNE BARANO D'ISCHIA"
-   ],
-   [
-    "javascript:Void(0)",
-    "Contatti"
-   ],
-   [
-    "mailto:protocollo@pec.comunebarano.it",
-    "protocollo@pec.comunebarano.it"
-   ],
-   [
-    "javascript:void(0);",
-    "Amministrazione trasparente"
-   ],
-   [
-    "javascript:Void(0)",
-    "Cookie Policy"
-   ],
-   [
-    "https://form.agid.gov.it/view/b3bfa3a0-9872-11f0-be09-5d0f9c1da482",
-    "Dichiarazione di Accessibilita"
-   ]
-  ],
-  "script": [
-   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261218",
-   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261218"
-  ],
+  "comune": "Airola",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.airola.bn.it/albo-pretorio",
+  "albo": "https://www.comune.airola.bn.it/albo-pretorio",
+  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Baiano",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://baiano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://baiano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "testo": "Service unavailable The request is blocked. 20261218T115349Z-15d5594b8b7v7w8vhC1YVRxtvw0000000a9g000000009dhw",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Alife",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.alife.ce.it/albo-pretorio",
+  "albo": "https://www.comune.alife.ce.it/albo-pretorio",
+  "testo": "404 Not Found Not Found The requested URL was not found on this server.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Arienzo",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.arienzo.ce.it/albo-pretorio",
+  "albo": "https://www.comune.arienzo.ce.it/albo-pretorio",
+  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Angri",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.angri.sa.it/albo-pretorio",
+  "albo": "https://www.comune.angri.sa.it/albo-pretorio",
+  "testo": "Oggetto non trovato! 404 Oops! L'URL richiesto non esiste su questo server. Il link della pagina da cui sei arrivato potrebbe essere errato o non essere piu valido. Per favore, informa dell'errore l'autore della pagina. Se hai scritto l'URL a mano, per favore controlla che non ci siano errori.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -806,19 +362,6 @@
    "main-Z2WCO3JT.js",
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Atrani",
-  "dominio": "halleyegov.it",
-  "pagina": "https://atrani.halleyegov.it/redirect.html?F=MC09",
-  "albo": "https://atrani.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Redirect",
-  "link": [],
-  "script": [
-   "https://atrani.halleyegov.it/assets/js/menu_slim.js",
-   "https://atrani.halleyegov.it/assets/js/scripts.js"
   ],
   "iframe": []
  },
@@ -884,216 +427,972 @@
   "iframe": []
  },
  {
-  "comune": "Calvanico",
-  "dominio": "urbi.it",
-  "pagina": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201264",
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201264",
-  "testo": "Albo Pretorio Ente superiore non disponibile Accedi all'area personale Comune di Calvanico Seguici su Nascondi la navigazione Amministrazione NovitÃ Servizi Vivere il Comune Home / Servizi On Line / Albo Pretorio Albo Pretorio Attendere prego... Indice pubblicazioni in corso Ricerca pubblicazioni in corso e storiche Tipologia Atto Tutte ANAGRAFE / Anagrafe AVVISI VARI / Avvisi Vari Avviso di Gara / Avvisi di Gara Bando di Concorso / Bandi di Concorso Comunicazioni Anagrafiche / Comunicazioni Anagrafiche Convocazione Consiglio Comunale / Convocazione Consiglio Comunale DETERMINE / DETERMINE Compensi Amministratori / Dati ex comma 735 L.296/2006 DECRETI DEL RESPONSABILE DEL SERVIZIO / Decreti del Responsabile del Servizio DECRETI DEL SINDACO / Decreti del Sindaco DELIBERA DI CONSIGLIO / Delibere di Consiglio DELIBERA DI GIUNTA / Delibere di Giunta ELETTORALE / Elettorale ORDINANZE DEL RESPONSABILE DEL SERVIZIO / Ordinanze del Responsabile del Servizio ORDINANZE DEL SINDACO / Ordinanze del Sindaco PERMESSI DI COSTRUZIONE / Permessi di Costruzione PUBBLICAZIONI ALTRI ENTI / Pubblicazione altri enti PUBBLICAZIONE DI MATRIMONIO / Pubblicazioni di Matrimonio Ente Mittente Tutti AGENZIA DELLE ENTRATE ASL SALERNO - MERCATO SAN SEVERINO ASL SALERNO - SALERNO - ASMEL - NAPOLI ASSOCIAZIONE STELLA - SALERNO CAMERA DI COMMERCIO DI SALERNO CENTRO PER L'IMPIEGO DI MERCATO SAN SE... CENTRO STUDI FORMAZIONE ORIANTAMENTO -... COLLEGIO DEI PERITI AGRARI E DEI PERIT... COLLEGIO NAZIONALE DEGLI AGROTECNICI E... COMUNE DI CALVANICO COMUNE DI LAURITO COMUNE DI LEONFORTE COMUNE DI LOANO COMUNE DI OLIVETO CITRA (SA) COMUNE DI SALA CONSILINA COMUNE DI SALERNO COMUNITA' MONTANA IRNO SOLOFRANA CONCILIO CONSORZIO SOCIALE VALLE DELL'IRNO AMBI... CORTE DI APPELLO DI SALERNO ENTE D'AMBITO SARNESE VESUVIANO - NAPO... ENTE D'AMBITO TERRITORIALE OTTIMALE SA... ENTE PROVINCIALE PER IL TURISMO - SALE... ENTE PROVINCIALE PER IL TURISMO -AVELL... INTERNATIONAL ONLINE UNIVERSITY ISPETTORATO NAZIONALE DEL LAVORO SEDE ... ITL - ISPETTORATO TERRITORIALE DEL LAV... PIANO DI ZONA POSTE ITALIANE FILIALE DI NOCERA INFER... POSTE ITALIANE FILIALE DI NOCERA SUPER... PREFETTURA - UTG - SALERNO PROVINCIA DI SALERNO SO.G.E.T SPA - PESCARA SO.G.E.T. S.P.A. TRIBUNALE DI NOCERA INFERIORE TRIBUNALE PER I MINORENNI DI SALERNO UFFICIO POSTALE - NOCERA SUPERIORE UNIONE DEI COMUNI VALLE DELL'ORCO Da Data Pubblicazione A Data Pubblicazione Oggetto Contiene Uguale a Inizia per Finisce con Testo da cercare Atto Amminis",
+  "comune": "Atrani",
+  "dominio": "halleyegov.it",
+  "pagina": "https://atrani.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://atrani.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: atrani.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Castellammare di Stabia",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://castellammare.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://castellammare.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "testo": "Service unavailable The request is blocked. 20261218T115414Z-15d5594b8b7vlw75hC1YVRgexg0000000aug00000000hkxy",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Casalduni",
+  "dominio": "halleyweb.it",
+  "pagina": "https://casalduni.acquistitelematici.it/elenco",
+  "albo": "https://casalduni.acquistitelematici.it/",
+  "testo": "Elenco Fornitori - Comune di Casalduni Elenco Fornitori - Comune di Casalduni Torna ad inizio pagina Europe/Rome Comune di Casalduni Home L'amministrazione Chi siamo Albo fornitori Categorie di Iscrizione agli albi Sistemi di qualificazione e-Procurement Procedure di gara Manifestazioni di interesse Pubblicazioni Elenco operatori economici Esiti di gare e affidamenti Avvisi di Preinformazione Procedure negoziate in svolgimento News e Avvisi Guide Manuali - Guide FAQ Supporto Contatti Assistenza tecnica NetworkPA è la piattaforma che consente agli operatori economici di compilare una sola volta i dati di iscrizione e replicarli su tutte piattaforme e-Procurement delle rete DigitalPA con un click. Leggi di più Il mio account Home Elenco Gare telematiche Albo fornitori Elenco operatori economici - Comune di Casalduni Aziende esecutrici di lavori pubblici Fornitori beni o servizi Tecnici progettisti e assimilati Professionisti Operatori sociali Denominazione Partita iva Resetta i filtri Denominazione Data di ultimo aggiornamento dell'elenco : 11/12/2026 DUE C S.R.L. 05404620659 TORNINCASA BRUNO 02686080611 DEN. SAM COSTRUZIONI SRL 02969160643 ANTEL SOCIETA&#039; COOPERATIVA 01280710623 APICELLA RAFFAELE PCLRFL70A23B963I GIOFRA COSTRUZIONI S.A.S. DI CICCARELLI OLIMPIA E C. 03206660619 LAVORGNA S.r.l. 01033540624 Vanacore Costruzioni s.r.l.s. 01719590620 TECNOCOSTRUZIONI S.r.l. 00875930620 ARCHIMETER s.n.c. DI D&#039;AGNELLI GAETANO&C. 07012740721 IACCARINO IMMOBILIARE S.R.L. 06275761218 CO. E ST. - COSTRUZIONI E STRADE - Srl 00996120762 CONSORZIO STABILE OPERA S.C.P.A. 15726231002 ROMANO COSTRUZIONI SRL 07722271215 Rescigno Costruzioni s.n.c. di Rescigno Gerardo & F.lli 04225910654 TECNOVA S.R.L. 03940861218 PAGANO GIUSEPPE 02470190618 T.E.MAR.S.R.L. 07705181001 Magit di Gianfrancesco Maurizio-SRL 06482811210 MINICHINO IMPIANTI SRL 04859450613 LUONGO PASQUALINO SRL 01520050640 IL ROSETO S.R.L. 04309561217 TE.VIN. S.R.L. 02783360601 Capozzi Rosario 01344150626 SISTEC SRL 06076770723 A.S. APPALTI & RESTAURI S.R.L. 07976290721 EURODROP SRL 06174101219 IMPRESA IDROTERMOELETTRICA DI CONTE NICOLA CNTNCL69E05H798D ECO BEL.FER. SRL 03831400613 Edil Veloce S.r.l. 05154191216 EDIL LAB SRL 08541111210 Geo-In Srl 01327380620 LA PROFETA S.R.L. 09441341212 COOPERATIVA AGRICOLA MOLINARA 00788520625 BARONE COSTRUZIONI SRL 01071550626 ALFRA VETRI SRL 02584820613 CONSORZIO KREA SRL 01794580850 ELETTRA SRL 01313810624 S2 ELETTRICA SRL 15627411000 R.C.R. RESTAURI S.R.L. 0620689121",
   "link": [
    [
-    "https://www.comune.calvanico.sa.it/it-it/home",
-    "Comune di Calvanico"
-   ],
-   [
-    "https://www.facebook.com/Comune-di-Calvanico-259732421410488/",
-    ""
-   ],
-   [
-    "https://www.comune.calvanico.sa.it/it-it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.calvanico.sa.it/it-it/novita",
-    "NovitÃ"
-   ],
-   [
-    "https://www.comune.calvanico.sa.it/it-it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.calvanico.sa.it/it-it/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
+    "https://casalduni.acquistitelematici.it/",
     "Home"
    ],
    [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Servizi On Line"
+    "https://casalduni.acquistitelematici.it/chisiamo",
+    "Chi siamo"
    ],
    [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Albo Pretorio"
+    "https://casalduni.acquistitelematici.it/categorie",
+    "Categorie di Iscrizione agli albi"
    ],
    [
-    "https://comune.calvanico.sa.it",
-    "Comune di Calvanico"
+    "https://casalduni.acquistitelematici.it/sistemi-qualificazione",
+    "Sistemi di qualificazione"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/organi-di-governo",
-    "Organi di governo"
+    "https://casalduni.acquistitelematici.it/list/tender/procedure-gara",
+    "Procedure di gara"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/aree",
-    "Aree amministrative"
+    "https://casalduni.acquistitelematici.it/list/tender/manifestazioni-interesse",
+    "Manifestazioni di interesse"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/uffici",
-    "Uffici"
+    "https://casalduni.acquistitelematici.it/elenco",
+    "Elenco operatori economici"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/enti-e-fondazioni",
-    "Enti e fondazioni"
+    "https://casalduni.acquistitelematici.it/list/tender/esiti",
+    "Esiti di gare e affidamenti"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/politici",
-    "Politici"
+    "https://casalduni.acquistitelematici.it/list/tender/preinfo",
+    "Avvisi di Preinformazione"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/personale-amministrativo",
-    "Personale amministrativo"
+    "https://casalduni.acquistitelematici.it/list/tender/negoziate-in-svolgimento",
+    "Procedure negoziate in svolgimento"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/amministrazione/documenti-dati",
-    "Documenti e dati"
+    "https://casalduni.acquistitelematici.it/news",
+    "News e Avvisi"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/anagrafe-e-stato-civile",
-    "Anagrafe e stato civile"
+    "https://casalduni.acquistitelematici.it/manuali",
+    "Manuali - Guide"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/catasto-e-urbanistica",
-    "Catasto e urbanistica"
+    "https://casalduni.acquistitelematici.it/faq",
+    "FAQ"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/educazione-e-formazione",
-    "Educazione e formazione"
+    "https://casalduni.acquistitelematici.it/contatti",
+    "Contatti"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/giustizia-e-sicurezza-pubblica",
-    "Giustizia e sicurezza pubblica"
+    "https://casalduni.acquistitelematici.it/helpdesk",
+    "Assistenza tecnica"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/imprese-e-commercio",
-    "Imprese e commercio"
+    "https://casalduni.acquistitelematici.it/",
+    ""
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/mobilita-e-trasporti",
-    "MobilitÃ e trasporti"
+    "https://albi.networkpa.it",
+    ""
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/salute-benessere-e-assistenza",
-    "Salute, benessere e assistenza"
+    "https://albi.networkpa.it",
+    ""
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/tributi-finanze-e-contravvenzioni",
-    "Tributi, finanze e contravvenzioni"
+    "https://www.networkpa.it/abbonamenti-networkpa",
+    "Leggi di più"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/servizi/turismo",
-    "Turismo"
+    "https://casalduni.acquistitelematici.it/",
+    "Home"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/novita/avvisi",
-    "Avvisi"
+    "https://www.networkpa.it//profilo/?mtm_campaign=npa-sidebarclient-banner&mtm_kwd=non-utente",
+    ""
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/novita/allerta-meteo",
-    "Bollettino di allerta meteoidrologica"
+    "https://casalduni.acquistitelematici.it/elenco/fornitori_bbss",
+    "Fornitori beni o servizi"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/vivere-il-comune/eventi",
-    "Eventi"
+    "https://casalduni.acquistitelematici.it/elenco/professionisti_tecnici",
+    "Tecnici progettisti e assimilati"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/vivere-il-comune/vivere-luoghi",
-    "Luoghi"
+    "https://casalduni.acquistitelematici.it/elenco/professionisti_non_tecnici",
+    "Professionisti"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/vivere-il-comune/vivere-territorio",
-    "Territorio"
+    "https://casalduni.acquistitelematici.it/elenco/operatori_sociali",
+    "Operatori sociali"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/vivere-il-comune/multimedia",
-    "Multimedia"
+    "https://casalduni.acquistitelematici.it/elenco/esecutori_llpp?reset=reset",
+    "Resetta i filtri"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/urp",
-    "Ufficio Relazioni con il Pubblico"
+    "https://casalduni.acquistitelematici.it/elenco/esecutori_llpp?ente=1&sort=denominazione&dir=asc",
+    "Denominazione"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/faq",
-    "Domande frequenti (FAQ)"
+    "https://www.networkpa.it/abbonamenti-networkpa/",
+    "Cos’è Networkpa"
    ],
    [
-    "https://servizi.comune.calvanico.sa.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n201264&catnome=Prenotazione%2520appuntamenti&caturl=https://servizi.comune.calvanico.sa.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n201264",
-    "Prenotazione appuntamento"
+    "https://casalduni.acquistitelematici.it/register_2",
+    "Continua con la registrazione classica"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/richiesta-assistenza",
-    "Richiesta di assistenza"
+    "https://www.networkpa.it/profilo/",
+    "Iscriviti con NetworkPA"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/trasparenza",
-    "Amministrazione trasparente"
+    "https://www.spid.gov.it",
+    "Maggiori informazioni su SPID"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/trasparenza-gestione-rifiuti",
-    "Trasparenza gestione rifiuti"
+    "https://www.spid.gov.it/richiedi-spid",
+    "Non hai SPID?"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/indirizzi-e-numeri-utili",
-    "Indirizzi e numeri utili"
+    "https://www.spid.gov.it/serve-aiuto",
+    "Serve aiuto?"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/trasporti",
-    "Trasporti"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9wb3N0ZWlkLnBvc3RlLml0",
+    "Poste Italiane SpA"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/link-utili",
-    "Link utili"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZHAuaW50ZXNpZ3JvdXAuY29t",
+    "Intesi Group S.p.A."
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/privacy",
-    "Informativa privacy"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbi5pZC50aW0uaXQvYWZmd2Vic2VydmljZXMvcHVibGljL3NhbWwyc3Nv",
+    "TI Trust Technologies srl"
    ],
    [
-    "https://comune.calvanico.sa.it/it-it/note-legali",
-    "Note legali"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9zcGlkLnRlYW1zeXN0ZW0uY29tL2lkcA%3D%3D",
+    "TeamSystem s.p.a."
    ],
    [
-    "https://form.agid.gov.it/view/5b766c10-7802-11ef-b14b-398ec99beaee",
-    "Dichiarazione di accessibilita"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbnNwaWQuYXJ1YmEuaXQ%3D",
+    "ArubaPEC S.p.A."
    ],
    [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201264u0026NodoSel=62",
-    "IBAN e pagamenti informatici"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZGVudGl0eS5pbmZvY2VydC5pdA%3D%3D",
+    "InfoCert S.p.A."
    ],
    [
-    "https://www.facebook.com/Comune-di-Calvanico-259732421410488/",
-    "Facebook"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZGVudGl0eS5zaWVsdGVjbG91ZC5pdA%3D%3D",
+    "Sielte S.p.A."
    ],
    [
-    "https://t.me/ComCalv",
-    "Telegram"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZC5sZXBpZGEuaXQvaWRwL3NoaWJib2xldGg%3D",
+    "Lepida S.p.A."
    ],
    [
-    "https://asp.urbi.it/urbi/progs/urp/~/feed-rss",
-    "Feed RSS"
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZHAubmFtaXJpYWx0c3AuY29tL2lkcA%3D%3D",
+    "Namirial"
    ],
    [
-    "javascript:Void(0)",
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9zcGlkLnJlZ2lzdGVyLml0",
+    "Register.it S.p.A."
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbnNwaWQuaW5mb2NhbWVyZS5pdA%3D%3D",
+    "InfoCamere S.C.p.A."
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZC5laHQuZXU%3D",
+    "EtnaHitech S.C.p.A."
+   ],
+   [
+    "https://www.spid.gov.it",
+    "Maggiori informazioni su SPID"
+   ],
+   [
+    "https://www.spid.gov.it/richiedi-spid",
+    "Non hai SPID?"
+   ],
+   [
+    "https://www.spid.gov.it/serve-aiuto",
+    "Serve aiuto?"
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/regolamento-eprocurement",
+    "Regolamento E-procurement"
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/privacy",
+    "Privacy"
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/cookies",
     "Cookie Policy"
+   ],
+   [
+    "https://www.digitalpa.it/browser-supportati.html",
+    "Requisiti di sistema"
+   ],
+   [
+    "https://casalduni.acquistitelematici.it/verifica-hash",
+    "Verifica hash documento"
+   ],
+   [
+    "http://www.halleyweb.com/c062015/hh/index.php",
+    "Portale Istituzionale"
+   ],
+   [
+    "https://www.garatelematica.net/",
+    "Gare e Appalti"
+   ],
+   [
+    "https://albofornitori.net/",
+    "Albi Fornitori"
+   ],
+   [
+    "https://onlineprocurement.com/",
+    "Online Procurement"
+   ],
+   [
+    "https://www.networkpa.it/",
+    "NetworkPA"
+   ],
+   [
+    "https://www.acquistitelematici.it/",
+    ""
+   ],
+   [
+    "https://www.acquistitelematici.it/",
+    "Piattaforma di e-Procurement certificata AGID"
    ]
   ],
   "script": [
-   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261218",
-   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261218"
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.min.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.blockUI.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.form.min.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.jqGrid.min.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.validate.min.js?16",
+   "/themes/golden-axe/assets/js/scripts.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/vue.min.js?16",
+   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/EventBus.min.js?16",
+   "/vue-apps/eproc-fo-login-spid-cie/login.js?16",
+   "https://cdn.digitalpa.it/af/libs/vue@2.6.12/vue.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Comiziano",
+  "dominio": "trasparenzapa.it",
+  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente &gt; Albo Pretorio trasparenzaPA.it | &copy; 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
+  "link": [
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "AlboPretorio OnLine"
+   ],
+   [
+    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
+    "AREA RISERVATA"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "TUTTE LE CATEGORIE"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/storico.aspx",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "javascript:history.back()",
+    "< INDIETRO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://www.trasparenzapa.it",
+    "trasparenzaPA.it"
+   ],
+   [
+    "http://www.asfweb.it",
+    "A Software Factory Srl"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "ALBO PRETORIO ON-LINE"
+   ],
+   [
+    "http://www.comune.comiziano.na.it/",
+    "Comune di Comiziano"
+   ]
+  ],
+  "script": [
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Teggiano",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "http://teggiano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "albo": "http://teggiano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "testo": "Firewall Notification Firewall Notification Your access has been blocked by firewall policy 1071741825. If you have any questions or concerns, please contact your network administrator for more information.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Bacoli",
+  "dominio": "urbi.it",
+  "pagina": "https://bacoli.traspare.com/",
+  "albo": "https://bacoli.traspare.com/",
+  "testo": "Comune di Bacoli - Home TRASPARE - certified eProcurement platform ACCEDI Accesso Ente (current) Accesso Azienda (current) Accesso Libero Professionista (current) Comune di Bacoli Toggle navigation Home Documenti Bandi di Gara Gare e Procedure in Corso Gare e Procedure scadute Archivio Gare e Procedure Affidamenti Indagini di mercato per affidamenti Avvisi Pubblici Whistleblowing Contatti Accedi Accesso Ente (current) Accesso Azienda (current) Accesso Libero Professionista (current) Supporto Benvenuti nel portale Traspare Comune di Bacoli Il Portale gestisce il processo di accreditamento on-line dei Fornitori e delle procedure di approvvigionamento elettronico SERVIZI Bandi Di Gara La sezione \"Bandi Di Gara\" contiene gli avvisi, i bandi e le altre procedure promosse dall'ente. DETTAGLI Albo Fornitori L’albo dei fornitori, è lo strumento con cui l'ente procede alla identificazione delle imprese più qualificate a fornire i lavori, forniture ed i servizi di cui necessita e alla individuazione dei professionisti più qualificati a fornire prestazioni professionali. DETTAGLI Categorie Merceologiche La sezione \"Categorie Merceologiche\" contiene la lista delle categorie merceologiche per il quale è possibile l'iscrizione all'albo. DETTAGLI Avvisi di Gara Vuoi consultare gli Avvisi di Gara pubblicati dall'Ente? DETTAGLI Whistleblowing Segnala un illecito relativo all'Ente in modo semplice, veloce e sicuro. DETTAGLI Documenti Cerchi documenti utili all'uso dei Servizi Online? Consulta la sezione dedicata al download di documenti di varia tipologia e di pubblica utilità. DETTAGLI Verifica Documento Vuoi sapere se un documento è stato oggetto di trattamento da parte della PAD? Utilizza il servizio per la verifica. DETTAGLI Traspare Traspare è la piattaforma di eProcurement certificata per la PA italiana. Un set di strumenti efficaci ed intuitivi che facilita tutti gli adempimenti connessi all'eProcurement e alla Trasparenza. Conosci tutte le sue funzionalità? Scoprile nella pagina dedicata. DETTAGLI Contatti Consulta i recapiti ufficiali dell’ente per richieste di informazioni o comunicazioni formali. DETTAGLI Supporto Ti occorre aiuto per utilizzare i Servizi Online? Consulta le FAQ e le Guide Utente di Traspare in modo gratuito oppure richiedi una consulenza personalizzata. DETTAGLI Non sei ancora registrato? Vuoi utilizzare i servizi messi a disposizione da Comune di Bacoli? Registrati Questo sito web utilizza cookie tecnici necessari per il corretto funzionamento ",
+  "link": [
+   [
+    "https://bacoli.traspare.com/users/sign_in",
+    "Accesso Ente (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/employees/sign_in",
+    "Accesso Azienda (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/employees/sign_in",
+    "Accesso Libero Professionista (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/",
+    ""
+   ],
+   [
+    "https://bacoli.traspare.com/",
+    ""
+   ],
+   [
+    "https://bacoli.traspare.com/",
+    "Home"
+   ],
+   [
+    "https://bacoli.traspare.com/documents",
+    "Documenti"
+   ],
+   [
+    "https://bacoli.traspare.com/announcements?status=2&reset=true",
+    "Gare e Procedure in Corso"
+   ],
+   [
+    "https://bacoli.traspare.com/announcements?status=3&reset=true",
+    "Gare e Procedure scadute"
+   ],
+   [
+    "https://bacoli.traspare.com/announcements?index=true&reset=true",
+    "Archivio Gare e Procedure"
+   ],
+   [
+    "https://bacoli.traspare.com/announcements?directly=true&reset=true",
+    "Affidamenti"
+   ],
+   [
+    "https://bacoli.traspare.com/market_surveys?reset=true",
+    "Indagini di mercato per affidamenti"
+   ],
+   [
+    "https://bacoli.traspare.com/news?reset=true",
+    "Avvisi Pubblici"
+   ],
+   [
+    "https://bacoli.traspare.com/signalings",
+    "Whistleblowing"
+   ],
+   [
+    "https://bacoli.traspare.com/contacts",
+    "Contatti"
+   ],
+   [
+    "https://bacoli.traspare.com/users/sign_in",
+    "Accesso Ente (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/employees/sign_in",
+    "Accesso Azienda (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/employees/sign_in",
+    "Accesso Libero Professionista (current)"
+   ],
+   [
+    "https://bacoli.traspare.com/public_tutorial_and_manual",
+    "Supporto"
+   ],
+   [
+    "https://bacoli.traspare.com/announcements?status=2",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/suppliers",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/news?reset=true&amp;search%5Btypology%5D=1",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/signalings",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/documents",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/user_access_public_services/new",
+    "DETTAGLI"
+   ],
+   [
+    "https://www.traspare.com",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/contacts",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/public_tutorial_and_manual",
+    "DETTAGLI"
+   ],
+   [
+    "https://bacoli.traspare.com/employees/sign_up",
+    "Registrati"
+   ],
+   [
+    "https://bacoli.traspare.com/cookie_policy",
+    "INFORMAZIONI"
+   ],
+   [
+    "https://bacoli.traspare.com/public_tutorial_and_manual",
+    "Accedi"
+   ],
+   [
+    "https://www.padigitale.it/",
+    ""
+   ],
+   [
+    "https://www.traspare.com/main/contatti/",
+    ""
+   ],
+   [
+    "https://www.facebook.com/traspare",
+    ""
+   ],
+   [
+    "https://www.instagram.com/traspareofficial",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/traspare-official",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@traspareofficial",
+    ""
+   ],
+   [
+    "https://www.tiktok.com/@traspareofficial",
+    ""
+   ],
+   [
+    "https://bacoli.traspare.com/copyright",
+    "Copyright ©"
+   ],
+   [
+    "https://bacoli.traspare.com/legal_notices",
+    "Termini e condizioni d'uso"
+   ],
+   [
+    "https://bacoli.traspare.com/privacy_policy",
+    "Privacy policy"
+   ],
+   [
+    "https://bacoli.traspare.com/cookie_policy",
+    "Cookie policy"
+   ],
+   [
+    "https://www.traspare.com",
+    "Traspare"
+   ]
+  ],
+  "script": [
+   "https://aws-assets15.traspare.com/assets/idea_application-2808c190030c9b5b533741245a9df287.js",
+   "https://aws-assets15.traspare.com/assets/remark/toastr/toastr.min-c8748357790b36237132cdd73ee8e6d9.js",
+   "https://aws-assets15.traspare.com/assets/idea/modernizr-dd1c86ad9c91eff2401e758c658a05ff.js",
+   "https://aws-assets15.traspare.com/assets/idea/rs-plugin/js/jquery.themepunch.tools.min-609ae5e4300a72efbb50c3510275f107.js",
+   "https://aws-assets15.traspare.com/assets/idea/rs-plugin/js/jquery.themepunch.revolution.min-c298b653fcbb308ad64893c1889ba5dc.js",
+   "https://aws-assets15.traspare.com/assets/idea/template-c988d98a9680644691667a63bc8e4546.js",
+   "https://aws-assets15.traspare.com/assets/idea/owl-carousel/owl.carousel.min-5e7047f8cddbb16520e0d3f646d7a373.js",
+   "https://aws-assets15.traspare.com/assets/idea/jquery.appear-a2722851452b97965c59b6333cb29c09.js",
+   "https://aws-assets15.traspare.com/assets/idea/magnific-popup/jquery.magnific-popup.min-62fd88107291f01cb4b6849ccb0d93b4.js",
+   "https://aws-assets15.traspare.com/assets/remark/select2/select2.full.min-1aae9545832da9bc46c7a76ae9bb9010.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Laurito",
+  "dominio": "asmenet.it",
+  "pagina": "http://albolaurito.asmenet.it/",
+  "albo": "http://albolaurito.asmenet.it",
+  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Venerdì 18 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "link": [
+   [
+    "http://albolaurito.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albolaurito.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.laurito.sa.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=2",
+    "Avvisi deposito atti [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=4",
+    "Concorsi - Sel. borse di studio [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=5",
+    "Decreti del Sindaco [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=11",
+    "Ordinanze e Determine Dirigenziali Ufficio Tecnico [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=13",
+    "Ordinanze del Sindaco [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=17",
+    "Anagrafe - mancata iscrizione anagrafica [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=18",
+    "Liste, Verbali, Manifesti elettorali - Liste di Leva [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=21",
+    "S.C.I.A ed altre autorizzazioni edilizie [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=22",
+    "Determine Dirigenziali Ragioneria - Demografica [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=23",
+    "Determine Dirigenziali Segreteria [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=24",
+    "Determine Dirigenziali Ufficio Vigilanza [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=26",
+    "Avvisi e varie dell'Ente [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=27",
+    "Determine Dirigenziali Ufficio Amministrazione Generale [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=28",
+    "Pubblicazioni per conto di altri Enti ed Uffici [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=29",
+    "Delibere di Giunta [0]"
+   ],
+   [
+    "http://albolaurito.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcampania.it",
+    "Asmenet Campania"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Grottaminarda",
+  "dominio": "halleyegov.it",
+  "pagina": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: grottaminarda.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Lauro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albolauro.asmenet.it/",
+  "albo": "http://albolauro.asmenet.it/",
+  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) VenerdÃ¬ 18 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "link": [
+   [
+    "http://albolauro.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.lauro.av.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=4",
+    "Concorsi - borse di studio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=17",
+    "Anagrafe [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=18",
+    "Liste elettorali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=21",
+    "Atti Commissario Straordinario di Liquidazione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcampania.it",
+    "Asmenet Campania"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
   ],
   "iframe": []
  },
@@ -1360,1549 +1659,13 @@
   "iframe": []
  },
  {
-  "comune": "Casaletto Spartano",
-  "dominio": "trasparenza-valutazione-merito.it",
-  "pagina": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "albo": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "testo": "Pubblicità Legale --> --> --> Accedi Regione Campania Comune di Casaletto Spartano Ricerca Cerca nel sito Amministrazione Trasparente Pubblicità Legale Home / Pubblicità Legale Pubblicità Legale Front Page Albo Amministrazione trasparente Albo pretorio Albo pretorio Storico atti Storico atti Numero accessi totali: ~ Comune di Casaletto Spartano Recapiti e contatti Via Nazionale, 226 84030, Casaletto Spartano C.F. / P.IVA : 00775920655 Cod. Univoco : 8W9ISZ Cod. Ipa : c_b888 Telefono: (+39) 0973 374285 Indirizzi Email: PEC protocollo@pec.comune.casalettospartano.sa.it Email protocollo@comune.casalettospartano.sa.it Gli uffici Seguici su Note legali Privacy policy Chiudi menu Albo pretorio Storico atti Skip to main",
-  "link": [
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/c/portal/login?p_l_id=91573",
-    "Accedi"
-   ],
-   [
-    "http://www.comune.casalettospartano.sa.it/",
-    ""
-   ],
-   [
-    "http://www.comune.casalettospartano.sa.it/",
-    "Comune di Casaletto Spartano"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/risultati-ricerca",
-    "Ricerca"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza",
-    "Home /"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2870",
-    "Albo pretorio"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Albo pretorio"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2872",
-    "Storico atti"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Storico atti"
-   ],
-   [
-    "http://www.comune.casalettospartano.sa.it/",
-    ""
-   ],
-   [
-    "http://www.comune.casalettospartano.sa.it/",
-    "Comune di Casaletto Spartano"
-   ],
-   [
-    "mailto:protocollo@pec.comune.casalettospartano.sa.it",
-    "protocollo@pec.comune.casalettospartano.sa.it"
-   ],
-   [
-    "mailto:protocollo@comune.casalettospartano.sa.it",
-    "protocollo@comune.casalettospartano.sa.it"
-   ],
-   [
-    "http://www.comune.casalettospartano.sa.it/?page_id=145",
-    "Gli uffici"
-   ],
-   [
-    "https://www.facebook.com/Comune-di-Casaletto-Spartano-105696864243207/?modal=admin_todo_tour",
-    ""
-   ],
-   [
-    "http://notelegali.comune-online.it/",
-    "Note legali"
-   ],
-   [
-    "https://informativaprivacy.comune-online.it",
-    "Privacy policy"
-   ],
-   [
-    "javascript:void(0)",
-    "Chiudi menu"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2870",
-    "Albo pretorio"
-   ],
-   [
-    "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2872",
-    "Storico atti"
-   ]
-  ],
-  "script": [
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-italia.bundle.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/splide.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.validate.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery-ui-1.12.0.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.countdown.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ui.datepicker-it.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ajaxfileupload.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.steps.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.bootgrid.min.js",
-   "https://casalettospartano.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-datepicker.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Carinaro",
-  "dominio": "urbi.it",
-  "pagina": "https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=n200443&amp;areaAttiva=2",
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=n200443&amp;areaAttiva=2",
-  "testo": "Home Page Servizi On Line Ente superiore non disponibile Accedi all'area personale Comune di Carinaro Seguici su Nascondi la navigazione Amministrazione NovitÃ Servizi Vivere il Comune Home / Servizi On Line Attendere prego... Titolo Home Servizi On Line Prenotazione Appuntamenti Accedi al Servizio Richiesta iscrizione Servizi OnLine Accedi al Servizio Albo Pretorio Albo Pretorio Accedi al Servizio Consultazione Atti Deliberativi Accedi al Servizio Calcolo IMU Calcolo dovuto ICI/IMU Accedi al Servizio Sportello Tributi Ici - Imu Accedi al Servizio Rifiuti Accedi al Servizio Imposta comunale PubblicitÃ Accedi al Servizio Occupazione suolo pubblico Accedi al Servizio Servizi Idrici Accedi al Servizio Tutti i Tributi o Imposte Accedi al Servizio Pagamenti On Line Avvisi Attesi Accedi al Servizio Servizio di Pagamento PagoPA Accedi al Servizio Servizio di Pagamento PagoPA (senza accreditamento). Accedi al Servizio SUAP On Line Avvio procedimento SUAP Accedi al Servizio Consulta lo stato dei tuoi procedimenti SUAP Accedi al Servizio Servizio SUAP - Modulistica OnLine Accedi al Servizio SUE On Line Avvia procedimento SUE Accedi al Servizio Consulta lo stato dei tuoi procedimenti SUE Accedi al Servizio Servizio SUE - Modulistica OnLine Accedi al Servizio Sportello Servizi Scolastici Richiedere iscrizione alla mensa scolastica Accedi al Servizio Disdetta Pasti Accedi al Servizio Consulta le tue posizioni Accedi al Servizio Iscrizione ai servizi a domanda Accedi al Servizio Trasparenza, valutazione e merito Bandi di gara e contratti (Legge 190/2012) Accedi al Servizio Istanze On Line Avvio Istanze on-line Accedi al Servizio Portale dei Procedimenti Accedi al Servizio Consultazione Istanze on-line Accedi al Servizio Postazioni di Pagamento Mensa Postazioni di Pagamento Mensa Accedi al Servizio Invia --> Comune di Carinaro Amministrazione Organi di governo Aree amministrative Uffici Politici Personale amministrativo Documenti e dati Categorie di servizio Anagrafe e stato civile Appalti pubblici Catasto e urbanistica Educazione e formazione Imprese e commercio MobilitÃ e trasporti Tributi, finanze e contravvenzioni NovitÃ Avvisi Bollettino di allerta meteoidrologica Vivere il comune Eventi Luoghi Territorio Rubriche Contatti Comune di Carinaro Piazza Municipio, 1n81032 Carinaro (CE) Codice fiscale: 81001470616 P. IVA: 00239180615 Telefono: 0815029244 Fax: 081.5029213 Email: ragioneria@comune.carinaro.ce.it Posta Elettronica Certificata: comune@carinaro.telecompost.it ",
-  "link": [
-   [
-    "https://www.comune.carinaro.ce.it/it-it/home",
-    "Comune di Carinaro"
-   ],
-   [
-    "https://www.facebook.com/comunecarinaro",
-    ""
-   ],
-   [
-    "https://www.youtube.com/channel/UComZBukbVsJ3YEvBektg9BA",
-    ""
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/novita",
-    "NovitÃ"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Home"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR068.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=1&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR001.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=1&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1DE001.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=2&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR019.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR010.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR011.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR012.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR013.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR014.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1TR001.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR206.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR200.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR201.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=5&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU001.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=6&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU004.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=6&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SU005.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=6&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE001.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=7&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE002.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=7&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PE003.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=7&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "http://cloud.urbi.it/urbi/progs/urp/ur1UR003.sto?DB_NAME=n200443&CodiceServizio=4&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=8&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SE004.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1SE001.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=8&w3cbt_LandingPage_Servizio=3",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR003.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=8&w3cbt_LandingPage_Servizio=4",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR037.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=9&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PR003.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=10&w3cbt_LandingPage_Servizio=1",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR101.sto?DB_NAME=n200443&w3cbt=S&w3cbt_IsLandingPage=S&w3cbt_LandingPage_Area=10&w3cbt_LandingPage_Servizio=2",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PR004.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1PP001.sto?DB_NAME=n200443&w3cbt=S",
-    "Accedi al Servizio"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it",
-    "Comune di Carinaro"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/organi-di-governo",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/aree",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/personale-amministrativo",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/amministrazione/documenti-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/anagrafe-e-stato-civile",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/appalti-pubblici",
-    "Appalti pubblici"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/catasto-e-urbanistica",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/educazione-e-formazione",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/imprese-e-commercio",
-    "Imprese e commercio"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/mobilita-e-trasporti",
-    "MobilitÃ e trasporti"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/servizi/tributi-finanze-e-contravvenzioni",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/novita/avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/novita/allerta-meteo",
-    "Bollettino di allerta meteoidrologica"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/eventi",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/vivere-luoghi",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/vivere-territorio",
-    "Territorio"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/rubriche",
-    "Rubriche"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/urp",
-    "Ufficio Relazioni con il Pubblico"
-   ],
-   [
-    "https://www.comune.carinaro.ce.it/it-it/faq",
-    "Domande frequenti (FAQ)"
-   ],
-   [
-    "https://servizi.comune.carinaro.ce.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n200443&catnome=Prenotazione%2520appuntamenti&caturl=https://servizi.comune.carinaro.ce.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n200443",
-    "Prenotazione appuntamento"
-   ]
-  ],
-  "script": [
-   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261218",
-   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261218"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Castellammare di Stabia",
+  "comune": "Maiori",
   "dominio": "soluzionipa.it",
-  "pagina": "https://castellammare.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://castellammare.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "Service unavailable The request is blocked. 20261218T114251Z-r1d6c49c5c6zfjbnhC1SJCmgk80000000rag000000000svp",
+  "pagina": "https://maiori.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
+  "albo": "https://maiori.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
+  "testo": "403 Forbidden 403 Forbidden Microsoft-Azure-Application-Gateway/v2",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Bacoli",
-  "dominio": "urbi.it",
-  "pagina": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1240170&w3cbt=S",
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1240170&w3cbt=S",
-  "testo": "Albo Pretorio Ente superiore non disponibile Accedi all'area personale Comune di Bacoli Seguici su Nascondi la navigazione Amministrazione NovitÃ Servizi Vivere il Comune Home / Servizi On Line / Albo On Line Albo Pretorio Attendere prego... Indice pubblicazioni in corso Ricerca pubblicazioni in corso e storiche Tipologia Atto Tutte AUTORIZZAZIONE PAESAGGISTICA / Autorizzazione Paesaggistica AVVISI COMUNALI / Avvisi Comunali AVVISI ENTI TERZI / Avvisi Enti Terzi AVVISO DI ACCERTAMENTO / Avviso Di Accertamento AVVISO ESPLORATIVO / Avviso Esplorativo AVVISO PUBBLICO / Avviso Pubblico AVVISO DI ADDEBITO / Avviso di Addebito AVVISO DI DEPOSITO ATTI / Avviso di Deposito Atti AVVISO DI LIQUIDAZIONE ED IRROGAZIONE SANZIONI / Avviso di Liquidazione ed Irrogazione Sanzioni BANDI DI GARA / Bandi Di Gara BANDO DI CONCORSO E ATTI RELATIVI / Bando di Concorso e atti relativi COMUNICAZIONE AVVIO PROCEDIMENTO DI SOSPENSIONE / Comunicazione Avvio Procedimento di Sospensione COMUNICAZIONI / Comunicazioni Comunicazioni Anagrafiche / Comunicazioni Anagrafiche CONCESSIONE DEMANIALE MARITTIMA / Concessione Demaniale Marittima CONDONI EDILIZI / Condoni Edilizi CONFERENZA CAPIGRUPPO / Conferenza Capigruppo CONFERENZA DI SERVIZI / Conferenza di Servizi CONTROLLO ATTIVITA\\' EDILIZIA / Controllo Attivita\\' Edilizia CONVOCAZIONE COMMISSIONI CONSILIARI / Convocazione Commissioni Consiliari CONVOCAZIONE CONSIGLIO COMUNALE / Convocazione Consiglio Comunale DECRETI DEL SINDACO / Decreti del Sindaco DELIBERE DI CONSIGLIO COMUNALE / Delibere di Consiglio Comunale DELIBERE DI GIUNTA COMUNALE / Delibere di Giunta Comunale DETERMINAZIONI DIRIGENZIALI / Determinazioni Dirigenziali DIFFIDE E MESSE IN MORA / Diffide e Messe in Mora DISPOSIZIONI DI SERVIZIO / Disposizioni di Servizio ELENCO IRREPERIBILI / Elenco Irreperibili ELENCO DEI RAPPORTI RICEVUTI / Elenco dei Rapporti Ricevuti ELETTORALE,STATO CIVILE ED ANAGRAFE / Elettorale,Stato Civile ed Anagrafe INGIUNZIONI FISCALI / Ingiunzioni Fiscali INTIMAZIONE SGOMBERO / Intimazione Sgombero MANIFESTI ELETTORALI / Manifesti Elettorali NOTIFICHE / Notifiche ORDINANZE / Ordinanze PERMESSI DI COSTRUIRE / Permessi di Costruire PREAVVISO RIGETTO ISTANZE / Preavviso Rigetto Istanze PUBBLICAZIONI DI MATRIMONIO / Pubblicazioni di Matrimonio RILASCIO LICENZE ED AUTORIZZAZIONI TEMPORANEE PER EVENTI / RILASCIO LICENZE ED AUTORIZZAZIONI TEMPORANEE PER EVENTI REVOCA CONCESSIONI / Revoca Concessioni RILASCIO AUTORIZZAZIONI OCCUPAZIONE SUOLO PUBBLICO / Rilascio",
-  "link": [
-   [
-    "https://comune.bacoli.na.it/",
-    "Comune di Bacoli"
-   ],
-   [
-    "https://www.facebook.com/ComunediBacoli",
-    ""
-   ],
-   [
-    "https://www.youtube.com/user/videoconsigliobacoli",
-    ""
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.bacoli.na.it/novita/",
-    "NovitÃ"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Home"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Servizi On Line"
-   ],
-   [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Albo On Line"
-   ],
-   [
-    "https://comune.bacoli.na.it/",
-    "Comune di Bacoli"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/organi-di-governo/",
-    "Organi di governo"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/aree-amministrative/",
-    "Aree amministrative"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/uffici/",
-    "Uffici"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/enti-e-fondazioni/",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/politici/",
-    "Politici"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/personale-amministrativo/",
-    "Personale amministrativo"
-   ],
-   [
-    "https://comune.bacoli.na.it/amministrazione/documenti-e-dati/",
-    "Documenti e dati"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/agricoltura-e-pesca/",
-    "Agricoltura e pesca"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/ambiente/",
-    "Ambiente"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/anagrafe-e-stato-civile/",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/appalti-pubblici/",
-    "Appalti pubblici"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/autorizzazioni/",
-    "Autorizzazioni"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/catasto-e-urbanistica/",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/cultura-e-tempo-libero/",
-    "Cultura e tempo libero"
-   ],
-   [
-    "http://comweb2022comune.net/it-it/servizi/educazione-e-formazione",
-    "Educazione e formazione"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/giustizia-e-sicurezza-pubblica/",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/imprese-e-commercio/",
-    "Imprese e commercio"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/mobilita-e-trasporti/",
-    "MobilitÃ e trasporti"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/salute-benessere-e-assistenza/",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi-categoria/vita-lavorativa/",
-    "Vita lavorativa"
-   ],
-   [
-    "https://comune.bacoli.na.it/tipi_notizia/notizie",
-    "Notizie"
-   ],
-   [
-    "https://comune.bacoli.na.it/tipi_notizia/comunicati",
-    "Comunicati"
-   ],
-   [
-    "https://comune.bacoli.na.it/tipi_notizia/avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://comune.bacoli.na.it/newsletter/",
-    "Iscrizione alla Newsletter"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/luoghi",
-    "Luoghi"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/eventi",
-    "Eventi"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/luoghi-di-culto/",
-    "Luoghi di Culto"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/come-arrivare/",
-    "Come arrivare"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/comitati-di-quartiere/",
-    "Comitati di Quartiere"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/farmacie/",
-    "Farmacie"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/distributori-di-carburante/",
-    "Distributori di carburante"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/decoro-urbano/",
-    "Decoro Urbano"
-   ],
-   [
-    "https://comune.bacoli.na.it/vivere-il-comune/il-fante-di-bacoli-storia-di-un-monumento-nazionale/",
-    "Il fante di Bacoli. Storia di un Monumento nazionale"
-   ],
-   [
-    "https://comune.bacoli.na.it/domande-frequenti/",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://servizionline.comune.bacoli.na.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n1240170&catnome=Prenotazione%20appuntamenti&caturl=https://servizionline.comune.bacoli.na.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=n1240170",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://comune.bacoli.na.it/segnalazioni",
-    "Segnalazione disservizio"
-   ],
-   [
-    "https://comune.bacoli.na.it/servizi/assistenza/",
-    "Richiesta d'assistenza"
-   ],
-   [
-    "https://bacoli.traspare.com/signalings",
-    "Whistleblowing"
-   ],
-   [
-    "https://www.halleyweb.com/c063006/zf/index.php/trasparenza/index/index",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.halleyweb.com/c063006/zf/index.php/servizi-aggiuntivi/index/index/idtesto/385",
-    "Albo Pretorio"
-   ],
-   [
-    "https://comune.bacoli.na.it/cookie-policy-ue/",
-    "Cookie Policy"
-   ],
-   [
-    "https://comune.bacoli.na.it/privacy-policy/",
-    "Informativa privacy"
-   ],
-   [
-    "https://form.agid.gov.it/view/58136570-63d7-11f0-b050-9bb87ee4f67d",
-    "Dichiarazione di accessibilitÃ"
-   ],
-   [
-    "https://comune.bacoli.na.it/note-Legali/",
-    "Note Legali"
-   ],
-   [
-    "https://comune.bacoli.na.it/feedback/",
-    "Feedback"
-   ],
-   [
-    "https://www.facebook.com/ComunediBacoli",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/user/videoconsigliobacoli",
-    "Youtube"
-   ],
-   [
-    "javascript:Void(0)",
-    "Cookie Policy"
-   ]
-  ],
-  "script": [
-   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261218",
-   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261218"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Castello di Cisterna",
-  "dominio": "trasparenza-valutazione-merito.it",
-  "pagina": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "albo": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-  "testo": "Pubblicità Legale --> --> --> Accedi Regione Campania Comune di Castello di Cisterna Ricerca Cerca nel sito Amministrazione Trasparente Pubblicità Legale Home / Pubblicità Legale Pubblicità Legale Ultima modifica contenuto testuale 18/04/2018 Struttura modificata ai sensi del d.lgs. 97/2016 e delibera ANAC n. 1310 Benvenuto nelle pagine di Amministrazione Trasparente Il Decreto Legislativo 14 marzo 2013, n.33 (Riordino della disciplina riguardante gli obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni) definisce l'obbligo da parte di ogni amministrazione di pubblicare sul proprio sito istituzionale in una apposita sezione di facile accesso e consultazione, denominata: \"Amministrazione Trasparente\", i dati, le informazioni ed i documenti che riguardano i diversi aspetti dell'attività amministrativa e istituzionale. La trasparenza e' intesa come accessibilita' totale delle informazioni concernenti l'organizzazione e l'attivita' delle pubbliche amministrazioni, allo scopo di favorire forme diffuse di controllo sul perseguimento delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche. L'impegno alla trasparenza concorre quindi alla realizzazione di una amministrazione aperta, al servizio del cittadino. FrontPage Albo Amministrazione trasparente Albo pretorio Albo pretorio Storico atti Storico atti Numero accessi totali: ~ Valuta questo sito! Valuta questo sito! Completezza Voto 1 stella 2 stella 3 stella 4 stella 5 stella Media ( 5835 voti) 1 stella 2 stella 3 stella 4 stella 5 stella Usabilità Voto 1 stella 2 stella 3 stella 4 stella 5 stella Media ( 30 voti) 1 stella 2 stella 3 stella 4 stella 5 stella Comprensibilità Voto 1 stella 2 stella 3 stella 4 stella 5 stella Media ( 22 voti) 1 stella 2 stella 3 stella 4 stella 5 stella Chiudi Comune di Castello di Cisterna Recapiti e contatti Comune di Castello di Cisterna - Via Vittorio Emanuele n. 158 - CAP: 80030 Telefono: (081) 8033384/8033810 Fax: (081)3177439/8849503 Codice Fiscale FE: 80103790632 - Partita IVA: 01547841211 Amministrazione trasparente Albo Pretorio Coordinate pagamenti | Privacy | Note Legali | Area Riservata Note legali Privacy policy Chiudi menu Albo pretorio Storico atti Skip to main",
-  "link": [
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/c/portal/login?p_l_id=172932",
-    "Accedi"
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/",
-    ""
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/",
-    "Comune di Castello di Cisterna"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/risultati-ricerca",
-    "Ricerca"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza",
-    "Home /"
-   ],
-   [
-    "http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33",
-    "Decreto Legislativo 14 marzo 2013, n.33"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5370",
-    "Albo pretorio"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Albo pretorio"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5372",
-    "Storico atti"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Storico atti"
-   ],
-   [
-    "javascript:void(0);",
-    "Valuta questo sito!"
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/",
-    ""
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/",
-    "Comune di Castello di Cisterna"
-   ],
-   [
-    "http://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-    "Amministrazione trasparente"
-   ],
-   [
-    "http://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Albo Pretorio"
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/coordinate-pagamenti",
-    "Coordinate pagamenti"
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/privacy",
-    "Privacy"
-   ],
-   [
-    "http://www.comune.castellodicisterna.na.it/note-legali",
-    "Note Legali"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/group/trasparenza/benvenuto",
-    "Area Riservata"
-   ],
-   [
-    "http://notelegali.comune-online.it/",
-    "Note legali"
-   ],
-   [
-    "https://informativaprivacy.comune-online.it",
-    "Privacy policy"
-   ],
-   [
-    "javascript:void(0)",
-    "Chiudi menu"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5370",
-    "Albo pretorio"
-   ],
-   [
-    "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5372",
-    "Storico atti"
-   ]
-  ],
-  "script": [
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-italia.bundle.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/splide.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.validate.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery-ui-1.12.0.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.countdown.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ui.datepicker-it.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.ajaxfileupload.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.steps.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/jquery.bootgrid.min.js",
-   "https://castellodicisterna.trasparenza-valutazione-merito.it/jcitygov-albi-theme/js/bootstrap-datepicker.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Casalduni",
-  "dominio": "halleyweb.it",
-  "pagina": "https://casalduni.acquistitelematici.it/elenco",
-  "albo": "https://casalduni.acquistitelematici.it/",
-  "testo": "Elenco Fornitori - Comune di Casalduni Elenco Fornitori - Comune di Casalduni Torna ad inizio pagina Europe/Rome Comune di Casalduni Home L'amministrazione Chi siamo Albo fornitori Categorie di Iscrizione agli albi Sistemi di qualificazione e-Procurement Procedure di gara Manifestazioni di interesse Pubblicazioni Elenco operatori economici Esiti di gare e affidamenti Avvisi di Preinformazione Procedure negoziate in svolgimento News e Avvisi Guide Manuali - Guide FAQ Supporto Contatti Assistenza tecnica NetworkPA è la piattaforma che consente agli operatori economici di compilare una sola volta i dati di iscrizione e replicarli su tutte piattaforme e-Procurement delle rete DigitalPA con un click. Leggi di più Il mio account Home Elenco Gare telematiche Albo fornitori Elenco operatori economici - Comune di Casalduni Aziende esecutrici di lavori pubblici Fornitori beni o servizi Tecnici progettisti e assimilati Professionisti Operatori sociali Denominazione Partita iva Resetta i filtri Denominazione Data di ultimo aggiornamento dell'elenco : 11/12/2026 DUE C S.R.L. 05404620659 TORNINCASA BRUNO 02686080611 DEN. SAM COSTRUZIONI SRL 02969160643 ANTEL SOCIETA&#039; COOPERATIVA 01280710623 APICELLA RAFFAELE PCLRFL70A23B963I GIOFRA COSTRUZIONI S.A.S. DI CICCARELLI OLIMPIA E C. 03206660619 LAVORGNA S.r.l. 01033540624 Vanacore Costruzioni s.r.l.s. 01719590620 TECNOCOSTRUZIONI S.r.l. 00875930620 ARCHIMETER s.n.c. DI D&#039;AGNELLI GAETANO&C. 07012740721 IACCARINO IMMOBILIARE S.R.L. 06275761218 CO. E ST. - COSTRUZIONI E STRADE - Srl 00996120762 CONSORZIO STABILE OPERA S.C.P.A. 15726231002 ROMANO COSTRUZIONI SRL 07722271215 Rescigno Costruzioni s.n.c. di Rescigno Gerardo & F.lli 04225910654 TECNOVA S.R.L. 03940861218 PAGANO GIUSEPPE 02470190618 T.E.MAR.S.R.L. 07705181001 Magit di Gianfrancesco Maurizio-SRL 06482811210 MINICHINO IMPIANTI SRL 04859450613 LUONGO PASQUALINO SRL 01520050640 IL ROSETO S.R.L. 04309561217 TE.VIN. S.R.L. 02783360601 Capozzi Rosario 01344150626 SISTEC SRL 06076770723 A.S. APPALTI & RESTAURI S.R.L. 07976290721 EURODROP SRL 06174101219 IMPRESA IDROTERMOELETTRICA DI CONTE NICOLA CNTNCL69E05H798D ECO BEL.FER. SRL 03831400613 Edil Veloce S.r.l. 05154191216 EDIL LAB SRL 08541111210 Geo-In Srl 01327380620 LA PROFETA S.R.L. 09441341212 COOPERATIVA AGRICOLA MOLINARA 00788520625 BARONE COSTRUZIONI SRL 01071550626 ALFRA VETRI SRL 02584820613 CONSORZIO KREA SRL 01794580850 ELETTRA SRL 01313810624 S2 ELETTRICA SRL 15627411000 R.C.R. RESTAURI S.R.L. 0620689121",
-  "link": [
-   [
-    "https://casalduni.acquistitelematici.it/",
-    "Home"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/chisiamo",
-    "Chi siamo"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/categorie",
-    "Categorie di Iscrizione agli albi"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/sistemi-qualificazione",
-    "Sistemi di qualificazione"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/list/tender/procedure-gara",
-    "Procedure di gara"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/list/tender/manifestazioni-interesse",
-    "Manifestazioni di interesse"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco",
-    "Elenco operatori economici"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/list/tender/esiti",
-    "Esiti di gare e affidamenti"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/list/tender/preinfo",
-    "Avvisi di Preinformazione"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/list/tender/negoziate-in-svolgimento",
-    "Procedure negoziate in svolgimento"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/news",
-    "News e Avvisi"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/manuali",
-    "Manuali - Guide"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/faq",
-    "FAQ"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/contatti",
-    "Contatti"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/helpdesk",
-    "Assistenza tecnica"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/",
-    ""
-   ],
-   [
-    "https://albi.networkpa.it",
-    ""
-   ],
-   [
-    "https://albi.networkpa.it",
-    ""
-   ],
-   [
-    "https://www.networkpa.it/abbonamenti-networkpa",
-    "Leggi di più"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/",
-    "Home"
-   ],
-   [
-    "https://www.networkpa.it//profilo/?mtm_campaign=npa-sidebarclient-banner&mtm_kwd=non-utente",
-    ""
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/fornitori_bbss",
-    "Fornitori beni o servizi"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/professionisti_tecnici",
-    "Tecnici progettisti e assimilati"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/professionisti_non_tecnici",
-    "Professionisti"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/operatori_sociali",
-    "Operatori sociali"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/esecutori_llpp?reset=reset",
-    "Resetta i filtri"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/elenco/esecutori_llpp?ente=1&sort=denominazione&dir=asc",
-    "Denominazione"
-   ],
-   [
-    "https://www.networkpa.it/abbonamenti-networkpa/",
-    "Cos’è Networkpa"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/register_2",
-    "Continua con la registrazione classica"
-   ],
-   [
-    "https://www.networkpa.it/profilo/",
-    "Iscriviti con NetworkPA"
-   ],
-   [
-    "https://www.spid.gov.it",
-    "Maggiori informazioni su SPID"
-   ],
-   [
-    "https://www.spid.gov.it/richiedi-spid",
-    "Non hai SPID?"
-   ],
-   [
-    "https://www.spid.gov.it/serve-aiuto",
-    "Serve aiuto?"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9zcGlkLnJlZ2lzdGVyLml0",
-    "Register.it S.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbnNwaWQuYXJ1YmEuaXQ%3D",
-    "ArubaPEC S.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZGVudGl0eS5pbmZvY2VydC5pdA%3D%3D",
-    "InfoCert S.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZHAubmFtaXJpYWx0c3AuY29tL2lkcA%3D%3D",
-    "Namirial"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZHAuaW50ZXNpZ3JvdXAuY29t",
-    "Intesi Group S.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZC5sZXBpZGEuaXQvaWRwL3NoaWJib2xldGg%3D",
-    "Lepida S.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZC5laHQuZXU%3D",
-    "EtnaHitech S.C.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9wb3N0ZWlkLnBvc3RlLml0",
-    "Poste Italiane SpA"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbi5pZC50aW0uaXQvYWZmd2Vic2VydmljZXMvcHVibGljL3NhbWwyc3Nv",
-    "TI Trust Technologies srl"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9sb2dpbnNwaWQuaW5mb2NhbWVyZS5pdA%3D%3D",
-    "InfoCamere S.C.p.A."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9zcGlkLnRlYW1zeXN0ZW0uY29tL2lkcA%3D%3D",
-    "TeamSystem s.p.a."
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/spid/login/aHR0cHM6Ly9pZGVudGl0eS5zaWVsdGVjbG91ZC5pdA%3D%3D",
-    "Sielte S.p.A."
-   ],
-   [
-    "https://www.spid.gov.it",
-    "Maggiori informazioni su SPID"
-   ],
-   [
-    "https://www.spid.gov.it/richiedi-spid",
-    "Non hai SPID?"
-   ],
-   [
-    "https://www.spid.gov.it/serve-aiuto",
-    "Serve aiuto?"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/regolamento-eprocurement",
-    "Regolamento E-procurement"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/privacy",
-    "Privacy"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/cookies",
-    "Cookie Policy"
-   ],
-   [
-    "https://www.digitalpa.it/browser-supportati.html",
-    "Requisiti di sistema"
-   ],
-   [
-    "https://casalduni.acquistitelematici.it/verifica-hash",
-    "Verifica hash documento"
-   ],
-   [
-    "http://www.halleyweb.com/c062015/hh/index.php",
-    "Portale Istituzionale"
-   ],
-   [
-    "https://www.garatelematica.net/",
-    "Gare e Appalti"
-   ],
-   [
-    "https://albofornitori.net/",
-    "Albi Fornitori"
-   ],
-   [
-    "https://onlineprocurement.com/",
-    "Online Procurement"
-   ],
-   [
-    "https://www.networkpa.it/",
-    "NetworkPA"
-   ],
-   [
-    "https://www.acquistitelematici.it/",
-    ""
-   ],
-   [
-    "https://www.acquistitelematici.it/",
-    "Piattaforma di e-Procurement certificata AGID"
-   ]
-  ],
-  "script": [
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.min.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.blockUI.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.form.min.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.jqGrid.min.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/jquery/jquery.validate.min.js?16",
-   "/themes/golden-axe/assets/js/scripts.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/vue.min.js?16",
-   "https://cdn-aws.digitalpa.it/pacman/default/1.9.0/js/EventBus.min.js?16",
-   "/vue-apps/eproc-fo-login-spid-cie/login.js?16",
-   "https://cdn.digitalpa.it/af/libs/vue@2.6.12/vue.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Eboli",
-  "dominio": "datamanagementitalia.it",
-  "pagina": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&amp;tipoSubmit=ricerca",
-  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&amp;tipoSubmit=ricerca",
-  "testo": "Albo Pretorio Ente Comune di Amelia Comune di Capurso Comune di Eboli Comune di Gaggio Montano Comune di Labico Comune di Valenzano Datamanagement Unita organizzativa AFFARI GENERALI, RISORSE UMANE, WELFARE AMBIENTE - TRANSIZIONE ECOLOGICA E DIGITALE AVVOCATURA Commissario Prefettizio COMUNE DI EBOLI FINANZE E TRIBUTI GOVERNO DEL TERRITORIO - SUE - SUAP E SVILUPPO ECONOMICO LAVORI PUBBLICI LAVORI PUBBLICI, GESTIONE INTEGRATA RIFIUTI E AMBIENTE MANUTENZIONE ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE PATRIMONIO, MANUTENZIONI E SERVIZI TECNOLOGICI PIANIFICAZIONE - URBANISTICA POLIZIA MUNICIPALE SEGRETARIO GENERALE SERVIZI DEMOGRAFICI E GIUDICE DI PACE SERVIZI DEMOGRAFICI E WELFARE SERVIZI INFORMATIVI E TRANSIZIONE ALLA DIGITALIZZAZIONE SERVIZIO COMANDO SERVIZIO CONTROLLO DEL TERRITORIO SERVIZIO ORGANI ISTITUZIONALI E SERVIZI GENERALI SINDACO STRUTTURA DI SUPPORTO SUE - SUAP SVILUPPO ECONOMICO E PATRIMONIO UFFICIO LEVA MILITARE UFFICIO PROTOCOLLO UFFICIO STATO CIVILE URBANISTICA ED EDILIZIA Tipo di atto Abusi edilizi Altri Avvisi ed Atti Atti di altri Enti Avvisi elettorali Bandi di Gara Concessioni Edilizie - Permessi di Costruire Concorsi e selezioni Delibera del Commissario Straordinario con poteri del Consiglio Comunale Delibera del Commissario Straordinario con poteri di Giunta Comunale Delibera di Consiglio Delibera di Giunta Deliberazione Deliberazione del Commissario Determinazione Esito di gara Generico Incarichi e Collaborazioni Licenze Commerciali Ordinanze e Provvedimenti Pubblicazione di matrimonio A n no N umero dal a l A n no atto N umero atto D ata di adozione dal a l P ubblicato dal a l Presente i n data Ricerca per p arola Ricerca per ente pro v enienza L'albo pretorio e il luogo in cui vengono esposte le copie di tutti gli atti pubblici dell'Ente affinche i cittadini possano prenderne visione. Nella sua versione on line e possibile consultare gli oggetti, le date di pubblicazione ed il contenuto dei tipi di atto inseriti (vedere pagina di benvenuto). L'albo pretorio garantisce che la pubblicazione degli atti e documenti abbia luogo per il periodo previsto dalla vigente normativa in materia e che le informazioni riportate siano conformi e corrispondenti a quelle contenute negli atti amministrativi originali dell'Ente. L'amministrazione pone in evidenza le sanzioni civili e penali in cui si incorre mettendo in atto azioni che possono compromettere l'autenticità, la veridicita e l'integrita dell'elenco e dei documenti pubblicati, oppure limita",
-  "link": [
-   [
-    "http://www.comune.eboli.sa.it",
-    ""
-   ],
-   [
-    "http://validator.w3.org/check?uri=referer",
-    ""
-   ],
-   [
-    "http://jigsaw.w3.org/css-validator/check/referer",
-    ""
-   ],
-   [
-    "http://www.w3.org/WAI/WCAG2A-Conformance",
-    ""
-   ]
-  ],
-  "script": [
-   "script/prototype.js",
-   "script/scriptaculous.js",
-   "script/effects.js",
-   "script/popup.js",
-   "script/anteo.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Laurito",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolaurito.asmenet.it/",
-  "albo": "http://albolaurito.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Venerdì 18 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolaurito.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolaurito.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.laurito.sa.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=2",
-    "Avvisi deposito atti [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=4",
-    "Concorsi - Sel. borse di studio [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=5",
-    "Decreti del Sindaco [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=11",
-    "Ordinanze e Determine Dirigenziali Ufficio Tecnico [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=13",
-    "Ordinanze del Sindaco [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=17",
-    "Anagrafe - mancata iscrizione anagrafica [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=18",
-    "Liste, Verbali, Manifesti elettorali - Liste di Leva [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=21",
-    "S.C.I.A ed altre autorizzazioni edilizie [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=22",
-    "Determine Dirigenziali Ragioneria - Demografica [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=23",
-    "Determine Dirigenziali Segreteria [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=24",
-    "Determine Dirigenziali Ufficio Vigilanza [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=26",
-    "Avvisi e varie dell'Ente [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=27",
-    "Determine Dirigenziali Ufficio Amministrazione Generale [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=28",
-    "Pubblicazioni per conto di altri Enti ed Uffici [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=29",
-    "Delibere di Giunta [0]"
-   ],
-   [
-    "http://albolaurito.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Lauro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolauro.asmenet.it/",
-  "albo": "http://albolauro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) VenerdÃ¬ 18 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolauro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.lauro.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=4",
-    "Concorsi - borse di studio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=17",
-    "Anagrafe [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=21",
-    "Atti Commissario Straordinario di Liquidazione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Melito di Napoli",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://melito.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://melito.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "Service unavailable The request is blocked. 20261218T114314Z-r1d6c49c5c6zfjbnhC1SJCmgk80000000r900000000013r2",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Grottaminarda",
-  "dominio": "halleyegov.it",
-  "pagina": "https://grottaminarda.halleyegov.it/redirect.html?F=MC09",
-  "albo": "https://grottaminarda.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Redirect",
-  "link": [],
-  "script": [
-   "https://grottaminarda.halleyegov.it/assets/js/menu_slim.js",
-   "https://grottaminarda.halleyegov.it/assets/js/hkallax.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente &gt; Albo Pretorio trasparenzaPA.it | &copy; 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
-  "link": [
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "AlboPretorio OnLine"
-   ],
-   [
-    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
-    "AREA RISERVATA"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "TUTTE LE CATEGORIE"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/storico.aspx",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "javascript:history.back()",
-    "< INDIETRO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.trasparenzapa.it",
-    "trasparenzaPA.it"
-   ],
-   [
-    "http://www.asfweb.it",
-    "A Software Factory Srl"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "ALBO PRETORIO ON-LINE"
-   ],
-   [
-    "http://www.comune.comiziano.na.it/",
-    "Comune di Comiziano"
-   ]
-  ],
-  "script": [
-   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
-   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
-  ],
   "iframe": []
  },
  {
@@ -2980,6 +1743,16 @@
   "iframe": []
  },
  {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: montemiletto.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Nola",
   "dominio": "albofornitori.it",
   "pagina": "https://app.albofornitori.it/alboeproc/albo_comunenola",
@@ -2994,16 +1767,26 @@
   ]
  },
  {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Redirect",
-  "link": [],
-  "script": [
-   "https://montemiletto.halleyegov.it/assets/js/menu_slim.js",
-   "https://montemiletto.halleyegov.it/assets/js/hkallax.js"
+  "comune": "Calvizzano",
+  "dominio": "urbi.it",
+  "pagina": "http://albopretorio.netminds.it/albo.asp",
+  "albo": "http://albopretorio.netminds.it/albo.asp",
+  "testo": "Amministrazione Albo Preotorio Comune Demo ALBO PRETORIO &gt; Ricerca Atto &gt; Tipo Atto &gt; Contatti RICERCA PUBBLICAZIONE Richiedente: Parole (tutte) Parole (almeno una) Frase esatta Tipo Atto: Tutti AFFIDAMENTO IN CONCESSIONE AGIBILITA' TECNICA ALBO SCRUTATORI APPALTO ASTA PUBBLICA ATTO ATTO DI INDIRIZZO DELLA GIUNTA AVVISO AVVISO AD ALTRI ENTI AVVISO AI CREDITORI AVVISO AL PUBBLICO AVVISO DI DEPOSITO NELLA CASA COMUNALE BANDO DI CONCORSO BANDO DI GARA BANDO PUBBLICO BILANCI E RENDICONTI CAMBIO DI NOME E COGNOME CANCELLAZIONE PER IRREPERIBILITA' CARTELLE ESATTORIALI COMUNICAZIONE COMUNICAZIONE URBANISTICA CONCESSIONE DI CONTRIBUTO CONCESSIONE EDILIZIA IN SANATORIA CONCORSI E SELEZIONI CONSULENZE ED INCARICHI CONTROLLO DELL'ATTIVITA' EDILIZIA CONVOCAZIONE CONVOCAZIONE CONSIGLIO COMUNALE DECRETO DELIBERA DELIBERA DEL CONSIGLIO CONSORTILE DELIBERA DELL'ASSEMBLEA DEI SINDACI DETERMINA DETERMINA DEL DIRETTORE DIRETTIVA DISPOSIZIONE ELENCO ELENCO DETERMINE ELENCO MENSILE ABUSI EDILIZI ESITO DI GARA FIERE E MERCATI GIUDICI POPOLARI GRADUATORIA IMPOSTE E TASSE LETTERA DI TRASMISSIONE LEVA LICENZA DI NOLEGGIO MANIFESTO MODIFICA ATTO MODULISTICA ORDINANZA ORDINE DEL GIORNO PERMESSO DI COSTRUIRE PERMESSO DI COSTRUIRE IN SANATORIA PROGRAMMA PROROGA PROVVEDIMENTO PUBBLICAZIONE DI MATRIMONIO STATUTI E REGOLAMENTI COMUNALI TURNI FARMACIE VENDITA GIUDIZIARIA VERBALE VERBALE DELL' ASSEMBLEA DEI SINDACI Destinatario: Parole (tutte) Parole (almeno una) Frase esatta Oggetto: Parole (tutte) Parole (almeno una) Frase esatta Pubblicato dal: / / al: / / inserire il periodo di pubblicazione ELENCO ATTI Richiedente Tipo Atto Pubblicato il Scadenza da 0 a 0 totale di 0 By Interdata - Powered by Netminds",
+  "link": [
+   [
+    "http://albopretorio.netminds.it/albo.asp",
+    "Ricerca Atto"
+   ],
+   [
+    "http://albopretorio.netminds.it/tipoatto.asp",
+    "Tipo Atto"
+   ],
+   [
+    "http://albopretorio.netminds.it/contattiComune.asp",
+    "Contatti"
+   ]
   ],
+  "script": [],
   "iframe": []
  },
  {
@@ -3018,6 +1801,270 @@
   ],
   "iframe": [
    "javascript:''"
+  ]
+ },
+ {
+  "comune": "Pellezzano",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "https://www.fondazionetelethon.it/partecipa/",
+  "albo": "http://www.telethon.it/cosa-puoi-fare/come-pubblica-amministrazione/albo-comuni-del-cuore",
+  "testo": "Partecipa - Telethon Chi siamo La fondazione La nostra storia La nostra missione Posizioni ufficiali Bilancio Codice Etico e modello 231 I Coordinamenti Provinciali Cosa facciamo Ricerca Malattie studiate Progetti finanziati Ricercatori Gli istituti Ricerca sul territorio Terapie e Diagnosi Terapie avanzate La mappa della cura Studi clinici Programma Malattie senza diagnosi Screening neonatale (metabolico) esteso: cos’è, quando si fa e cosa rileva Supporto alla ricerca e ai pazienti Supporto alla ricerca Supporto ai pazienti Gestione della Ricerca Bandi di ricerca La selezione dei progetti La Commissione medico-scientifica Collaborazioni internazionali Sviluppo della ricerca – Trasferimento tecnologico Gestione Progetti Traslazionali e Affari regolatori Avvisi manifestazioni di interesse su progetti PNRR Partecipa Eventi Volontari Scuole Associazioni partner Comuni del cuore Patrocini Sostienici 5xmille Dona Ora Dona in memoria Grandi Donazioni Lasciti Testamentari Regali Solidali Regali solidali per le aziende Menu Dona Ora Storie e News Lavora con noi Aziende Iscrizione alla newsletter International website Vai allo shop solidale Partecipa Solo il coraggio, la forza e la generosità di tutti possono avvicinarci ogni giorno di più a traguardi straordinari per la vita di chi lotta contro una malattia genetica rara . Condividi Eventi Diventa volontario Scuole Associazioni partner Comuni del cuore Insieme verso la cura Volontari, insegnanti, associazioni di malattia, amministrazioni comunali di tutta Italia si uniscono per un unico grande obiettivo: sostenere la ricerca sulle malattie genetiche rare. Solo la partecipazione, la generosità e il cuore di tante persone come loro possono aiutarci a portare avanti una grande missione collettiva. Eventi Organizziamo eventi in tutta Italia per sensibilizzare e coinvolgere sempre più persone nella lotta alle malattie genetiche rare. Scopri quali sono Diventa volontario Siamo sempre alla ricerca di persone di cuore che vogliano donare tempo per sostenere la ricerca. Candidati Scuole Grazie ai progetti educativi, portiamo nelle scuole italiane i valori della solidarietà, del rispetto e l'importanza della ricerca. Scopri i progetti educativi Associazioni partner Una rete di persone pronte a scendere in campo con noi contro le malattie genetiche rare. Scopri le Associazioni partner Comuni del cuore Sostengono con impegno la ricerca sulle malattie genetiche rare per offrire speranze concrete alle famiglie che le combattono",
+  "link": [
+   [
+    "https://www.fondazionetelethon.it/",
+    ""
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/",
+    "Chi siamo"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/la-fondazione/",
+    "La fondazione"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/la-nostra-storia/",
+    "La nostra storia"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/la-mission/",
+    "La nostra missione"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/posizioni-ufficiali/",
+    "Posizioni ufficiali"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/bilancio/",
+    "Bilancio"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/codice-etico/",
+    "Codice Etico e modello 231"
+   ],
+   [
+    "https://www.fondazionetelethon.it/chi-siamo/i-coordinamenti-provinciali/",
+    "I Coordinamenti Provinciali"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/",
+    "Cosa facciamo"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/",
+    "Ricerca"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/malattie-studiate/",
+    "Malattie studiate"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/progetti-finanziati/",
+    "Progetti finanziati"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/ricercatori/",
+    "Ricercatori"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/gli-istituti/",
+    "Gli istituti"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/ricerca/ricerca-sul-territorio/",
+    "Ricerca sul territorio"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/",
+    "Terapie e Diagnosi"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/terapie-avanzate/",
+    "Terapie avanzate"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/la-mappa-della-cura/",
+    "La mappa della cura"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/studi-clinici/",
+    "Studi clinici"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/programma-malattie-senza-diagnosi/",
+    "Programma Malattie senza diagnosi"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/terapie-e-diagnosi/screening-neonatale/",
+    "Screening neonatale (metabolico) esteso: cos’è, quando si fa"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/supporto-alla-ricerca-e-ai-pazienti/",
+    "Supporto alla ricerca e ai pazienti"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/supporto-alla-ricerca-e-ai-pazienti/supporto-alla-ricerca/",
+    "Supporto alla ricerca"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/supporto-alla-ricerca-e-ai-pazienti/supporto-ai-pazienti/",
+    "Supporto ai pazienti"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/",
+    "Gestione della Ricerca"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/bandi-di-ricerca/",
+    "Bandi di ricerca"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/la-selezione-delleccellenza/",
+    "La selezione dei progetti"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/la-commissione-scientifica/",
+    "La Commissione medico-scientifica"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/collaborazioni-internazionali/",
+    "Collaborazioni internazionali"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/sviluppo-della-ricerca/",
+    "Sviluppo della ricerca – Trasferimento tecnologico"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/affari-regolatori/",
+    "Gestione Progetti Traslazionali e Affari regolatori"
+   ],
+   [
+    "https://www.fondazionetelethon.it/cosa-facciamo/gestione-della-ricerca/avvisi-manifestazioni-di-interesse-su-progetti-pnrr/",
+    "Avvisi manifestazioni di interesse su progetti PNRR"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/",
+    "Partecipa"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/eventi/",
+    "Eventi"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/volontari/",
+    "Volontari"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/scuole/",
+    "Scuole"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/associazioni-partner/",
+    "Associazioni partner"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/comuni-del-cuore/",
+    "Comuni del cuore"
+   ],
+   [
+    "https://www.fondazionetelethon.it/patrocini/",
+    "Patrocini"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/",
+    "Sostienici"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/5xmille/",
+    "5xmille"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/dona-ora/",
+    "Dona Ora"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/dona-in-memoria/",
+    "Dona in memoria"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/grandi-donazioni/",
+    "Grandi Donazioni"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/lasciti-testamentari/",
+    "Lasciti Testamentari"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/shop-regali-solidali/",
+    "Regali Solidali"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/regali-solidali-per-le-aziende/",
+    "Regali solidali per le aziende"
+   ],
+   [
+    "https://www.fondazionetelethon.it/sostienici/dona-ora/",
+    "Dona Ora"
+   ],
+   [
+    "https://www.fondazionetelethon.it/storie-e-news/",
+    "Storie e News"
+   ],
+   [
+    "https://www.fondazionetelethon.it/lavora-con-noi/",
+    "Lavora con noi"
+   ],
+   [
+    "https://www.fondazionetelethon.it/aziende/",
+    "Aziende"
+   ],
+   [
+    "https://www.fondazionetelethon.it/iscrizione-newsletter/",
+    "Iscrizione alla newsletter"
+   ],
+   [
+    "https://www.fondazionetelethon.org/",
+    "International website"
+   ],
+   [
+    "https://shop.fondazionetelethon.it/",
+    "Vai allo shop solidale"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/eventi/",
+    "Eventi"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/volontari/",
+    "Diventa volontario"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/scuole-old/",
+    "Scuole"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/associazioni-partner/",
+    "Associazioni partner"
+   ],
+   [
+    "https://www.fondazionetelethon.it/partecipa/comuni-del-cuore/",
+    "Comuni del cuore"
+   ]
+  ],
+  "script": [
+   "//www.googletagmanager.com/gtm.js?id=GTM-P87JXR&l=dataLayer",
+   "//maps.googleapis.com/maps/api/js?key=AIzaSyBFxlVz_2NvwWMksjK6ooT-2pki8JgVcfk&libraries=places&language=it&callback=initMap",
+   "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+   "/prod/_nuxt/65d0c41.js",
+   "/prod/_nuxt/ce2b9ad.js",
+   "/prod/_nuxt/cde7038.js",
+   "/prod/_nuxt/3e9bcd4.js",
+   "/prod/_nuxt/e52f964.js",
+   "/prod/_nuxt/150f92d.js",
+   "/prod/_nuxt/1ce49b7.js"
+  ],
+  "iframe": [
+   "//www.googletagmanager.com/ns.html?id=GTM-P87JXR&l=dataLayer"
   ]
  },
  {
@@ -3392,13 +2439,272 @@
  {
   "comune": "San Mauro Cilento",
   "dominio": "halleyegov.it",
-  "pagina": "https://sanmaurocilento.halleyegov.it/redirect.html?F=MC09",
-  "albo": "https://sanmaurocilento.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Redirect",
+  "pagina": "https://sanmaurocilento.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://sanmaurocilento.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "",
   "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Grazzanise",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+  "albo": "https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+  "testo": "Albo Scrutatori &#8211; Comune di Grazzanise Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Comune di Grazzanise Provincia di Caserta Seguici su: Facebook Youtube Cerca Nascondi la navigazione Comune di Grazzanise Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Seguici su: Facebook Youtube Cerca Con Etichetta Cerca Accedi ai servizi Da qui puoi accedere ai diversi servizi dell'Ente che richiedono una autenticazione personale. ACCEDI Personale dell'Ente Entra nel sito del Comune con le tue credenziali per gestire i contenuti e altre funzionalità. ACCEDI Home / Novità / Avvisi / Albo Scrutatori Albo Scrutatori Dettagli della notizia Aggiornamento dell’Albo Unico Comunale degli Scrutatori di Seggio Elettorale – Anno 2026 Data: 30 Ottobre 2026 Tempo di lettura: Condividi Vedi azioni Stampa Ascolta Invia Argomenti Elezioni INDICE DELLA PAGINA Descrizione Allegati Luoghi A cura di Descrizione Aggiornamento dell'Albo Unico Comunale degli Scrutatori di Seggio Elettorale &ndash; Anno 2026 Il Comune di Grazzanise informa la cittadinanza che e possibile presentare domanda di iscrizione all'Albo Unico Comunale degli Scrutatori di Seggio Elettorale. Gli elettori interessati, in possesso dei requisiti previsti dalla normativa vigente, possono presentare apposita domanda entro il 30 novembre 2026, utilizzando il modulo disponibile nella sezione &ldquo;Modulistica&rdquo; del sito istituzionale e consegnandolo all'Ufficio Protocollo del Comune. Per maggiori informazioni si invita a consultare l'avviso allegato. Allegati manifesto domanda Luoghi Municipio Piazzetta Montevergine, 1, 81046 Grazzanise CE A cura di Area amministrativa Gestisce i servizi di supporto amministrativo, garantendo il funzionamento degli uffici comunali e il rispetto delle procedure. Ulteriori informazioni --> Ultimo aggiornamento: 30/10/2026 Contenuti correlati Amministrazione Segretario comunale Protocollo e messo comunale Segreteria generale Consiglio Vedi altri 1 Giunta Servizi Certificati anagrafici Accesso agli atti Documenti Statuto comunale Codice disciplinare del personale del comparto funzioni locali Codice disciplinare dipendenti autonomie locali Codice di comportamento dei dipendenti pubblici Vedi altri 6 Regolamento videosorveglianza Regolamento specchi parabolici Regolamento polizia urbana Regolamento per la disciplina della tassa sui rifiuti (TARI) Regolamento per l’istituzione ed il fu",
+  "link": [
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://grazzanise.trasparenza-valutazione-merito.it/",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "Albo Pretorio"
+   ],
+   [
+    "https://comune.grazzanise.ce.it",
+    "Comune di Grazzanise Provincia di Caserta"
+   ],
+   [
+    "https://www.facebook.com/comunegrazzanise",
+    "Facebook"
+   ],
+   [
+    "https://www.youtube.com/channel/UC5wGYMCL-mCw0PjAOaGqAGQ",
+    "Youtube"
+   ],
+   [
+    "https://comune.grazzanise.ce.it",
+    "Comune di Grazzanise"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/",
+    "Amministrazione"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/servizi/",
+    "Servizi"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/vivere-il-comune/",
+    "Vivere il Comune"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/argomenti/",
+    "Tutti gli argomenti"
+   ],
+   [
+    "https://www.facebook.com/comunegrazzanise",
+    "Facebook"
+   ],
+   [
+    "https://www.youtube.com/channel/UC5wGYMCL-mCw0PjAOaGqAGQ",
+    "Youtube"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/cittadino-attivo?path=area-personale",
+    "ACCEDI"
+   ],
+   [
+    "https://hub.smartpa.cloud/",
+    "ACCEDI"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/",
+    "Home"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/tipi_notizia/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://www.facebook.com/sharer/sharer.php?u=https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+    ""
+   ],
+   [
+    "https://twitter.com/intent/tweet?text=https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/shareArticle?url=https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+    ""
+   ],
+   [
+    "https://api.whatsapp.com/send?text=https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+    ""
+   ],
+   [
+    "mailto:?subject=Albo Scrutatori&body=https://comune.grazzanise.ce.it/novita/albo-scrutatori/",
+    "Invia Argomenti Elezioni"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/wp-content/uploads/2026/11/ab155a80-c6b9-4056-ab2d-d22adda26e53.pdf",
+    "manifesto"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/wp-content/uploads/2026/11/d6e01d2b-5218-443b-ba85-bcda667fae25.pdf",
+    "domanda"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/vivere-il-comune/luoghi/municipio-5/",
+    "Municipio"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/area-amministrativa/",
+    "Area amministrativa"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/segretario-comunale/",
+    "Segretario comunale"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/protocollo-e-messo-comunale/",
+    "Protocollo e messo comunale"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/segreteria-generale/",
+    "Segreteria generale"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/consiglio/",
+    "Consiglio"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/unita_organizzativa/giunta/",
+    "Giunta"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/servizio/certificati-anagrafici/",
+    "Certificati anagrafici"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/servizio/accesso-agli-atti/",
+    "Accesso agli atti"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/statuto-comunale/",
+    "Statuto comunale"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/codice-disciplinare-del-personale-del-comparto-funzioni-locali/",
+    "Codice disciplinare del personale del comparto funzioni loca"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/codice-disciplinare-dipendenti-autonomie-locali/",
+    "Codice disciplinare dipendenti autonomie locali"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/codice-di-comportamento-dei-dipendenti-pubblici/",
+    "Codice di comportamento dei dipendenti pubblici"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-videosorveglianza/",
+    "Regolamento videosorveglianza"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-specchi-parabolici/",
+    "Regolamento specchi parabolici"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-polizia-urbana/",
+    "Regolamento polizia urbana"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-per-la-disciplina-della-tassa-sui-rifiuti-tari/",
+    "Regolamento per la disciplina della tassa sui rifiuti (TARI)"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-per-listituzione-ed-il-funzionamento-della-collaborazione-tra-cittadini-e-amministrazione-per-la-cura-la-rigenerazione-e-la-gestione-condivisa-dei-beni-comuni-urbani/",
+    "Regolamento per l’istituzione ed il funzionamento della coll"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/documento_pubblico/regolamento-della-pagina-facebook-del-comune-di-grazzanise/",
+    "Regolamento della pagina Facebook del comune di Grazzanise"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/relazione-di-fine-mandato/",
+    "Relazione di fine mandato"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/ufficio-tributi-ricevimento-al-pubblico/",
+    "Ufficio Tributi nuovi orari di ricevimento al pubblico"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/il-luned-lufficio-demografico-rimarr-chiuso-nuova-disposizione/",
+    "Il lunedì l'ufficio Demografico rimarrà chiuso, nuova dispos"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/chiusura-uffici-comunali-per-la-giornata-del-2-maggio/",
+    "Chiusura uffici comunali per la giornata del 2 maggio"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/chiusura-ufficio-tributi-di-luned-17-febbraio/",
+    "Chiusura ufficio Tributi di lunedì 17 febbraio"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/orario-di-apertura-al-pubblico/",
+    "Nuovi orari di apertura al pubblico"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/novita/manifestazione-di-interesse-conferimento-incarico-componente-del-nucleo-di-valutazione/",
+    "Manifestazione di interesse, conferimento incarico component"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/domande-frequenti/",
+    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
+   ],
+   [
+    "https://comune.grazzanise.ce.it",
+    "Comune di Grazzanise"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/aree-amministrative/",
+    "Aree amministrative"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/documenti-e-dati/",
+    "Documenti e dati"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/enti-e-fondazioni/",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/organi-di-governo/",
+    "Organi di Governo"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/personale-amministrativo/",
+    "Personale amministrativo"
+   ],
+   [
+    "https://comune.grazzanise.ce.it/amministrazione/politici/",
+    "Politici"
+   ]
+  ],
   "script": [
-   "https://sanmaurocilento.halleyegov.it/assets/js/menu_slim.js",
-   "https://sanmaurocilento.halleyegov.it/assets/js/hkallax.js"
+   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
+   "https://comune.grazzanise.ce.it/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "https://comune.grazzanise.ce.it/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "https://comune.grazzanise.ce.it/wp-content/plugins/smartpa-active-citizen/public/js/smartpa-active-citizen-public.js?ver=2.0.8",
+   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
+   "https://comune.grazzanise.ce.it/wp-content/themes/design-comuni-italia/assets/js/modernizr.custom.js?ver=7.2",
+   "https://comune.grazzanise.ce.it/wp-content/themes/design-comuni-italia/assets/js/rating.js",
+   "https://comune.grazzanise.ce.it/wp-content/themes/design-comuni-italia/assets/js/load_more.js",
+   "https://comune.grazzanise.ce.it/wp-content/themes/design-comuni-italia/assets/js/bootstrap-italia.bundle.min.js?ver=7.2",
+   "https://comune.grazzanise.ce.it/wp-content/themes/design-comuni-italia/assets/js/comuni.js?ver=7.2"
   ],
   "iframe": []
  },
@@ -3418,6 +2724,26 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "San Marco Dei Cavoti",
+  "dominio": "urbi.it",
+  "pagina": "https://www.comune.sanmarcodeicavoti.bn.it/argomento/albo-dei-cittadini-onorari-e-dei-civici-benemeriti-del-comune-di-san-marco-dei-cavoti/",
+  "albo": "https://www.comune.sanmarcodeicavoti.bn.it/argomento/albo-dei-cittadini-onorari-e-dei-civici-benemeriti-del-comune-di-san-marco-dei-cavoti/",
+  "testo": "Un momento, per favore… Loader Attendi che la tua richiesta venga verificata…",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Presenzano",
+  "dominio": "urbi.it",
+  "pagina": "https://www.comune.presenzano.ce.it/index.php?id_sezione=133692&type=3",
+  "albo": "https://www.comune.presenzano.ce.it/index.php?id_sezione=133692&type=3",
+  "testo": "Un momento, per favore… Loader Attendi che la tua richiesta venga verificata…",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -3681,9 +3007,9 @@
  {
   "comune": "Sperone",
   "dominio": "halleyweb.com",
-  "pagina": "https://www.trasparenzapa.it/ente/AlboFrame.aspx?comune=I893&amp;tipoid=401",
-  "albo": "https://www.trasparenzapa.it/ente/AlboFrame.aspx?comune=I893&amp;tipoid=401",
-  "testo": "Albo Pretorio OnLine FILTRA PER CATEGORIA Elenco delle pubblicazioni in corso Visualizza pubblicazioni in corso... Visualizza Storico... Anno: 2013 2014 2015 2016 2017 Loading&hellip; Oggetto: Provenienza: Cerca Annulla cerca TUTTE LE CATEGORIE CATEGORIE: Autorizzazioni Avvisi vari Bandi di gara Cancellazioni anagrafiche Concorsi Convocazioni Consiglio Comunale Decreti dei Dirigenti Decreti del Sindaco Delibere di Consiglio Delibere di Giunta Determine Esiti di concorso Esiti di gara Liste elettorali Manifesti Ordinanze Permessi di costruire Pubblicazioni di matrimonio AREA RISERVATA Area Riservata Loading&hellip; Cerca pubblicazioni Anno: 2013 2014 2015 2016 2017 Loading&hellip; Oggetto: Provenienza: Cerca Annulla cerca Home Torna all'albo Loading&hellip;",
+  "pagina": "https://www.trasparenzapa.it/ente/AlboFrame.aspx?comune=I893&tipoid=401",
+  "albo": "https://www.trasparenzapa.it/ente/AlboFrame.aspx?comune=I893&tipoid=401",
+  "testo": "Albo Pretorio OnLine FILTRA PER CATEGORIA Elenco delle pubblicazioni terminate (scadute) Visualizza pubblicazioni in corso... Visualizza Storico... Anno: 2013 2014 2015 2016 2017 Loading&hellip; Oggetto: Provenienza: Cerca Annulla cerca TUTTE LE CATEGORIE CATEGORIE: Autorizzazioni Avvisi vari Bandi di gara Cancellazioni anagrafiche Concorsi Convocazioni Consiglio Comunale Decreti dei Dirigenti Decreti del Sindaco Delibere di Consiglio Delibere di Giunta Determine Esiti di concorso Esiti di gara Liste elettorali Manifesti Ordinanze Permessi di costruire Pubblicazioni di matrimonio AREA RISERVATA Area Riservata Loading&hellip; Cerca pubblicazioni Anno: 2013 2014 2015 2016 2017 Loading&hellip; Oggetto: Provenienza: Cerca Annulla cerca Decreti del Sindaco Home Torna all'albo Loading&hellip;",
   "link": [
    [
     "https://www.trasparenzapa.it/ente/MenuAlboFrame.aspx?comune=I893&amp;storico=0",

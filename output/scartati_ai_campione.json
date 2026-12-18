@@ -1,35 +1,101 @@
 [
  {
-  "id": "albo-8e97fb35c6402b64",
+  "id": "albo-bf0a7296bb125025",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/677 2026/ORDINANZA N.34 AVVISO AVVISO DI PUBBLICAZIONE - PUBBLICAZIONE ORDINANZA N.34/2026 - PROVVEDIMENTO DI CHIUSURA AL TRAFFICO VEICOLARE DELLA S.P. 51/A PER L'EVENTO \"NATALE IN FIERA - LA GRANDE FIERA\". 18/12/2026 02/01/2027 1",
+  "titolo": "36109 17/12/2026 2026 2777 DETERMINA N.2026 DEL 17/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE5880D596 - CUP F69I26001580005 - PROGETTO ANACAPRI SOUND CHECK V EDIZIONE - VOCE A - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, ALLA DITTA LA BOTTEGA DEL PANE SNC DI GIORGIO E ANDREA GALARDO PER FORNITURA GENERI ALIMENTARI IN OCCASIONE DELL’EVENTO ANACAPRI MUSIC FESTIVAL VI EDIZIONE DETERMINE UFFICIO SEGRETERIA 17/12/2026 01/01/2027",
   "descrizione": "",
-  "ente": "Comune di Sassano",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Sassano"
+   "Anacapri"
   ],
   "lotti": [],
-  "link_documenti": "https://sassano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/8590491",
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "link_anac": null,
-  "albo": "https://sassano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "regione": "Campania",
   "segnali": [
-   "\\bnatal"
+   "festival"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 8,
+   "punteggio": 10,
    "opportunita": false,
-   "motivo": "Ordinanza di chiusura al traffico per fiera natalizia, non pertinente."
+   "motivo": "Fornitura di generi alimentari per festival: beni alimentari, non organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-e2cf4191edbf7afd",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "937 2026 17/12/2026 01/01/2027 DETERMINA SETTORE 1° - AFFARI GENERALI N° 615/218 del 14/12/26 Oggetto: CONCESSIONE DI UN CONTRIBUTO ECONOMICO ALLA PRO LOCO \"LA FONTE\" A SOSTEGNO DELLE SPESE PER MANIFESTAZIONI CULTURALI E RELIGIOSE . ANNO 2026. LIQUIDAZIONE. UFFICIO SEGRETERIA - ADDETTO ALLA PUBBLICAZIONE - DIP. ANTONIO IANNELLA",
+  "descrizione": "",
+  "ente": "Comune di Fontanarosa",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fontanarosa"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=14867&amp;RicCro=1&amp;CE=fntnrs601",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=fntnrs601",
+  "regione": "Campania",
+  "segnali": [
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Contributo economico a Pro Loco per spese di manifestazioni: finanziamento, non affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-5c38dcaaf0171c82",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3284 2026 17/12/2026 01/01/2027 DETERMINA AREA RISORSE UMANE, AFFARI GENERALI, AMBIENTE E IGIENE URBANA N° 2208/279 del 17/12/26 Oggetto: LIQUIDAZIONE DELLA FATTURA N. 75 DEL 09.12.2026 ALLA DITTA NUCERIA LIGHT EVENT, PER IL LAVORO DI SOSTITUZIONE DEI CORPI ILLUMINANTI DELL AULA CONSILIARE. AREA RISORSE UMANE, AFFARI GENERALI, AMBIENTE E IGIENE URBANA",
+  "descrizione": "",
+  "ente": "Comune di Nocera Superiore",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2026-12-09",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nocera Superiore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=41510&amp;RicCro=1&amp;CE=ncrsprr814",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ncrsprr814",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 2,
+   "opportunita": false,
+   "motivo": "Sostituzione corpi illuminanti di aula consiliare: lavori non legati a eventi."
   }
  },
  {
@@ -184,37 +250,71 @@
   }
  },
  {
-  "id": "albo-d4af56739f8275d8",
+  "id": "albo-deb8ebd716f7fdf8",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/669 2026/400 ATTI / DETEMINAZIONI CIG BE23EC022B - LIQUIDAZIONE DI SPESA PER LA FORNITURA DELLE LUMINARIE E ADDOBBI NATALIZI 15/12/2026 30/12/2026 2",
+  "titolo": "36080 15/12/2026 1997 2748 DETERMINA N.1997 DEL 15/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE4C2507D0 - CUP F69I26001580005 - PROGETTO ANACAPRI SOUND CHECK V EDIZIONE CARTELLONE DEGLI EVENTI METROPOLITANI 2026-2027 - VOCE B - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, ALLA DITTA RUBINO IVAN PER RIPRESE VIDEO E FOTOGRAFICHE IN OCCASIONE DELL’EVENTO ANACAPRI MUSIC FESTIVAL VI EDIZIONE DETERMINE UFFICIO SEGRETERIA 15/12/2026 30/12/2026",
   "descrizione": "",
-  "ente": "Comune di Sassano",
+  "ente": "Comune di Anacapri",
   "pubblicato": "2026-12-15",
   "scadenza": "2026-12-30",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Sassano"
+   "Anacapri"
   ],
   "lotti": [],
-  "link_documenti": "https://sassano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/8582063",
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "link_anac": null,
-  "albo": "https://sassano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "regione": "Campania",
   "segnali": [
-   "\\bnatal",
-   "luminari"
+   "\\beventi?\\b",
+   "festival"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 5,
+   "punteggio": 30,
    "opportunita": false,
-   "motivo": "Liquidazione per sola fornitura di luminarie e addobbi, senza eventi o animazione; esito concluso."
+   "motivo": "Sole riprese video e fotografiche per festival: servizio documentale, non organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-197ee0c0c823b076",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36073 15/12/2026 1995 2741 DETERMINA N.1995 DEL 15/12/2026 - SETTORE 1: AMMINISTRAZIONE: CUP F69I26001580005 PROGETTO ANACAPRI SOUND CHECK V EDIZIONE CARTELLONE DEGLI EVENTI METROPOLITANI 2026-2027, VOCE E - INCARICO ALLA SIAE EVENTO ANACAPRI MUSIC FESTIVAL VI ED. DETERMINE UFFICIO SEGRETERIA 15/12/2026 30/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Incarico SIAE per diritti d'autore del festival: adempimento, non servizio di organizzazione."
   }
  },
  {
@@ -643,6 +743,73 @@
   }
  },
  {
+  "id": "albo-ad1df062584f0de2",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36046 11/12/2026 1965 2714 DETERMINA N.1965 DEL 11/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE38ECD38B - MANIFESTAZIONI NATALIZIE 2026/2027 - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, C. 1, LETT. B) DEL D. LGS. N. 36/2023, ALLA DITTA M.E.T.I. MATERIALE ELETTRICO TERMOIDRAULICO DI MARIO ED EMILIO FEDERICO SNC PER FORNITURA MATERIALE VARIO DETERMINE UFFICIO SEGRETERIA 11/12/2026 26/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Fornitura di materiale elettrico vario per manifestazioni natalizie: solo beni, non evento."
+  }
+ },
+ {
+  "id": "albo-63548ca78867e685",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36037 11/12/2026 1962 2705 DETERMINA N.1962 DEL 11/12/2026 - SETTORE 1: AMMINISTRAZIONE: III EDIZIONE RASSEGNA CINEMATOGRAFICA IMPEGNO DI SPESA SIAE DETERMINE UFFICIO SEGRETERIA 11/12/2026 26/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Impegno per diritti SIAE di rassegna cinematografica: non attività del profilo."
+  }
+ },
+ {
   "id": "albo-8d6a9211f454d8d8",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -739,6 +906,39 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Approvazione SAL e liquidazione per opere idrogeologiche; lavori."
+  }
+ },
+ {
+  "id": "albo-6db8439056231f34",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3376 2026 Determinazione 1803 2026 11/12/2026 ORGANIZZAZIONE, RISORSE UMANE E INNOVAZIONE SERVIZIO DI NOLEGGIO IMPIANTO AUDIO/VIDEO E PIATTAFORMA PER LA DIGITALIZZAZIONE DEI CONSIGLI COMUNALI. LIQUIDAZIONE 2026. CIG B7E9BD2631. 15/12/2026 30/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "impiant\\w* (audio|di amplificazione)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Noleggio impianto audio/video per consigli comunali: uso istituzionale d'aula, non evento."
   }
  },
  {
@@ -1407,6 +1607,39 @@
   }
  },
  {
+  "id": "albo-44a4964d02b575dc",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3166 2026 06/12/2026 21/12/2026 ORDINANZA POLIZIA MUNICIPALE N° 177 del 06/12/26 Oggetto: ISTITUZIONE DI DIVIETO DI TRANSITO, TEMPORANEO, IN VIA PECORARI, NEL TRATTO CORRISPONDENZA DI VILLA ALBANI, PER IL GIORNO 09/12/2026 DALLE ORE 18.30 E FINO A FINE CERIMONIA. AREA POLIZIA LOCALE E PROTEZIONE CIVILE",
+  "descrizione": "",
+  "ente": "Comune di Nocera Superiore",
+  "pubblicato": "2026-12-06",
+  "scadenza": "2026-12-09",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nocera Superiore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=41392&amp;RicCro=1&amp;CE=ncrsprr814",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ncrsprr814",
+  "regione": "Campania",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 3,
+   "opportunita": false,
+   "motivo": "Ordinanza di polizia locale per divieto di transito, nessun affidamento"
+  }
+ },
+ {
   "id": "albo-3e270dc6d43f5596",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1475,6 +1708,39 @@
   }
  },
  {
+  "id": "albo-3188b8e2ed3f5c99",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3158 2026 04/12/2026 19/12/2026 COMMISSARIO PREFETTIZIO CON I POTERI DELLA GIUNTA COMUNALE N° 24 del 04/12/26 Oggetto: PATROCINIO MORALE ALL ASSOCIAZIONE NOVA SOCIALE PER LA REALIZZAZIONE DELLA 36 EDIZIONE DEL CONCORSO IL PRESEPE PIU BELLO E LA VETRINA DI NATALE PIU BELLA - NATALE 2026 , NELL AMBITO DEL PROGETTO VIVERE INSIEME . AREA SOCIALE",
+  "descrizione": "",
+  "ente": "Comune di Nocera Superiore",
+  "pubblicato": "2026-12-04",
+  "scadenza": "2026-12-19",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nocera Superiore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=41384&amp;RicCro=1&amp;CE=ncrsprr814",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ncrsprr814",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Patrocinio morale ad associazione per concorso presepe, nessun affidamento di servizi"
+  }
+ },
+ {
   "id": "albo-de5c92802fdee088",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1505,6 +1771,40 @@
    "punteggio": 3,
    "opportunita": false,
    "motivo": "Ordinanza della Polizia Locale su viabilita e accensione luminarie"
+  }
+ },
+ {
+  "id": "albo-6126b7808b18dd63",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3283 2026 Determinazione 1734 2026 03/12/2026 GOVERNO DEL TERRITORIO - SUE - SUAP E SVILUPPO ECONOMICO Decisione a contrarre: affidamento del servizio di progettazione, noleggio, installazione, manutenzione, assistenza tecnica e successiva rimozione delle luminarie e degli allestimenti natalizi sul territorio comunale per il periodo dicembre 2026 - gennaio 2027. Procedura MEPA n. 6974801. Affidamento alla ditta DECOR-LED. CIG BE2009A8D0. 07/12/2026 22/12/2026 Comune di Eboli PUBBLICATO Visualizza atto Chiudi",
+  "descrizione": "",
+  "ente": "Comune di Eboli",
+  "pubblicato": "2026-12-03",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Eboli"
+  ],
+  "lotti": [],
+  "link_documenti": "javascript:recuperaDettagli(",
+  "link_anac": null,
+  "albo": "https://albopretorio.datamanagementitalia.it/AlboPretorioWeb/?ente=ComuneDiEboli&tipoSubmit=ricerca",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "opportunita": false,
+   "motivo": "Affidamento di sola fornitura e installazione di luminarie natalizie, gia aggiudicato"
   }
  },
  {
@@ -1606,6 +1906,39 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Rendicontazione finanziaria di programma eventi 2019-2020 concluso, nessun affidamento"
+  }
+ },
+ {
+  "id": "albo-d4d793d00a356e05",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "3140 2026 03/12/2026 18/12/2026 AVVISO PUBBLICO Oggetto: AVVISO PUBBLICO PER LA SELEZIONE ESPERTO IN ELETTRONICA, ESPERTO IN ACUSTICA, ED ESPERTO IN DISPOSITIVI MECCANICI DI ATTRAZZIONI VIAGGIANTI, QUALI MEMBRI DELLA COMMISSIONE COMUNALE DI VIGILANZA DI LOCALI DI PUBBLICO SPETTACOLO - C.C.V.L.P.S. - ART 141 BIS R.D. 635/1940. AREA URBANISTICA - SUAP COMMERCIO",
+  "descrizione": "",
+  "ente": "Comune di Nocera Superiore",
+  "pubblicato": "2026-12-03",
+  "scadenza": "2026-12-18",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nocera Superiore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Dettaglio.aspx?Pub=41365&amp;RicCro=1&amp;CE=ncrsprr814",
+  "link_anac": null,
+  "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=ncrsprr814",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "opportunita": false,
+   "motivo": "Selezione di esperti per commissione di vigilanza, non attivita del profilo"
   }
  },
  {
@@ -2231,6 +2564,39 @@
   }
  },
  {
+  "id": "albo-b3365a6fb4551bc8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Eventi Organizziamo eventi in tutta Italia per sensibilizzare e coinvolgere sempre più persone nella lotta alle malattie genetiche rare. Scopri quali sono",
+  "descrizione": "",
+  "ente": "Comune di Pellezzano",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pellezzano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.fondazionetelethon.it/partecipa/eventi/",
+  "link_anac": null,
+  "albo": "https://www.fondazionetelethon.it/partecipa/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Testo promozionale generico, nessun affidamento o atto identificabile"
+  }
+ },
+ {
   "id": "albo-f51c847760c45ded",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -2261,39 +2627,6 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Pagina generica di portale comunale, nessun affidamento identificabile."
-  }
- },
- {
-  "id": "albo-5efb1327a4f2df0d",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "A cura di Ufficio Stato Civile, Anagrafe, Elettorale e Leva L'Ufficio si occupa della registrazione degli atti di Stato Civile, della tenuta e aggiornamento delle liste elettorali, della gestione degli eventi anagrafici e del rilascio di documenti d'identità e certificati, dei servizi di Leva militare.",
-  "descrizione": "",
-  "ente": "Comune di Pietradefusi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pietradefusi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://comune.pietradefusi.av.it/amministrazione/unita_organizzativa/ufficio-stato-civile-anagrafe-elettorale-e-leva/",
-  "link_anac": null,
-  "albo": "https://comune.pietradefusi.av.it/novita/aggiornamento-dellalbo-delle-persone-idonee-allufficio-di-scrutatori-di-seggio-elettorale/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Descrizione di ufficio anagrafico e stato civile, nessuna attinenza agli eventi."
   }
  },
  {
@@ -8798,536 +9131,6 @@
    "categoria": "nessuna",
    "punteggio": 25,
    "motivo": "Sola stampa di locandine e materiali, senza organizzazione o allestimento di eventi."
-  }
- },
- {
-  "id": "anac-cacee2c1-bfd0-445a-a23a-d133080d87e4",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE - PROGRAMMA NATALE 2026/2027",
-  "descrizione": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE - PROGRAMMA NATALE 2026/2027",
-  "ente": "COMUNE DI ORSARA DI PUGLIA",
-  "pubblicato": "2026-12-15T07:00:00.401+00:00",
-  "scadenza": null,
-  "importo": 13114.76,
-  "cig": [
-   "BE42207251"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ORSARA DI PUGLIA"
-  ],
-  "aggiudicatari": [
-   "GS LUMINARIE ED EVENTI SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BE42207251",
-    "descrizione": "NOLEGGIO ED INSTALLAZIONE DI LUMINARIE NATALIZIE - PROGRAMMA NATALE 2026/2027",
-    "cpv": null,
-    "importo": 13114.76,
-    "luogo_istat": "ORSARA DI PUGLIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://suamontidauni.traspare.com/announcements/6907",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "GS LUMINARIE ED EVENTI SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://suamontidauni.traspare.com/announcements/6907",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/cacee2c1-bfd0-445a-a23a-d133080d87e4",
-  "regione": "Puglia",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "motivo": "Noleggio e installazione di sole luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-a37e97b2-b8e3-4278-862d-15f3883788c7",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Produzione di calendari 2027 per tutta la rete diplomatica in Australia da omaggiare ai nostri interlocutori australiani in incontri bilaterali o in occasione di eventi di promozione integrata.",
-  "descrizione": "Produzione di calendari 2027 per tutta la rete diplomatica in Australia da omaggiare ai nostri interlocutori australiani in incontri bilaterali o in occasione di eventi di promozione integrata.",
-  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
-  "pubblicato": "2026-12-15T07:00:00.268+00:00",
-  "scadenza": null,
-  "importo": 8160.17,
-  "cig": [
-   "BE33D71FB8"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Instant Colour Press Pty Ltd"
-  ],
-  "lotti": [
-   {
-    "cig": "BE33D71FB8",
-    "descrizione": "Produzione di calendari 2027 per tutta la rete diplomatica in Australia da omaggiare ai nostri interlocutori australiani in incontri bilaterali o in occasione di eventi di promozione integrata.",
-    "cpv": null,
-    "importo": 8160.17,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://maeci.traspare.com/announcements/97932",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "Instant Colour Press Pty Ltd"
-    ]
-   }
-  ],
-  "link_documenti": "https://maeci.traspare.com/announcements/97932",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a37e97b2-b8e3-4278-862d-15f3883788c7",
-  "regione": "Lazio",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Produzione di calendari come omaggi diplomatici, fornitura di beni non legata a eventi."
-  }
- },
- {
-  "id": "anac-70bb630c-4c55-4a74-b2c3-e30d17fe10e5",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "servizi di stampa per eventi vari",
-  "descrizione": "servizi di stampa per eventi vari",
-  "ente": "COMUNE DI SAMMICHELE DI BARI",
-  "pubblicato": "2026-12-15T07:00:00.048+00:00",
-  "scadenza": null,
-  "importo": 6112.2,
-  "cig": [
-   "BE41C354BA"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SAMMICHELE DI BARI"
-  ],
-  "aggiudicatari": [
-   "Tipografia SUMA sas"
-  ],
-  "lotti": [
-   {
-    "cig": "BE41C354BA",
-    "descrizione": "servizi di stampa per eventi vari ",
-    "cpv": null,
-    "importo": 6112.2,
-    "luogo_istat": "SAMMICHELE DI BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://montedoro.traspare.com/announcements/31889",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Tipografia SUMA sas"
-    ]
-   }
-  ],
-  "link_documenti": "https://montedoro.traspare.com/announcements/31889",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/70bb630c-4c55-4a74-b2c3-e30d17fe10e5",
-  "regione": "Puglia",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "motivo": "Servizi di stampa per eventi vari, senza organizzazione o allestimento."
-  }
- },
- {
-  "id": "anac-acab8025-479d-4076-8490-8ed6f3d70661",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "RISULTATI",
-  "codice_scheda": "AD2_28",
-  "titolo": "Servizio di gestione sistemistica e applicativa delle infrastrutture hardware e software sui sistemi informatici dei Fondi e dell’Accademia necessarie per l’organizzazione e lo svolgimento degli eventi mediante piattaforme di streaming 2027- 2028",
-  "descrizione": "Servizio di gestione sistemistica e applicativa delle infrastrutture hardware e software sui sistemi informatici dei Fondi e dell’Accademia necessarie per l’organizzazione e lo svolgimento degli eventi mediante piattaforme di streaming 2027- 2028",
-  "ente": "ACCADEMIA NAZIONALE DEI LINCEI",
-  "pubblicato": "2026-12-15T07:00:00.010+00:00",
-  "scadenza": null,
-  "importo": 57600.0,
-  "cig": [
-   "BE4709ED07"
-  ],
-  "cpv": [
-   "Servizi di gestione e supporto di reti di trasmissione dati"
-  ],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "VALENTINI FABIO"
-  ],
-  "lotti": [
-   {
-    "cig": "BE4709ED07",
-    "descrizione": "Servizio di gestione sistemistica e applicativa delle infrastrutture hardware e software sui sistemi informatici dei Fondi e dell’Accademia necessarie per l’organizzazione e lo svolgimento degli eventi mediante piattaforme di streaming 2027- 2028",
-    "cpv": "Servizi di gestione e supporto di reti di trasmissione dati",
-    "importo": 57600.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": "Roma",
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0df5d63e05719475",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "VALENTINI FABIO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0df5d63e05719475",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/acab8025-479d-4076-8490-8ed6f3d70661",
-  "regione": "Lazio",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "motivo": "Gestione sistemistica IT e streaming, servizio informatico non rientrante nel profilo."
-  }
- },
- {
-  "id": "anac-6748882a-6b5e-42bf-9552-699883f0462d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Noleggio degli spazi del Cines Verdi a Barcellona per Festival del Cinema di Cinecittàs 11-17 dicembre 2026",
-  "descrizione": "Noleggio degli spazi del Cines Verdi a Barcellona per Festival del Cinema di Cinecittàs 11-17 dicembre 2026",
-  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
-  "pubblicato": "2026-12-15T07:00:00.781+00:00",
-  "scadenza": null,
-  "importo": 7500.0,
-  "cig": [
-   "BD661A340B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Espectarama S.A.U"
-  ],
-  "lotti": [
-   {
-    "cig": "BD661A340B",
-    "descrizione": "Noleggio degli spazi del Cines Verdi a Barcellona per Festival del Cinema di Cinecittàs 11-17 dicembre 2026",
-    "cpv": null,
-    "importo": 7500.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://maeci.traspare.com/announcements/90866",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Espectarama S.A.U"
-    ]
-   }
-  ],
-  "link_documenti": "https://maeci.traspare.com/announcements/90866",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6748882a-6b5e-42bf-9552-699883f0462d",
-  "regione": "Lazio",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "motivo": "Solo noleggio spazi per festival cinematografico, senza organizzazione dell'evento."
-  }
- },
- {
-  "id": "anac-c24fd1ce-dc97-4a67-80f7-7a816d3460c7",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Acquisto spazi pubblicitari concerto Capodanno con Radio Norba",
-  "descrizione": "Acquisto spazi pubblicitari concerto Capodanno con Radio Norba",
-  "ente": "FERROVIE APPULO LUCANE SRL",
-  "pubblicato": "2026-12-15T07:00:00.909+00:00",
-  "scadenza": null,
-  "importo": 5000.0,
-  "cig": [
-   "BE438A1911"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "Fono Vi. Pi. Italia SpA"
-  ],
-  "lotti": [
-   {
-    "cig": "BE438A1911",
-    "descrizione": "Acquisto spazi pubblicitari concerto Capodanno con Radio Norba",
-    "cpv": null,
-    "importo": 5000.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://ferrovieappulolucane.traspare.com/announcements/3150",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Fono Vi. Pi. Italia SpA"
-    ]
-   }
-  ],
-  "link_documenti": "https://ferrovieappulolucane.traspare.com/announcements/3150",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c24fd1ce-dc97-4a67-80f7-7a816d3460c7",
-  "regione": "Puglia",
-  "segnali": [
-   "concert",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Acquisto di spazi pubblicitari: escluso dalle regole."
-  }
- },
- {
-  "id": "anac-5476b45e-f401-4e7f-b434-32d71ba5fc41",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "LUMINARIE NATALE 2026 PRESSO SEDE PROVINCIALE E STRADE PROVINCIALI.",
-  "descrizione": "LUMINARIE NATALE 2026 PRESSO SEDE PROVINCIALE E STRADE PROVINCIALI.",
-  "ente": "PROVINCIA DI RIETI",
-  "pubblicato": "2026-12-15T07:00:00.820+00:00",
-  "scadenza": null,
-  "importo": 20760.0,
-  "cig": [
-   "BE430DBEDC"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "RIETI"
-  ],
-  "aggiudicatari": [
-   "BOSA S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BE430DBEDC",
-    "descrizione": "LUMINARIE NATALE 2026 PRESSO SEDE PROVINCIALE E STRADE PROVINCIALI.",
-    "cpv": null,
-    "importo": 20760.0,
-    "luogo_istat": "RIETI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://provinciarieti.sicraweb.maggioli.cloud/#/tabs?page=tabs&ente=provinciarieti_web&id=1797237141821&idExtra=&key=",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "BOSA S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://provinciarieti.sicraweb.maggioli.cloud/#/tabs?page=tabs&ente=provinciarieti_web&id=1797237141821&idExtra=&key=",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5476b45e-f401-4e7f-b434-32d71ba5fc41",
-  "regione": "Lazio",
-  "segnali": [
-   "natal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-440e5703-ec0a-4616-a20e-1a514025ae3c",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "INSTALLAZIONE LUMINARIE NATALE 2026",
-  "descrizione": "INSTALLAZIONE LUMINARIE NATALE 2026",
-  "ente": "COMUNE DI CARSOLI",
-  "pubblicato": "2026-12-15T07:00:00.694+00:00",
-  "scadenza": null,
-  "importo": 5996.43,
-  "cig": [
-   "BE468B66C7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CARSOLI"
-  ],
-  "aggiudicatari": [
-   "F.LLI TARQUINI SNC DI MARIO E LUCA TARQUINI"
-  ],
-  "lotti": [
-   {
-    "cig": "BE468B66C7",
-    "descrizione": "INSTALLAZIONE LUMINARIE NATALE 2026",
-    "cpv": null,
-    "importo": 5996.43,
-    "luogo_istat": "CARSOLI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e67b1e1e79e8fd34",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "F.LLI TARQUINI SNC DI MARIO E LUCA TARQUINI"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e67b1e1e79e8fd34",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/440e5703-ec0a-4616-a20e-1a514025ae3c",
-  "regione": "Abruzzo",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Sola installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "anac-f1c82e53-e720-4d55-b8b2-b397273832fb",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "AFFIDAMENTO SERVIZIO DECORO URBANO NATALE 2026",
-  "descrizione": "AFFIDAMENTO SERVIZIO DECORO URBANO NATALE 2026",
-  "ente": "COMUNE DI CONVERSANO",
-  "pubblicato": "2026-12-15T07:00:00.595+00:00",
-  "scadenza": null,
-  "importo": 40155.0,
-  "cig": [
-   "BE27338E97"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CONVERSANO"
-  ],
-  "aggiudicatari": [
-   "DALESSIO IMPIANTI SAS DI DALESSIO DONATO & C."
-  ],
-  "lotti": [
-   {
-    "cig": "BE27338E97",
-    "descrizione": "AFFIDAMENTO SERVIZIO DECORO URBANO NATALE 2026",
-    "cpv": null,
-    "importo": 40155.0,
-    "luogo_istat": "CONVERSANO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3e827b2a2b01dd61",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "DALESSIO IMPIANTI SAS DI DALESSIO DONATO & C."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3e827b2a2b01dd61",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/f1c82e53-e720-4d55-b8b2-b397273832fb",
-  "regione": "Puglia",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "motivo": "Decoro urbano natalizio senza riferimenti a eventi o spettacoli."
-  }
- },
- {
-  "id": "anac-4b8da360-16ab-44a3-bdb3-88ee7e679018",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Natale a Sonnino 2026 Servizio di noleggio installazione e gestione delle luminarie natalizie",
-  "descrizione": "Natale a Sonnino 2026 Servizio di noleggio installazione e gestione delle luminarie natalizie",
-  "ente": "COMUNE DI SONNINO",
-  "pubblicato": "2026-12-15T07:00:00.432+00:00",
-  "scadenza": null,
-  "importo": 18000.0,
-  "cig": [
-   "BE421E349B"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SONNINO"
-  ],
-  "aggiudicatari": [
-   "SPETTACOLISSIMO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
-  ],
-  "lotti": [
-   {
-    "cig": "BE421E349B",
-    "descrizione": "Natale a Sonnino 2026 Servizio di noleggio installazione e gestione delle luminarie natalizie",
-    "cpv": null,
-    "importo": 18000.0,
-    "luogo_istat": "SONNINO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/43e3265c651fb458",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "SPETTACOLISSIMO SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/43e3265c651fb458",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4b8da360-16ab-44a3-bdb3-88ee7e679018",
-  "regione": "Lazio",
-  "segnali": [
-   "natal",
-   "luminari",
-   "installazion"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "motivo": "Solo noleggio, installazione e gestione di luminarie natalizie."
   }
  }
 ]
