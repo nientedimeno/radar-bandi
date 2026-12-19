@@ -144,7 +144,7 @@ def _scarica(S, url):
     return r.status_code, r.url, dati.decode(cod, "replace")
 
 
-RIMANDO = re.compile(r'http-equiv=["\']?refresh["\']?[^>]*content=["\'][^"\']*url=([^"\'>]+)'
+RIMANDO = re.compile(r'http-equiv=["\']?refresh["\']?[^>]*content=["\'][^"\'>]*?url=\s*["\']?([^"\'>\s]+)'
                      r'|(?:window\.|document\.)?location(?:\.href)?\s*=\s*["\']([^"\']+)["\']', re.I)
 ALBO_NO = re.compile(r"fornitor|associazion|sindac|scrutator|president|volontar|professionist|avvocat|"
                      r"operatori economici|albo d.?oro|giudici popolari|imprese|beneficiar", re.I)
