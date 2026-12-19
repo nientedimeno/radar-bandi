@@ -1,5 +1,51 @@
 [
   {
+    "idBando": "e63bc596b073aa56",
+    "titoloBando": "F043/2026 Procedura telematica negoziata ai sensi dell’art. 50, co.1, lett.e, del D.Lgs.n.36/2023 per l’affidamento dell’accordo quadro triennale (2027-2030) per  la fornitura triennale di cancelleria",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "211902,34",
+    "stazioneAppaltante": null,
+    "enteCommittente": "CITTA' METROPOLITANA DI NAPOLI",
+    "descrizioneEnte": "CITTA' METROPOLITANA DI NAPOLI",
+    "dataPubblicazione": 1797634800000,
+    "dataScadenzaBando": 1799744400000,
+    "categoria": [
+      "Cancelleria, carta e consumabili"
+    ],
+    "numeroRdo": "6989849",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Cancelleria, carta e consumabili",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ICO_Canc_Carta_Cons_INV.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "026326b1fe13903b",
+    "titoloBando": "Fornitura e posa in opera di pensiline intelligenti per il trasporto pubblico locale",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "53915,9",
+    "stazioneAppaltante": null,
+    "enteCommittente": "COMUNE DI MONOPOLI",
+    "descrizioneEnte": "COMUNE DI MONOPOLI",
+    "dataPubblicazione": 1797634800000,
+    "dataScadenzaBando": 1798534800000,
+    "categoria": [],
+    "numeroRdo": "7047544",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "2221dfdbea4cf6a4",
     "titoloBando": "AFFIDAMENTO DI SERVIZI  ASSICURATIVI (RCT/O) PER IL PERIODO DALLE ORE 24:00 DEL 16/01/2027 ALLE ORE 24:00 DEL 30/06/2028",
     "descrizioneBando": "",
@@ -70,60 +116,6 @@
     "riassuntoBando": "Beni",
     "statoBando": null,
     "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "76f6860574e6b77f",
-    "titoloBando": "CONVENZIONE ANNUALE 2027 MANUTENZIONE IMPIANTI TERMO-IDRAULICI E DI RISCALDAMENTO VENEZIA S.M.M. , SAT E BASE NAVALE",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "12000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELLA GIUSTIZIA",
-    "descrizioneEnte": "MINISTERO DELLA GIUSTIZIA",
-    "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1798532160000,
-    "categoria": [
-      "Gestione degli Immobili"
-    ],
-    "numeroRdo": "7044852",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Gestione degli Immobili",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "91c08a3f49842dc6",
-    "titoloBando": "CONVENZIONE ANNUALE ANNO 2027 SERVIZIO DI CONDUZIONE IMPIANTI TECNOLOGICI ( TV; IMP.ELETTRICO; ECC.) C.C. VENEZIA S.M.M., SAT E BASE NAVALE.",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "14000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELLA GIUSTIZIA",
-    "descrizioneEnte": "MINISTERO DELLA GIUSTIZIA",
-    "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1798531440000,
-    "categoria": [
-      "Gestione degli Immobili"
-    ],
-    "numeroRdo": "7048156",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Gestione degli Immobili",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
-      }
-    ],
     "categoriaPortale": []
   }
 ]

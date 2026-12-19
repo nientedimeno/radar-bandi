@@ -1,7 +1,32 @@
 Periodo: 2026-11-19 -> 2026-12-19
-Sonda: 11 indirizzi salvati
+Sonda: 6 indirizzi salvati
 Comuni ISTAT caricati: 7890
-Censimento Comuni: aggiornato, salto
+Censimento Comuni: avvio
+11:41:43 UTC  IPA https://indicepa.gov.it/ipa-dati/datastore/dump/d09adf99-dc10-4349-8c53-27b1e5aa97b6?forma -> 200 7369927 byte
+11:41:43 UTC  Comuni nelle regioni: 2147
+11:41:46 UTC  Censimento: 100/2147 siti analizzati
+11:41:48 UTC  Censimento: 200/2147 siti analizzati
+11:41:51 UTC  Censimento: 300/2147 siti analizzati
+11:41:54 UTC  Censimento: 400/2147 siti analizzati
+11:41:57 UTC  Censimento: 500/2147 siti analizzati
+11:42:01 UTC  Censimento: 600/2147 siti analizzati
+11:42:04 UTC  Censimento: 700/2147 siti analizzati
+11:42:07 UTC  Censimento: 800/2147 siti analizzati
+11:42:09 UTC  Censimento: 900/2147 siti analizzati
+11:42:12 UTC  Censimento: 1000/2147 siti analizzati
+11:42:15 UTC  Censimento: 1100/2147 siti analizzati
+11:42:18 UTC  Censimento: 1200/2147 siti analizzati
+11:42:22 UTC  Censimento: 1300/2147 siti analizzati
+11:42:24 UTC  Censimento: 1400/2147 siti analizzati
+11:42:27 UTC  Censimento: 1500/2147 siti analizzati
+11:42:31 UTC  Censimento: 1600/2147 siti analizzati
+11:42:34 UTC  Censimento: 1700/2147 siti analizzati
+11:42:38 UTC  Censimento: 1800/2147 siti analizzati
+11:42:42 UTC  Censimento: 1900/2147 siti analizzati
+11:42:44 UTC  Censimento: 2000/2147 siti analizzati
+11:42:47 UTC  Censimento: 2100/2147 siti analizzati
+11:43:00 UTC  Censimento finito in 78s
+Censimento Comuni: {"comuni": 2147, "siti_raggiungibili": 2025, "con_link_albo": 1598, "per_regione": {"Calabria": 396, "Abruzzo": 304, "Puglia": 256, "Campania": 548, "Lazio": 377, "Molise": 136, "Basilicata": 130}, "software": {"traspare": 1922, "design_comuni_italia": 1734, "halley": 726, "wordpress": 572, "servizionline": 569, "municipium": 288, "hypersic_apkappa": 164, "tuttogare": 127, "asmel": 55, "gazzetta_amministrativa": 52, "maggioli_portaleappalti": 41, "isweb": 36, "jcitygov": 36, "studiok": 33, "civilia": 29, "drupal": 28, "joomla": 18, "net4market": 12, "cloud_ap": 1}, "stati": {"irraggiungibile": 84, "200": 2025, "senza sito": 6, "403": 21, "404": 7, "400": 1, "500": 2, "503": 1}, "secondi": 78, "timestamp": 1797680580.6777642}
 ANAC: atti unici raccolti in Italia: 6327
   MEPA pagina 1: 50 RdO
   MEPA pagina 2: 50 RdO
@@ -10,19 +35,30 @@ ANAC: atti unici raccolti in Italia: 6327
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
 MEPA RdO aperte lette: 349 (totale dichiarato: 349)
-06:02:38 UTC  Albi: 528 Comuni da leggere (Campania)
-06:02:48 UTC  Albi: 100/528 letti
-06:03:02 UTC  Albi: 200/528 letti
-06:03:12 UTC  Albi: 300/528 letti
-06:03:22 UTC  Albi: 400/528 letti
-06:03:35 UTC  Albi: 500/528 letti
-06:03:51 UTC  Albi: finito, 192/528 letti bene, 221 righe del settore
+11:45:04 UTC  Albi: 531 Comuni da leggere (Campania)
+11:45:14 UTC  Albi: 100/531 letti
+11:45:29 UTC  Albi: 200/531 letti
+11:45:39 UTC  Albi: 300/531 letti
+11:45:50 UTC  Albi: 400/531 letti
+11:46:03 UTC  Albi: 500/531 letti
+11:46:25 UTC  Albi: finito, 221/531 letti bene, 433 righe del settore
 MEPA candidati dopo pre-filtro: 9
-Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
-  AI: 2586 gia in cache, 2 da valutare
-  AI blocco 1/1 fatto (6s)
+Nelle 7 regioni (ANAC + MEPA): 3313, candidati dopo pre-filtro: 2800
+  AI: 2570 gia in cache, 230 da valutare
+  AI blocco 1/12 fatto (29s)
+  AI blocco 2/12 fatto (52s)
+  AI blocco 3/12 fatto (71s)
+  AI blocco 4/12 fatto (94s)
+  AI blocco 5/12 fatto (115s)
+  AI blocco 6/12 fatto (143s)
+  AI blocco 7/12 fatto (163s)
+  AI blocco 8/12 fatto (179s)
+  AI blocco 9/12 fatto (212s)
+  AI blocco 10/12 fatto (239s)
+  AI blocco 11/12 fatto (261s)
+  AI blocco 12/12 fatto (277s)
 {
-  "eseguito": "2026-12-19T06:03:57.272301+00:00",
+  "eseguito": "2026-12-19T11:51:02.577282+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -31,28 +67,28 @@ Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
   "mepa": "ok",
   "mepa_rdo_aperte_italia": 349,
   "mepa_rdo_regioni_o_nd": 275,
-  "nelle_7_regioni": 3101,
-  "candidati_prefiltro": 2588,
+  "nelle_7_regioni": 3313,
+  "candidati_prefiltro": 2800,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
   "albi": {
-    "comuni": 528,
-    "albi_letti_bene": 192,
-    "albi_con_poche_righe": 41,
-    "albi_vuoti_o_errore": 295,
-    "righe_del_settore": 221,
+    "comuni": 531,
+    "albi_letti_bene": 221,
+    "albi_con_poche_righe": 34,
+    "albi_vuoti_o_errore": 276,
+    "righe_del_settore": 433,
     "per_dominio": {
       "sito del comune": {
-        "comuni": 211,
-        "letti": 116
+        "comuni": 213,
+        "letti": 126
       },
       "nessuno (percorsi standard)": {
         "comuni": 166,
         "letti": 0
       },
       "trasparenza-valutazione-merito.it": {
-        "comuni": 39,
-        "letti": 4
+        "comuni": 38,
+        "letti": 5
       },
       "halleyweb.it": {
         "comuni": 27,
@@ -60,22 +96,22 @@ Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
       },
       "urbi.it": {
         "comuni": 17,
-        "letti": 0
+        "letti": 17
+      },
+      "soluzionipa.it": {
+        "comuni": 13,
+        "letti": 11
       },
       "halleyweb.com": {
         "comuni": 12,
         "letti": 12
-      },
-      "soluzionipa.it": {
-        "comuni": 12,
-        "letti": 10
       },
       "hypersicapp.net": {
         "comuni": 10,
         "letti": 10
       },
       "asmenet.it": {
-        "comuni": 8,
+        "comuni": 9,
         "letti": 6
       },
       "halleyegov.it": {
@@ -86,13 +122,13 @@ Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
         "comuni": 5,
         "letti": 3
       },
-      "portaleservizipa.it": {
-        "comuni": 2,
-        "letti": 2
-      },
       "cstsistemisud.it": {
         "comuni": 2,
         "letti": 0
+      },
+      "portaleservizipa.it": {
+        "comuni": 2,
+        "letti": 2
       },
       "publisys.it": {
         "comuni": 2,
@@ -131,20 +167,20 @@ Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
         "letti": 1
       }
     },
-    "secondi": 72
+    "secondi": 81
   },
-  "opportunita_aperte": 7,
+  "opportunita_aperte": 10,
   "opportunita_per_fonte": {
-    "ANAC pubblicita legale": 4,
-    "Albo pretorio": 3
+    "Albo pretorio": 6,
+    "ANAC pubblicita legale": 4
   },
-  "mercato_affidamenti_pertinenti": 1336,
-  "scartati_dall_ai": 1245,
+  "mercato_affidamenti_pertinenti": 1431,
+  "scartati_dall_ai": 1359,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
-    "Campania": 3,
+    "Campania": 6,
     "Lazio": 4,
     "Molise": 0,
     "Puglia": 0
@@ -153,11 +189,11 @@ Nelle 7 regioni (ANAC + MEPA): 3101, candidati dopo pre-filtro: 2588
     "Abruzzo": 70,
     "Basilicata": 53,
     "Calabria": 85,
-    "Campania": 492,
+    "Campania": 587,
     "Lazio": 403,
     "Molise": 49,
     "Puglia": 184
   },
   "ricerche_troncate": [],
-  "secondi": 215
+  "secondi": 561
 }
