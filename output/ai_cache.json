@@ -19643,5 +19643,278 @@
 "punteggio": 55,
 "opportunita": false,
 "motivo": "Affidamento diretto a banda per raduno bandistico, già assegnato, nell'ambito di un festival musicale."
+},
+"albo-0e91ec0fc1546930": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Singolo artista in concerto gratuito; informazione di mercato, evento già annunciato"
+},
+"albo-f3ccb411e48ee50a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Liquidazione per sola fornitura e allestimento proiettori luminosi natalizi"
+},
+"albo-9fc084a99d05fcbf": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Apertura straordinaria cimitero, nessun legame con eventi"
+},
+"albo-f378cdc8e658fa0f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Buoni spesa ai cittadini, nessun legame con il profilo"
+},
+"albo-1b004dd7e0c7b1be": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Pranzo per anziani: servizio pasti, non organizzazione evento"
+},
+"albo-85e9f74fe6da0bf5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": true,
+"motivo": "Manifestazione di interesse per esercizi commerciali su buoni spesa"
+},
+"albo-5b34fe225c89a68f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": true,
+"motivo": "Assegnazione postazioni a operatori per mercatino, non organizzazione evento"
+},
+"albo-9b919e1fb6ee5a10": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 40,
+"opportunita": false,
+"motivo": "Attività gratuite per bambini; possibile componente socio-educativa da verificare"
+},
+"albo-326570e8aa642dfb": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Affidamento di animazione natalizia, attività centrale del profilo"
+},
+"albo-d3be241aaad1ab15": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Comunicato su programma di eventi natalizi comunali"
+},
+"albo-1f632c4887818e8f": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Cartellone natalizio con musica, spettacoli e animazione, eventi gratuiti"
+},
+"albo-3df8d2b684aa2376": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Accensione albero con banda e animazione in piazza"
+},
+"albo-50c3a4f0520a8bfe": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 50,
+"opportunita": true,
+"motivo": "Avviso cartellone eventi metropolitani, possibile invito a proporre eventi"
+},
+"albo-f2dd29c0712bac45": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 40,
+"opportunita": false,
+"motivo": "Evento natalizio incluso nel cartellone metropolitano, notizia informativa"
+},
+"albo-9bb30bac01c9b63c": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Modifica raccolta differenziata, nessun legame con eventi"
+},
+"albo-9fd2fde0dc9c03cd": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 80,
+"opportunita": false,
+"motivo": "Affidamento per allestimento di eventi natalizi, scenografie e tecnica"
+},
+"albo-6ee8fd47adddba17": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Noleggio bagno chimico, fornitura non legata agli eventi del profilo"
+},
+"albo-4dc5f6e545ecfea2": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 30,
+"opportunita": false,
+"motivo": "Liquidazione contributo per eventi natalizi, non affidamento di servizi"
+},
+"albo-188514b116edf9ea": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Noleggio ed allestimento proiettori natalizi, come luminarie senza eventi"
+},
+"albo-a4ca9dae7663820b": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Noleggio gonfiabili, attività esplicitamente prevista dal profilo"
+},
+"albo-8b0b71db8b1a9f74": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 40,
+"opportunita": false,
+"motivo": "Liquidazione di contributo per concerto natalizio, esito gia concluso."
+},
+"albo-3a4df16c41c4bce1": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Affidamento di concerto natalizio, procedura conclusa; informazione di mercato."
+},
+"albo-73cb106366ce076e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Notizia su programma natalizio comunale, nessun affidamento o invito a operatori."
+},
+"albo-5e35ea60f2a19d9f": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Sola installazione di luminarie, senza eventi o animazione: non pertinente."
+},
+"albo-3cb71acd95a5d0c7": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 40,
+"opportunita": true,
+"motivo": "Ricerca sponsor per eventi culturali, sociali e turistici: occasione aperta."
+},
+"albo-63c8f1b87f804de8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 30,
+"opportunita": false,
+"motivo": "Notizia su calendario eventi comunali, nessun affidamento o invito a operatori."
+},
+"albo-7c646d874a1cfb77": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Notizia su cartellone eventi, nessun invito o affidamento per operatori."
+},
+"albo-daa9afa305b3b549": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Laboratori scolastici e progetto sociale, attivita educative non pertinenti."
+},
+"albo-43bf90ff1de22574": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 55,
+"opportunita": true,
+"motivo": "Sponsorizzazione del concerto di Capodanno, avviso aperto a sponsor."
+},
+"albo-5ff68a2a368c5d12": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Approvazione di laboratorio teatrale sociale, finalita educative, progetto gia approvato."
+},
+"albo-1306231737581bb2": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": true,
+"motivo": "Iscrizione espositori al mercatino natalizio, nessun servizio per l'agenzia."
+},
+"albo-646f1666856031c4": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 40,
+"opportunita": true,
+"motivo": "Ricerca sponsor per attrazioni e luminarie in cambio di visibilita, avviso aperto."
+},
+"albo-beb5e2f3134bc297": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Notizia su sagra comunale, nessun affidamento o invito a operatori."
+},
+"albo-675c7fbeca17c0e1": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Notizia su carta d'identita e calendario eventi, nessuna gara."
+},
+"albo-606bc19fbc757708": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Saluto del sindaco per concerto del 2025, nessuna gara."
+},
+"albo-276b0ce9547f687e": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 45,
+"opportunita": true,
+"motivo": "Avviso di promozione turistica culturale, possibile misto; datato 2025, verificare scadenza."
+},
+"albo-58284a86976217bf": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Notizia su travel show televisivo, nessun affidamento o invito a operatori."
+},
+"albo-9c3224e463e0cdb7": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Notizia su sagra della castagna del 2023, nessuna gara."
+},
+"albo-c894eed072874757": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Oggetto generico e privo di dettagli, non verificabile."
 }
 }

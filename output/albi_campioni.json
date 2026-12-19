@@ -20,6 +20,16 @@
   "iframe": []
  },
  {
+  "comune": "Apice",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
+  "albo": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
+  "testo": "",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Albanella",
   "dominio": "sito del comune",
   "pagina": "https://servizi.comune.albanella.sa.it/mc/mc_p_ricerca.php",
@@ -30,13 +40,75 @@
   "iframe": []
  },
  {
-  "comune": "Apice",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
-  "albo": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
-  "testo": "",
+  "comune": "Airola",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.airola.bn.it/sito/",
+  "albo": "https://www.comune.airola.bn.it/sito/",
+  "testo": "Portale istituzionale -->",
   "link": [],
-  "script": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Afragola",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.afragola.na.it/sito/",
+  "albo": "https://www.comune.afragola.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Angri",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.angri.sa.it/sito/",
+  "albo": "https://www.comune.angri.sa.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Arienzo",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.arienzo.ce.it/sito/",
+  "albo": "https://www.comune.arienzo.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
   "iframe": []
  },
  {
@@ -232,30 +304,152 @@
   ]
  },
  {
-  "comune": "Alife",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.alife.ce.it/albo-pretorio",
-  "albo": "https://www.comune.alife.ce.it/albo-pretorio",
-  "testo": "404 Not Found Not Found The requested URL was not found on this server.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Angri",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.angri.sa.it/sito/albo-pretorio",
-  "albo": "https://www.comune.angri.sa.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
+  "comune": "Bisaccia",
+  "dominio": "sito del comune",
+  "pagina": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+  "albo": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+  "testo": "Trasparenza comune di Bisaccia X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Bisaccia Menu Menu di navigazione Homepage Il Comune informa Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Il Comune informa Albo pretorio Albo pretorio Cerca Storico Numero pubblicazione Anno pubblicazione Mittente Oggetto Numero atto Tipo atto Tutti APPALTOSERVIZIO ACQUEDOTTO PUGLIESE AVVISI AVVISI DEPOSITO AVVISO DI ACCERTAMENTO BANDI DI GARA BANDO DI CONCORSO CONVOCAZIONE DECRETI DELIBERA DI CONSIGLIO DELIBERA DI GIUNTA DETERMINAZIONI ESITI DI GARA GIURIDICO NOTIFICA ESTERNA NOTIFICA INTERNA ORDINANZA ORDINANZA INGIUNTIVA PERMESSI DI COSTRUIRE PUBBLICAZIONI DI MATRIMONIO VERBALE DI CONTRAVVENZIONE Data atto dal Data atto al Data pubblicazione dal Data pubblicazione al Cerca Numero pubblicazione Numero atto ▼ Data inizio Data fine Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo DETERMINAZIONI Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione della Regione Campania - D.G.R. n. 641/2025, n. 191/2026 e n. 479/2026 - Avviso pubblico Le stagioni della Campania da giugno 2026 a maggio 2027 (D.D. n. 255 del 28/05/2026) - Progetto Radici Transumane Experience: in Cammino nelle Terre Alte tra storie e sapori dell'Irpinia d'Oriente - CUP D59I26001840006. Decisione di contrarre, affidamento diretto ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di direzione artistica del progetto. Impegno di spesa. CIG BE4221A1FF Numero atto 50 Data atto 19/12/2026 Data inizio 19/12/2026 Data fine 03/01/2027 Documento Allegati 4 Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo Determinazioni Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione",
+  "link": [
+   [
+    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/c064011/",
+    ""
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    "Comune di Bisaccia"
+   ],
+   [
+    "https://www.comune.bisaccia.av.it/it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Il Comune informa"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+    "Albo pretorio"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://halleyweb.com/c064011/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/hh/index.php",
+    "Home"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?servizio=&sto=1",
+    "Storico"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17570",
+    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17569",
+    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17568",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17567",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17566",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17565",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17564",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
+    "2"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=2",
+    "3"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=19",
+    "20"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
+    "Pagina successiva"
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    "Dike (download)"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/c064011/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    ""
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    "Comune di Bisaccia"
+   ],
+   [
+    "http://www.w3.org/WAI/WCAG1AA-Conformance",
+    ""
+   ],
+   [
+    "http://jigsaw.w3.org/css-validator/",
+    ""
+   ]
+  ],
   "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/km/scripts.js?041444&tm=1731971341",
+   "/km/bootstrap/js/bootstrap.min.js",
+   "/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/editor/CKeditor/ckeditor.js",
+   "/km/design-web-toolkit/build/vendor/respond.min.js",
+   "/km/design-web-toolkit/build/vendor/rem.min.js"
   ],
   "iframe": []
  },
@@ -280,304 +474,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Airola",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.airola.bn.it/sito/albo-pretorio",
-  "albo": "https://www.comune.airola.bn.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Afragola",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.afragola.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.afragola.na.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Agropoli",
-  "dominio": "sito del comune",
-  "pagina": "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-  "albo": "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-  "testo": "Albo Pretorio – Citta di Agropoli --> --> --> --> Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Città di Agropoli Provincia di Salerno Seguici su: Facebook YouTube Cerca Nascondi la navigazione Città di Agropoli Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Seguici su: Facebook YouTube Cerca Con Etichetta Cerca Accedi ai servizi Da qui puoi accedere ai diversi servizi dell'Ente che richiedono una autenticazione personale. ACCEDI Personale dell'Ente Entra nel sito del Comune con le tue credenziali per gestire i contenuti e altre funzionalità. ACCEDI Home / Albo Pretorio Albo Pretorio Città di Agropoli Condividi Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Consultazione Albo Pretorio (dal 02/05/2018) Regolamento di organizzazione e funzionamento dell’Ufficio dell’Albo Pretorio Online Informativa ai sensi dell’art. 13 del D.Lgs 30 giugno 2003, n. 196 Codice in materia di protezione dei dati personali Il trattamento dei dati personali contenuti nell'Albo pretorio on line è necessario per lo svolgimento delle funzioni istituzionali in ottemperanza all'obbligo previsto dall'art.32 della Legge 18/06/2009 n° 69 e successive modifiche ed integrazioni. I dati personali pubblicati sul sito, sono sottoposti al trattamento previsto dal Dlgs n.196 del 18/6/2003. Modalità del trattamento si rende noto che i dati personali verranno utilizzati dalla scrivente Amministrazione come segue: I dati personali sono raccolti e trattati ai soli fini della gestione dell'Albo pretorio on line nel sito web del Comune di Agropoli. I dati personali sono trattati riducendo al minimo l'utilizzazione di dati personali, in modo da escluderne il trattamento quando le finalità perseguite possono essere realizzate mediante dati anonimi o modalità che permettano di identificare l'interessato solo in caso di necessità. I dati personali sono pubblicati solo per il tempo necessario a conseguire gli scopi per cui sono stati trattati. Il trattamento avverrà prevalentemente con sistemi informatici, installati presso la sede del Comune di Agropoli in Piazza della Repubblica 3 – 84043 Agropoli. Il trattamento, con le stesse finalità di quello informatico, potrà essere anche manuale. Diritti degli interessati In relazione al trattamento dei dati personali, i soggetti interessati potranno esercitare i diritti previsti dall'art.7 del D.Lgs 196/2003, con le modalità previste dag",
-  "link": [
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://wp.comune.agropoli.sa.it/amministrazione-trasparente/",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://comune.agropoli.sa.it",
-    "Città di Agropoli Provincia di Salerno"
-   ],
-   [
-    "https://www.facebook.com/comuneagropoli/",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/@Citt%C3%A0diAgropoli",
-    "YouTube"
-   ],
-   [
-    "https://comune.agropoli.sa.it",
-    "Città di Agropoli"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.agropoli.sa.it/novita/",
-    "Novità"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://comune.agropoli.sa.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "https://comune.agropoli.sa.it/argomenti/",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://www.facebook.com/comuneagropoli/",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/@Citt%C3%A0diAgropoli",
-    "YouTube"
-   ],
-   [
-    "https://comune.agropoli.sa.it/cittadino-attivo?path=area-personale",
-    "ACCEDI"
-   ],
-   [
-    "https://hub.smartpa.cloud/",
-    "ACCEDI"
-   ],
-   [
-    "https://comune.agropoli.sa.it/",
-    "Home"
-   ],
-   [
-    "https://www.facebook.com/sharer/sharer.php?u=https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    ""
-   ],
-   [
-    "https://twitter.com/intent/tweet?text=https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    ""
-   ],
-   [
-    "https://www.linkedin.com/shareArticle?url=https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    ""
-   ],
-   [
-    "https://api.whatsapp.com/send?text=https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    ""
-   ],
-   [
-    "mailto:?subject=Albo Pretorio&body=https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    "Invia Argomenti Trasparenza amministrativa"
-   ],
-   [
-    "https://portale-agropoli.cloud.cstsistemisud.it/",
-    "Consultazione Albo Pretorio (dal 02/05/2018)"
-   ],
-   [
-    "https://comune.agropoli.sa.it/wp-content/uploads/2025/04/6385.pdf",
-    "Regolamento di organizzazione e funzionamento dell’Ufficio d"
-   ],
-   [
-    "https://comune.agropoli.sa.it/wp-content/uploads/2025/04/6725.pdf",
-    "D.Lgs 30 giugno 2003, n. 196"
-   ],
-   [
-    "https://comune.agropoli.sa.it/domande-frequenti/",
-    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
-   ],
-   [
-    "https://comune.agropoli.sa.it",
-    "Città di Agropoli"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/aree-amministrative/",
-    "Aree amministrative"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/documenti-e-dati/",
-    "Documenti e dati"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/enti-e-fondazioni/",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/organi-di-governo/",
-    "Organi di Governo"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/personale-amministrativo/",
-    "Personale amministrativo"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/politici/",
-    "Politici"
-   ],
-   [
-    "https://comune.agropoli.sa.it/amministrazione/uffici/",
-    "Uffici"
-   ],
-   [
-    "https://comune.agropoli.sa.it/tipi_notizia/avvisi/",
-    "Avvisi"
-   ],
-   [
-    "https://comune.agropoli.sa.it/tipi_notizia/comunicati/",
-    "Comunicati"
-   ],
-   [
-    "https://comune.agropoli.sa.it/tipi_notizia/notizie/",
-    "Notizie"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/ambiente/",
-    "Ambiente"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/anagrafe-e-stato-civile/",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/autorizzazioni/",
-    "Autorizzazioni"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/catasto-e-urbanistica/",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/educazione-e-formazione/",
-    "Educazione e formazione"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/mobilita-e-trasporti/",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://comune.agropoli.sa.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://comune.agropoli.sa.it/vivere-il-comune/luoghi/",
-    "Luoghi"
-   ],
-   [
-    "https://comune.agropoli.sa.it/vivere-il-comune/eventi/",
-    "Eventi"
-   ],
-   [
-    "https://comune.agropoli.sa.it/vivere-il-comune/porto-turistico-di-agropoli/",
-    "Porto Turistico di Agropoli"
-   ],
-   [
-    "mailto:protocollo@pec.comune.agropoli.sa.it",
-    "protocollo@pec.comune.agropoli.sa.it"
-   ],
-   [
-    "https://comune.agropoli.sa.it/domande-frequenti/",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://comune.agropoli.sa.it/prenotazioni/",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://wp.comune.agropoli.sa.it/amministrazione-trasparente/",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.agropoli.sa.it/albo-pretorio-2-2/",
-    "Albo pretorio"
-   ],
-   [
-    "https://comune.agropoli.sa.it/privacy-policy/",
-    "Informativa privacy"
-   ],
-   [
-    "https://comune.agropoli.sa.it/note-legali/",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/32224f50-5015-11f0-ba65-a1778ea3f3af",
-    "Dichiarazione di accessibilità"
-   ],
-   [
-    "https://comune.agropoli.sa.it/piano-di-miglioramento-del-sito/",
-    "Piano di miglioramento del sito"
-   ],
-   [
-    "https://www.facebook.com/comuneagropoli/",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/@Citt%C3%A0diAgropoli",
-    "YouTube"
-   ],
-   [
-    "https://comune.agropoli.sa.it/privacy-policy/",
-    "Media policy"
-   ],
-   [
-    "https://comune.agropoli.sa.it/mappa-sito/",
-    "Mappa del sito"
-   ]
-  ],
-  "script": [
-   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
-   "https://comune.agropoli.sa.it/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
-   "https://comune.agropoli.sa.it/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
-   "https://comune.agropoli.sa.it/wp-content/plugins/smartpa-active-citizen/public/js/smartpa-active-citizen-public.js?ver=2.1.1-palermo",
-   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
-   "https://comune.agropoli.sa.it/wp-content/themes/design-comuni-italia/assets/js/modernizr.custom.js?ver=7.2",
-   "https://comune.agropoli.sa.it/wp-content/themes/design-comuni-italia/assets/js/utils.js?ver=7.2",
-   "https://comune.agropoli.sa.it/wp-content/themes/design-comuni-italia/assets/js/rating.js",
-   "https://comune.agropoli.sa.it/wp-content/themes/design-comuni-italia/assets/js/load_more.js",
-   "https://comune.agropoli.sa.it/wp-content/themes/design-comuni-italia/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
-  ],
-  "iframe": []
  },
  {
   "comune": "Capodrise",
@@ -779,24 +675,6 @@
   "iframe": []
  },
  {
-  "comune": "Buonabitacolo",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Conca della Campania",
   "dominio": "asmenet.it",
   "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
@@ -823,6 +701,24 @@
    "js/jquery.metadata.js",
    "js/date.js",
    "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Buonabitacolo",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -961,16 +857,6 @@
   "iframe": []
  },
  {
-  "comune": "Grottaminarda",
-  "dominio": "halleyegov.it",
-  "pagina": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: grottaminarda.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Luogosano",
   "dominio": "halleyegov.it",
   "pagina": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
@@ -1091,11 +977,11 @@
   "iframe": []
  },
  {
-  "comune": "Mariglianella",
+  "comune": "Grottaminarda",
   "dominio": "halleyegov.it",
-  "pagina": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: mariglianella.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: grottaminarda.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
   "link": [],
   "script": [],
   "iframe": []
@@ -1231,16 +1117,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: montemiletto.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
-  "link": [],
-  "script": [],
-  "iframe": []
  },
  {
   "comune": "Monteforte Irpino",
@@ -1455,6 +1331,16 @@
   "iframe": []
  },
  {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: montemiletto.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Orria",
   "dominio": "halleyweb.it",
   "pagina": "https://orria.halleyweb.it/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1561,11 +1447,21 @@
   "iframe": []
  },
  {
+  "comune": "Quindici",
+  "dominio": "halleyegov.it",
+  "pagina": "https://quindici.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://quindici.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: quindici.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Sparanise",
   "dominio": "publisys.it",
   "pagina": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
   "albo": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
-  "testo": "www.comunedisparanise.it - Albo Pretorio dal 28 Febbraio 2024 Questo sito web utilizza i cookie. Se si continua a navigare il sito, si suppone di dare il consenso a lla modalita' di utilizzo dei cookie sul questo sito web. Leggi privacy sui cookies ed altro Chiudi Leggi Login Registrazione Calendario Avcp Albo pretorio dal 28 Febbraio 2024 Archivio provvedimenti dal 28 Febbraio 2024 Albo Pretorio dal 3 marzo 2020 Amministrazione Trasparente Amministrazione Trasparente dal 19/06/2024 Nuovo sito Istituzionale del Comune di Sparanise Facebook Twitter Feed www.comunedisparanise.it Comune Organi istituzionali Sindaco Giunta Consiglio Convocazioni Consiglio Onoreficenze Statuto Regolamenti Albo Associazioni Struttura organizzativa Servizi e Uffici Servizio urbanistica Servizio C9 Servizio ecologia Servizio lavori pubblici Servizio di polizia municipale Servizio di Segreteria Info turismo Storia e Cultura Informazioni Generali Comunicazioni e trasporti Madonna del Torello Festa patronale di San Vitaliano Martiri 22 Ottobre Madonna del Carmelo Padre Giovanni Semeria Manifestazione Passione di Cristo Foto News Ambiente Aria Acqua Raccolta Differenziata Avvisi ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021 Bandi e Gare Ordinanze Suap Delibere Adottate Regolamenti comunali Recenti PROTEZIONE CIVILE Servizi Contatto Cittadino Area Download Informa Forum Link istituzionali Biblioteca Meteo sul comune Notizie dal mondo Cerca... AVVISI AVVISO CONSEGNA BANCO ALIMENTARE MESE DI OTTOBRE 2025 16 Ott 2025 by Antonio Martiello Avviso di convocazione ordinaria della seduta del Consiglio Comunale 23 Set 2025 by Antonio Martiello AVVISO CONSEGNA BANCO ALIMENTARE. MESE SETTEMBRE 2025 12 Set 2025 by Antonio Martiello TUTTI GLI AVVISI ELEZIONI COMUNALI - 17 E 18 NOVEMBRE 2024 ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI 21 Nov 2024 by Roberto Zanna ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI TUTTO ELEZIONI Stampa Email Albo Pretorio dal 28 Febbraio 2024 Visite: 124970 Vai a Albo Pretorio dal 28 Febbraio 2024 Nuovo link all' albo pretorio dal 28 Febbraio 2024 È attivo il nuovo link all'albo pretorio a partire dal 28 Febbraio per la consultazione. https://sparanise.publisys.it/sito/albo-pretorio Albo Pretorio SUEDI SUEDI 14 Gen 2022 Pagamenti Online Pagamenti Online al Comune di Sparanise E' attivo il link al paga",
+  "testo": "www.comunedisparanise.it - Albo Pretorio dal 28 Febbraio 2024 Questo sito web utilizza i cookie. Se si continua a navigare il sito, si suppone di dare il consenso a lla modalita' di utilizzo dei cookie sul questo sito web. Leggi privacy sui cookies ed altro Chiudi Leggi Login Registrazione Calendario Avcp Albo pretorio dal 28 Febbraio 2024 Archivio provvedimenti dal 28 Febbraio 2024 Albo Pretorio dal 3 marzo 2020 Amministrazione Trasparente Amministrazione Trasparente dal 19/06/2024 Nuovo sito Istituzionale del Comune di Sparanise Facebook Twitter Feed www.comunedisparanise.it Comune Organi istituzionali Sindaco Giunta Consiglio Convocazioni Consiglio Onoreficenze Statuto Regolamenti Albo Associazioni Struttura organizzativa Servizi e Uffici Servizio urbanistica Servizio C9 Servizio ecologia Servizio lavori pubblici Servizio di polizia municipale Servizio di Segreteria Info turismo Storia e Cultura Informazioni Generali Comunicazioni e trasporti Madonna del Torello Festa patronale di San Vitaliano Martiri 22 Ottobre Madonna del Carmelo Padre Giovanni Semeria Manifestazione Passione di Cristo Foto News Ambiente Aria Acqua Raccolta Differenziata Avvisi ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021 Bandi e Gare Ordinanze Suap Delibere Adottate Regolamenti comunali Recenti PROTEZIONE CIVILE Servizi Contatto Cittadino Area Download Informa Forum Link istituzionali Biblioteca Meteo sul comune Notizie dal mondo Cerca... AVVISI AVVISO CONSEGNA BANCO ALIMENTARE MESE DI OTTOBRE 2025 16 Ott 2025 by Antonio Martiello Avviso di convocazione ordinaria della seduta del Consiglio Comunale 23 Set 2025 by Antonio Martiello AVVISO CONSEGNA BANCO ALIMENTARE. MESE SETTEMBRE 2025 12 Set 2025 by Antonio Martiello TUTTI GLI AVVISI ELEZIONI COMUNALI - 17 E 18 NOVEMBRE 2024 ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI 21 Nov 2024 by Roberto Zanna ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI TUTTO ELEZIONI Stampa Email Albo Pretorio dal 28 Febbraio 2024 Visite: 124973 Vai a Albo Pretorio dal 28 Febbraio 2024 Nuovo link all' albo pretorio dal 28 Febbraio 2024 È attivo il nuovo link all'albo pretorio a partire dal 28 Febbraio per la consultazione. https://sparanise.publisys.it/sito/albo-pretorio Albo Pretorio SUEDI SUEDI 14 Gen 2022 Pagamenti Online Pagamenti Online al Comune di Sparanise E' attivo il link al paga",
   "link": [
    [
     "http://windows.microsoft.com/en-US/internet-explorer/products/ie/home?ocid=ie6_countdown_bannercode",
