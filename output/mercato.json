@@ -3736,6 +3736,39 @@
   }
  },
  {
+  "id": "albo-e6e21784bfc34c35",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 809 Mittente Comune di Monte San Giacomo Tipo DELIBERA DI GIUNTA Oggetto APPROVAZIONE PROGRAMMAZIONE NATALIZIA 2026 Numero atto 119 Data atto 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027 Documento Allegati 0 Numero pubblicazione 809 Mittente Comune di Monte San Giacomo Tipo Delibera Di Giunta Oggetto APPROVAZIONE PROGRAMMAZIONE NATALIZIA 2026 Numero atto 119 Data atto 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Monte San Giacomo",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Monte San Giacomo"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.halleyweb.com/c065075/mc/mc_p_dettaglio.php?id_pubbl=2816",
+  "link_anac": null,
+  "albo": "http://www.halleyweb.com/c065075/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Delibera che approva la programmazione natalizia; contenuti non specificati, possibili eventi di Natale."
+  }
+ },
+ {
   "id": "albo-3b6e30d19d40156d",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -6992,6 +7025,39 @@
   }
  },
  {
+  "id": "albo-cdabaa05a12d4072",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo DETERMINAZIONI Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZIONE DELLA SPESA. Numero atto 137 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo Determinazioni Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZ",
+  "descrizione": "",
+  "ente": "Comune di Bellosguardo",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Bellosguardo"
+  ],
+  "lotti": [],
+  "link_documenti": "http://asmez.halley.it/c065015/mc/mc_p_dettaglio.php?id_pubbl=10536",
+  "link_anac": null,
+  "albo": "http://asmez.halley.it/c065015/mc/mc_p_ricerca.php?x=e659b648b5bee8d0fe6a8483bd1133b4&",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Contributo per realizzazione di festival artistico, già assegnato e liquidato."
+  }
+ },
+ {
   "id": "albo-4228e4296bd8b72e",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -7023,39 +7089,6 @@
    "punteggio": 50,
    "opportunita": false,
    "motivo": "Supporto logistico per eventi natalizi, delibera di giunta su istanza, non invito."
-  }
- },
- {
-  "id": "albo-cdabaa05a12d4072",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo DETERMINAZIONI Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZIONE DELLA SPESA. Numero atto 137 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo Determinazioni Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZ",
-  "descrizione": "",
-  "ente": "Comune di Bellosguardo",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Bellosguardo"
-  ],
-  "lotti": [],
-  "link_documenti": "http://asmez.halley.it/c065015/mc/mc_p_dettaglio.php?id_pubbl=10536",
-  "link_anac": null,
-  "albo": "http://asmez.halley.it/c065015/mc/mc_p_ricerca.php?x=e659b648b5bee8d0fe6a8483bd1133b4&",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 55,
-   "opportunita": false,
-   "motivo": "Contributo per realizzazione di festival artistico, già assegnato e liquidato."
   }
  },
  {
@@ -10708,39 +10741,6 @@
   }
  },
  {
-  "id": "albo-2564265988e63d4f",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Affidamento per la realizzazione del progetto natalizio 'Missione Natale'. Assunzione impegno di spesa. CIG: BE51D2D367. Affisso il 18 Dic 2026 Fino al 02 Gen 2027 Stato: In pubblicazione Numero pubblicazione: 1127 Tipologia: Determine Atto Numero: 771 del 16/12/2026 Emittente: Comune di San Salvatore Telesino Organo/responsabile: Responsabile di Servizio (Area Affari Generali) Mostra dettagli pubblicazione",
-  "descrizione": "",
-  "ente": "Comune di San Salvatore Telesino",
-  "pubblicato": "2026-12-16",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Salvatore Telesino"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo/8477",
-  "link_anac": null,
-  "albo": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 50,
-   "opportunita": false,
-   "motivo": "Affidamento progetto natalizio: probabile animazione, ma attività non dettagliate."
-  }
- },
- {
   "id": "albo-e3fc0202ff389540",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -10840,6 +10840,39 @@
    "punteggio": 45,
    "opportunita": false,
    "motivo": "Liquidazione contributo per progetto natalizio; contenuti degli eventi non specificati."
+  }
+ },
+ {
+  "id": "albo-2564265988e63d4f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Affidamento per la realizzazione del progetto natalizio 'Missione Natale'. Assunzione impegno di spesa. CIG: BE51D2D367. Affisso il 18 Dic 2026 Fino al 02 Gen 2027 Stato: In pubblicazione Numero pubblicazione: 1127 Tipologia: Determine Atto Numero: 771 del 16/12/2026 Emittente: Comune di San Salvatore Telesino Organo/responsabile: Responsabile di Servizio (Area Affari Generali) Mostra dettagli pubblicazione",
+  "descrizione": "",
+  "ente": "Comune di San Salvatore Telesino",
+  "pubblicato": "2026-12-16",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Salvatore Telesino"
+  ],
+  "lotti": [],
+  "link_documenti": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo/8477",
+  "link_anac": null,
+  "albo": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Affidamento progetto natalizio: probabile animazione, ma attività non dettagliate."
   }
  },
  {
@@ -15342,7 +15375,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;nQTOpd8aQbzpmDdir8E9laU4LbseyU8o3Y0UshL9uRY4CktaTobCp-gVReDNEkTkqrfMCfcZTK8hPHOmgyW3hx3oHPMMUOArONLIuCe24XwnKZKTYq9sr7ee9w8vB8JlFPOdBw2stGPvf87pncGtLv3sFAScEjhWPpF2ZuHqqhwd61wIqEcCza4lRJa50UGi2rxHGKt3rjQazBj4V8K5ImfTD7TyLrs9KE-VfsMerGw",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;z1IEqoMHcTlva&lowbar;L8deYVM7zA1SfzkX4AtERs&lowbar;JWZkrAXHlIQ0WfhUWWWJVVaqrAmJcY7QZci5cS0Z&lowbar;ndMbTBJUklExv3ioDQSPSfIk-yWmBIcksZxXP-bX5HJ6Bbo3esd8UPygq2obmnXhTkFQ3P8sffBCpevHjQPg0niBqPvPeKU4FmWdNQ7m6-1Frh3zOA7XK3EK1d35kcCcHRn0U-KEMQMHP67rr3AU0m4JfZOhE",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -15377,7 +15410,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;79oCQokI-LNTx4J0z-hAw7Nz&lowbar;TxkjG07c0YX&lowbar;NpPOWaFeGt7l0uULw-hAUsv66TJDuoxY0FEqJE60T942hlR94kGQpdv98WDOKoG58qJvAT9eY9G3f4XnCRDyRLPze3PPG8SCtwrptz6LvaGRFxe&lowbar;8cUyOJFMXB6lrsXz6cVHsKoWWvwfwKcDqfDc6NCtutXXZPr0ElWMIPdTtBW5rKRdOtcP3kzGV&lowbar;Wgi-a&lowbar;RhNVNQ",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;f-RZSJVm145akd-5-aWM-4gBJ7KbEu2DD9in9pGVwxo3xCVBHd60G&lowbar;1&lowbar;aOdz5XUNg9XeFWD2iI7ux5jQkH3GrDa5qlNqYlndLFaMsMqZH9dXK6dZw&lowbar;YJvyspCVBNtQ8P7Qg3w&lowbar;GZEhSlEuxEGxn35hlbG4D2pEdYgYPXT542bAnwqS98kKDX0lkLj4GD3zA3q7rtoIlDdQXh8R6ZjPAR3rjaQGcTSWHnTbaIeYdhzQg",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -29642,7 +29675,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Ev-dnlZNy66QpitBrB3QpOq--BpGQNRbDHwjvwBssAfucYuQ8pAaekxO&lowbar;ss5KpUqsG2QGXXXP1cRDu653ntUjJaXsp21uEYzA0H1H7YIF&lowbar;KzJPtp1S2rO1NYkZ19C&lowbar;0EH3&lowbar;exIBl6&lowbar;K8&lowbar;gsPgd&lowbar;j0yxKWlgMTjdKfaM6M01mCisVqBwmFM&lowbar;pUTd7FmtLNLznty42OTJXZsZxBVFS6DriHDWhXJx&lowbar;&lowbar;gr35E78qUAR7tc",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;FxTHACCw6ZQ1vBchhwX-FEcWs7Dth&lowbar;mS-oPCI0PuuPQrybyiDj-z4LXZrmsFuoNzw9K9PlQYEuBwNuhU-VUA-3zLhBUYmDxiNymYl6ebXhRfLzGUf5OQt-jfugFAyVr5ERNCQsVEi6oizTmDkalNkss2r1dnfpCjQ7ydvd3XP927v7Dk5J4Ms0Ic2oy4nP1RSNZxkKZ0ajAx0IEhPPwChAepK6FBap52hVu5v2wyW-Q",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -33671,7 +33704,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;N7HhQwX2eXxfkVsxLxgsnwUy7EvPqIWwOKwAo&lowbar;9q-Pt9sShKwAkhBZ7jo7Mp2MHU&lowbar;sL52P&lowbar;6zubVPM&lowbar;tXHevfdkT214DQgHypptrHbS3emAAHJGmx8cWDMF0cboeYMkv2SCoJwI9iLX26otW8t47ETNXs0X6d0kCJvvwjM-aWOIx5DVBfTt-qRVPi8YT8bQ0dy&lowbar;z1gLIg21Xs2b5GxZjcoSC15jovsZKq2GozmVEBWk",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;YhhJKBYN5gzu2OlZHAb46CCcA7Dqy2a39Ru1-p5hDyho3pxz&lowbar;e8REgdllShES3q3dlimQqpc8yNf1pEEb388bG2kxevLrMAefnpJN08GiN-PmHhkpnfaO7oo0YXU4xgAzpq19g&lowbar;xtv3dl9DLgavwlryWnpVfyt900P6t749BWwrrB1phLikrHHLoZmP4podmhlcoJ&lowbar;ToncZD-YQLzUQNM2LB5A0o4DSsd9Xbg&lowbar;IS8Fg",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -33688,40 +33721,6 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Affidamento di servizio artistico-musicale per parata natalizia con gruppo bandistico."
-  }
- },
- {
-  "id": "albo-dcce6ddeed1a9c39",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0001988 PLAY ANIMATION SNC DI ANTONIO SODANO E LORENZO MEO, FATTURA NR.3/22 DEL 9.12.2026 RELATIVA AD ORGANIZZAZIONE E REALIZZAZIONE DI EVENTO INAGURALE DELLE MANIFESTAZIONI NATALIZIE DEL COMUNE DI ARZANO. Atti di Liquidazione nr.406 del 14/12/2026 17/12/2026 01/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Arzano",
-  "pubblicato": "2026-12-09",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Arzano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://arzano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=12597",
-  "link_anac": null,
-  "albo": "https://arzano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 85,
-   "opportunita": false,
-   "motivo": "Liquidazione fattura per organizzazione e realizzazione di evento inaugurale natalizio."
   }
  },
  {
@@ -33825,6 +33824,40 @@
   }
  },
  {
+  "id": "albo-dcce6ddeed1a9c39",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0001988 PLAY ANIMATION SNC DI ANTONIO SODANO E LORENZO MEO, FATTURA NR.3/22 DEL 9.12.2026 RELATIVA AD ORGANIZZAZIONE E REALIZZAZIONE DI EVENTO INAGURALE DELLE MANIFESTAZIONI NATALIZIE DEL COMUNE DI ARZANO. Atti di Liquidazione nr.406 del 14/12/2026 17/12/2026 01/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Arzano",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Arzano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://arzano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=12597",
+  "link_anac": null,
+  "albo": "https://arzano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Liquidazione fattura per organizzazione e realizzazione di evento inaugurale natalizio."
+  }
+ },
+ {
   "id": "albo-4ff932a4a371153a",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -33874,7 +33907,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;tnpOp3eeQWqUpf5QxWzPWCWJgaNwQjckFkrHXYV1ka6diNGu47B7EDF9vrHaDQuDhOTes8EiReKyQthu6omxuHpibfnlR8&lowbar;8NOlykndQeHYJUJkwMT4j&lowbar;2TYRS46SZt-8MzrUP7XwicTKaS&lowbar;3iUnnZ-s4PLMehR2WAo&lowbar;Cyrs4cfpoQPiqwbcNUsnunoSqwURkfrNj3w0qvR&lowbar;IiejybLp3i5eO3BRtdevpwCHCGUkt3E",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;NahfeilWfdBTSWd5OgtnfirHeSIiLA06sga0rJlPsSSi6KWqBqmfY8JL8&lowbar;F4apTeGrUdh92VnWkBKUYA8tbi7BeRTKvf7uhCX&lowbar;yE4foz5XUsLEDykcbuKIGNRzg&lowbar;hrSSg-trRWJ8t17p12TNh8eiyAwEcqj5JTASWxpOH-dMicZHyqJJJ6HNi4HnUL0d64dAvI&lowbar;8dpa80xsPmSN&lowbar;iLU-8qQtn98g4o6NZBj-Eb&lowbar;30hY",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -36284,7 +36317,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Aaf0RnLY9xCOr-qqtSDTKuJWYMCrwiS85PKzkMRRQxUWvsr1T6sTV3cupTbXE2gkIG2YhGT5gehQT7xo4z-9KVduns6XqC8FGAtU4W4-9hiNWl6jLDqBnCWjvYBMeTSTE7VRfqc0T2dc9LQuoVAgAmORxC-8UPLkfUcJYK-UZ7nzJk3wHPFG3b1Zs&lowbar;EqXrXrbQIxQfo-k&lowbar;whoswYfQ&lowbar;OqLMZtfZXtgMGyYNluuacc1c",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;augTG0w&lowbar;QJY9KYwmgRJs3q&lowbar;rw-Q0bZGsiq8nH6HwjdUShu9ZCSl4nKiGFQMszr8r&lowbar;0yOYHSwFEMwc9BrpN&lowbar;9nbfM1kXr17hpUleb5Ko8iNvs6Dz4rBsCCgfYM2or&lowbar;tRniTluAxjwosjSWPBDD9M7Y1bDwG&lowbar;UgNKmch4CVSv3RvG0BS0DORnTjOoIEU5XqFsh&lowbar;3GwyLEZb-PaOLv4KmnxHBDFD26HyGiLNfnSdDWRn6Y",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -40543,7 +40576,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;6cCxZSvinEpMuYYb18KQHcHXEFrk-38wZnHlMvyb3y&lowbar;vAjx&lowbar;oWwrGDvSXvfgUmXl3634g3SKj2j7EihIeShxx5rUTuWQQ7tm9UY5Wfdi&lowbar;zA9v-c0IHfH5AEp4oVC98A&lowbar;EEvtAD&lowbar;IT0bVf7AokOWaOW2K5iedOoqnG7yuWzAdwA2pgqzo2s-wD1FNL1sKjanGFAPaBWGk4jwtqTcId26Y7DZbBtwnixSpb3vWHcNjk-g",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;9Dj2KMHH6lzOd4ZczlR5vLco7QY9zusEIKrLHDkY0YXWk8oswQOxvXV9FQNYQrtFQt1bFKhwf&lowbar;DPepHAAxCpOnxNeGXDgYOXsqKdplCKryNl6t2-UuTN5iOSOEUfEOuoHn7lEC5RMOslcn7CwNqktffBtT4ufLlWm8yAtrFDhF-7&lowbar;jO&lowbar;lPo2sOk4t4VaVxYQP7TQOdv9&lowbar;pWNV&lowbar;HsckbT9sSDy7IEN75fVBp5rkxZaV4",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -40611,7 +40644,7 @@
    "Camigliano"
   ],
   "lotti": [],
-  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Os1CYO7w4VJZfMx5utCDgsIdT&lowbar;TE46eu5MLgUF&lowbar;&lowbar;jUkkY3sSwjMNz86O2WfyoBcnlJ&lowbar;oHoTTs9sjnHOs1aMsa3p5aYf1dVgeM&lowbar;UdI8U-CQMSVR&lowbar;0FLiQ&lowbar;J1UaAwbYWWkvRD4QmWrPNCbi53L7DXplur&lowbar;PgF1ECODJBNiYmsH78loVbvGDa0vtHGVuAi&lowbar;OOGf4IJI3&lowbar;2OKZl0yNhrioQgHfOnk6HOzpx5hU4oK7naNA4",
+  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;iJJI-1YBTxb8&lowbar;lgMuE6&lowbar;4WGxPCZJpITGyPF5Lm43xB07uPHl3jYAG0m8nLlv9KfaqmUQmMBaILblEF5lq4B9aowLBwByzX5oR9kA8GfO1d17Dlh6tNWuNB4BBZmTRHnDn4Yp91eo&lowbar;DWs8w2rgKLuJA4Yrcx06riqT3xydQgvFwSfEnQ3179ASx97DejwOvU5-8v6IRzza-xNXN8Fey98wA5UXPje11Cqs5y2&lowbar;KflFv0",
   "link_anac": null,
   "albo": "https://servizionline.asmecal.it/camigliano/?page_id=35624",
   "regione": "Campania",
@@ -44464,73 +44497,6 @@
    "categoria": "scenografie_tecnica",
    "punteggio": 85,
    "motivo": "Noleggio palco, service audio-luci e gruppo elettrogeno per evento in piazza."
-  }
- },
- {
-  "id": "albo-7f5ec0c33ff4ca12",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 632 Mittente UFFICIO SEGRETERIA Tipo DELIBERA Oggetto APPROVAZIONE DEL PROGETTO DENOMINATO AILANO - MUSICA SOTTO LE STELLE - RADUNO BANDISTICO E FESTIVAL DELLA MUSICA POPOLARE - FINANZIAMENTO DI CUI ALL'ALLEGATO 3 ALLA NOTA INTEGRATIVA RECANTE ASSESTAMENTO DEL BILANCIO DI PREVISIONE 2026/2028 - TABELLA INTERVENTI FINANZIATI, PAG. 170, DELLA LEGGE REGIONALE DELLA CAMPANIA N. 6 DEL 30 LUGLIO 2026, PUBBLICATA SUL B.U.R.C. N. 41 DEL 30 LUGLIO 2026. INTEGRAZIONE DELLE RISORSE MEDIANTE COMPARTECIPAZIONE COMUNALE E APPROVAZIONE DEL QUADRO ECONOMICO COMPLESSIVO DI  13.200,00. Num",
-  "descrizione": "",
-  "ente": "Comune di Ailano",
-  "pubblicato": "2026-12-03",
-  "scadenza": "2026-12-18",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Ailano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.ailano.ce.it/mc/mc_p_dettaglio.php?id_pubbl=9884",
-  "link_anac": null,
-  "albo": "https://www.comune.ailano.ce.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 80,
-   "opportunita": false,
-   "motivo": "Approvazione progetto di festival della musica popolare e raduno bandistico con quadro economico"
-  }
- },
- {
-  "id": "albo-66d458d7a2e0701b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "1851/2026 COMUNE DI AVERSA Determine Dirigenziali 705 03/12/2026 DETERMINA DI AFFIDAMENTO (ART. 192 D.LGS. 267/00) PER IL SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE E SMONTAGGIO DELLE LUMINARIE NATALIZIE E PROIEZIONI ARTISTICHE DI VIDEOMAPPING PER LE FESTIVITA' DEL NATALE DI AVERSA 2026/2027 PREVIA PROCEDURA DI CONSULTAZIONE PREVENTIVA MEDIANTE R.D.O. (RICHIESTA D'OFFERTA) SUL MEPA - CIG BE1DD7EFAC - PROVVEDIMENTI 03/12/2026 18/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Aversa",
-  "pubblicato": "2026-12-03",
-  "scadenza": "2026-12-18",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Aversa"
-  ],
-  "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;ip1MWCijhHzsJ&lowbar;IEGh3BQkgdkBz7XDL9XGWtlD1paxpxa9EpEehXiW8MoOjAheoK2wVbYzM0rDV2rozzh9g0aRwrgwsEFJeZGQUOneyBkNPlRZo3GOJGKvghExFiLkQ2Uqp0xmxOnP2xsambOwW35zjV7b3EIuRJUw9-gWzaEdaxYohD5pFBL8acDrfuuI21FT-TXOlddK6dcnOuYNJbusHIGFEwWdfwjYseA5eZWZo",
-  "link_anac": null,
-  "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 55,
-   "opportunita": false,
-   "motivo": "Luminarie con videomapping artistico: componente spettacolare oltre al semplice noleggio luci."
   }
  },
  {
@@ -68550,1995 +68516,6 @@
    "categoria": "festival_spettacolo",
    "punteggio": 78,
    "motivo": "Concerto di Capodanno in piazza nell'ambito di una rassegna natalizia: evento di spettacolo pubblico."
-  }
- },
- {
-  "id": "anac-76d7172c-9399-42ad-b296-4d4e5a408b1d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento, organizzazione e gestione postazioni per cooking experience",
-  "descrizione": "Allestimento, organizzazione e gestione postazioni per cooking experience",
-  "ente": "REGIONE BASILICATA",
-  "pubblicato": "2026-11-18T07:00:00.955+00:00",
-  "scadenza": null,
-  "importo": 38520.0,
-  "cig": [
-   "BDD9E9A17A"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "MATERA"
-  ],
-  "aggiudicatari": [
-   "S & P RISTORAZIONE ED EVENTI S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9E9A17A",
-    "descrizione": "Allestimento, organizzazione e gestione postazioni per cooking experience",
-    "cpv": null,
-    "importo": 38520.0,
-    "luogo_istat": "MATERA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/684d76b87907375b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "S & P RISTORAZIONE ED EVENTI S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/684d76b87907375b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/76d7172c-9399-42ad-b296-4d4e5a408b1d",
-  "regione": "Basilicata",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 55,
-   "motivo": "Allestimento e gestione di cooking experience, esperienza evento con servizi di cucina"
-  }
- },
- {
-  "id": "anac-9f4e7b12-e851-430a-8096-cef89faa8769",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "RISULTATI",
-  "codice_scheda": "A2_29",
-  "titolo": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
-  "descrizione": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
-  "ente": "AZIENDA MUNICIPALE AMBIENTE SPA ROMA",
-  "pubblicato": "2026-11-18T07:00:00.930+00:00",
-  "scadenza": null,
-  "importo": 10000.0,
-  "cig": [
-   "BDAB25FBE1"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di mostre, fiere e congressi"
-  ],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BDAB25FBE1",
-    "descrizione": "servizi connessi alla partecipazione di AMA S.p.A. alla Conferenza \"Roma, il futuro si infrastruttura\", in programma il 20 ottobre 2026 presso la Camera di Commercio di Roma, ai sensi dell'art. 76, comma 2, let. b), n. 3) del D.Lgs. n. 36/2023.",
-    "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-    "importo": 10000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": "Roma",
-    "termine": null,
-    "link": null,
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://albofornitori.amaroma.it/PortaleAppalti/it/procedure/codice/26/000433",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9f4e7b12-e851-430a-8096-cef89faa8769",
-  "regione": "Lazio",
-  "segnali": [
-   "congress"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 50,
-   "motivo": "Servizi di partecipazione a una conferenza istituzionale, attinenti all'organizzazione di eventi ma con oggetto non chiaro"
-  }
- },
- {
-  "id": "anac-a6f3ddba-90f1-4d2e-b129-ef43f7ca625b",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento diretto del servizio di organizzazione e realizzazione di un evento culturale nell’ambito della manifestazione CapitaNatale 2026",
-  "descrizione": "Affidamento diretto del servizio di organizzazione e realizzazione di un evento culturale nell’ambito della manifestazione CapitaNatale 2026",
-  "ente": "PROVINCIA DI FOGGIA",
-  "pubblicato": "2026-11-18T07:00:00.914+00:00",
-  "scadenza": null,
-  "importo": 23000.0,
-  "cig": [
-   "BDD9D3E24C"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "FOGGIA"
-  ],
-  "aggiudicatari": [
-   "DPM PRODUZIONI SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9D3E24C",
-    "descrizione": "Affidamento diretto del servizio di organizzazione e realizzazione di un evento culturale nell’ambito della manifestazione CapitaNatale 2026",
-    "cpv": null,
-    "importo": 23000.0,
-    "luogo_istat": "FOGGIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/22227428196b9d79",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "DPM PRODUZIONI SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/22227428196b9d79",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a6f3ddba-90f1-4d2e-b129-ef43f7ca625b",
-  "regione": "Puglia",
-  "segnali": [
-   "event",
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 85,
-   "motivo": "Organizzazione e realizzazione di evento culturale nell'ambito di manifestazione natalizia."
-  }
- },
- {
-  "id": "anac-06ce8baa-b643-45b6-9769-3e636bd04b10",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento ed organizzazione RO.ME – Museum Exhibition 2026",
-  "descrizione": "Allestimento ed organizzazione RO.ME – Museum Exhibition 2026",
-  "ente": "ISTITUTO CENTRALE PER LA VALORIZZAZIONE ECONOMICA E LA PROMOZIONE DEL PATRIMONIO CULTURALE",
-  "pubblicato": "2026-11-18T07:00:00.904+00:00",
-  "scadenza": null,
-  "importo": 35409.84,
-  "cig": [
-   "BDD9FC3690"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "MENS NOVA SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9FC3690",
-    "descrizione": "Allestimento ed organizzazione RO.ME – Museum Exhibition 2026",
-    "cpv": null,
-    "importo": 35409.84,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://ic-vepp.traspare.com/announcements/39",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MENS NOVA SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://ic-vepp.traspare.com/announcements/39",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/06ce8baa-b643-45b6-9769-3e636bd04b10",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 70,
-   "motivo": "Allestimento e organizzazione di una manifestazione espositiva"
-  }
- },
- {
-  "id": "anac-4629cbe9-f542-4246-82ac-61a4bd5ef6ed",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Produzione video - concerto \"La musica che unisce\", centenario dell'Ordinariato Militare per l'Italia",
-  "descrizione": "Produzione video - concerto \"La musica che unisce\", centenario dell'Ordinariato Militare per l'Italia",
-  "ente": "CENTRO DI RESPONSABILITA' AMMINISTRATIVA DELLO STATO MAGGIORE DELLA DIFESA",
-  "pubblicato": "2026-11-18T07:00:00.882+00:00",
-  "scadenza": null,
-  "importo": 16675.0,
-  "cig": [
-   "BDD4524E22"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "ALI BLU COOPERATIVA SOCIALE"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD4524E22",
-    "descrizione": "Produzione video - concerto \"La musica che unisce\", centenario dell'Ordinariato Militare per l'Italia",
-    "cpv": null,
-    "importo": 16675.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56840846216bfbd3",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ALI BLU COOPERATIVA SOCIALE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56840846216bfbd3",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4629cbe9-f542-4246-82ac-61a4bd5ef6ed",
-  "regione": "Lazio",
-  "segnali": [
-   "concert"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 50,
-   "motivo": "Produzione video di un concerto celebrativo: attinenza audio-video all'evento, ma oggetto limitato."
-  }
- },
- {
-  "id": "anac-a613bdfd-2380-40ce-9bc8-70036d20cf86",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "VT2026 – Associazione Scenario Pubblico compagnia Zappalà Danza ETS – Viterbo – 02 dicembre 2026 spettacolo Brother to Brother Teatro Unione Viterbo",
-  "descrizione": "VT2026 – Associazione Scenario Pubblico compagnia Zappalà Danza ETS – Viterbo – 02 dicembre 2026 spettacolo Brother to Brother Teatro Unione Viterbo",
-  "ente": "ASSOCIAZIONE TEATRALE FRA I COMUNI DEL LAZIO - ATCL",
-  "pubblicato": "2026-11-18T07:00:00.870+00:00",
-  "scadenza": null,
-  "importo": 13000.0,
-  "cig": [
-   "BDD9495CC2"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Associazione Scenario Pubblico / Compagnia Zappalà Danza ETS"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9495CC2",
-    "descrizione": "VT2026 – Associazione Scenario Pubblico compagnia Zappalà Danza ETS – Viterbo – 02 dicembre 2026 spettacolo Brother to Brother Teatro Unione Viterbo ",
-    "cpv": null,
-    "importo": 13000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://atcllazio.traspare.com/announcements/2895",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Associazione Scenario Pubblico / Compagnia Zappalà Danza ETS"
-    ]
-   }
-  ],
-  "link_documenti": "https://atcllazio.traspare.com/announcements/2895",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a613bdfd-2380-40ce-9bc8-70036d20cf86",
-  "regione": "Lazio",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "motivo": "Affidamento di singolo spettacolo di danza, informazione di mercato"
-  }
- },
- {
-  "id": "anac-8e9b2ad3-269e-46bd-bafa-52956f6c1ec0",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "SERVIZI DI ALLESTIMENTO DEL VILLAGGIO DI NATALE E DI ANIMAZIONE PER BAMBINI E ADULTI IN PIAZZA GARIBALDI - EDIZIONE 2026.",
-  "descrizione": "SERVIZI DI ALLESTIMENTO DEL VILLAGGIO DI NATALE E DI ANIMAZIONE PER BAMBINI E ADULTI IN PIAZZA GARIBALDI - EDIZIONE 2026.",
-  "ente": "COMUNE DI BARI",
-  "pubblicato": "2026-11-18T07:00:00.846+00:00",
-  "scadenza": null,
-  "importo": 132500.0,
-  "cig": [
-   "BDD9537275"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "POOYA S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9537275",
-    "descrizione": "SERVIZI DI ALLESTIMENTO DEL VILLAGGIO DI NATALE E DI ANIMAZIONE PER BAMBINI E ADULTI IN PIAZZA GARIBALDI - EDIZIONE 2026. ",
-    "cpv": null,
-    "importo": 132500.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/Natale2026",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "POOYA S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/Natale2026",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8e9b2ad3-269e-46bd-bafa-52956f6c1ec0",
-  "regione": "Puglia",
-  "segnali": [
-   "animazion",
-   "natal",
-   "allestiment",
-   "villaggio"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 95,
-   "motivo": "Allestimento villaggio di Natale e animazione per bambini e adulti in piazza: core del profilo."
-  }
- },
- {
-  "id": "anac-a6d8c29c-f8e3-4691-8332-70fe6a84523d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "REALIZZAZIONE EVENTO \"ASPETTANDO IL NATALE...INSIEME\"",
-  "descrizione": "REALIZZAZIONE EVENTO \"ASPETTANDO IL NATALE...INSIEME\"",
-  "ente": "COMUNE DI ALBANO LAZIALE",
-  "pubblicato": "2026-11-18T07:00:00.806+00:00",
-  "scadenza": null,
-  "importo": 8500.0,
-  "cig": [
-   "BDD6A3223E"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ALBANO LAZIALE"
-  ],
-  "aggiudicatari": [
-   "COMITATO FESTE PAVONA"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD6A3223E",
-    "descrizione": "REALIZZAZIONE EVENTO \"ASPETTANDO IL NATALE...INSIEME\"",
-    "cpv": null,
-    "importo": 8500.0,
-    "luogo_istat": "ALBANO LAZIALE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://cucalbanolaziale.acquistitelematici.it/tender-esiti/dettaglio/2091",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "COMITATO FESTE PAVONA"
-    ]
-   }
-  ],
-  "link_documenti": "https://cucalbanolaziale.acquistitelematici.it/tender-esiti/dettaglio/2091",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/a6d8c29c-f8e3-4691-8332-70fe6a84523d",
-  "regione": "Lazio",
-  "segnali": [
-   "event",
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 80,
-   "motivo": "Realizzazione di evento natalizio comunale: servizio aderente al profilo."
-  }
- },
- {
-  "id": "anac-10052a9c-fc4a-4e05-91cb-1746bdb720e6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI",
-  "codice_scheda": "P2_12",
-  "titolo": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande” – Annualità 2026Valore economico massimo di riferimento della distinta linea comunale del Festival: € 23.000,00, IVA compresa ove dovuta.",
-  "descrizione": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande” – Annualità 2026Valore economico massimo di riferimento della distinta linea comunale del Festival: € 23.000,00, IVA compresa ove dovuta.",
-  "ente": "COMUNE DI CALIMERA",
-  "pubblicato": "2026-11-18T07:00:00.744+00:00",
-  "scadenza": "2026-11-20T11:00:00.000+00:00",
-  "importo": 18852.46,
-  "cig": [
-   "BDCAAE21F8"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di eventi culturali"
-  ],
-  "luoghi": [
-   "CALIMERA"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BDCAAE21F8",
-    "descrizione": "AVVISO PUBBLICO PER MANIFESTAZIONE DI INTERESSE / INDAGINE ESPLORATIVA DI MERCATOFinalizzato alla ricognizione del mercato e all’individuazione di operatori economici interessati alla possibile organizzazione e realizzazione della XXV edizione del “Festival dei Piccoli Lettori – La lettura ti fa grande”",
-    "cpv": "Servizi di organizzazione di eventi culturali",
-    "importo": 18852.46,
-    "luogo_istat": "CALIMERA",
-    "luogo_nuts": "Lecce",
-    "termine": "2026-11-20T12:00:00+01:00",
-    "link": "https://calimera.tuttogare.it/gare/dettaglio.php?codice=339",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://calimera.tuttogare.it/gare/dettaglio.php?codice=339",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/10052a9c-fc4a-4e05-91cb-1746bdb720e6",
-  "regione": "Puglia",
-  "segnali": [
-   "event",
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 60,
-   "motivo": "Organizzazione di festival culturale per bambini; componente educativa da verificare."
-  }
- },
- {
-  "id": "anac-39081b9f-73b0-4ebd-8137-ae2ec16c2c58",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "66° Edizione della Fiera Naziononale del Carciofo - Evento del 20/11",
-  "descrizione": "66° Edizione della Fiera Naziononale del Carciofo - Evento del 20/11",
-  "ente": "COMUNE DI SAN FERDINANDO DI PUGLIA",
-  "pubblicato": "2026-11-18T07:00:00.726+00:00",
-  "scadenza": null,
-  "importo": 7700.0,
-  "cig": [
-   "BDD9D33936"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "SAN FERDINANDO DI PUGLIA"
-  ],
-  "aggiudicatari": [
-   "MusicaéManagement di Giovanni Oliviero"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9D33936",
-    "descrizione": "66° Edizione della Fiera Naziononale del Carciofo - Evento del 20/11",
-    "cpv": null,
-    "importo": 7700.0,
-    "luogo_istat": "SAN FERDINANDO DI PUGLIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/db99549e33cf02d6",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MusicaéManagement di Giovanni Oliviero"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/db99549e33cf02d6",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/39081b9f-73b0-4ebd-8137-ae2ec16c2c58",
-  "regione": "Puglia",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 70,
-   "motivo": "Organizzazione di evento in ambito fieristico-festivo; oggetto sintetico ma centrato sugli eventi."
-  }
- },
- {
-  "id": "anac-61132572-cfa3-4c81-aede-85114d48875d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizi di animazione e promozionali finalizzati al potenziamento dell’offerta d’intrattenimento durante le festività natalizie",
-  "descrizione": "Servizi di animazione e promozionali finalizzati al potenziamento dell’offerta d’intrattenimento durante le festività natalizie",
-  "ente": "COMUNE DI POTENZA",
-  "pubblicato": "2026-11-18T07:00:00.712+00:00",
-  "scadenza": null,
-  "importo": 39900.0,
-  "cig": [
-   "BDD41D74D4"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "POTENZA"
-  ],
-  "aggiudicatari": [
-   "SOCIETÀ TIPOGRAFICA EDITRICE SUD"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD41D74D4",
-    "descrizione": "Servizi di animazione e promozionali finalizzati al potenziamento dell’offerta d’intrattenimento durante le festività natalizie",
-    "cpv": null,
-    "importo": 39900.0,
-    "luogo_istat": "POTENZA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/5777db44bacb690d",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "SOCIETÀ TIPOGRAFICA EDITRICE SUD"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/5777db44bacb690d",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/61132572-cfa3-4c81-aede-85114d48875d",
-  "regione": "Basilicata",
-  "segnali": [
-   "animazion",
-   "intratteniment",
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 85,
-   "motivo": "Animazione e attività promozionali per l'intrattenimento natalizio: gara mista con attività del profilo."
-  }
- },
- {
-  "id": "anac-5d10defa-5840-45ca-ad4a-b71ffecfbf43",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Eventi Natalizi Sportivi 2026",
-  "descrizione": "Eventi Natalizi Sportivi 2026",
-  "ente": "COMUNE DI MANDURIA",
-  "pubblicato": "2026-11-18T07:00:00.704+00:00",
-  "scadenza": null,
-  "importo": 7377.04,
-  "cig": [
-   "BDD9F42C1A"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "MANDURIA"
-  ],
-  "aggiudicatari": [
-   "Montenero Stiv s.a.s."
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9F42C1A",
-    "descrizione": "Eventi Natalizi Sportivi 2026",
-    "cpv": null,
-    "importo": 7377.04,
-    "luogo_istat": "MANDURIA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://montedoro.traspare.com/announcements/30988",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Montenero Stiv s.a.s."
-    ]
-   }
-  ],
-  "link_documenti": "https://montedoro.traspare.com/announcements/30988",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5d10defa-5840-45ca-ad4a-b71ffecfbf43",
-  "regione": "Puglia",
-  "segnali": [
-   "event",
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 80,
-   "motivo": "Organizzazione di eventi natalizi sportivi, rientra nel profilo eventi di Natale"
-  }
- },
- {
-  "id": "anac-8941aab1-e62f-4798-b8e9-dc79df7512c0",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento del servizio di allestimento locali in occasione del seminario ACA",
-  "descrizione": "Affidamento del servizio di allestimento locali in occasione del seminario ACA",
-  "ente": "CONSIGLIO DI STATO",
-  "pubblicato": "2026-11-18T07:00:00.696+00:00",
-  "scadenza": null,
-  "importo": 8000.0,
-  "cig": [
-   "BDC945451C"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "EXPOSISTEM ALLESTIMENTI SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BDC945451C",
-    "descrizione": "Affidamento del servizio di allestimento locali in occasione del seminario ACA",
-    "cpv": null,
-    "importo": 8000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/57e14119e09da71b",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "EXPOSISTEM ALLESTIMENTI SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/57e14119e09da71b",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/8941aab1-e62f-4798-b8e9-dc79df7512c0",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 55,
-   "motivo": "Allestimento locali per seminario: evento, ma allestimento generico"
-  }
- },
- {
-  "id": "anac-80f69878-821f-499c-92c4-5c8d7df748f4",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "eventi SCIM 2026",
-  "descrizione": "eventi SCIM 2026",
-  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
-  "pubblicato": "2026-11-18T07:00:00.682+00:00",
-  "scadenza": null,
-  "importo": 16945.55,
-  "cig": [
-   "BDD70A2237"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Camera di Commercio e Industria Italiana per la Spagna"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD70A2237",
-    "descrizione": "eventi SCIM 2026",
-    "cpv": null,
-    "importo": 16945.55,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://maeci.traspare.com/announcements/94698",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Camera di Commercio e Industria Italiana per la Spagna"
-    ]
-   }
-  ],
-  "link_documenti": "https://maeci.traspare.com/announcements/94698",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/80f69878-821f-499c-92c4-5c8d7df748f4",
-  "regione": "Lazio",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 65,
-   "motivo": "Eventi promozionali all'estero con componente di promozione e comunicazione"
-  }
- },
- {
-  "id": "anac-f6fd4c86-b04a-4fd0-b366-b76c49133eb6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di organizzazione eventi per il 92° anniversario del CUFA",
-  "descrizione": "Servizio di organizzazione eventi per il 92° anniversario del CUFA",
-  "ente": "CIRCOLO UFFICIALI DELLE FF.AA D'ITALIA",
-  "pubblicato": "2026-11-18T07:00:00.672+00:00",
-  "scadenza": null,
-  "importo": 11427.27,
-  "cig": [
-   "BDD86BE0FF"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Associazione Musicale senza scopo di lucro"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD86BE0FF",
-    "descrizione": "Servizio di organizzazione eventi per il 92° anniversario del CUFA",
-    "cpv": null,
-    "importo": 11427.27,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e9cd7dcb8e643fb3",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Associazione Musicale senza scopo di lucro"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/e9cd7dcb8e643fb3",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/f6fd4c86-b04a-4fd0-b366-b76c49133eb6",
-  "regione": "Lazio",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 80,
-   "motivo": "Organizzazione di evento celebrativo per anniversario associativo."
-  }
- },
- {
-  "id": "anac-c5758661-3879-49c6-8c63-59db06db31d7",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizi di supporto per l'organizzazione del festival culturale - ArciMACROsuperQUEER, che si terrà dal 28 al 29 novembre 2026 presso il MACRO Testaccio",
-  "descrizione": "Servizi di supporto per l'organizzazione del festival culturale - ArciMACROsuperQUEER, che si terrà dal 28 al 29 novembre 2026 presso il MACRO Testaccio",
-  "ente": "ZETEMA PROGETTO CULTURA SRL",
-  "pubblicato": "2026-11-18T07:00:00.671+00:00",
-  "scadenza": null,
-  "importo": 27489.0,
-  "cig": [
-   "BDD6810FA7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "ARCIGAY ROMA GRUPPO ORA APS "
-  ],
-  "lotti": [
-   {
-    "cig": "BDD6810FA7",
-    "descrizione": "Servizi di supporto per l'organizzazione del festival culturale - ArciMACROsuperQUEER, che si terrà dal 28 al 29 novembre 2026 presso il MACRO Testaccio",
-    "cpv": null,
-    "importo": 27489.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://gareappalti.zetema.it/PortaleAppalti/it/procedure/codice/G04744",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ARCIGAY ROMA GRUPPO ORA APS "
-    ]
-   }
-  ],
-  "link_documenti": "https://gareappalti.zetema.it/PortaleAppalti/it/procedure/codice/G04744",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c5758661-3879-49c6-8c63-59db06db31d7",
-  "regione": "Lazio",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 85,
-   "motivo": "Supporto organizzativo di festival culturale con evento dal vivo"
-  }
- },
- {
-  "id": "anac-c97ef90a-c726-4fe1-a19b-829441481db3",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FD2026 - VENTIDIECI SRL - Fondi - 28 novembre 2026 - “UN MAGICO NATALE CON CAROLINA”",
-  "descrizione": "FD2026 - VENTIDIECI SRL - Fondi - 28 novembre 2026 - “UN MAGICO NATALE CON CAROLINA”",
-  "ente": "ASSOCIAZIONE TEATRALE FRA I COMUNI DEL LAZIO - ATCL",
-  "pubblicato": "2026-11-18T07:00:00.657+00:00",
-  "scadenza": null,
-  "importo": 40000.0,
-  "cig": [
-   "BDD97CF667"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "VENTIDIECI SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD97CF667",
-    "descrizione": "FD2026 - VENTIDIECI SRL - Fondi - 28 novembre 2026 - “UN MAGICO NATALE CON CAROLINA”",
-    "cpv": null,
-    "importo": 40000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://atcllazio.traspare.com/announcements/2897",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "VENTIDIECI SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://atcllazio.traspare.com/announcements/2897",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c97ef90a-c726-4fe1-a19b-829441481db3",
-  "regione": "Lazio",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "motivo": "Affidamento di uno spettacolo natalizio di artista specifico: informazione di mercato."
-  }
- },
- {
-  "id": "anac-21476d1d-14ff-433f-a2e9-07331906a192",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Progetto SCUOLA D’AMORE - utilizzo sala teatro Tatà e foyer e fornitura tecnica per spettacoli",
-  "descrizione": "Progetto SCUOLA D’AMORE - utilizzo sala teatro Tatà e foyer e fornitura tecnica per spettacoli",
-  "ente": "PUGLIA CULTURE",
-  "pubblicato": "2026-11-18T07:00:00.650+00:00",
-  "scadenza": null,
-  "importo": 5800.0,
-  "cig": [
-   "BDD917BD87"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "TARANTO"
-  ],
-  "aggiudicatari": [
-   "C.R.E.S.T. SOCIETA' COOPERATIVA IMPRESA SOCIALE"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD917BD87",
-    "descrizione": "Progetto SCUOLA D’AMORE - utilizzo sala teatro Tatà e foyer e fornitura tecnica per spettacoli",
-    "cpv": null,
-    "importo": 5800.0,
-    "luogo_istat": "TARANTO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/369de69024cdbd7c",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "C.R.E.S.T. SOCIETA' COOPERATIVA IMPRESA SOCIALE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/369de69024cdbd7c",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/21476d1d-14ff-433f-a2e9-07331906a192",
-  "regione": "Puglia",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 55,
-   "motivo": "Utilizzo sala e fornitura tecnica per spettacoli, servizi legati a eventi"
-  }
- },
- {
-  "id": "anac-fdb0ed3d-2444-4e53-ab07-74c4ab13b4d5",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "VILLAGGIO DI BABBO NATALE 2026",
-  "descrizione": "VILLAGGIO DI BABBO NATALE 2026",
-  "ente": "COMUNE DI PRAIA A MARE",
-  "pubblicato": "2026-11-18T07:00:00.646+00:00",
-  "scadenza": null,
-  "importo": 20000.0,
-  "cig": [
-   "BDD74824D6"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "PRAIA A MARE"
-  ],
-  "aggiudicatari": [
-   "MIRO' SERVICE S.R.L.S."
-  ],
-  "lotti": [
-   {
-    "cig": "BDD74824D6",
-    "descrizione": "VILLAGGIO DI BABBO NATALE 2026",
-    "cpv": null,
-    "importo": 20000.0,
-    "luogo_istat": "PRAIA A MARE",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunepraiaamare.tuttogare.it/gare/dettaglio.php?codice=740",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MIRO' SERVICE S.R.L.S."
-    ]
-   }
-  ],
-  "link_documenti": "https://comunepraiaamare.tuttogare.it/gare/dettaglio.php?codice=740",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/fdb0ed3d-2444-4e53-ab07-74c4ab13b4d5",
-  "regione": "Calabria",
-  "segnali": [
-   "natal",
-   "villaggio"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 88,
-   "motivo": "Villaggio tematico di Babbo Natale: format di animazione natalizia previsto dal profilo."
-  }
- },
- {
-  "id": "anac-1d42bb55-c7f1-4370-9364-209c476ac9bc",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Acquisto biglietti spettacolo teatrale \"Luna e Zenzero\" - con trasporto uscita didattica del 16/11/2026",
-  "descrizione": "Acquisto biglietti spettacolo teatrale \"Luna e Zenzero\" - con trasporto uscita didattica del 16/11/2026",
-  "ente": "ISTITUTO COMPRENSIVO PESCARA 5",
-  "pubblicato": "2026-11-18T07:00:00.614+00:00",
-  "scadenza": null,
-  "importo": 2476.18,
-  "cig": [
-   "BDD59A7B66"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "PESCARA"
-  ],
-  "aggiudicatari": [
-   "FLORIAN METATEATRO"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD59A7B66",
-    "descrizione": "Acquisto biglietti spettacolo teatrale \"Luna e Zenzero\" - con trasporto uscita didattica del 16/11/2026",
-    "cpv": null,
-    "importo": 2476.18,
-    "luogo_istat": "PESCARA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9ae880872b3017d9",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "FLORIAN METATEATRO"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9ae880872b3017d9",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1d42bb55-c7f1-4370-9364-209c476ac9bc",
-  "regione": "Abruzzo",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 40,
-   "motivo": "Acquisto biglietti di singolo spettacolo teatrale, con uscita didattica"
-  }
- },
- {
-  "id": "anac-478b2560-b712-4e45-a54f-a28c0c0e868e",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Adempimenti connessi alla Deliberazione di G.C. n.206 del 9.11.2026. Progetto di valorizzazione del demanio marittimo e del patrimonio storico-artistico per la notte di Capodanno 2026: realizzazione dello spettacolo luminoso presso lo specchio acqueo del Molo del Canneto. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-  "descrizione": "Adempimenti connessi alla Deliberazione di G.C. n.206 del 9.11.2026. Progetto di valorizzazione del demanio marittimo e del patrimonio storico-artistico per la notte di Capodanno 2026: realizzazione dello spettacolo luminoso presso lo specchio acqueo del Molo del Canneto. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-  "ente": "COMUNE DI GALLIPOLI",
-  "pubblicato": "2026-11-18T07:00:00.503+00:00",
-  "scadenza": null,
-  "importo": 25000.0,
-  "cig": [
-   "BDD6019D05"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GALLIPOLI"
-  ],
-  "aggiudicatari": [
-   "LuminousBees S.r.l., con sede legale in Genova, Via Fieschi n.2/19"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD6019D05",
-    "descrizione": "Adempimenti connessi alla Deliberazione di G.C. n.206 del 9.11.2026. Progetto di valorizzazione del demanio marittimo e del patrimonio storico-artistico per la notte di Capodanno 2026: realizzazione dello spettacolo luminoso presso lo specchio acqueo del Molo del Canneto. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-    "cpv": null,
-    "importo": 25000.0,
-    "luogo_istat": "GALLIPOLI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunedigallipoli.tuttogare.it/gare/dettaglio.php?codice=1089",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LuminousBees S.r.l., con sede legale in Genova, Via Fieschi n.2/19"
-    ]
-   }
-  ],
-  "link_documenti": "https://comunedigallipoli.tuttogare.it/gare/dettaglio.php?codice=1089",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/478b2560-b712-4e45-a54f-a28c0c0e868e",
-  "regione": "Puglia",
-  "segnali": [
-   "spettacol",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 80,
-   "motivo": "Organizzazione di spettacolo luminoso per evento di Capodanno sul demanio"
-  }
- },
- {
-  "id": "anac-7c50e0a7-5c1c-4842-bf19-ed14aeeb2bc7",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento diretto fino a 140.000,00 euro per il settore servizi e forniture” dei servizi per allestimento spazi per la realizzazione del Forum Imprenditoriale Italia India, 18 Novembre 2026",
-  "descrizione": "Affidamento diretto fino a 140.000,00 euro per il settore servizi e forniture” dei servizi per allestimento spazi per la realizzazione del Forum Imprenditoriale Italia India, 18 Novembre 2026",
-  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
-  "pubblicato": "2026-11-18T07:00:00.493+00:00",
-  "scadenza": null,
-  "importo": 48913.75,
-  "cig": [
-   "BDD9934D00"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "TECNOMEETING SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9934D00",
-    "descrizione": "Affidamento diretto fino a 140.000,00 euro per il settore servizi e forniture” dei servizi per allestimento spazi per la realizzazione del Forum Imprenditoriale Italia India, 18 Novembre 2026",
-    "cpv": null,
-    "importo": 48913.75,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b71e9ca27280c263",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "TECNOMEETING SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/b71e9ca27280c263",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/7c50e0a7-5c1c-4842-bf19-ed14aeeb2bc7",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 70,
-   "motivo": "Allestimento spazi per realizzazione di forum imprenditoriale"
-  }
- },
- {
-  "id": "anac-6e4038f7-f71d-421b-b489-236536bc4957",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "SERVIZIO DI REALIZZAZIONE ALLESTIMENTO FLOREALE SU PIAZZA DELLE ERBE PER LA MANIFESTAZIONE CARTOLINE DA SAN PELLEGRINO IN FIORE",
-  "descrizione": "SERVIZIO DI REALIZZAZIONE ALLESTIMENTO FLOREALE SU PIAZZA DELLE ERBE PER LA MANIFESTAZIONE CARTOLINE DA SAN PELLEGRINO IN FIORE",
-  "ente": "COMUNE DI VITERBO",
-  "pubblicato": "2026-11-18T07:00:00.466+00:00",
-  "scadenza": null,
-  "importo": 6147.54,
-  "cig": [
-   "BDD9B6B0EB"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "VITERBO"
-  ],
-  "aggiudicatari": [
-   "Pugliesi Srl"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9B6B0EB",
-    "descrizione": "SERVIZIO DI REALIZZAZIONE ALLESTIMENTO FLOREALE SU PIAZZA DELLE ERBE PER LA MANIFESTAZIONE CARTOLINE DA SAN PELLEGRINO IN FIORE ",
-    "cpv": null,
-    "importo": 6147.54,
-    "luogo_istat": "VITERBO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06456",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Pugliesi Srl"
-    ]
-   }
-  ],
-  "link_documenti": "https://comviterbo.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G06456",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6e4038f7-f71d-421b-b489-236536bc4957",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 60,
-   "motivo": "Allestimento floreale scenografico per manifestazione cittadina"
-  }
- },
- {
-  "id": "anac-4ea23d7a-f610-4a90-95aa-ae85975691c6",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "AFFIDAMENTO SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE, REALIZZAZIONE E GESTIONE DEL FESTIVAL SUONINCAVA APRICENA 2.0. ANNO 2026",
-  "descrizione": "AFFIDAMENTO SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE, REALIZZAZIONE E GESTIONE DEL FESTIVAL SUONINCAVA APRICENA 2.0. ANNO 2026",
-  "ente": "COMUNE DI APRICENA",
-  "pubblicato": "2026-11-18T07:00:00.383+00:00",
-  "scadenza": null,
-  "importo": 13500.0,
-  "cig": [
-   "BBAC19049D"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "APRICENA"
-  ],
-  "aggiudicatari": [
-   "GR SHOW SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BBAC19049D",
-    "descrizione": "AFFIDAMENTO SERVIZIO DI PROGETTAZIONE, ORGANIZZAZIONE, REALIZZAZIONE E GESTIONE DEL FESTIVAL SUONINCAVA APRICENA 2.0. ANNO 2026",
-    "cpv": null,
-    "importo": 13500.0,
-    "luogo_istat": "APRICENA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comuneapricena.traspare.com/announcements/934",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "GR SHOW SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://comuneapricena.traspare.com/announcements/934",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4ea23d7a-f610-4a90-95aa-ae85975691c6",
-  "regione": "Puglia",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 95,
-   "motivo": "Progettazione, organizzazione e gestione di festival musicale"
-  }
- },
- {
-  "id": "anac-74c380ab-c9db-4633-806b-77b2af19a73e",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "VT2026 – A.M.A. Factory Ets – Viterbo – 13 dicembre spettacolo Giulio Cesare o la Notte della Repubblica Teatro Unione Viterbo",
-  "descrizione": "VT2026 – A.M.A. Factory Ets – Viterbo – 13 dicembre spettacolo Giulio Cesare o la Notte della Repubblica Teatro Unione Viterbo",
-  "ente": "ASSOCIAZIONE TEATRALE FRA I COMUNI DEL LAZIO - ATCL",
-  "pubblicato": "2026-11-18T07:00:00.379+00:00",
-  "scadenza": null,
-  "importo": 6500.0,
-  "cig": [
-   "BDD9CA3263"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "A.M.A. Factory ETS"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9CA3263",
-    "descrizione": "VT2026 – A.M.A. Factory Ets – Viterbo – 13 dicembre spettacolo Giulio Cesare o la Notte della Repubblica Teatro Unione Viterbo ",
-    "cpv": null,
-    "importo": 6500.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://atcllazio.traspare.com/announcements/2901",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "A.M.A. Factory ETS"
-    ]
-   }
-  ],
-  "link_documenti": "https://atcllazio.traspare.com/announcements/2901",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/74c380ab-c9db-4633-806b-77b2af19a73e",
-  "regione": "Lazio",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "motivo": "Affidamento di singolo spettacolo teatrale, informazione di mercato"
-  }
- },
- {
-  "id": "anac-3c73b6a9-6da3-4083-8740-92e4648d41aa",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "019_Prosa 26-27 spettacolo IL MEDICO DEI PAZZI regia di Leo Muscato del 17-18-19 novembre 2026",
-  "descrizione": "019_Prosa 26-27 spettacolo IL MEDICO DEI PAZZI regia di Leo Muscato del 17-18-19 novembre 2026",
-  "ente": "PUGLIA CULTURE",
-  "pubblicato": "2026-11-18T07:00:00.373+00:00",
-  "scadenza": null,
-  "importo": 30900.0,
-  "cig": [
-   "BDD43571B8"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "I DUE DELLA CITTA' DEL SOLE S.R.L."
-  ],
-  "lotti": [
-   {
-    "cig": "BDD43571B8",
-    "descrizione": "019_Prosa 26-27 spettacolo IL MEDICO DEI PAZZI regia di Leo Muscato del 17-18-19 novembre 2026",
-    "cpv": null,
-    "importo": 30900.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/19213ccb91f24d29",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "I DUE DELLA CITTA' DEL SOLE S.R.L."
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/19213ccb91f24d29",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3c73b6a9-6da3-4083-8740-92e4648d41aa",
-  "regione": "Puglia",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 55,
-   "motivo": "Acquisto di singolo spettacolo teatrale; informazione di mercato, nessuna organizzazione evento."
-  }
- },
- {
-  "id": "anac-1e9fb98e-dab5-494f-913b-b5a4acfad3d8",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Allestimento Padiglione Italiano a Expand North Star 2026 - Dubai",
-  "descrizione": "Allestimento Padiglione Italiano a Expand North Star 2026 - Dubai",
-  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
-  "pubblicato": "2026-11-18T07:00:00.294+00:00",
-  "scadenza": null,
-  "importo": 65000.0,
-  "cig": [
-   "BDD5996D5E"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Al Fajer Information & Services"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD5996D5E",
-    "descrizione": "Allestimento Padiglione Italiano a Expand North Star 2026 - Dubai",
-    "cpv": null,
-    "importo": 65000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://ice.traspare.com/announcements/18408",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "Al Fajer Information & Services"
-    ]
-   }
-  ],
-  "link_documenti": "https://ice.traspare.com/announcements/18408",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1e9fb98e-dab5-494f-913b-b5a4acfad3d8",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 55,
-   "motivo": "Allestimento padiglione per fiera: scenografia, ma prevalenza di costruzione"
-  }
- },
- {
-  "id": "anac-f7574f50-9190-4e55-aff6-f9fe66614747",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Onorario musicisti concerto Sinopoliana a Dresda",
-  "descrizione": "Onorario musicisti concerto Sinopoliana a Dresda",
-  "ente": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE",
-  "pubblicato": "2026-11-18T07:00:00.281+00:00",
-  "scadenza": null,
-  "importo": 5600.0,
-  "cig": [
-   "BDD8AEC3FC"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "KEYSOUND SNC di Ceccomori & Somogyi Bianchi v"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD8AEC3FC",
-    "descrizione": "Onorario musicisti concerto Sinopoliana a Dresda",
-    "cpv": null,
-    "importo": 5600.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://maeci.traspare.com/announcements/94744",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "KEYSOUND SNC di Ceccomori & Somogyi Bianchi v"
-    ]
-   }
-  ],
-  "link_documenti": "https://maeci.traspare.com/announcements/94744",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/f7574f50-9190-4e55-aff6-f9fe66614747",
-  "regione": "Lazio",
-  "segnali": [
-   "concert"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 68,
-   "motivo": "Onorario di musicisti per un concerto: affidamento di spettacolo musicale, informazione di mercato."
-  }
- },
- {
-  "id": "anac-fb0cb575-2a24-4e81-9807-bf3708c1d2b9",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di allestimento del Padiglione italiano a ITMA ASIA + CITME 2026",
-  "descrizione": "Servizio di allestimento del Padiglione italiano a ITMA ASIA + CITME 2026",
-  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
-  "pubblicato": "2026-11-18T07:00:00.256+00:00",
-  "scadenza": null,
-  "importo": 87452.24,
-  "cig": [
-   "BDD434EA48"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "Shanghai Syma Expo Ltd"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD434EA48",
-    "descrizione": "Servizio di allestimento del Padiglione italiano a ITMA ASIA + CITME 2026 ",
-    "cpv": null,
-    "importo": 87452.24,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://ice.traspare.com/announcements/18403",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Shanghai Syma Expo Ltd"
-    ]
-   }
-  ],
-  "link_documenti": "https://ice.traspare.com/announcements/18403",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/fb0cb575-2a24-4e81-9807-bf3708c1d2b9",
-  "regione": "Lazio",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 55,
-   "motivo": "Allestimento padiglione fieristico: scenografia, ma prevalenza di costruzione"
-  }
- },
- {
-  "id": "anac-d20f7aa8-e995-48a9-8e31-fb379e0c011c",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Adempimenti connessi alla Deliberazione di G.C. n.210 del 10.11.2026. affidamento organizzazione dell`evento denominato 'Gran Galà di Capodanno della Città di Gallipoli'. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-  "descrizione": "Adempimenti connessi alla Deliberazione di G.C. n.210 del 10.11.2026. affidamento organizzazione dell`evento denominato 'Gran Galà di Capodanno della Città di Gallipoli'. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-  "ente": "COMUNE DI GALLIPOLI",
-  "pubblicato": "2026-11-18T07:00:00.251+00:00",
-  "scadenza": null,
-  "importo": 30000.0,
-  "cig": [
-   "BDD9ECB9E7"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "GALLIPOLI"
-  ],
-  "aggiudicatari": [
-   "MUSICLUB SRL"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9ECB9E7",
-    "descrizione": "Adempimenti connessi alla Deliberazione di G.C. n.210 del 10.11.2026. affidamento organizzazione dell`evento denominato 'Gran Galà di Capodanno della Città di Gallipoli'. Affidamento diretto dell’incarico ai sensi dell’art.50, co.1 lett. b) D. Lgs. n.36/2023 e impegno di spesa.",
-    "cpv": null,
-    "importo": 30000.0,
-    "luogo_istat": "GALLIPOLI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunedigallipoli.tuttogare.it/gare/dettaglio.php?codice=1092",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "MUSICLUB SRL"
-    ]
-   }
-  ],
-  "link_documenti": "https://comunedigallipoli.tuttogare.it/gare/dettaglio.php?codice=1092",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d20f7aa8-e995-48a9-8e31-fb379e0c011c",
-  "regione": "Puglia",
-  "segnali": [
-   "event",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 92,
-   "motivo": "Organizzazione del Gran Galà di Capodanno per ente pubblico, evento di gala."
-  }
- },
- {
-  "id": "anac-cbd87a89-9e44-4039-9cd0-24eac5bc739b",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "PROGETTO DI SERVIZIO PER ANIMAZIONE ED ALLESTIMENTI A TEMA NATALIZIO NEL CENTRO CITTADINO, NEL PARCO DI VILLA ADELE E NEI QUARTIERI DELLA CITTA’ DI ANZIO",
-  "descrizione": "PROGETTO DI SERVIZIO PER ANIMAZIONE ED ALLESTIMENTI A TEMA NATALIZIO NEL CENTRO CITTADINO, NEL PARCO DI VILLA ADELE E NEI QUARTIERI DELLA CITTA’ DI ANZIO",
-  "ente": "CITTA' DI ANZIO",
-  "pubblicato": "2026-11-18T07:00:00.228+00:00",
-  "scadenza": null,
-  "importo": 37999.0,
-  "cig": [
-   "BDD79CD305"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ANZIO"
-  ],
-  "aggiudicatari": [
-   "LA TUA MASCOTTE SRLS"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD79CD305",
-    "descrizione": "PROGETTO DI SERVIZIO PER ANIMAZIONE ED ALLESTIMENTI A TEMA NATALIZIO NEL CENTRO CITTADINO, NEL PARCO DI VILLA ADELE E NEI QUARTIERI DELLA CITTA’ DI ANZIO",
-    "cpv": null,
-    "importo": 37999.0,
-    "luogo_istat": "ANZIO",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://anziogare.acquistitelematici.it/tender-esiti/dettaglio/1820",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "LA TUA MASCOTTE SRLS"
-    ]
-   }
-  ],
-  "link_documenti": "https://anziogare.acquistitelematici.it/tender-esiti/dettaglio/1820",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/cbd87a89-9e44-4039-9cd0-24eac5bc739b",
-  "regione": "Lazio",
-  "segnali": [
-   "animazion",
-   "natal",
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 90,
-   "motivo": "Animazione e allestimenti a tema natalizio in centro, parco e quartieri: core del profilo."
-  }
- },
- {
-  "id": "anac-1f036b7f-371b-4fe1-ba1a-0cc161edd464",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "FESTIVAL NAZIONALE DEL GIORNALISMO",
-  "descrizione": "FESTIVAL NAZIONALE DEL GIORNALISMO",
-  "ente": "COMUNE DI ALTAMURA",
-  "pubblicato": "2026-11-18T07:00:00.104+00:00",
-  "scadenza": null,
-  "importo": 20000.0,
-  "cig": [
-   "BDD5E795BC"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ALTAMURA"
-  ],
-  "aggiudicatari": [
-   "ASSOCIAZIONE PRODUZIONE ITALIA"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD5E795BC",
-    "descrizione": "FESTIVAL NAZIONALE DEL GIORNALISMO",
-    "cpv": null,
-    "importo": 20000.0,
-    "luogo_istat": "ALTAMURA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://altamura.tuttogare.it/gare/dettaglio.php?codice=1248",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "ASSOCIAZIONE PRODUZIONE ITALIA"
-    ]
-   }
-  ],
-  "link_documenti": "https://altamura.tuttogare.it/gare/dettaglio.php?codice=1248",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/1f036b7f-371b-4fe1-ba1a-0cc161edd464",
-  "regione": "Puglia",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 55,
-   "motivo": "Festival nazionale: oggetto generico, probabile organizzazione evento, da verificare"
-  }
- },
- {
-  "id": "anac-5fc3a28b-2651-4ead-b8ba-1beaeb390577",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "025_Prosa 26-27 spettacolo ERO L’UOMO DELLA GUERRA regia di Elena Cotugno del 27-28-29 novembre 2026 a Bari presso il Teatro Piccinni",
-  "descrizione": "025_Prosa 26-27 spettacolo ERO L’UOMO DELLA GUERRA regia di Elena Cotugno del 27-28-29 novembre 2026 a Bari presso il Teatro Piccinni",
-  "ente": "PUGLIA CULTURE",
-  "pubblicato": "2026-11-18T07:00:00.097+00:00",
-  "scadenza": null,
-  "importo": 21000.0,
-  "cig": [
-   "BDD43738D1"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BARI"
-  ],
-  "aggiudicatari": [
-   "TEATRO DEI BORGIA SRL IMPRESA SOCIALE"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD43738D1",
-    "descrizione": "025_Prosa 26-27 spettacolo ERO L’UOMO DELLA GUERRA regia di Elena Cotugno del 27-28-29 novembre 2026 a Bari presso il Teatro Piccinni",
-    "cpv": null,
-    "importo": 21000.0,
-    "luogo_istat": "BARI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7fc5d48b95ada505",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "TEATRO DEI BORGIA SRL IMPRESA SOCIALE"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/7fc5d48b95ada505",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5fc3a28b-2651-4ead-b8ba-1beaeb390577",
-  "regione": "Puglia",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 55,
-   "motivo": "Acquisto di singolo spettacolo teatrale; informazione di mercato."
-  }
- },
- {
-  "id": "anac-939ce78c-14b5-4fc2-8dc4-eba17df0c2bc",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Servizio di supporto all'organizzazione di eventi istituzionali",
-  "descrizione": "Servizio di supporto all'organizzazione di eventi istituzionali",
-  "ente": "UNIVERSITA' DEGLI STUDI DELLA CAMPANIA L. VANVITELLI",
-  "pubblicato": "2026-11-18T07:00:00.079+00:00",
-  "scadenza": null,
-  "importo": 38800.0,
-  "cig": [
-   "BDD0AF9DB1"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "CASERTA"
-  ],
-  "aggiudicatari": [
-   "BIOTEAM LAB SAS"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD0AF9DB1",
-    "descrizione": "Servizio di supporto all'organizzazione di eventi istituzionali",
-    "cpv": null,
-    "importo": 38800.0,
-    "luogo_istat": "CASERTA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/fe73c1f288c282a6",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "BIOTEAM LAB SAS"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/fe73c1f288c282a6",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/939ce78c-14b5-4fc2-8dc4-eba17df0c2bc",
-  "regione": "Campania",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 90,
-   "motivo": "Supporto all'organizzazione di eventi istituzionali, attività core"
-  }
- },
- {
-  "id": "anac-399718ad-b250-46b9-a3e1-4df60d354599",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento diretto, ai sensi dell'art. 50 comma 1 lett. b) del D.LGS. N. 36/2023, del servizio di realizzazione dell'evento natalizio denominato \"Grande accensione. La luce del Mediterraneo.\".",
-  "descrizione": "Affidamento diretto, ai sensi dell'art. 50 comma 1 lett. b) del D.LGS. N. 36/2023, del servizio di realizzazione dell'evento natalizio denominato \"Grande accensione. La luce del Mediterraneo.\".",
-  "ente": "COMUNE DI MATERA",
-  "pubblicato": "2026-11-18T07:00:00.075+00:00",
-  "scadenza": null,
-  "importo": 14900.0,
-  "cig": [
-   "BDD6212DC2"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "MATERA"
-  ],
-  "aggiudicatari": [
-   "Mef Srl"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD6212DC2",
-    "descrizione": "Affidamento diretto, ai sensi dell'art. 50 comma 1 lett. b) del D.LGS. N. 36/2023, del servizio di realizzazione dell'evento natalizio denominato \"Grande accensione. La luce del Mediterraneo.\".",
-    "cpv": null,
-    "importo": 14900.0,
-    "luogo_istat": "MATERA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01740",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Mef Srl"
-    ]
-   }
-  ],
-  "link_documenti": "https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01740",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/399718ad-b250-46b9-a3e1-4df60d354599",
-  "regione": "Basilicata",
-  "segnali": [
-   "event",
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 80,
-   "motivo": "Realizzazione di evento natalizio, quindi evento e non sola illuminazione"
-  }
- },
- {
-  "id": "anac-9c8908cb-cec6-4b02-819a-99c6ce0b18f9",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
-  "descrizione": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
-  "ente": "COMUNE DI COSENZA",
-  "pubblicato": "2026-11-18T07:00:00.059+00:00",
-  "scadenza": null,
-  "importo": 7722.0,
-  "cig": [
-   "BDD70F892D"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "COSENZA"
-  ],
-  "aggiudicatari": [
-   "DOTT. GIORGIO PERRONE SERVIZI PER LA PROMOZIONE TERRITORIALE  DI G. PERRONE"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD70F892D",
-    "descrizione": "Richiesta di preventivo per il noleggio di n. 20 casette in legno – Allestimento \"Giardino di Natale\" in Piazza della Vittoria (Villa Nuova), Cosenza.",
-    "cpv": null,
-    "importo": 7722.0,
-    "luogo_istat": "COSENZA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunedicosenza.traspare.com/announcements/1065",
-    "natura": "Forniture",
-    "aggiudicatari": [
-     "DOTT. GIORGIO PERRONE SERVIZI PER LA PROMOZIONE TERRITORIALE  DI G. PERRONE"
-    ]
-   }
-  ],
-  "link_documenti": "https://comunedicosenza.traspare.com/announcements/1065",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/9c8908cb-cec6-4b02-819a-99c6ce0b18f9",
-  "regione": "Calabria",
-  "segnali": [
-   "event",
-   "natal",
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 70,
-   "motivo": "Noleggio casette per allestimento Giardino di Natale, evento natalizio."
-  }
- },
- {
-  "id": "anac-6e8ef947-cbc0-4cee-8836-51d2294521bb",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Procedura di affidamento diretto ex articolo 50, comma 1 lettera b) del D. Lgs. n.36/2023, per l'affidamento di servizi di promozione e valorizzazione istituzionale del Fondo FonARCom in occasione del Festival del Lavoro 2027 a Roma dal 28 al 30 aprile 2027",
-  "descrizione": "Procedura di affidamento diretto ex articolo 50, comma 1 lettera b) del D. Lgs. n.36/2023, per l'affidamento di servizi di promozione e valorizzazione istituzionale del Fondo FonARCom in occasione del Festival del Lavoro 2027 a Roma dal 28 al 30 aprile 2027",
-  "ente": "FONDO PARITETICO INTERPROFESSIONALE NAZIONALE PER LA FORMAZIONE CONTINUA NEL COMPARTO DEL TERZIARIO,DELL'ARTIGIANATO",
-  "pubblicato": "2026-11-18T07:00:00.050+00:00",
-  "scadenza": null,
-  "importo": 115000.0,
-  "cig": [
-   "BDD9A7AA07"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [
-   "FONDAZIONE STUDI"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD9A7AA07",
-    "descrizione": "Procedura di affidamento diretto ex articolo 50, comma 1 lettera b) del D. Lgs. n.36/2023, per l'affidamento di servizi di promozione e valorizzazione istituzionale del Fondo FonARCom in occasione del Festival del Lavoro 2027 a Roma dal 28 al 30 aprile 2027",
-    "cpv": null,
-    "importo": 115000.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://www.fonarcom.it/amministrazione-trasparente/affidamenti/",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "FONDAZIONE STUDI"
-    ]
-   }
-  ],
-  "link_documenti": "https://www.fonarcom.it/amministrazione-trasparente/affidamenti/",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6e8ef947-cbc0-4cee-8836-51d2294521bb",
-  "regione": "Lazio",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 70,
-   "motivo": "Promozione istituzionale e servizi per festival: gara mista evento e comunicazione"
-  }
- },
- {
-  "id": "anac-5b36d681-5e80-4326-9bed-ae9b2ade8dad",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
-  "codice_scheda": "AD3",
-  "titolo": "Affidamento diretto organizzazione e gestione del mercatino di natale 2026",
-  "descrizione": "Affidamento diretto organizzazione e gestione del mercatino di natale 2026",
-  "ente": "COMUNE DI BRINDISI",
-  "pubblicato": "2026-11-18T07:00:00.018+00:00",
-  "scadenza": null,
-  "importo": 17500.0,
-  "cig": [
-   "BDD56B090E"
-  ],
-  "cpv": [],
-  "luoghi": [
-   "BRINDISI"
-  ],
-  "aggiudicatari": [
-   "Falena srls"
-  ],
-  "lotti": [
-   {
-    "cig": "BDD56B090E",
-    "descrizione": "Affidamento diretto organizzazione e gestione del mercatino di natale 2026",
-    "cpv": null,
-    "importo": 17500.0,
-    "luogo_istat": "BRINDISI",
-    "luogo_nuts": null,
-    "termine": null,
-    "link": "https://comunebrindisi.tuttogare.it/gare/dettaglio.php?codice=1009",
-    "natura": "Servizi",
-    "aggiudicatari": [
-     "Falena srls"
-    ]
-   }
-  ],
-  "link_documenti": "https://comunebrindisi.tuttogare.it/gare/dettaglio.php?codice=1009",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/5b36d681-5e80-4326-9bed-ae9b2ade8dad",
-  "regione": "Puglia",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": false,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 75,
-   "motivo": "Organizzazione e gestione di mercatino natalizio: evento natalizio, non ristorazione."
   }
  },
  {
