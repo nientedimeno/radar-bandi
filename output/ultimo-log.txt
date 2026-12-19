@@ -1,5 +1,5 @@
 Periodo: 2026-11-19 -> 2026-12-19
-Sonda: 12 indirizzi salvati
+Sonda: 10 indirizzi salvati
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 6327
@@ -10,21 +10,18 @@ ANAC: atti unici raccolti in Italia: 6327
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
 MEPA RdO aperte lette: 348 (totale dichiarato: 348)
-12:51:49 UTC  Albi: 534 Comuni da leggere (Campania)
-12:51:55 UTC  Albi: 100/534 letti
-12:52:06 UTC  Albi: 200/534 letti
-12:52:15 UTC  Albi: 300/534 letti
-12:52:24 UTC  Albi: 400/534 letti
-12:52:36 UTC  Albi: 500/534 letti
-12:53:20 UTC  Albi: finito, 383/534 letti bene, 537 righe del settore
+12:58:34 UTC  Albi: 534 Comuni da leggere (Campania)
+12:58:40 UTC  Albi: 100/534 letti
+12:58:50 UTC  Albi: 200/534 letti
+12:59:00 UTC  Albi: 300/534 letti
+12:59:08 UTC  Albi: 400/534 letti
+12:59:20 UTC  Albi: 500/534 letti
+13:00:05 UTC  Albi: finito, 383/534 letti bene, 537 righe del settore
 MEPA candidati dopo pre-filtro: 9
 Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
-  AI: 2846 gia in cache, 58 da valutare
-  AI blocco 1/3 fatto (24s)
-  AI blocco 2/3 fatto (43s)
-  AI blocco 3/3 fatto (64s)
+  AI: 2904 gia in cache, 0 da valutare
 {
-  "eseguito": "2026-12-19T12:54:24.872857+00:00",
+  "eseguito": "2026-12-19T13:00:05.506070+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -72,13 +69,13 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
         "comuni": 13,
         "letti": 13
       },
-      "hypersicapp.net": {
-        "comuni": 10,
-        "letti": 10
-      },
       "asmenet.it": {
         "comuni": 10,
         "letti": 6
+      },
+      "hypersicapp.net": {
+        "comuni": 10,
+        "letti": 10
       },
       "halleyegov.it": {
         "comuni": 6,
@@ -120,10 +117,6 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
         "comuni": 1,
         "letti": 1
       },
-      "netminds.it": {
-        "comuni": 1,
-        "letti": 1
-      },
       "trasparenzapa.it": {
         "comuni": 1,
         "letti": 0
@@ -135,9 +128,13 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
       "app": {
         "comuni": 1,
         "letti": 1
+      },
+      "netminds.it": {
+        "comuni": 1,
+        "letti": 1
       }
     },
-    "secondi": 91
+    "secondi": 90
   },
   "opportunita_aperte": 16,
   "opportunita_per_fonte": {
@@ -165,5 +162,5 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
     "Puglia": 184
   },
   "ricerche_troncate": [],
-  "secondi": 301
+  "secondi": 242
 }

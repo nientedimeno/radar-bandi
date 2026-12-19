@@ -1,5 +1,5 @@
 {
-  "eseguito": "2026-12-19T12:54:24.872857+00:00",
+  "eseguito": "2026-12-19T13:00:05.506070+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -47,13 +47,13 @@
         "comuni": 13,
         "letti": 13
       },
-      "hypersicapp.net": {
-        "comuni": 10,
-        "letti": 10
-      },
       "asmenet.it": {
         "comuni": 10,
         "letti": 6
+      },
+      "hypersicapp.net": {
+        "comuni": 10,
+        "letti": 10
       },
       "halleyegov.it": {
         "comuni": 6,
@@ -95,10 +95,6 @@
         "comuni": 1,
         "letti": 1
       },
-      "netminds.it": {
-        "comuni": 1,
-        "letti": 1
-      },
       "trasparenzapa.it": {
         "comuni": 1,
         "letti": 0
@@ -110,9 +106,13 @@
       "app": {
         "comuni": 1,
         "letti": 1
+      },
+      "netminds.it": {
+        "comuni": 1,
+        "letti": 1
       }
     },
-    "secondi": 91
+    "secondi": 90
   },
   "opportunita_aperte": 16,
   "opportunita_per_fonte": {
@@ -200,5 +200,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 301
+  "secondi": 242
 }
