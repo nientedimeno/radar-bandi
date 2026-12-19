@@ -20,6 +20,20 @@ from radar import config, progresso
 from radar.censimento import UA, _famiglia, _scarica
 
 TEMPO_TOTALE = 15 * 60
+
+# Albi trovati a mano per i Comuni prioritari (il sito non li linka in modo riconoscibile)
+ALBO_MANUALI = {
+    "Salerno": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio",
+    "Forio": "https://asp.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=n201947",
+    "Nocera Inferiore": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_pretorio.php",
+    "Pomigliano D'Arco": "https://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+    "Agropoli": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+    "Torre Annunziata": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
+    "Mercato San Severino": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
+}
+# Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
+CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it"}
+_CAMPIONI_API = {}
 DATA = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b")
 BLOCCHI = re.compile(r"<(tr|li|article)\b[^>]*>(.*?)</\1>", re.I | re.S)
 HREF = re.compile(r'href\s*=\s*["\']([^"\'#]+)["\']', re.I)
@@ -74,6 +88,17 @@ def _ritocca(url):
     return url
 
 
+MESI = {"gen": 1, "feb": 2, "mar": 3, "apr": 4, "mag": 5, "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10,
+        "nov": 11, "dic": 12}
+DATA_IT = re.compile(r"\b(\d{1,2})\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?\s+(20\d{2})\b", re.I)
+
+
+def _date(testo):
+    out = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
+    out += ["%02d/%02d/%s" % (int(g), MESI[m.lower()[:3]], a) for g, m, a in DATA_IT.findall(testo)]
+    return out
+
+
 def _testo(html):
     t = re.sub(r"<(script|style)\b.*?</\1>", " ", html, flags=re.I | re.S)
     t = re.sub(r"<[^>]+>", " ", t)
@@ -93,11 +118,55 @@ def _righe(html, base):
         if not (25 <= len(testo) <= 1500):
             continue
         link = [urljoin(base, h.strip()) for h in HREF.findall(blocco)]
-        date = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
+        date = _date(testo)
         out.append({"testo": testo, "link": link[:3], "date": date})
+    if "maggiolialbopretorioportlet" in html:
+        out += _maggioli_righe(html, base)
     if len([r for r in out if r["date"]]) < 3:
         out += _schede(html, base)
     return out
+
+
+def _maggioli_righe(html, base):
+    out = []
+    for pezzo in re.split(r'class="list row-fluid"', html)[1:]:
+        pezzo = pezzo[:6000]
+        ogg = re.search(r"<dt>\s*Oggetto\s*</dt>\s*<dd>(.*?)</dd>", pezzo, re.S)
+        if not ogg:
+            continue
+        tipo = re.search(r"<dt>\s*Tipologia atto\s*</dt>\s*<dd>(.*?)</dd>", pezzo, re.S)
+        per = re.search(r"Da\s+(\d{2}/\d{2}/20\d{2})\s+A\s+(\d{2}/\d{2}/20\d{2})", _testo(pezzo))
+        link = re.search(r'href="(https?[^"]+documentoId[^"]+)"', _html.unescape(pezzo))
+        testo = _testo(ogg.group(1)) + (" [" + _testo(tipo.group(1)) + "]" if tipo else "")
+        out.append({"testo": testo[:1500], "link": [link.group(1)] if link else [base],
+                    "date": [per.group(1), per.group(2)] if per else []})
+    return out
+
+
+def _maggioli(S, finale, html):
+    """Albo Maggioli su Liferay: apro la voce 'Tutti gli atti in pubblicazione'."""
+    m = re.search(r"refreshDetails\('(\d+)','(\d+)','(\d+)'\);\"[^>]*>\s*Tutti gli atti in pubblicazione", html)
+    if not m:
+        return None
+    t, prof, voce = m.groups()
+    P = "_detailscontroller_WAR_maggiolialbopretorioportlet_"
+    u = (finale.split("?")[0] + "?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0"
+         f"&p_p_state=normal&p_p_mode=view&{P}targetId={t}&{P}profiloId={prof}&{P}menuItemId={voce}"
+         f"&{P}search=false&{P}advancedSearch=false&{P}delta=200")
+    stato, f2, h2 = _get(S, u)
+    righe = _maggioli_righe(h2, f2)
+    visti = {r["testo"] for r in righe}
+    for pag in range(2, 11):  # pagine successive dell'elenco
+        try:
+            _, _, h3 = _get(S, u + f"&{P}cur={pag}")
+        except Exception:  # noqa: BLE001
+            break
+        nuove = [r for r in _maggioli_righe(h3, f2) if r["testo"] not in visti]
+        if not nuove:
+            break
+        righe += nuove
+        visti.update(r["testo"] for r in nuove)
+    return stato, f2, righe
 
 
 CARD = re.compile(r'class="card-body[^"]*"', re.I)
@@ -115,7 +184,7 @@ def _schede(html, base):
         if not t:
             continue
         testo = _testo(pezzo)
-        date = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
+        date = _date(testo)
         if not date or not (20 <= len(testo) <= 1500):
             continue
         link = [urljoin(base, _html.unescape(t.group(1)))] if t.group(1) else []
@@ -171,6 +240,57 @@ def _urbi(S, url):
     return stato, pagina, righe
 
 
+# --- Publisys (portali Angular /sito/ con API kapi)
+def _publisys(S, url):
+    from datetime import date
+    p = urlparse(url)
+    origine = f"{p.scheme}://{p.netloc}"
+    kapi = origine + "/kapi/api/"
+    try:
+        _, _, env = _get(S, origine + "/sito/assets/env.js")
+        m = re.search(r'kapiUrl"\]\s*=\s*"([^"]+)"', env)
+        if m:
+            kapi = m.group(1)
+    except Exception:  # noqa: BLE001
+        pass
+    oggi = date.today().isoformat()
+    corpo = {"dataOption": "all", "papSearchCriteriaList": [
+        {"otherCriterias": [], "filterKey": "cntDataFinePubblicazione", "operation": "ge", "value": oggi},
+        {"otherCriterias": [], "filterKey": "cntDataInizioPubblicazione", "operation": "le", "value": oggi},
+        {"otherCriterias": [], "filterKey": "status", "operation": "in", "value": ["PUBBLICATO", "ANNULLATO", "CERTIFICATO"]},
+        {"otherCriterias": [{"otherCriterias": [], "dataOption": "ANY", "filterKey": "cntExternalStatus", "operation": "in",
+                             "value": ["PUBBLICATO", "ANNULLATO", "CERTIFICATO"]}],
+         "filterKey": "cntExternalStatus", "operation": "nu", "value": ""},
+        {"otherCriterias": [], "filterKey": "cntNumeroPap", "operation": "nn"},
+        {"otherCriterias": [], "filterKey": "cntAnnoNumeroPap", "operation": "nn"}]}
+    chiave = _host(kapi)
+    with _LOCK:
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+    with sem:
+        r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30),
+                   headers={"Accept": "application/json", "Referer": origine + "/sito/albo-pretorio"})
+    dati = r.json()
+    elementi = dati.get("content") if isinstance(dati, dict) else dati
+    righe = []
+
+    def iso2it(v):
+        v = str(v or "")[:10]
+        return f"{v[8:10]}/{v[5:7]}/{v[:4]}" if re.match(r"\d{4}-\d{2}-\d{2}", v) else None
+
+    for el in elementi or []:
+        if not isinstance(el, dict):
+            continue
+        testi = [str(v) for k, v in el.items() if isinstance(v, str) and re.search(r"oggetto|titolo|descr|natura", k, re.I)]
+        testo = " | ".join(dict.fromkeys(t.strip() for t in testi if t.strip()))
+        d1 = iso2it(el.get("cntDataInizioPubblicazione"))
+        d2 = iso2it(el.get("cntDataFinePubblicazione"))
+        if testo:
+            righe.append({"testo": _testo(testo)[:1500], "date": [d for d in (d1, d2) if d],
+                          "link": [f"{origine}/sito/albo-pretorio/dettaglio/{el.get('id')}"]})
+    campione = json.dumps((elementi or [None])[0], ensure_ascii=False)[:1500] if elementi else r.text[:500]
+    return r.status_code, origine + "/sito/albo-pretorio", righe, campione
+
+
 # --- JCityGov (trasparenza-valutazione-merito.it e simili): l'elenco sta in data-mainurl
 JCITY = re.compile(r'data-resource="Albo pretorio"[^>]*?data-mainurl="([^"]+)"', re.I | re.S)
 
@@ -197,7 +317,15 @@ def _jcity(S, finale, html):
 def _leggi_albo(S, url):
     if "urbi.it" in urlparse(url).netloc.lower() or "/urbi/progs/urp/" in url:
         return _urbi(S, url)
+    if urlparse(url).path.rstrip("/").endswith("/sito"):
+        stato, pagina, righe, campione = _publisys(S, url)
+        _CAMPIONI_API[url] = campione
+        return stato, pagina, righe
     stato, finale, html = _get(S, url)
+    if "maggiolialbopretorioportlet_refreshDetails" in html:
+        ris = _maggioli(S, finale, html)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
     if "jcitygov" in html[:200000] and "papca" in html:
         ris = _jcity(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
@@ -262,6 +390,16 @@ def leggi_comune(c):
              "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
     tentativi = list(dict.fromkeys(_ritocca(u) for u in (c.get("albo") or [])))[:3]
+    if c["comune"] in ALBO_MANUALI:
+        tentativi = [ALBO_MANUALI[c["comune"]]] + tentativi[:2]
+        esito["dominio"] = "indirizzo manuale"
+    elif (c.get("url_finale") or "").rstrip("/").endswith("/sito"):
+        tentativi = [c["url_finale"]]
+        esito["dominio"] = "publisys (/sito)"
+    if any(urlparse(u).netloc in CERTIFICATO_NON_VALIDO for u in tentativi):
+        import urllib3
+        urllib3.disable_warnings()
+        S.verify = False
     if not tentativi and c.get("url_finale"):
         # nessun albo linkato: leggo la pagina delle notizie/avvisi del sito (dove escono avvisi e manifestazioni)
         tentativi = _pagine_notizie(S, c["url_finale"])
@@ -280,6 +418,8 @@ def leggi_comune(c):
         if len(_con_date(r2)) > len(_con_date(righe)) or pagina is None:
             stato, pagina, righe = s2, p2, r2
             esito["albo"] = u
+            if u in _CAMPIONI_API:
+                esito["api_campione"] = _CAMPIONI_API[u]
         if len(_con_date(righe)) >= 3:
             break
     if pagina is None:
