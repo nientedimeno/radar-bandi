@@ -95,6 +95,31 @@ def _righe(html, base):
         link = [urljoin(base, h.strip()) for h in HREF.findall(blocco)]
         date = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
         out.append({"testo": testo, "link": link[:3], "date": date})
+    if len([r for r in out if r["date"]]) < 3:
+        out += _schede(html, base)
+    return out
+
+
+CARD = re.compile(r'class="card-body[^"]*"', re.I)
+CARD_TITOLO = re.compile(r'card-title[^>]*>\s*(?:<a[^>]*href="([^"]+)"[^>]*>)?(.*?)</', re.I | re.S)
+
+
+def _schede(html, base):
+    """Schede del modello 'Comuni Italia' (Designers Italia): categoria, data, titolo, descrizione."""
+    out = []
+    pezzi = CARD.split(html)
+    for pezzo in pezzi[1:]:
+        pezzo = pezzo.split(">", 1)[-1][:2500]
+        pezzo = pezzo[:pezzo.rfind("<")] if "<" in pezzo else pezzo
+        t = CARD_TITOLO.search(pezzo)
+        if not t:
+            continue
+        testo = _testo(pezzo)
+        date = ["%02d/%02d/%s" % (int(g), int(m), a) for g, m, a in DATA.findall(testo)]
+        if not date or not (20 <= len(testo) <= 1500):
+            continue
+        link = [urljoin(base, _html.unescape(t.group(1)))] if t.group(1) else []
+        out.append({"testo": testo, "link": link, "date": date})
     return out
 
 
@@ -208,6 +233,24 @@ def segnali(testo):
     return pos, escl
 
 
+NOTIZIE = re.compile(r"tutte le novit|^\s*avvisi\s*$|^\s*novit|^\s*notizie\s*$|bandi e avvisi|avvisi pubblici", re.I)
+
+
+def _pagine_notizie(S, home):
+    try:
+        _, finale, html = _get(S, home)
+    except Exception:  # noqa: BLE001
+        return []
+    trovati = []
+    for href, t in ANCORE.findall(html):
+        tt = _testo(t)
+        if NOTIZIE.search(tt) or "EGSCHTST6.HBL" in href:
+            u = urljoin(finale, _html.unescape(href.strip()))
+            if u.startswith("http") and urlparse(u).netloc == urlparse(finale).netloc:
+                trovati.append(u)
+    return list(dict.fromkeys(trovati))[:2] + [finale]
+
+
 PERCORSI = ["albo-pretorio", "albo-pretorio-online", "albo_pretorio", "albopretorio", "albo",
             "it/albo-pretorio", "pagina/albo-pretorio"]
 
@@ -220,9 +263,9 @@ def leggi_comune(c):
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
     tentativi = list(dict.fromkeys(_ritocca(u) for u in (c.get("albo") or [])))[:3]
     if not tentativi and c.get("url_finale"):
-        base = c["url_finale"].rstrip("/") + "/"
-        tentativi = [urljoin(base, p) for p in PERCORSI]
-        esito["dominio"] = "nessuno (percorsi standard)"
+        # nessun albo linkato: leggo la pagina delle notizie/avvisi del sito (dove escono avvisi e manifestazioni)
+        tentativi = _pagine_notizie(S, c["url_finale"])
+        esito["dominio"] = "notizie del sito"
     if not tentativi:
         esito["stato"] = "albo non trovato"
         return esito
