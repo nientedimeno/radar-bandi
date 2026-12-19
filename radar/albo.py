@@ -30,6 +30,8 @@ ALBO_MANUALI = {
     "Agropoli": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
     "Torre Annunziata": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
     "Mercato San Severino": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
+    "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
+    "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
 CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it"}
@@ -74,7 +76,13 @@ def _get(S, url):
                 ris = _scarica(S, url)
                 time.sleep(0.3)
                 return ris
-            except (requests.ConnectionError, requests.Timeout):
+            except requests.Timeout:
+                if tentativo:
+                    raise
+                # sito lento: secondo tentativo con piu pazienza
+                r = S.get(url, timeout=(15, 45))
+                return r.status_code, r.url, r.text[:600000]
+            except requests.ConnectionError:
                 if tentativo:
                     raise
         time.sleep(4)
@@ -83,8 +91,6 @@ def _get(S, url):
 def _ritocca(url):
     """Corregge gli indirizzi noti che portano a una pagina ponte."""
     url = _html.unescape(url)
-    if "redirect.html?F=MC09" in url:  # Halley e-gov: il ponte porta all'albo standard
-        return urljoin(url, "/mc/mc_p_ricerca.php")
     return url
 
 
@@ -156,9 +162,13 @@ def _maggioli(S, finale, html):
     stato, f2, h2 = _get(S, u)
     righe = _maggioli_righe(h2, f2)
     visti = {r["testo"] for r in righe}
-    for pag in range(2, 11):  # pagine successive dell'elenco
+    # l'elenco si allunga scorrendo: la stessa sessione chiede il blocco successivo
+    altro = re.search(r'uri:"([^"]+includedPage=true[^"]*)"', h2) or re.search(r'uri:"([^"]+includedPage=true[^"]*)"', html)
+    for _ in range(15):
+        if not altro:
+            break
         try:
-            _, _, h3 = _get(S, u + f"&{P}cur={pag}")
+            _, _, h3 = _get(S, altro.group(1).encode().decode("unicode_escape"))
         except Exception:  # noqa: BLE001
             break
         nuove = [r for r in _maggioli_righe(h3, f2) if r["testo"] not in visti]
@@ -266,11 +276,14 @@ def _publisys(S, url):
     chiave = _host(kapi)
     with _LOCK:
         sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+    intest = {"Accept": "application/json", "Referer": origine + "/sito/albo-pretorio"}
     with sem:
-        r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30),
-                   headers={"Accept": "application/json", "Referer": origine + "/sito/albo-pretorio"})
+        r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30), headers=intest)
+        if r.status_code >= 400:  # alcune installazioni non accettano il filtro sullo stato esterno
+            corpo["papSearchCriteriaList"] = corpo["papSearchCriteriaList"][:3]
+            r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30), headers=intest)
     dati = r.json()
-    elementi = dati.get("content") if isinstance(dati, dict) else dati
+    elementi = (dati.get("results") or dati.get("content")) if isinstance(dati, dict) else dati
     righe = []
 
     def iso2it(v):
@@ -287,8 +300,52 @@ def _publisys(S, url):
         if testo:
             righe.append({"testo": _testo(testo)[:1500], "date": [d for d in (d1, d2) if d],
                           "link": [f"{origine}/sito/albo-pretorio/dettaglio/{el.get('id')}"]})
-    campione = json.dumps((elementi or [None])[0], ensure_ascii=False)[:1500] if elementi else r.text[:500]
+    campione = json.dumps((elementi or [None])[0], ensure_ascii=False)[:4000] if elementi else r.text[:500]
     return r.status_code, origine + "/sito/albo-pretorio", righe, campione
+
+
+# --- Halley e-gov (*.halleyegov.it e portali EG0): il ponte redirect.html fa una POST
+def _halley_egov(S, url):
+    p = urlparse(url)
+    funz = (parse_qs(p.query).get("F") or ["MC09"])[0]
+    dest = f"{p.scheme}://{p.netloc}/EG0/EGHOMEPAGE.HBL"
+    chiave = _host(dest)
+    with _LOCK:
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+    with sem:
+        r = S.post(dest, data={"F": funz, "ss": "1", "freeze": "1"}, timeout=(8, 30))
+    righe = _righe(r.text, r.url)
+    if len(_con_date(righe)) < 3:  # pagina d'ingresso: seguo i link verso l'elenco
+        for href, t in ANCORE.findall(r.text)[:200]:
+            if SEGUI.search(_testo(t)) or SEGUI.search(href):
+                try:
+                    _, f2, h2 = _get(S, urljoin(r.url, _html.unescape(href)))
+                except Exception:  # noqa: BLE001
+                    continue
+                r2 = _righe(h2, f2)
+                if len(_con_date(r2)) > len(_con_date(righe)):
+                    righe = r2
+                if len(_con_date(righe)) >= 3:
+                    break
+    return r.status_code, r.url, righe
+
+
+# --- Plone / io-Comune (siti con ++api++): elenco via API REST
+def _plone(S, url):
+    p = urlparse(url)
+    percorso = p.path.rstrip("/")
+    api = f"{p.scheme}://{p.netloc}/++api++{percorso}/@search?sort_on=effective&sort_order=descending&b_size=60" \
+          "&metadata_fields=effective&metadata_fields=Description"
+    r = S.get(api, headers={"Accept": "application/json"}, timeout=(8, 30))
+    righe = []
+    for el in (r.json().get("items") or []):
+        eff = str(el.get("effective") or "")[:10]
+        data = f"{eff[8:10]}/{eff[5:7]}/{eff[:4]}" if re.match(r"\d{4}-\d{2}-\d{2}", eff) else None
+        testo = (el.get("title") or "") + (" — " + el["description"] if el.get("description") else "")
+        if testo.strip():
+            righe.append({"testo": _testo(testo)[:1500], "date": [data] if data else [],
+                          "link": [str(el.get("@id", "")).replace("/++api++", "")]})
+    return r.status_code, url, righe
 
 
 # --- JCityGov (trasparenza-valutazione-merito.it e simili): l'elenco sta in data-mainurl
@@ -321,7 +378,13 @@ def _leggi_albo(S, url):
         stato, pagina, righe, campione = _publisys(S, url)
         _CAMPIONI_API[url] = campione
         return stato, pagina, righe
+    if "redirect.html?F=" in url:
+        return _halley_egov(S, url)
     stato, finale, html = _get(S, url)
+    if "++api++" in html[:300000]:
+        ris = _plone(S, finale)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
     if "maggiolialbopretorioportlet_refreshDetails" in html:
         ris = _maggioli(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
@@ -376,7 +439,11 @@ def _pagine_notizie(S, home):
             u = urljoin(finale, _html.unescape(href.strip()))
             if u.startswith("http") and urlparse(u).netloc == urlparse(finale).netloc:
                 trovati.append(u)
-    return list(dict.fromkeys(trovati))[:2] + [finale]
+    extra = []
+    if "/EG0/" in html:  # portale Halley e-gov: l'albo si apre col ponte F=MC09
+        o = urlparse(finale)
+        extra = [f"{o.scheme}://{o.netloc}/redirect.html?F=MC09"]
+    return extra + list(dict.fromkeys(trovati))[:2] + [finale]
 
 
 PERCORSI = ["albo-pretorio", "albo-pretorio-online", "albo_pretorio", "albopretorio", "albo",
