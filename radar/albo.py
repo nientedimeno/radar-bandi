@@ -32,6 +32,7 @@ ALBO_MANUALI = {
     "Mercato San Severino": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
     "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
     "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
+    "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
 CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it"}
@@ -151,7 +152,7 @@ def _maggioli_righe(html, base):
 
 def _maggioli(S, finale, html):
     """Albo Maggioli su Liferay: apro la voce 'Tutti gli atti in pubblicazione'."""
-    m = re.search(r"refreshDetails\('(\d+)','(\d+)','(\d+)'\);\"[^>]*>\s*Tutti gli atti in pubblicazione", html)
+    m = re.search(r"refreshDetails\('(\d+)','(\d+)','(\d+)'\);\"[^>]*>\s*(?:Tutti gli atti in pubblicazione|Lista completa)", html)
     if not m:
         return None
     t, prof, voce = m.groups()
@@ -284,6 +285,16 @@ def _publisys(S, url):
             r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30), headers=intest)
     dati = r.json()
     elementi = (dati.get("results") or dati.get("content")) if isinstance(dati, dict) else dati
+    pagina = 1
+    while elementi and len(elementi) == 300 * pagina and pagina < 4:  # altre pagine
+        with sem:
+            r2 = S.post(kapi + f"pap/filter?page={pagina}&size=300", json=corpo, timeout=(8, 30), headers=intest)
+        d2 = r2.json()
+        altri = (d2.get("results") or d2.get("content")) if isinstance(d2, dict) else d2
+        if not altri:
+            break
+        elementi = elementi + altri
+        pagina += 1
     righe = []
 
     def iso2it(v):
@@ -293,7 +304,7 @@ def _publisys(S, url):
     for el in elementi or []:
         if not isinstance(el, dict):
             continue
-        testi = [str(v) for k, v in el.items() if isinstance(v, str) and re.search(r"oggetto|titolo|descr|natura", k, re.I)]
+        testi = [str(v) for k, v in el.items() if isinstance(v, str) and re.search(r"oggetto|titolo|title|descr|natura", k, re.I) and not re.search(r"login|autore|responsabile", k, re.I)]
         testo = " | ".join(dict.fromkeys(t.strip() for t in testi if t.strip()))
         d1 = iso2it(el.get("cntDataInizioPubblicazione"))
         d2 = iso2it(el.get("cntDataFinePubblicazione"))
@@ -302,6 +313,28 @@ def _publisys(S, url):
                           "link": [f"{origine}/sito/albo-pretorio/dettaglio/{el.get('id')}"]})
     campione = json.dumps((elementi or [None])[0], ensure_ascii=False)[:4000] if elementi else r.text[:500]
     return r.status_code, origine + "/sito/albo-pretorio", righe, campione
+
+
+# --- ISWEB (siti con /news.json.php): avvisi e notizie via JSON
+def _isweb(S, finale, html):
+    o = urlparse(finale)
+    q = "&tipologia=avvisi" if "avvisi" in finale.lower() else ""
+    r = S.get(f"{o.scheme}://{o.netloc}/news.json.php?page=1{q}&notizieScadute=0&limit=60",
+              headers={"Accept": "application/json"}, timeout=(8, 30))
+    righe = []
+    for el in (r.json().get("notizie") or []):
+        if not isinstance(el, dict):
+            continue
+        testi = [str(v) for k, v in el.items() if isinstance(v, str) and re.search(r"titol|title|oggetto|sottotit|abstract|descr", k, re.I)]
+        date = []
+        for k, v in el.items():
+            if isinstance(v, str) and re.search(r"data|date", k, re.I):
+                m = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
+                date += [f"{m.group(3)}/{m.group(2)}/{m.group(1)}"] if m else _date(v)
+        link = [urljoin(finale, str(el[k])) for k in el if re.search(r"url|link", k, re.I) and isinstance(el[k], str)][:1]
+        if testi:
+            righe.append({"testo": _testo(" | ".join(dict.fromkeys(testi)))[:1500], "date": date[:2], "link": link})
+    return r.status_code, finale, righe
 
 
 # --- Halley e-gov (*.halleyegov.it e portali EG0): il ponte redirect.html fa una POST
@@ -389,6 +422,19 @@ def _leggi_albo(S, url):
         ris = _maggioli(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
             return ris
+    if "news.json.php" in html:
+        ris = _isweb(S, finale, html)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
+    if "tabella_albo[page]" in html:  # Soluzionipa openweb: pagine dell'elenco
+        righe = _righe(html, finale)
+        for href in list(dict.fromkeys(re.findall(r'href="([^"]*tabella_albo\[page\]=\d+[^"]*)"', html)))[:14]:
+            try:
+                _, f3, h3 = _get(S, urljoin(finale, _html.unescape(href)))
+                righe += _righe(h3, f3)
+            except Exception:  # noqa: BLE001
+                break
+        return stato, finale, righe
     if "jcitygov" in html[:200000] and "papca" in html:
         ris = _jcity(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
