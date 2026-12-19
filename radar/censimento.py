@@ -24,7 +24,7 @@ FIRME = {
     "maggioli_portaleappalti": ["portaleappalti"],
     "jcitygov": ["jcitygov"],
     "gazzetta_amministrativa": ["gazzettaamministrativa"],
-    "traspare": ["traspare"],
+    "traspare": ["traspare.com", "traspare.it"],
     "asmel": ["asmecomm", "asmel"],
     "saga": ["sagasrl", "saga.it"],
     "civilia": ["civilia"],
@@ -144,6 +144,16 @@ def _scarica(S, url):
     return r.status_code, r.url, dati.decode(cod, "replace")
 
 
+RIMANDO = re.compile(r'http-equiv=["\']?refresh["\']?[^>]*content=["\'][^"\']*url=([^"\'>]+)'
+                     r'|(?:window\.|document\.)?location(?:\.href)?\s*=\s*["\']([^"\']+)["\']', re.I)
+ALBO_NO = re.compile(r"fornitor|associazion|sindac|scrutator|president|volontar|professionist|avvocat|"
+                     r"operatori economici|albo d.?oro|giudici popolari|imprese|beneficiar", re.I)
+
+
+def _testo_breve(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", html, flags=re.I | re.S))).strip()
+
+
 def analizza(c):
     S = requests.Session()
     S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
@@ -166,17 +176,30 @@ def analizza(c):
     c = {k: v for k, v in c.items() if k != "candidati"}
     if stato is None:
         return {**c, "stato": "irraggiungibile", "errore": errore}
+    # molte home dei Comuni sono solo un rimando (meta refresh o location in JavaScript)
+    for _ in range(2):
+        m = RIMANDO.search(html[:5000])
+        if not m or len(_testo_breve(html)) > 400:
+            break
+        try:
+            s2, f2, h2 = _scarica(S, urljoin(finale, (m.group(1) or m.group(2)).strip()))
+        except Exception:  # noqa: BLE001
+            break
+        if s2 != 200:
+            break
+        stato, finale, html = s2, f2, h2
     low = html.lower()
     software = [k for k, firme in FIRME.items() if any(f in low for f in firme)]
     albo, gare = [], []
     for href, testo in ANCORE.findall(html):
         t = re.sub(r"<[^>]+>", " ", testo).lower()
         h = href.lower()
-        if "albo" in t or "albo" in h:
+        if ("albo" in t or "albo" in h) and not ALBO_NO.search(t):
             albo.append(urljoin(finale, href.strip()))
         if re.search(r"bandi|gare|avvisi", t):
             gare.append(urljoin(finale, href.strip()))
-    albo = list(dict.fromkeys(albo))[:5]
+    albo = sorted(dict.fromkeys(a for a in albo if not ALBO_NO.search(a)),
+                  key=lambda a: 0 if re.search(r"pretori|albo.?on.?line|mc_p_ricerca|albo_pretorio", a, re.I) else 1)[:5]
     gare = list(dict.fromkeys(gare))[:5]
     return {**c, "stato": stato, "url_finale": finale, "software": software,
             "albo": albo, "albo_dominio": urlparse(albo[0]).netloc if albo else None, "gare": gare}

@@ -146,10 +146,37 @@ def _urbi(S, url):
     return stato, pagina, righe
 
 
+# --- JCityGov (trasparenza-valutazione-merito.it e simili): l'elenco sta in data-mainurl
+JCITY = re.compile(r'data-resource="Albo pretorio"[^>]*?data-mainurl="([^"]+)"', re.I | re.S)
+
+
+def _jcity(S, finale, html):
+    m = JCITY.search(html)
+    if not m:
+        m = re.search(r'data-mainurl="(/web/[^"]*papca[^"]*)"', html)
+    if not m:
+        return None
+    u = urljoin(finale, _html.unescape(m.group(1)))
+    stato, f2, h2 = _get(S, u)
+    righe = _righe(h2, f2)
+    # pagine successive dell'elenco, se ci sono
+    for href in list(dict.fromkeys(re.findall(r'href="([^"]*(?:cur|delta|page)=\d+[^"]*)"', h2)))[:4]:
+        try:
+            _, f3, h3 = _get(S, urljoin(f2, _html.unescape(href)))
+            righe += _righe(h3, f3)
+        except Exception:  # noqa: BLE001
+            break
+    return stato, f2, righe
+
+
 def _leggi_albo(S, url):
     if "urbi.it" in urlparse(url).netloc.lower():
         return _urbi(S, url)
     stato, finale, html = _get(S, url)
+    if "jcitygov" in html[:200000] and "papca" in html:
+        ris = _jcity(S, finale, html)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
     righe = _righe(html, finale)
     pagina = finale
     if len(_con_date(righe)) < 3:
