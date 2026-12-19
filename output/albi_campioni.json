@@ -232,6 +232,28 @@
   ]
  },
  {
+  "comune": "Calitri",
+  "dominio": "halley.it",
+  "pagina": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
+  "albo": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Calitri Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://asmez.halley.it/c064015/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://asmez.halley.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://asmez.halley.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Alife",
   "dominio": "nessuno (percorsi standard)",
   "pagina": "https://www.comune.alife.ce.it/albo-pretorio",
@@ -239,42 +261,6 @@
   "testo": "404 Not Found Not Found The requested URL was not found on this server.",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Airola",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.airola.bn.it/sito/albo-pretorio",
-  "albo": "https://www.comune.airola.bn.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Afragola",
-  "dominio": "nessuno (percorsi standard)",
-  "pagina": "https://www.comune.afragola.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.afragola.na.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
   "iframe": []
  },
  {
@@ -296,26 +282,40 @@
   "iframe": []
  },
  {
-  "comune": "Calitri",
-  "dominio": "halley.it",
-  "pagina": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
-  "albo": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Calitri Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://asmez.halley.it/c064015/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
+  "comune": "Airola",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.airola.bn.it/sito/albo-pretorio",
+  "albo": "https://www.comune.airola.bn.it/sito/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
   "script": [
-   "http://asmez.halley.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://asmez.halley.it/dx/common_lib/dhx/dxgridev.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
+ },
+ {
+  "comune": "Avellino",
+  "dominio": "nessuno (percorsi standard)",
+  "pagina": "https://www.comune.avellino.it/sito/albo-pretorio",
+  "albo": "https://www.comune.avellino.it/sito/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Agropoli",
@@ -837,16 +837,6 @@
   "iframe": []
  },
  {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: luogosano.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Laurito",
   "dominio": "asmenet.it",
   "pagina": "http://albolaurito.asmenet.it/",
@@ -981,11 +971,11 @@
   "iframe": []
  },
  {
-  "comune": "Mariglianella",
+  "comune": "Luogosano",
   "dominio": "halleyegov.it",
-  "pagina": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: mariglianella.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: luogosano.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
   "link": [],
   "script": [],
   "iframe": []
@@ -1098,6 +1088,16 @@
    "js/date.js",
    "js/fdue01.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Mariglianella",
+  "dominio": "halleyegov.it",
+  "pagina": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
+  "albo": "https://mariglianella.halleyegov.it/mc/mc_p_ricerca.php",
+  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: mariglianella.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1282,27 +1282,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -1565,7 +1565,7 @@
   "dominio": "publisys.it",
   "pagina": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
   "albo": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
-  "testo": "www.comunedisparanise.it - Albo Pretorio dal 28 Febbraio 2024 Questo sito web utilizza i cookie. Se si continua a navigare il sito, si suppone di dare il consenso a lla modalita' di utilizzo dei cookie sul questo sito web. Leggi privacy sui cookies ed altro Chiudi Leggi Login Registrazione Calendario Avcp Albo pretorio dal 28 Febbraio 2024 Archivio provvedimenti dal 28 Febbraio 2024 Albo Pretorio dal 3 marzo 2020 Amministrazione Trasparente Amministrazione Trasparente dal 19/06/2024 Nuovo sito Istituzionale del Comune di Sparanise Facebook Twitter Feed www.comunedisparanise.it Comune Organi istituzionali Sindaco Giunta Consiglio Convocazioni Consiglio Onoreficenze Statuto Regolamenti Albo Associazioni Struttura organizzativa Servizi e Uffici Servizio urbanistica Servizio C9 Servizio ecologia Servizio lavori pubblici Servizio di polizia municipale Servizio di Segreteria Info turismo Storia e Cultura Informazioni Generali Comunicazioni e trasporti Madonna del Torello Festa patronale di San Vitaliano Martiri 22 Ottobre Madonna del Carmelo Padre Giovanni Semeria Manifestazione Passione di Cristo Foto News Ambiente Aria Acqua Raccolta Differenziata Avvisi ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021 Bandi e Gare Ordinanze Suap Delibere Adottate Regolamenti comunali Recenti PROTEZIONE CIVILE Servizi Contatto Cittadino Area Download Informa Forum Link istituzionali Biblioteca Meteo sul comune Notizie dal mondo Cerca... AVVISI AVVISO CONSEGNA BANCO ALIMENTARE MESE DI OTTOBRE 2025 16 Ott 2025 by Antonio Martiello Avviso di convocazione ordinaria della seduta del Consiglio Comunale 23 Set 2025 by Antonio Martiello AVVISO CONSEGNA BANCO ALIMENTARE. MESE SETTEMBRE 2025 12 Set 2025 by Antonio Martiello TUTTI GLI AVVISI ELEZIONI COMUNALI - 17 E 18 NOVEMBRE 2024 ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI 21 Nov 2024 by Roberto Zanna ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI TUTTO ELEZIONI Stampa Email Albo Pretorio dal 28 Febbraio 2024 Visite: 124962 Vai a Albo Pretorio dal 28 Febbraio 2024 Nuovo link all' albo pretorio dal 28 Febbraio 2024 È attivo il nuovo link all'albo pretorio a partire dal 28 Febbraio per la consultazione. https://sparanise.publisys.it/sito/albo-pretorio Albo Pretorio SUEDI SUEDI 14 Gen 2022 Pagamenti Online Pagamenti Online al Comune di Sparanise E' attivo il link al paga",
+  "testo": "www.comunedisparanise.it - Albo Pretorio dal 28 Febbraio 2024 Questo sito web utilizza i cookie. Se si continua a navigare il sito, si suppone di dare il consenso a lla modalita' di utilizzo dei cookie sul questo sito web. Leggi privacy sui cookies ed altro Chiudi Leggi Login Registrazione Calendario Avcp Albo pretorio dal 28 Febbraio 2024 Archivio provvedimenti dal 28 Febbraio 2024 Albo Pretorio dal 3 marzo 2020 Amministrazione Trasparente Amministrazione Trasparente dal 19/06/2024 Nuovo sito Istituzionale del Comune di Sparanise Facebook Twitter Feed www.comunedisparanise.it Comune Organi istituzionali Sindaco Giunta Consiglio Convocazioni Consiglio Onoreficenze Statuto Regolamenti Albo Associazioni Struttura organizzativa Servizi e Uffici Servizio urbanistica Servizio C9 Servizio ecologia Servizio lavori pubblici Servizio di polizia municipale Servizio di Segreteria Info turismo Storia e Cultura Informazioni Generali Comunicazioni e trasporti Madonna del Torello Festa patronale di San Vitaliano Martiri 22 Ottobre Madonna del Carmelo Padre Giovanni Semeria Manifestazione Passione di Cristo Foto News Ambiente Aria Acqua Raccolta Differenziata Avvisi ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021 Bandi e Gare Ordinanze Suap Delibere Adottate Regolamenti comunali Recenti PROTEZIONE CIVILE Servizi Contatto Cittadino Area Download Informa Forum Link istituzionali Biblioteca Meteo sul comune Notizie dal mondo Cerca... AVVISI AVVISO CONSEGNA BANCO ALIMENTARE MESE DI OTTOBRE 2025 16 Ott 2025 by Antonio Martiello Avviso di convocazione ordinaria della seduta del Consiglio Comunale 23 Set 2025 by Antonio Martiello AVVISO CONSEGNA BANCO ALIMENTARE. MESE SETTEMBRE 2025 12 Set 2025 by Antonio Martiello TUTTI GLI AVVISI ELEZIONI COMUNALI - 17 E 18 NOVEMBRE 2024 ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI 21 Nov 2024 by Roberto Zanna ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI TUTTO ELEZIONI Stampa Email Albo Pretorio dal 28 Febbraio 2024 Visite: 124966 Vai a Albo Pretorio dal 28 Febbraio 2024 Nuovo link all' albo pretorio dal 28 Febbraio 2024 È attivo il nuovo link all'albo pretorio a partire dal 28 Febbraio per la consultazione. https://sparanise.publisys.it/sito/albo-pretorio Albo Pretorio SUEDI SUEDI 14 Gen 2022 Pagamenti Online Pagamenti Online al Comune di Sparanise E' attivo il link al paga",
   "link": [
    [
     "http://windows.microsoft.com/en-US/internet-explorer/products/ie/home?ocid=ie6_countdown_bannercode",

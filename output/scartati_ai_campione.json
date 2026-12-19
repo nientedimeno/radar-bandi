@@ -299,6 +299,73 @@
   }
  },
  {
+  "id": "albo-be4fd9f3f5f76b6b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "NATALE INSIEME 2026 NOLEGGIO LUMINARIE NATALIZIE. INCREMENTO DEL SERVIZIO NEI LIMITI DEL QUINTO D'OBBLIGO AI SENSI DELL'ART. 120, COMMA 9, DEL D.LGS. N. 36/2023 E IMPEGNO DI SPESA (DETERMINE/2026/804/18-12-2026)(PROVVEDITORATO - 362) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Centola",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Centola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "opportunita": false,
+   "motivo": "Solo noleggio luminarie natalizie, senza eventi o animazione nello stesso affidamento."
+  }
+ },
+ {
+  "id": "albo-ff3bc052d4a7783d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002368 APPROVAZIONE ELENCO BENEFICIARI DELL’INTERVENTO “CAMPO NATALIZIO – ANNO 2026” - AZIONE A) RICADENTE NEL PROGETTO “NESSUNO ESCLUSO – 2ª EDIZIONE”, PRESENTATO AI SENSI DELL'AVVISO PUBBLICO REGIONALE “WELFARE CAMPANIA”, A VALERE SUL PR CAMPANIA FSE + 2021/2027 Determine nr.1710 del 18/12/2026 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Montesarchio",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Montesarchio"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_dettagli.php?id=19905",
+  "link_anac": null,
+  "albo": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Campo natalizio di welfare per beneficiari, servizio socio-educativo non pertinente"
+  }
+ },
+ {
   "id": "albo-1baee5aab0b79b1b",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -367,73 +434,6 @@
   }
  },
  {
-  "id": "albo-be4fd9f3f5f76b6b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "NATALE INSIEME 2026 NOLEGGIO LUMINARIE NATALIZIE. INCREMENTO DEL SERVIZIO NEI LIMITI DEL QUINTO D'OBBLIGO AI SENSI DELL'ART. 120, COMMA 9, DEL D.LGS. N. 36/2023 E IMPEGNO DI SPESA (DETERMINE/2026/804/18-12-2026)(PROVVEDITORATO - 362) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Centola",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Centola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 12,
-   "opportunita": false,
-   "motivo": "Solo noleggio luminarie natalizie, senza eventi o animazione nello stesso affidamento."
-  }
- },
- {
-  "id": "albo-ff3bc052d4a7783d",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002368 APPROVAZIONE ELENCO BENEFICIARI DELL’INTERVENTO “CAMPO NATALIZIO – ANNO 2026” - AZIONE A) RICADENTE NEL PROGETTO “NESSUNO ESCLUSO – 2ª EDIZIONE”, PRESENTATO AI SENSI DELL'AVVISO PUBBLICO REGIONALE “WELFARE CAMPANIA”, A VALERE SUL PR CAMPANIA FSE + 2021/2027 Determine nr.1710 del 18/12/2026 18/12/2026 02/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Montesarchio",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Montesarchio"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_dettagli.php?id=19905",
-  "link_anac": null,
-  "albo": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Campo natalizio di welfare per beneficiari, servizio socio-educativo non pertinente"
-  }
- },
- {
   "id": "albo-25cdff020a6b6fe9",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -449,7 +449,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890236?p_auth=xE4zcCEc&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890236?p_auth=2ZdBzMQ0&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -483,7 +483,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889566?p_auth=xE4zcCEc&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889566?p_auth=2ZdBzMQ0&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -634,40 +634,6 @@
   }
  },
  {
-  "id": "albo-1736037c36e703b1",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/821 ATTI AMMINISTRATIVI / DETERMINAZIONI DECISIONE A CONTRARRE ED AFFIDAMENTO DIRETTO CON IMPEGNO DI SPESA AI SENSI DEL D.LGS 36/2023 ART. 50 LETT. B, PER L'AMPLIAMENTO DEL SERVIZIO DI ALLESTIMENTO LUMINARIE IN PIAZZA DEL SOLE IN OCCASIONE DELLE FESTIVITA' NATALIZIE 18/12/2026 02/01/2027 3",
-  "descrizione": "",
-  "ente": "Comune di Santo Stefano del Sole",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Santo Stefano del Sole"
-  ],
-  "lotti": [],
-  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5888161?p_auth=eVckjJ9U&p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/25072",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Solo ampliamento allestimento luminarie, senza eventi o animazione"
-  }
- },
- {
   "id": "albo-bd7052c36278d413",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -698,6 +664,40 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Contributo a progetto solidale, contenuto non riconducibile a eventi"
+  }
+ },
+ {
+  "id": "albo-1736037c36e703b1",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/821 ATTI AMMINISTRATIVI / DETERMINAZIONI DECISIONE A CONTRARRE ED AFFIDAMENTO DIRETTO CON IMPEGNO DI SPESA AI SENSI DEL D.LGS 36/2023 ART. 50 LETT. B, PER L'AMPLIAMENTO DEL SERVIZIO DI ALLESTIMENTO LUMINARIE IN PIAZZA DEL SOLE IN OCCASIONE DELLE FESTIVITA' NATALIZIE 18/12/2026 02/01/2027 3",
+  "descrizione": "",
+  "ente": "Comune di Santo Stefano del Sole",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Santo Stefano del Sole"
+  ],
+  "lotti": [],
+  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5888161?p_auth=joaIGuou&p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/25072",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Solo ampliamento allestimento luminarie, senza eventi o animazione"
   }
  },
  {
@@ -900,39 +900,6 @@
   }
  },
  {
-  "id": "albo-75b2138164eefe43",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "FESTIVITA' NATALIZIE 2026: PROVVEDIMENTI (DETERMINA/2026/1815/18-12-2026) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Piedimonte Matese",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Piedimonte Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Determina generica sulle festivita natalizie, attivita non specificata; verificare."
-  }
- },
- {
   "id": "albo-d140776b3ce2d762",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -963,6 +930,39 @@
    "punteggio": 20,
    "opportunita": false,
    "motivo": "Atto di indirizzo e presa d'atto di contributo 5x1000, senza attivita specifica."
+  }
+ },
+ {
+  "id": "albo-75b2138164eefe43",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "FESTIVITA' NATALIZIE 2026: PROVVEDIMENTI (DETERMINA/2026/1815/18-12-2026) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Piedimonte Matese",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piedimonte Matese"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Determina generica sulle festivita natalizie, attivita non specificata; verificare."
   }
  },
  {
@@ -1299,39 +1299,6 @@
   }
  },
  {
-  "id": "albo-7773c17b208f544e",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 658 Mittente UFFICIO AMMINISTRATIVO Tipo DETERMINA Oggetto ACQUISTO GIOCHI PER ATTIVITA' LUDICO RICREATIVE DURANTE LE FESTIVITA' NATALIZIE 2026. IMPEGNO DI SPESA Numero atto 244 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027 Documento Allegati 0 Numero pubblicazione 658 Mittente UFFICIO AMMINISTRATIVO Tipo Determina Oggetto ACQUISTO GIOCHI PER ATTIVITA' LUDICO RICREATIVE DURANTE LE FESTIVITA' NATALIZIE 2026. IMPEGNO DI SPESA Numero atto 244 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Formicola",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Formicola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.halleyweb.com/c061035/mc/mc_p_dettaglio.php?id_pubbl=3827",
-  "link_anac": null,
-  "albo": "https://www.halleyweb.com/c061035/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 12,
-   "opportunita": false,
-   "motivo": "Acquisto di giochi per attività ludico-ricreative, fornitura non legata a eventi."
-  }
- },
- {
   "id": "albo-557a8e63bb340539",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1363,6 +1330,39 @@
    "punteggio": 12,
    "opportunita": false,
    "motivo": "Aggiudicazione fornitura di doni natalizi per scuole, bene non legato a eventi."
+  }
+ },
+ {
+  "id": "albo-7773c17b208f544e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 658 Mittente UFFICIO AMMINISTRATIVO Tipo DETERMINA Oggetto ACQUISTO GIOCHI PER ATTIVITA' LUDICO RICREATIVE DURANTE LE FESTIVITA' NATALIZIE 2026. IMPEGNO DI SPESA Numero atto 244 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027 Documento Allegati 0 Numero pubblicazione 658 Mittente UFFICIO AMMINISTRATIVO Tipo Determina Oggetto ACQUISTO GIOCHI PER ATTIVITA' LUDICO RICREATIVE DURANTE LE FESTIVITA' NATALIZIE 2026. IMPEGNO DI SPESA Numero atto 244 Data atto 17/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Formicola",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Formicola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.halleyweb.com/c061035/mc/mc_p_dettaglio.php?id_pubbl=3827",
+  "link_anac": null,
+  "albo": "https://www.halleyweb.com/c061035/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 12,
+   "opportunita": false,
+   "motivo": "Acquisto di giochi per attività ludico-ricreative, fornitura non legata a eventi."
   }
  },
  {
@@ -1732,6 +1732,39 @@
   }
  },
  {
+  "id": "albo-2241cfdcaa13716e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "MIGLIORAMENTO, POTENZIAMENTO ED IMPLEMENTAZIONE DELL'IMPIANTO DI PUBBLICA ILLUMINAZIONE A SICUREZZA PASSIVA DI VIA INCALDANA E DELLA VIABILITÀ CONFLUENTE – LOTTO N. 4 (CLINICA SAN PIO – INTERSEZIONE VIA DOMIZIANA) – CUP D55I25000220005 – CIG B9CF88A64D. APPROVAZIONE DELLO STATO FINALE DEI LAVORI E LIQUIDAZIONE DEL CERTIFICATO DI PAGAMENTO N. 1 (RATA UNICA) IN FAVORE DELL'IMPRESA NATALE APPALTI S.R.L.S. (DETERMINA/2026/1765/15-12-2026)(AREA III - LAVORI PUBBLICI, MANUTENZIONE, PATRIMONIO E DEMANIO - 527) [Determinazioni]",
+  "descrizione": "",
+  "ente": "Comune di Mondragone",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Mondragone"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Lavori di pubblica illuminazione e viabilita"
+  }
+ },
+ {
   "id": "albo-3fd29c14152c3f99",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1865,6 +1898,39 @@
   }
  },
  {
+  "id": "albo-53d1d891ad4e4b80",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "NATALE A FALCIANO 2026 - PROVVEDIMENTI (DETERMINA/2026/719/16-12-2026)(AREA AFFARI GENERALI - 258) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Falciano del Massico",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Falciano del Massico"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 30,
+   "opportunita": false,
+   "motivo": "Provvedimenti generici Natale 2026 senza attivita specificate; verificare."
+  }
+ },
+ {
   "id": "albo-a50c7993238002db",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1962,72 +2028,6 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Sola fornitura di grafica e stampa tipografica, senza componente di evento"
-  }
- },
- {
-  "id": "albo-2241cfdcaa13716e",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "MIGLIORAMENTO, POTENZIAMENTO ED IMPLEMENTAZIONE DELL'IMPIANTO DI PUBBLICA ILLUMINAZIONE A SICUREZZA PASSIVA DI VIA INCALDANA E DELLA VIABILITÀ CONFLUENTE – LOTTO N. 4 (CLINICA SAN PIO – INTERSEZIONE VIA DOMIZIANA) – CUP D55I25000220005 – CIG B9CF88A64D. APPROVAZIONE DELLO STATO FINALE DEI LAVORI E LIQUIDAZIONE DEL CERTIFICATO DI PAGAMENTO N. 1 (RATA UNICA) IN FAVORE DELL'IMPRESA NATALE APPALTI S.R.L.S. (DETERMINA/2026/1765/15-12-2026)(AREA III - LAVORI PUBBLICI, MANUTENZIONE, PATRIMONIO E DEMANIO - 527) [Determinazioni]",
-  "descrizione": "",
-  "ente": "Comune di Mondragone",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Mondragone"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Lavori di pubblica illuminazione e viabilita"
-  }
- },
- {
-  "id": "albo-53d1d891ad4e4b80",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "NATALE A FALCIANO 2026 - PROVVEDIMENTI (DETERMINA/2026/719/16-12-2026)(AREA AFFARI GENERALI - 258) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Falciano del Massico",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Falciano del Massico"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 30,
-   "opportunita": false,
-   "motivo": "Provvedimenti generici Natale 2026 senza attivita specificate; verificare."
   }
  },
  {
@@ -2163,7 +2163,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;9ErKsO0swX5&lowbar;oiS&lowbar;uBQw92FRwkUedT6HEWjDGMhizZGgqjhF6NaVCnJ9mWAUTBv9IXJVQ0hYax2qiEtAsFZR2jLltO2s5iduCKRcwVq2lf-oxysirGgNIXHg7DKOC8b3HrOmVZme48Di-KnE6TiE5kKPRACYSXaQg1neBdhiQKkDNB7EuCyo5PDIfNe1KOcoeiyQwhN9-rE1KOUp1ZkqPLZGW5it2Kcv8DUrZRirwLY",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;gHdvfJn1ELkn0abag8oG6MkopyiXNFZcLMeaNgW5CjqYvIuJnfdWjf56EEnwP0qXlqwgyZCrRR3mC5fTpA6H9lqfOPeb8tJGJz3FenHar8hRyz&lowbar;DV1Le0K7ON726-xgrbov&lowbar;jxnu&lowbar;&lowbar;VoPncmF7k5ThqXDKiYP5Fyik-4QaNi&lowbar;lnGcWSZDOIfRrxfKpMKBjAw9CDmcRYCrtVEvSbqOIGSNA-HpZRtV7b3UFs&lowbar;GQTFQQI",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -2179,6 +2179,40 @@
    "punteggio": 20,
    "opportunita": false,
    "motivo": "Impegno di spesa per diritti SIAE, pagamento non affidamento di servizi evento."
+  }
+ },
+ {
+  "id": "albo-fd845a05077ca2ee",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20132 16/12/2026 27 1914 ORDINANZA DIRIGENZIALE N.27 DEL 16/12/2026 - UFFICIO VIGILANZA: ORDINANZA VIABILITA' PIAZZA UMBERTO IN OCCASIONE EVENTI NATALIZI 2026 Ordinanze Atti Ufficio Vigilanza 16/12/2026 31/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilità per eventi natalizi: attività di polizia locale, non pertinente."
   }
  },
  {
@@ -2246,40 +2280,6 @@
    "punteggio": 40,
    "opportunita": true,
    "motivo": "Manifestazione di interesse per gestione pista su ghiaccio: attrazione, non evento."
-  }
- },
- {
-  "id": "albo-fd845a05077ca2ee",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "20132 16/12/2026 27 1914 ORDINANZA DIRIGENZIALE N.27 DEL 16/12/2026 - UFFICIO VIGILANZA: ORDINANZA VIABILITA' PIAZZA UMBERTO IN OCCASIONE EVENTI NATALIZI 2026 Ordinanze Atti Ufficio Vigilanza 16/12/2026 31/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Giffoni Valle Piana",
-  "pubblicato": "2026-12-16",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Giffoni Valle Piana"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilità per eventi natalizi: attività di polizia locale, non pertinente."
   }
  },
  {
@@ -2484,6 +2484,73 @@
   }
  },
  {
+  "id": "albo-070d86831052bfd0",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AFFIDAMENTO DELLA GESTIONE DELLA PISTA DI PATTINAGGIO COMUNALE ALLA DITTA WONDERLAND DI CHIARA VALLETTA PER IL PERIODO NATALIZIO 2026/2027. APPROVAZIONE DELLE CONDIZIONI DI GESTIONE E DELLE MODALITÀ DI COMPARTECIPAZIONE AGLI INCASSI (DETERMINA/2026/1775/16-12-2026) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Piedimonte Matese",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piedimonte Matese"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Gestione di impianto ricreativo a compartecipazione, non organizzazione di evento"
+  }
+ },
+ {
+  "id": "albo-8b2c44ecee7af925",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AVVIO PROCEDURA DI AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, MEDIANTE TRATTATIVA DIRETTA SUL MEPA, PER LA FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA \"LE STAGIONI DELLA CAMPANIA – DA GIUGNO 2026 A MAGGIO 2027\" – CUP D89I26002280005. (DETERMINA/2026/1773/16-12-2026) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Piedimonte Matese",
+  "pubblicato": "2026-12-16",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piedimonte Matese"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": true,
+   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi o animazione."
+  }
+ },
+ {
   "id": "albo-2f039a68179873d4",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -2581,73 +2648,6 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Contributo economico ad accademia musicale, non affidamento di servizi evento"
-  }
- },
- {
-  "id": "albo-070d86831052bfd0",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AFFIDAMENTO DELLA GESTIONE DELLA PISTA DI PATTINAGGIO COMUNALE ALLA DITTA WONDERLAND DI CHIARA VALLETTA PER IL PERIODO NATALIZIO 2026/2027. APPROVAZIONE DELLE CONDIZIONI DI GESTIONE E DELLE MODALITÀ DI COMPARTECIPAZIONE AGLI INCASSI (DETERMINA/2026/1775/16-12-2026) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Piedimonte Matese",
-  "pubblicato": "2026-12-16",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Piedimonte Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Gestione di impianto ricreativo a compartecipazione, non organizzazione di evento"
-  }
- },
- {
-  "id": "albo-8b2c44ecee7af925",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AVVIO PROCEDURA DI AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, MEDIANTE TRATTATIVA DIRETTA SUL MEPA, PER LA FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA \"LE STAGIONI DELLA CAMPANIA – DA GIUGNO 2026 A MAGGIO 2027\" – CUP D89I26002280005. (DETERMINA/2026/1773/16-12-2026) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Piedimonte Matese",
-  "pubblicato": "2026-12-16",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Piedimonte Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": true,
-   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi o animazione."
   }
  },
  {
@@ -2886,6 +2886,39 @@
   }
  },
  {
+  "id": "albo-aeba106e27adce81",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "CONCESSIONE PATROCINIO MORALE PER LA CONFERENZA \"ACCENDIAMO LA RETE, SPEGNIAMO LE DIPENDENZE. LA CITTÀ SI INCONTRA PER UN NATALE CONSAPEVOLE\"- 18 DICEMBRE SALA CONFERENZE \"M. PACIFICO\" (GIUNTA/2026/151/15-12-2026) [Delibere di Giunta]",
+  "descrizione": "",
+  "ente": "Comune di Mondragone",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Mondragone"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Patrocinio morale a una conferenza, nessun servizio di eventi affidato."
+  }
+ },
+ {
   "id": "albo-91adb7b863048bac",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -2901,7 +2934,7 @@
    "Santo Stefano del Sole"
   ],
   "lotti": [],
-  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5871452?p_auth=eVckjJ9U&p_p_state=pop_up",
+  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5871452?p_auth=joaIGuou&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/25072",
   "regione": "Campania",
@@ -3050,39 +3083,6 @@
    "punteggio": 25,
    "opportunita": false,
    "motivo": "Addobbi natalizi per un centro, assimilabili ad arredi e non a eventi."
-  }
- },
- {
-  "id": "albo-aeba106e27adce81",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "CONCESSIONE PATROCINIO MORALE PER LA CONFERENZA \"ACCENDIAMO LA RETE, SPEGNIAMO LE DIPENDENZE. LA CITTÀ SI INCONTRA PER UN NATALE CONSAPEVOLE\"- 18 DICEMBRE SALA CONFERENZE \"M. PACIFICO\" (GIUNTA/2026/151/15-12-2026) [Delibere di Giunta]",
-  "descrizione": "",
-  "ente": "Comune di Mondragone",
-  "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Mondragone"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200850&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Patrocinio morale a una conferenza, nessun servizio di eventi affidato."
   }
  },
  {
@@ -3417,6 +3417,73 @@
   }
  },
  {
+  "id": "albo-09ea3c099aeffead",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AFFIDAMENTO DELL'INCARICO PROFESSIONALE ALL'ING. GIANLUCA SCHIAVONE PER LA REDAZIONE DEL PIANO DI SAFETY & SECURITY RELATIVO AGLI EVENTI ORGANIZZATI NELL'AMBITO DEL PROGRAMMA \"NATALE A CASALE\" – FESTIVITÀ NATALIZIE 2026/2027. IMPEGNO DI SPESA. (DETERMINA/2026/1131/14-12-2026)(SETTORE ENTRATE PATRIMONIALI COMMERCIO SUAP - 79) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Casal di Principe",
+  "pubblicato": "2026-12-14",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casal di Principe"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Incarico professionale di ingegneria per piano di sicurezza; servizio tecnico escluso."
+  }
+ },
+ {
+  "id": "albo-56355467abc039b4",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "DETERMINAZIONE DI APPROVAZIONE PROPOSTE PROGETTUALI CENTRI INVERNALI NATALIZI DAL 15 AL 31 DICEMBRE 2026 IN RIF. ALLA DETERMINA N. REGISTRO GENERALE N. 1089 DEL 03/12/2026 E N. (R. GENERALE 1128 DELL'11/12/2026) . (DETERMINA/2026/1129/14-12-2026)(SETTORE SERVIZI ALLA PERSONA - 189) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Casal di Principe",
+  "pubblicato": "2026-12-14",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casal di Principe"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Centri invernali per minori equiparati a servizi socio-educativi; non pertinenti."
+  }
+ },
+ {
   "id": "albo-9b26aa0031087c16",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3579,73 +3646,6 @@
    "punteggio": 20,
    "opportunita": false,
    "motivo": "Conferimento attestati con delibera di giunta; nessun affidamento di organizzazione evento."
-  }
- },
- {
-  "id": "albo-09ea3c099aeffead",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AFFIDAMENTO DELL'INCARICO PROFESSIONALE ALL'ING. GIANLUCA SCHIAVONE PER LA REDAZIONE DEL PIANO DI SAFETY & SECURITY RELATIVO AGLI EVENTI ORGANIZZATI NELL'AMBITO DEL PROGRAMMA \"NATALE A CASALE\" – FESTIVITÀ NATALIZIE 2026/2027. IMPEGNO DI SPESA. (DETERMINA/2026/1131/14-12-2026)(SETTORE ENTRATE PATRIMONIALI COMMERCIO SUAP - 79) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casal di Principe",
-  "pubblicato": "2026-12-14",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casal di Principe"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Incarico professionale di ingegneria per piano di sicurezza; servizio tecnico escluso."
-  }
- },
- {
-  "id": "albo-56355467abc039b4",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DETERMINAZIONE DI APPROVAZIONE PROPOSTE PROGETTUALI CENTRI INVERNALI NATALIZI DAL 15 AL 31 DICEMBRE 2026 IN RIF. ALLA DETERMINA N. REGISTRO GENERALE N. 1089 DEL 03/12/2026 E N. (R. GENERALE 1128 DELL'11/12/2026) . (DETERMINA/2026/1129/14-12-2026)(SETTORE SERVIZI ALLA PERSONA - 189) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casal di Principe",
-  "pubblicato": "2026-12-14",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casal di Principe"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Centri invernali per minori equiparati a servizi socio-educativi; non pertinenti."
   }
  },
  {
@@ -4176,39 +4176,6 @@
   }
  },
  {
-  "id": "albo-d37dec3271d6102e",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "20122 11/12/2026 237 1904 Delibera: Giunta Comunale N.237 DEL 11/12/2026: CONCERTO PRESSO LA CHIESA SAN PIETRO E PAOLO IN LOCALITÀ CURTI, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 14/12/2026 29/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Giffoni Valle Piana",
-  "pubblicato": "2026-12-11",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Giffoni Valle Piana"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "concert"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "opportunita": false,
-   "motivo": "Concessione di patrocinio per un concerto, non un affidamento a operatori economici."
-  }
- },
- {
   "id": "albo-4e446e922a389678",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4272,6 +4239,39 @@
    "punteggio": 20,
    "opportunita": false,
    "motivo": "Liquidazione per vigilanza antincendio: servizio di sicurezza, non organizzazione di eventi."
+  }
+ },
+ {
+  "id": "albo-d37dec3271d6102e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "20122 11/12/2026 237 1904 Delibera: Giunta Comunale N.237 DEL 11/12/2026: CONCERTO PRESSO LA CHIESA SAN PIETRO E PAOLO IN LOCALITÀ CURTI, CONCESSIONE DEL PATROCINIO. Delibere di Giunta Atti Ufficio Istruzione e Cultura 14/12/2026 29/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Valle Piana",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Valle Piana"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgiffonivp/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Concessione di patrocinio per un concerto, non un affidamento a operatori economici."
   }
  },
  {
@@ -4374,6 +4374,73 @@
   }
  },
  {
+  "id": "albo-787f8424aa8fc6fe",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "OGGETTO: FESTIVITA' NATALE 2026 - ISTITUZIONE DEL SENSO UNICO DI MARCIA LUNGO VIA CROCELLE, CORSO ORIENTE E PIAZZA LIMATA NEI GIORNI 22, 23, 24, 29,30 E 31 DICEMBRE 2026 DALLE ORE 08.00 ALLE ORE 21.00. (ORDINANZA/2026/53/10-12-2026)(AREA VIGILANZA - 47) [Ordinanze]",
+  "descrizione": "",
+  "ente": "Comune di Falciano del Massico",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Falciano del Massico"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilita per festivita natalizie, non una procedura di gara."
+  }
+ },
+ {
+  "id": "albo-c853e9e7d3428058",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ORDINANZA DI CHIUSURA STRADE CITTADINE PER EVENTI NATALE 2026 (ORDINANZA/2026/54/11-12-2026)(AREA VIGILANZA - 48) [Ordinanze]",
+  "descrizione": "",
+  "ente": "Comune di Falciano del Massico",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Falciano del Massico"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 8,
+   "opportunita": false,
+   "motivo": "Ordinanza di chiusura strade per eventi, atto amministrativo non di gara."
+  }
+ },
+ {
   "id": "albo-9e6b8e3826e48c40",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4404,6 +4471,40 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Ordinanza di isola pedonale; misura di viabilità non riguarda l'organizzazione."
+  }
+ },
+ {
+  "id": "albo-8b2c44ecee7af925",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AVVIO PROCEDURA DI AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, MEDIANTE TRATTATIVA DIRETTA SUL MEPA, PER LA FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA \"LE STAGIONI DELLA CAMPANIA – DA GIUGNO 2026 A MAGGIO 2027\" – CUP D89I26002280005. (DETERMINA/2026/1732/11-12-2026) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Piedimonte Matese",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piedimonte Matese"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": true,
+   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi o animazione."
   }
  },
  {
@@ -4504,107 +4605,6 @@
    "punteggio": 10,
    "opportunita": false,
    "motivo": "Liquidazione fattura per grafica e stampa 3D nel progetto turistico"
-  }
- },
- {
-  "id": "albo-8b2c44ecee7af925",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AVVIO PROCEDURA DI AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, MEDIANTE TRATTATIVA DIRETTA SUL MEPA, PER LA FORNITURA E INSTALLAZIONE DI LUMINARIE NATALIZIE NEL COMUNE DI CASTELLO DEL MATESE, NELL'AMBITO DEL PROGRAMMA \"LE STAGIONI DELLA CAMPANIA – DA GIUGNO 2026 A MAGGIO 2027\" – CUP D89I26002280005. (DETERMINA/2026/1732/11-12-2026) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Piedimonte Matese",
-  "pubblicato": "2026-12-11",
-  "scadenza": "2026-12-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Piedimonte Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": true,
-   "motivo": "Sola fornitura e installazione di luminarie natalizie, senza eventi o animazione."
-  }
- },
- {
-  "id": "albo-787f8424aa8fc6fe",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "OGGETTO: FESTIVITA' NATALE 2026 - ISTITUZIONE DEL SENSO UNICO DI MARCIA LUNGO VIA CROCELLE, CORSO ORIENTE E PIAZZA LIMATA NEI GIORNI 22, 23, 24, 29,30 E 31 DICEMBRE 2026 DALLE ORE 08.00 ALLE ORE 21.00. (ORDINANZA/2026/53/10-12-2026)(AREA VIGILANZA - 47) [Ordinanze]",
-  "descrizione": "",
-  "ente": "Comune di Falciano del Massico",
-  "pubblicato": "2026-12-11",
-  "scadenza": "2026-12-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Falciano del Massico"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilita per festivita natalizie, non una procedura di gara."
-  }
- },
- {
-  "id": "albo-c853e9e7d3428058",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "ORDINANZA DI CHIUSURA STRADE CITTADINE PER EVENTI NATALE 2026 (ORDINANZA/2026/54/11-12-2026)(AREA VIGILANZA - 48) [Ordinanze]",
-  "descrizione": "",
-  "ente": "Comune di Falciano del Massico",
-  "pubblicato": "2026-12-11",
-  "scadenza": "2026-12-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Falciano del Massico"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Ordinanza di chiusura strade per eventi, atto amministrativo non di gara."
   }
  },
  {
@@ -4807,6 +4807,39 @@
   }
  },
  {
+  "id": "albo-0a5dbe138d6d7def",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AUTORIZZAZIONE SPETTACOLO PIROTECNICO PER I FESTEGGIAMENTI IN ONORE DI N.S. MADONNA DI LORETO IN PALINURO, PREVISTI PER IL GIORNO 10/12/2026 [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Centola",
+  "pubblicato": "2026-12-10",
+  "scadenza": "2026-12-25",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Centola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Autorizzazione per spettacolo pirotecnico, attività non presente nel profilo aziendale"
+  }
+ },
+ {
   "id": "albo-0a69d1a3670dab1a",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4838,39 +4871,6 @@
    "punteggio": 10,
    "opportunita": false,
    "motivo": "Ordinanza di circolazione stradale per sagra, non è un affidamento di servizi di evento"
-  }
- },
- {
-  "id": "albo-0a5dbe138d6d7def",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AUTORIZZAZIONE SPETTACOLO PIROTECNICO PER I FESTEGGIAMENTI IN ONORE DI N.S. MADONNA DI LORETO IN PALINURO, PREVISTI PER IL GIORNO 10/12/2026 [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Centola",
-  "pubblicato": "2026-12-10",
-  "scadenza": "2026-12-25",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Centola"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Autorizzazione per spettacolo pirotecnico, attività non presente nel profilo aziendale"
   }
  },
  {
@@ -5510,6 +5510,39 @@
   }
  },
  {
+  "id": "albo-0863d7f31653a652",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "LIQUIDAZIONE FORNITURA E POSA IN OPERA DI TARGA COMMEMORATIVA IN MARMO E MANUTENZIONE DELL'IMPIANTO AUDIO DELLA CAPPELLA DEL CIMITERO COMUNALE. CIG: BDEBF291C1 (DETERMINA/2026/1101/09-12-2026)(SETTORE LAVORI PUBBLICI E AMBIENTE - 385) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Casal di Principe",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casal di Principe"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "impiant\\w* (audio|di amplificazione)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Liquidazione di fornitura di targa marmorea e manutenzione impianto cimiteriale"
+  }
+ },
+ {
   "id": "albo-e7c4b120fc23c001",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -5577,39 +5610,6 @@
   }
  },
  {
-  "id": "albo-0863d7f31653a652",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "LIQUIDAZIONE FORNITURA E POSA IN OPERA DI TARGA COMMEMORATIVA IN MARMO E MANUTENZIONE DELL'IMPIANTO AUDIO DELLA CAPPELLA DEL CIMITERO COMUNALE. CIG: BDEBF291C1 (DETERMINA/2026/1101/09-12-2026)(SETTORE LAVORI PUBBLICI E AMBIENTE - 385) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casal di Principe",
-  "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-24",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casal di Principe"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "impiant\\w* (audio|di amplificazione)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Liquidazione di fornitura di targa marmorea e manutenzione impianto cimiteriale"
-  }
- },
- {
   "id": "albo-6869b8d84ab30c92",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -5643,69 +5643,36 @@
   }
  },
  {
-  "id": "albo-c966491dfa823b9e",
+  "id": "albo-335d6f41437c6f06",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "ISTITUZIONE DEL DIVIETO TEMPORANEO DI TRANSITO E DI SOSTA IN VIA ROMA E IN PIAZZA XX SETTEMBRE E AUTORIZZAZIONE ALL'ATTIVITÀ RUMOROSA TEMPORANEA IN DEROGA AI LIMITI ACUSTICI, IN OCCASIONE DELLA MANIFESTAZIONE NATALIZIA \"VILLAGGIO DI BABBO NATALE\" – 12 E 13 DICEMBRE 2026. (ORD. SETTO/2026/16/09-12-2026)(SETTORE AMMINISTRATIVO, VIGILANZA E COMMERCIO - 16) [ORDINANZE DI SETTORE]",
+  "titolo": "UFFICIO DELLO STATO CIVILE - REPERIBILITA' PER EVENTI DI MORTE - DICEMBRE 2026 [Avvisi Pubblici]",
   "descrizione": "",
-  "ente": "Comune di Sant'Angelo d'Alife",
+  "ente": "Comune di Falciano del Massico",
   "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-24",
+  "scadenza": "2026-12-31",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Sant'Angelo d'Alife"
+   "Falciano del Massico"
   ],
   "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
   "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
   "regione": "Campania",
   "segnali": [
-   "\\bnatal"
+   "\\beventi?\\b"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 10,
+   "punteggio": 0,
    "opportunita": false,
-   "motivo": "Ordinanza di viabilita e deroga acustica, non affidamento di servizi per eventi."
-  }
- },
- {
-  "id": "albo-cee5b8c30b34e812",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AUTORIZZAZIONE ALL'UTILIZZO DEI LOCALI DEL MUSEO COMUNALE ALL'ASSOCIAZIONE \"CENTRO STORICO\" PER LO SVOLGIMENTO DELL'INIZIATIVA \"CASA DI BABBO NATALE\" (DETERMINA/2026/757/09-12-2026)(SETTORE TECNICO-URBANISTICA-MANUTENZIONE-PATRIMONIO-CIMITERO-VIGILANZA - 594) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di San Bartolomeo In Galdo",
-  "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-24",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Bartolomeo In Galdo"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "opportunita": false,
-   "motivo": "Autorizzazione all'uso di locali comunali per un'associazione, senza servizi di organizzazione evento."
+   "motivo": "Avviso di reperibilita dell'ufficio di stato civile, nessuna attinenza"
   }
  },
  {
@@ -5743,36 +5710,69 @@
   }
  },
  {
-  "id": "albo-335d6f41437c6f06",
+  "id": "albo-cee5b8c30b34e812",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "UFFICIO DELLO STATO CIVILE - REPERIBILITA' PER EVENTI DI MORTE - DICEMBRE 2026 [Avvisi Pubblici]",
+  "titolo": "AUTORIZZAZIONE ALL'UTILIZZO DEI LOCALI DEL MUSEO COMUNALE ALL'ASSOCIAZIONE \"CENTRO STORICO\" PER LO SVOLGIMENTO DELL'INIZIATIVA \"CASA DI BABBO NATALE\" (DETERMINA/2026/757/09-12-2026)(SETTORE TECNICO-URBANISTICA-MANUTENZIONE-PATRIMONIO-CIMITERO-VIGILANZA - 594) [DETERMINAZIONI]",
   "descrizione": "",
-  "ente": "Comune di Falciano del Massico",
+  "ente": "Comune di San Bartolomeo In Galdo",
   "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-31",
+  "scadenza": "2026-12-24",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Falciano del Massico"
+   "San Bartolomeo In Galdo"
   ],
   "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
   "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b"
+   "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 0,
+   "punteggio": 20,
    "opportunita": false,
-   "motivo": "Avviso di reperibilita dell'ufficio di stato civile, nessuna attinenza"
+   "motivo": "Autorizzazione all'uso di locali comunali per un'associazione, senza servizi di organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-c966491dfa823b9e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ISTITUZIONE DEL DIVIETO TEMPORANEO DI TRANSITO E DI SOSTA IN VIA ROMA E IN PIAZZA XX SETTEMBRE E AUTORIZZAZIONE ALL'ATTIVITÀ RUMOROSA TEMPORANEA IN DEROGA AI LIMITI ACUSTICI, IN OCCASIONE DELLA MANIFESTAZIONE NATALIZIA \"VILLAGGIO DI BABBO NATALE\" – 12 E 13 DICEMBRE 2026. (ORD. SETTO/2026/16/09-12-2026)(SETTORE AMMINISTRATIVO, VIGILANZA E COMMERCIO - 16) [ORDINANZE DI SETTORE]",
+  "descrizione": "",
+  "ente": "Comune di Sant'Angelo d'Alife",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant'Angelo d'Alife"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilita e deroga acustica, non affidamento di servizi per eventi."
   }
  },
  {
@@ -5791,7 +5791,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;faTsITcnCkXkxYS93&lowbar;ehdR8dl6M1jt2BLbdH1qBi3zwFN3N5SIHDo3XYY6k1305nw6oFGSTONpL8vlem64yWA73Qr0Vl6hOujDt25bQdyNNk2gp5zIaLaPRHvAnTLOrBh3nFWr-YWgX8dD9a1aKIZt&lowbar;kwrtbqjk3hW0ozDHPN2-WR4RpybOJOuZLfIkfmrf2w0rihUbIxoacVW2nBbNMnrUaJO-4n26E2YC1XyORDjs",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;CYmyC-YxxTGUgWKAuJp5yn15dFnj7tXZvjYm007Cgy6DreuDtTQ660tlUSznf65emxHg37P4GnE-u-5EznHZIgJ77tDPvypM5asNZ7q&lowbar;y-ogfSRkJSOPQlaPr8dcpKyZoEvzcSJSHyaRgxV35GRTCd1zuLb7rPdRtbHWiO-tBRTzWuRjFMX2Y7vXnBnH6kJiSXw3zH7-QsyUgUot0CJz2OrjVt7H3fakcebIX5PJj7M",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -5943,6 +5943,39 @@
   }
  },
  {
+  "id": "albo-18e24fa30c945c89",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "REALIZZAZIONE DI UNA PISTA CICLABILE E CICLOPEDONALE COLLEGATA AL CORRIDOIO ECOLOGICO DEI REGI-LAGNI CON VALORIZZAZIONE DELL'OASI NATURALISTICA DI CARICCHIANO - RISORSE FSC 2014-2020 - «DALLA TERRA DEI FUOCHI AL GIARDINO D'EUROPA» - CUP: E11B21013660001 - PERIZIA DI VARIANTE N. 2 - LIQUIDAZIONE DIRITTI DI ISTRUTTORIA ALL'ENTE PARCO REGIONALE DEL MATESE PER IL \"SENTITO\" NELL'AMBITO DELLA VALUTAZIONE DI INCIDENZA (ART. 5, COMMA 7, D.P.R. 357/1997) - CODICE PRM05.02 - € 100,00 - CIG: BE2A9F8CF6 (DETERMINA/2026/641/07-12-2026)(AREA III - TECNICA - 364) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Cancello Ed Arnone",
+  "pubblicato": "2026-12-07",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Cancello Ed Arnone"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002765&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002765&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bfuochi\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Pista ciclabile e diritti di istruttoria, estranei al profilo."
+  }
+ },
+ {
   "id": "albo-37ba7aacf80fefb5",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -6042,74 +6075,6 @@
   }
  },
  {
-  "id": "albo-18e24fa30c945c89",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "REALIZZAZIONE DI UNA PISTA CICLABILE E CICLOPEDONALE COLLEGATA AL CORRIDOIO ECOLOGICO DEI REGI-LAGNI CON VALORIZZAZIONE DELL'OASI NATURALISTICA DI CARICCHIANO - RISORSE FSC 2014-2020 - «DALLA TERRA DEI FUOCHI AL GIARDINO D'EUROPA» - CUP: E11B21013660001 - PERIZIA DI VARIANTE N. 2 - LIQUIDAZIONE DIRITTI DI ISTRUTTORIA ALL'ENTE PARCO REGIONALE DEL MATESE PER IL \"SENTITO\" NELL'AMBITO DELLA VALUTAZIONE DI INCIDENZA (ART. 5, COMMA 7, D.P.R. 357/1997) - CODICE PRM05.02 - € 100,00 - CIG: BE2A9F8CF6 (DETERMINA/2026/641/07-12-2026)(AREA III - TECNICA - 364) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Cancello Ed Arnone",
-  "pubblicato": "2026-12-07",
-  "scadenza": "2026-12-22",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Cancello Ed Arnone"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002765&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002765&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bfuochi\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Pista ciclabile e diritti di istruttoria, estranei al profilo."
-  }
- },
- {
-  "id": "albo-e56d54ec216aa2b2",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "LIQUIDAZIONE DITTA D'AGOSTINO TOUR PER IL SERVIZIO DI TRASPORTO AUTOBUS ALUNNI DELLA SCUOLA PRIMARIA PER LA PARTECIPAZIONE ALLO SPETTACOLO TEATRALE \"CANTO DI NATALE\" (DETERMINA/2026/3599/07-12-2026)(4 - SERVIZI DIRETTI ALLA PERSONA - 698) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casoria",
-  "pubblicato": "2026-12-07",
-  "scadenza": "2026-12-22",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casoria"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal",
-   "teatral"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Liquidazione di servizio di trasporto scolastico, non organizzazione di spettacolo."
-  }
- },
- {
   "id": "albo-3913787ed45e5ef3",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -6177,6 +6142,75 @@
   }
  },
  {
+  "id": "albo-e56d54ec216aa2b2",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "LIQUIDAZIONE DITTA D'AGOSTINO TOUR PER IL SERVIZIO DI TRASPORTO AUTOBUS ALUNNI DELLA SCUOLA PRIMARIA PER LA PARTECIPAZIONE ALLO SPETTACOLO TEATRALE \"CANTO DI NATALE\" (DETERMINA/2026/3599/07-12-2026)(4 - SERVIZI DIRETTI ALLA PERSONA - 698) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Casoria",
+  "pubblicato": "2026-12-07",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casoria"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "\\bnatal",
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Liquidazione di servizio di trasporto scolastico, non organizzazione di spettacolo."
+  }
+ },
+ {
+  "id": "albo-10c6c68eb5c8e34d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "DETERMINA N. 358/UAGE DEL 07/12/2026 (R.G. N. 708/2026): “NATALE VALLESE 2026 E FESTE DI INIZIO D’ANNO 2027”. AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, DEL SERVIZIO DI PROGETTAZIONE, INSTALLAZIONE, ACCENSIONE, NOLEGGIO E SMONTAGGIO DI ADDOBBI, DECORI E LUMINARIE ARTISTICHE. DETERMINA A CONTRARRE E CONTESTUALE IMPEGNO DI SPESA IN FAVORE DELL’OPERATORE ECONOMICO CILENTOLIGHT S.R.L. CIG: BE2A4F5A33. [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Vallo della Lucania",
+  "pubblicato": "2026-12-07",
+  "scadenza": "2026-12-22",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Vallo della Lucania"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201919&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201919&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Solo progettazione e installazione di addobbi e luminarie, senza componente di evento."
+  }
+ },
+ {
   "id": "albo-330a6b31aeb10078",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -6240,40 +6274,6 @@
    "punteggio": 10,
    "opportunita": false,
    "motivo": "Ordinanza di chiusura piazza per raduno, nessun affidamento di servizi."
-  }
- },
- {
-  "id": "albo-10c6c68eb5c8e34d",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DETERMINA N. 358/UAGE DEL 07/12/2026 (R.G. N. 708/2026): “NATALE VALLESE 2026 E FESTE DI INIZIO D’ANNO 2027”. AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, DEL SERVIZIO DI PROGETTAZIONE, INSTALLAZIONE, ACCENSIONE, NOLEGGIO E SMONTAGGIO DI ADDOBBI, DECORI E LUMINARIE ARTISTICHE. DETERMINA A CONTRARRE E CONTESTUALE IMPEGNO DI SPESA IN FAVORE DELL’OPERATORE ECONOMICO CILENTOLIGHT S.R.L. CIG: BE2A4F5A33. [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Vallo della Lucania",
-  "pubblicato": "2026-12-07",
-  "scadenza": "2026-12-22",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Vallo della Lucania"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201919&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201919&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 20,
-   "opportunita": false,
-   "motivo": "Solo progettazione e installazione di addobbi e luminarie, senza componente di evento."
   }
  },
  {
@@ -6427,7 +6427,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;5h2iO3N-KIS4x9YdJdM0MVEpL2PMs7ew2AiWvXRyE3EyrEePKOYWSZFS3WhYo-6&lowbar;B0akc701k-nRUuXISjeTE2WnH0KUPwsCgQG0idM2K&lowbar;8P7pwe8OM2&lowbar;ryJfov1J0UJDggbTA61Hi7hUCNHeRnqnwaQ1lxpskWf2FrbNugmSOjmEiqXLJ8w5pO0bTBi1wHYq0VIxxLrvcth0&lowbar;glSfodX2vA0XVpH-xY8T2YeGk3u4c",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;CA84GdIvrNCtOMyTWGfLCpyZpnwRnRDdNlOYXIH1M4h83fB-h91ciV64e1yJbHlGOiMgOZc2Co6aMhhHZEn-Gfuji-HxqUwkQx5ZgUgsIe-44VmrHsDupD0N&lowbar;fGSp60nzGLi&lowbar;xre&lowbar;R0l4-Ic8TSLNPdg0PjL1w3Xriy4hSTnicfLZcZIBhs3VKGOGMLx5Vs03juOOpAY2aVGEoYP9mfkVeWCvKYlqhJyV7O4BAyS&lowbar;mk",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -6462,7 +6462,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;hpdx8TmajynxlYYIOkz79WsMdPvGHMRnnxu8PpOywlR7KT9h7HuPUUWaIt6QymgvKbpUM3qmbzVlqmoFHPcgFw9aOAiqSCPGjeAum1ATUOq2uCed4W56v&lowbar;dqHEn8RvCqAnJLdQ8z&lowbar;cAmHVVpC8Jlz8IglJAUmcVmI8ZJaeEJ0ULBlM9PUxpwxEEHIVu0NE&lowbar;nF2F7c96hMCAL3koEWqE0jMq6fkoEMqcURE4Dx-ohbT8",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;ss3iV09VY2SD1hbRG4NFP&lowbar;jHq4GSXLJ76-V27WvWXB&lowbar;1bSX8SZdHGauOkLsEHVyAhuCdpD2EMLyokOOrAHuvmha2yud3g3hmzb6n6EaQIDwBraCFgb6bRzUk4UrHXI90NvTOtix6WEMP&lowbar;QSbRlt4eeLT3P&lowbar;rYRGJ7e7Ty-hYUyaBlbSCg7juRnhxpEFYAEoEpksWW&lowbar;tj16xBOk0cUtuYF-DSl8uKn6EzQg7mUqt2YLs",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
