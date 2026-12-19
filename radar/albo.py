@@ -195,7 +195,7 @@ def _jcity(S, finale, html):
 
 
 def _leggi_albo(S, url):
-    if "urbi.it" in urlparse(url).netloc.lower():
+    if "urbi.it" in urlparse(url).netloc.lower() or "/urbi/progs/urp/" in url:
         return _urbi(S, url)
     stato, finale, html = _get(S, url)
     if "jcitygov" in html[:200000] and "papca" in html:
