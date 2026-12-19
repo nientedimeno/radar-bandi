@@ -1,25 +1,5 @@
 [
  {
-  "comune": "Amalfi",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://cittaamalfi.soluzionipa.it/",
-  "albo": "https://cittaamalfi.soluzionipa.it/",
-  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
-  "link": [],
-  "script": [
-   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
-   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
-   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
-   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
-   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
-   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
-  ],
-  "iframe": []
- },
- {
   "comune": "Arienzo",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
@@ -38,6 +18,16 @@
   "iframe": []
  },
  {
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Apice",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
@@ -48,13 +38,23 @@
   "iframe": []
  },
  {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "comune": "Amalfi",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://cittaamalfi.soluzionipa.it/",
+  "albo": "https://cittaamalfi.soluzionipa.it/",
+  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
   "link": [],
-  "script": [],
+  "script": [
+   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
+   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
+   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
+   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
+   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
+   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  ],
   "iframe": []
  },
  {
@@ -250,6 +250,28 @@
   ]
  },
  {
+  "comune": "Bonito",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Boscoreale",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
@@ -264,156 +286,6 @@
    "main-Z2WCO3JT.js",
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Bisaccia",
-  "dominio": "sito del comune",
-  "pagina": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
-  "albo": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
-  "testo": "Trasparenza comune di Bisaccia X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Bisaccia Menu Menu di navigazione Homepage Il Comune informa Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Il Comune informa Albo pretorio Albo pretorio Cerca Storico Numero pubblicazione Anno pubblicazione Mittente Oggetto Numero atto Tipo atto Tutti APPALTOSERVIZIO ACQUEDOTTO PUGLIESE AVVISI AVVISI DEPOSITO AVVISO DI ACCERTAMENTO BANDI DI GARA BANDO DI CONCORSO CONVOCAZIONE DECRETI DELIBERA DI CONSIGLIO DELIBERA DI GIUNTA DETERMINAZIONI ESITI DI GARA GIURIDICO NOTIFICA ESTERNA NOTIFICA INTERNA ORDINANZA ORDINANZA INGIUNTIVA PERMESSI DI COSTRUIRE PUBBLICAZIONI DI MATRIMONIO VERBALE DI CONTRAVVENZIONE Data atto dal Data atto al Data pubblicazione dal Data pubblicazione al Cerca Numero pubblicazione Numero atto ▼ Data inizio Data fine Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo DETERMINAZIONI Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione della Regione Campania - D.G.R. n. 641/2025, n. 191/2026 e n. 479/2026 - Avviso pubblico Le stagioni della Campania da giugno 2026 a maggio 2027 (D.D. n. 255 del 28/05/2026) - Progetto Radici Transumane Experience: in Cammino nelle Terre Alte tra storie e sapori dell'Irpinia d'Oriente - CUP D59I26001840006. Decisione di contrarre, affidamento diretto ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di direzione artistica del progetto. Impegno di spesa. CIG BE4221A1FF Numero atto 50 Data atto 19/12/2026 Data inizio 19/12/2026 Data fine 03/01/2027 Documento Allegati 4 Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo Determinazioni Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione",
-  "link": [
-   [
-    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/privacy",
-    "PRIVACY"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/cookie",
-    "INFORMATIVA COOKIE"
-   ],
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/c064011/",
-    ""
-   ],
-   [
-    "https://www.comune.bisaccia.av.it",
-    "Comune di Bisaccia"
-   ],
-   [
-    "https://www.comune.bisaccia.av.it/it",
-    "Homepage"
-   ],
-   [
-    "javascript:void(0)",
-    "Il Comune informa"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
-    "Albo pretorio"
-   ],
-   [
-    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/trasparenza/index/index",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://halleyweb.com/c064011/hh/login.php",
-    "Intranet"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/hh/index.php",
-    "Home"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?servizio=&sto=1",
-    "Storico"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17570",
-    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17569",
-    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17568",
-    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17567",
-    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17566",
-    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17565",
-    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17564",
-    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
-    "2"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=2",
-    "3"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=19",
-    "20"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
-    "Pagina successiva"
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    "Dike (download)"
-   ],
-   [
-    "https://albopretorio.comune.bisaccia.av.it/c064011/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ],
-   [
-    "https://www.comune.bisaccia.av.it",
-    ""
-   ],
-   [
-    "https://www.comune.bisaccia.av.it",
-    "Comune di Bisaccia"
-   ],
-   [
-    "http://www.w3.org/WAI/WCAG1AA-Conformance",
-    ""
-   ],
-   [
-    "http://jigsaw.w3.org/css-validator/",
-    ""
-   ]
-  ],
-  "script": [
-   "/km/design-web-toolkit/build/vendor/modernizr.js",
-   "/km/design-web-toolkit/build/vendor/jquery.min.js",
-   "/km/scripts.js?041444&tm=1731971341",
-   "/km/bootstrap/js/bootstrap.min.js",
-   "/km/bootstrap/bootstrap.halley.js",
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
-   "/editor/CKeditor/ckeditor.js",
-   "/km/design-web-toolkit/build/vendor/respond.min.js",
-   "/km/design-web-toolkit/build/vendor/rem.min.js"
   ],
   "iframe": []
  },
@@ -519,52 +391,6 @@
   "iframe": []
  },
  {
-  "comune": "Agropoli",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
-  "albo": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
-  "testo": "Albo Pretorio Accedi Albo Pretorio Storico Atti Albo Pretorio Lista completa Pubblicazioni di matrimonio Si prega di selezionare una voce di menu Note legali Privacy policy",
-  "link": [
-   [
-    "https://portale-agropoli.cloud.cstsistemisud.it/c/portal/login?p_l_id=30884",
-    "Accedi"
-   ],
-   [
-    "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=49&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_49_struts_action=%2Fmy_sites%2Fview&amp;_49_groupId=30815&amp;_49_privateLayout=false",
-    ""
-   ],
-   [
-    "javascript:void(0)",
-    "Lista completa"
-   ],
-   [
-    "javascript:void(0)",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "http://notelegali.comune-online.it/",
-    "Note legali"
-   ],
-   [
-    "https://informativaprivacy.comune-online.it",
-    "Privacy policy"
-   ]
-  ],
-  "script": [
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.validate.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery-ui-1.12.0.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.countdown.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ui.datepicker-it.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ajaxfileupload.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.steps.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.bootgrid.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap.min.js",
-   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap-datepicker.min.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Casalduni",
   "dominio": "halleyweb.it",
   "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
@@ -641,6 +467,52 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/editor/CKeditor/ckeditor.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Capri",
+  "dominio": "notizie del sito",
+  "pagina": "https://cittadicapri.it/",
+  "albo": "https://cittadicapri.it/",
+  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
+  "link": [
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://cittadicapri.it/?page_id=2",
+    "Sample Page"
+   ],
+   [
+    "https://cittadicapri.it/?p=1",
+    "Hello world!"
+   ],
+   [
+    "https://cittadicapri.it/?cat=1",
+    "Uncategorized"
+   ],
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://www.instagram.com/",
+    "Instagram"
+   ],
+   [
+    "https://www.facebook.com/",
+    "Facebook"
+   ],
+   [
+    "https://x.com/",
+    "X"
+   ]
+  ],
+  "script": [
+   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
+   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
   ],
   "iframe": []
  },
@@ -954,52 +826,6 @@
   "iframe": []
  },
  {
-  "comune": "Capri",
-  "dominio": "notizie del sito",
-  "pagina": "https://cittadicapri.it/",
-  "albo": "https://cittadicapri.it/",
-  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
-  "link": [
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://cittadicapri.it/?page_id=2",
-    "Sample Page"
-   ],
-   [
-    "https://cittadicapri.it/?p=1",
-    "Hello world!"
-   ],
-   [
-    "https://cittadicapri.it/?cat=1",
-    "Uncategorized"
-   ],
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://www.instagram.com/",
-    "Instagram"
-   ],
-   [
-    "https://www.facebook.com/",
-    "Facebook"
-   ],
-   [
-    "https://x.com/",
-    "X"
-   ]
-  ],
-  "script": [
-   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
-   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Cassano Irpino",
   "dominio": "notizie del sito",
   "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
@@ -1102,24 +928,6 @@
    "/c064021/editor/CKeditor/ckeditor.js",
    "/km/design-web-toolkit/build/vendor/respond.min.js",
    "/km/design-web-toolkit/build/vendor/rem.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Castel Volturno",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.castelvolturno.ce.it/sito/albo-pretorio",
-  "albo": "https://www.comune.castelvolturno.ce.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -1299,6 +1107,281 @@
    "js/core.min.js",
    "js/search.js",
    "js/main.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Castel Volturno",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.castelvolturno.ce.it/sito/albo-pretorio",
+  "albo": "https://www.comune.castelvolturno.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Caserta",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://www.comune.caserta.it/pagina133704_avvisi.html",
+  "albo": "https://www.comune.caserta.it/pagina133704_avvisi.html",
+  "testo": "Comune di Caserta - Avvisi --> Regione Campania Comune di Caserta Un comune da vivere --> Seguici su RSS Cerca Nascondi la navigazione Comune di Caserta Amministrazione Novita Servizi Vivere il Comune Accesso all'informazione Assistenza sociale Tutti gli argomenti... Seguici su RSS --> Home / Novita / Avvisi Avvisi Archivio Esplora tutte le novita Argomento: cerca Invio elementi presenti Caricamento notizie in corso... Carica altri elementi Esplora per categoria Notizie Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune. Comunicati Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali. Avvisi Bandi di gara, avvisi di concorso e tutte le opportunita per cittadini e imprese. --> Esplora Novita Notizie Comunicati Avvisi Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiutera a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficolta? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Chiama il comune 0823273289 Problemi in citta Segnala disservizio Comune di Caserta Il portale del comune di Casertarealizzato sul nuovo modello Comuni di Designers Italia, con tutte le informazioni per i cittadini. Amministrazione Documenti e dati Uffici Organi di governo Politici Aree amministrative Personale amministrativo Enti e fondazioni Categorie di servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novita Notizie Comunicati Avvisi Vivere il Comune Galleria immagini Luoghi Eventi Dati e Documenti Accordi tra enti Atti normativi Dataset Documenti (tecnici) di supporto Documenti albo pretorio",
+  "link": [
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://www.comune.caserta.it/",
+    "Comune di Caserta Un comune da vivere -->"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?pagsistema=rsskit",
+    "RSS"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?pagsistema=ricerca",
+    ""
+   ],
+   [
+    "https://www.comune.caserta.it/",
+    "Comune di Caserta"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133688_amministrazione.html",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133689_novit.html",
+    "Novita"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133691_servizi.html",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina134360_vivere-il-comune.html",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.caserta.it/area_areaTematica/9675/pagsistema.html",
+    "Accesso all'informazione"
+   ],
+   [
+    "https://www.comune.caserta.it/area_areaTematica/9681/pagsistema.html",
+    "Assistenza sociale"
+   ],
+   [
+    "https://www.comune.caserta.it/area_areaTematica/pagsistema.html",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?pagsistema=rsskit",
+    "RSS"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina0_home-page.html",
+    "Home"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133689_novit.html",
+    "Novita"
+   ],
+   [
+    "https://www.comune.caserta.it/notizia.url",
+    ""
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133701_notizie.html",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133702_comunicati.html",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.caserta.it/area_faq/pagsistema.html",
+    "Leggi le domande frequenti"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?id_sezione=174714",
+    "Richiedi assistenza"
+   ],
+   [
+    "https://www.comune.caserta.it/area_eagenda_servizi/pagsistema.html",
+    "Prenota appuntamento"
+   ],
+   [
+    "tel:0823273289",
+    "Chiama il comune 0823273289"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina143362_segnalazione-disservizio.html",
+    "Segnala disservizio"
+   ],
+   [
+    "https://www.comune.caserta.it/",
+    "Comune di Caserta Il portale del comune di Casertarealizzato"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaStruttura/pagsistema.html",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133692_documenti-e-dati.html",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133694_uffici.html",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133695_organi-di-governo.html",
+    "Organi di governo"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133696_politici.html",
+    "Politici"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133697_aree-amministrative.html",
+    "Aree amministrative"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133698_personale-amministrativo.html",
+    "Personale amministrativo"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133700_enti-e-fondazioni.html",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html",
+    "Categorie di servizio"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=36",
+    "Agricoltura e pesca"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=33",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=31",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=24",
+    "Appalti pubblici"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=35",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=23",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=26",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=27",
+    "Educazione e formazione"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=32",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=34",
+    "Imprese e commercio"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=30",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=28",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=25",
+    "Tributi, finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=22",
+    "Turismo"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=29",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaNotizia/pagsistema.html",
+    "Novita"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133701_notizie.html",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133702_comunicati.html",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133704_avvisi.html",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina134360_vivere-il-comune.html",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina134376_galleria-immagini.html",
+    "Galleria immagini"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133699_luoghi.html",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.caserta.it/pagina133703_eventi.html",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.caserta.it/area_letturaDocumento/pagsistema.html",
+    "Dati e Documenti"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=5",
+    "Accordi tra enti"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=4",
+    "Atti normativi"
+   ],
+   [
+    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=9",
+    "Dataset"
+   ]
+  ],
+  "script": [
+   "https://www.comune.caserta.it/./etrasparenza/javascript/kit2022/path.js",
+   "https://www.comune.caserta.it/./etrasparenza/javascript/kit2022/scripts.js",
+   "https://www.comune.caserta.it/./etrasparenza/javascript/newlg/jquery-3.6.0.min.js",
+   "https://www.comune.caserta.it/./etrasparenza/javascript/alpinejs/alpine.min.js",
+   "https://www.comune.caserta.it/./bootstrap-italia-163/js/bootstrap-italia.bundle.min.js"
   ],
   "iframe": []
  },
@@ -1495,16 +1578,6 @@
   "iframe": []
  },
  {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Lauro",
   "dominio": "asmenet.it",
   "pagina": "http://albolauro.asmenet.it/",
@@ -1612,6 +1685,16 @@
    "js/date.js",
    "js/fdue01.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Luogosano",
+  "dominio": "halleyegov.it",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1755,16 +1838,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
  },
  {
   "comune": "Monteforte Irpino",
@@ -1976,6 +2049,16 @@
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/c064054/editor/CKeditor/ckeditor.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
