@@ -1,22 +1,22 @@
 [
  {
-  "comune": "Apice",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
-  "albo": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
-  "testo": "",
+  "comune": "Amalfi",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://cittaamalfi.soluzionipa.it/",
+  "albo": "https://cittaamalfi.soluzionipa.it/",
+  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
   "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/mc/mc_p_ricerca.php",
-  "albo": "https://servizi.comune.albanella.sa.it/mc/mc_p_ricerca.php",
-  "testo": "",
-  "link": [],
-  "script": [],
+  "script": [
+   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
+   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
+   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
+   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
+   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
+   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  ],
   "iframe": []
  },
  {
@@ -38,59 +38,23 @@
   "iframe": []
  },
  {
-  "comune": "Amalfi",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://cittaamalfi.soluzionipa.it/",
-  "albo": "https://cittaamalfi.soluzionipa.it/",
-  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
+  "comune": "Apice",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
-  "script": [
-   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
-   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
-   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
-   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
-   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
-   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
-  ],
+  "script": [],
   "iframe": []
  },
  {
-  "comune": "Airola",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.airola.bn.it/sito/albo-pretorio",
-  "albo": "https://www.comune.airola.bn.it/sito/",
-  "testo": "Portale istituzionale -->",
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Bonea",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.bonea.bn.it/sito/albo-pretorio",
-  "albo": "https://www.comune.bonea.bn.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
+  "script": [],
   "iframe": []
  },
  {
@@ -286,6 +250,24 @@
   ]
  },
  {
+  "comune": "Boscoreale",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
+  "albo": "https://www.comune.boscoreale.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Bisaccia",
   "dominio": "sito del comune",
   "pagina": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
@@ -436,24 +418,6 @@
   "iframe": []
  },
  {
-  "comune": "Boscoreale",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.boscoreale.na.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Calitri",
   "dominio": "halley.it",
   "pagina": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
@@ -533,6 +497,24 @@
    "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Cardito",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.cardito.na.it/sito/albo-pretorio",
+  "albo": "https://www.comune.cardito.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -1124,6 +1106,24 @@
   "iframe": []
  },
  {
+  "comune": "Castel Volturno",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.castelvolturno.ce.it/sito/albo-pretorio",
+  "albo": "https://www.comune.castelvolturno.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castelnuovo Cilento",
   "dominio": "notizie del sito",
   "pagina": "https://castelnuovocilento.eu/",
@@ -1351,6 +1351,16 @@
   "iframe": []
  },
  {
+  "comune": "Frattamaggiore",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://frattamaggiore.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Laurito",
   "dominio": "asmenet.it",
   "pagina": "http://albolaurito.asmenet.it/",
@@ -1487,241 +1497,11 @@
  {
   "comune": "Luogosano",
   "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://luogosano.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: luogosano.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
-  "link": [
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "AlboPretorio OnLine"
-   ],
-   [
-    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
-    "AREA RISERVATA"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "TUTTE LE CATEGORIE"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/storico.aspx",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "javascript:history.back()",
-    "< INDIETRO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.trasparenzapa.it",
-    "trasparenzaPA.it"
-   ],
-   [
-    "http://www.asfweb.it",
-    "A Software Factory Srl"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "ALBO PRETORIO ON-LINE"
-   ],
-   [
-    "http://www.comune.comiziano.na.it/",
-    "Comune di Comiziano"
-   ]
-  ],
-  "script": [
-   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
-   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
-  ],
   "iframe": []
  },
  {
@@ -1837,9 +1617,9 @@
  {
   "comune": "Grottaminarda",
   "dominio": "halleyegov.it",
-  "pagina": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://grottaminarda.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: grottaminarda.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://grottaminarda.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://grottaminarda.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
   "script": [],
   "iframe": []
@@ -1979,9 +1759,9 @@
  {
   "comune": "Montemiletto",
   "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://montemiletto.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: montemiletto.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
   "script": [],
   "iframe": []
@@ -2026,27 +1806,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -2297,11 +2077,241 @@
  {
   "comune": "Quindici",
   "dominio": "halleyegov.it",
-  "pagina": "https://quindici.halleyegov.it/mc/mc_p_ricerca.php",
-  "albo": "https://quindici.halleyegov.it/mc/mc_p_ricerca.php",
-  "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: quindici.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
+  "pagina": "https://quindici.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://quindici.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
   "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Comiziano",
+  "dominio": "trasparenzapa.it",
+  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
+  "link": [
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "AlboPretorio OnLine"
+   ],
+   [
+    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
+    "AREA RISERVATA"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "TUTTE LE CATEGORIE"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/storico.aspx",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "javascript:history.back()",
+    "< INDIETRO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://www.trasparenzapa.it",
+    "trasparenzaPA.it"
+   ],
+   [
+    "http://www.asfweb.it",
+    "A Software Factory Srl"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "ALBO PRETORIO ON-LINE"
+   ],
+   [
+    "http://www.comune.comiziano.na.it/",
+    "Comune di Comiziano"
+   ]
+  ],
+  "script": [
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
+  ],
   "iframe": []
  }
 ]
