@@ -1,5 +1,5 @@
 {
-  "eseguito": "2026-12-19T12:35:07.660843+00:00",
+  "eseguito": "2026-12-19T12:54:24.872857+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -8,24 +8,24 @@
   "mepa": "ok",
   "mepa_rdo_aperte_italia": 348,
   "mepa_rdo_regioni_o_nd": 274,
-  "nelle_7_regioni": 3363,
-  "candidati_prefiltro": 2851,
+  "nelle_7_regioni": 3416,
+  "candidati_prefiltro": 2904,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
   "albi": {
     "comuni": 534,
-    "albi_letti_bene": 381,
-    "albi_con_poche_righe": 17,
+    "albi_letti_bene": 383,
+    "albi_con_poche_righe": 15,
     "albi_vuoti_o_errore": 136,
-    "righe_del_settore": 484,
+    "righe_del_settore": 537,
     "per_dominio": {
       "sito del comune": {
         "comuni": 194,
-        "letti": 117
+        "letti": 120
       },
       "notizie del sito": {
         "comuni": 174,
-        "letti": 121
+        "letti": 120
       },
       "trasparenza-valutazione-merito.it": {
         "comuni": 41,
@@ -95,32 +95,32 @@
         "comuni": 1,
         "letti": 1
       },
-      "datamanagement.it": {
-        "comuni": 1,
-        "letti": 1
-      },
       "netminds.it": {
-        "comuni": 1,
-        "letti": 1
-      },
-      "app": {
         "comuni": 1,
         "letti": 1
       },
       "trasparenzapa.it": {
         "comuni": 1,
         "letti": 0
+      },
+      "datamanagement.it": {
+        "comuni": 1,
+        "letti": 1
+      },
+      "app": {
+        "comuni": 1,
+        "letti": 1
       }
     },
-    "secondi": 72
+    "secondi": 91
   },
   "opportunita_aperte": 16,
   "opportunita_per_fonte": {
     "ANAC pubblicita legale": 4,
     "Albo pretorio": 12
   },
-  "mercato_affidamenti_pertinenti": 1461,
-  "scartati_dall_ai": 1374,
+  "mercato_affidamenti_pertinenti": 1483,
+  "scartati_dall_ai": 1405,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -134,7 +134,7 @@
     "Abruzzo": 70,
     "Basilicata": 53,
     "Calabria": 85,
-    "Campania": 617,
+    "Campania": 639,
     "Lazio": 403,
     "Molise": 49,
     "Puglia": 184
@@ -200,5 +200,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 321
+  "secondi": 301
 }
