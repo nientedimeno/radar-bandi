@@ -1,25 +1,5 @@
 [
  {
-  "comune": "Amalfi",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://cittaamalfi.soluzionipa.it/",
-  "albo": "https://cittaamalfi.soluzionipa.it/",
-  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
-  "link": [],
-  "script": [
-   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
-   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
-   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
-   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
-   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
-   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
-  ],
-  "iframe": []
- },
- {
   "comune": "Apice",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.apice.bn.it/mc/mc_p_ricerca.php",
@@ -40,9 +20,47 @@
   "iframe": []
  },
  {
+  "comune": "Arienzo",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
+  "albo": "https://www.comune.arienzo.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Amalfi",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://cittaamalfi.soluzionipa.it/",
+  "albo": "https://cittaamalfi.soluzionipa.it/",
+  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
+  "link": [],
+  "script": [
+   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
+   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
+   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
+   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
+   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
+   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Airola",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.airola.bn.it/sito/",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.airola.bn.it/sito/albo-pretorio",
   "albo": "https://www.comune.airola.bn.it/sito/",
   "testo": "Portale istituzionale -->",
   "link": [],
@@ -58,46 +76,10 @@
   "iframe": []
  },
  {
-  "comune": "Angri",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.angri.sa.it/sito/",
-  "albo": "https://www.comune.angri.sa.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Afragola",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.afragola.na.it/sito/",
-  "albo": "https://www.comune.afragola.na.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Arienzo",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.arienzo.ce.it/sito/",
-  "albo": "https://www.comune.arienzo.ce.it/sito/",
+  "comune": "Bonea",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.bonea.bn.it/sito/albo-pretorio",
+  "albo": "https://www.comune.bonea.bn.it/sito/",
   "testo": "Portale istituzionale -->",
   "link": [],
   "script": [
@@ -304,26 +286,172 @@
   ]
  },
  {
-  "comune": "Bonito",
+  "comune": "Bisaccia",
   "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "pagina": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+  "albo": "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+  "testo": "Trasparenza comune di Bisaccia X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Bisaccia Menu Menu di navigazione Homepage Il Comune informa Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Il Comune informa Albo pretorio Albo pretorio Cerca Storico Numero pubblicazione Anno pubblicazione Mittente Oggetto Numero atto Tipo atto Tutti APPALTOSERVIZIO ACQUEDOTTO PUGLIESE AVVISI AVVISI DEPOSITO AVVISO DI ACCERTAMENTO BANDI DI GARA BANDO DI CONCORSO CONVOCAZIONE DECRETI DELIBERA DI CONSIGLIO DELIBERA DI GIUNTA DETERMINAZIONI ESITI DI GARA GIURIDICO NOTIFICA ESTERNA NOTIFICA INTERNA ORDINANZA ORDINANZA INGIUNTIVA PERMESSI DI COSTRUIRE PUBBLICAZIONI DI MATRIMONIO VERBALE DI CONTRAVVENZIONE Data atto dal Data atto al Data pubblicazione dal Data pubblicazione al Cerca Numero pubblicazione Numero atto ▼ Data inizio Data fine Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo DETERMINAZIONI Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione della Regione Campania - D.G.R. n. 641/2025, n. 191/2026 e n. 479/2026 - Avviso pubblico Le stagioni della Campania da giugno 2026 a maggio 2027 (D.D. n. 255 del 28/05/2026) - Progetto Radici Transumane Experience: in Cammino nelle Terre Alte tra storie e sapori dell'Irpinia d'Oriente - CUP D59I26001840006. Decisione di contrarre, affidamento diretto ai sensi degli artt. 17, comma 2, e 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di direzione artistica del progetto. Impegno di spesa. CIG BE4221A1FF Numero atto 50 Data atto 19/12/2026 Data inizio 19/12/2026 Data fine 03/01/2027 Documento Allegati 4 Numero pubblicazione 1180 Mittente SERVIZIO FINANZIARIO SEDE Tipo Determinazioni Oggetto FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesione",
   "link": [
    [
-    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
+    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/c064011/",
+    ""
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    "Comune di Bisaccia"
+   ],
+   [
+    "https://www.comune.bisaccia.av.it/it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Il Comune informa"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php",
+    "Albo pretorio"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://amm.trasparente.comune.bisaccia.av.it/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://halleyweb.com/c064011/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/hh/index.php",
+    "Home"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?servizio=&sto=1",
+    "Storico"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17570",
+    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17569",
+    "FONDO DI ROTAZIONE ex lege 183/1987 - Accordo per la Coesion"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17568",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17567",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17566",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17565",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_dettaglio.php?id_pubbl=17564",
+    "Progetto Radici Transumane Experience: in Cammino nelle Terr"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
+    "2"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=2",
+    "3"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=19",
+    "20"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/mc/mc_p_ricerca.php?&amp;pag=1",
+    "Pagina successiva"
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    "Dike (download)"
+   ],
+   [
+    "https://albopretorio.comune.bisaccia.av.it/c064011/po/po_p_guida_p7m.php",
     "Istruzioni per l'apertura di un file con firma digitale"
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    ""
+   ],
+   [
+    "https://www.comune.bisaccia.av.it",
+    "Comune di Bisaccia"
+   ],
+   [
+    "http://www.w3.org/WAI/WCAG1AA-Conformance",
+    ""
+   ],
+   [
+    "http://jigsaw.w3.org/css-validator/",
+    ""
    ]
   ],
   "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/km/scripts.js?041444&tm=1731971341",
+   "/km/bootstrap/js/bootstrap.min.js",
+   "/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/editor/CKeditor/ckeditor.js",
+   "/km/design-web-toolkit/build/vendor/respond.min.js",
+   "/km/design-web-toolkit/build/vendor/rem.min.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
+ },
+ {
+  "comune": "Boscoreale",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
+  "albo": "https://www.comune.boscoreale.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Calitri",
@@ -409,6 +537,52 @@
   "iframe": []
  },
  {
+  "comune": "Agropoli",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+  "albo": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+  "testo": "Albo Pretorio Accedi Albo Pretorio Storico Atti Albo Pretorio Lista completa Pubblicazioni di matrimonio Si prega di selezionare una voce di menu Note legali Privacy policy",
+  "link": [
+   [
+    "https://portale-agropoli.cloud.cstsistemisud.it/c/portal/login?p_l_id=30884",
+    "Accedi"
+   ],
+   [
+    "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=49&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_49_struts_action=%2Fmy_sites%2Fview&amp;_49_groupId=30815&amp;_49_privateLayout=false",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    "Lista completa"
+   ],
+   [
+    "javascript:void(0)",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "http://notelegali.comune-online.it/",
+    "Note legali"
+   ],
+   [
+    "https://informativaprivacy.comune-online.it",
+    "Privacy policy"
+   ]
+  ],
+  "script": [
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.validate.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery-ui-1.12.0.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.countdown.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ui.datepicker-it.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ajaxfileupload.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.steps.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.bootgrid.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap-datepicker.min.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Casalduni",
   "dominio": "halleyweb.it",
   "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
@@ -489,6 +663,257 @@
   "iframe": []
  },
  {
+  "comune": "Carinola",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.municipiodicarinola.it/",
+  "albo": "https://www.municipiodicarinola.it/",
+  "testo": "Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Vai al contenuto Casino Non AAMS Home › Casino Non AAMS Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Author: Lorenzo Trentarossi Consulente Normativo e Redattore Senior Aggiornamento al: 19 dicembre 2026 Questa guida confronta dieci operatori esteri rivolti anche al mercato italiano, valutati tra aprile e giugno 2026. L’obiettivo non è suggerire come superare il Registro Unico Autoesclusi. Serve invece a distinguere licenze, pagamenti, condizioni promozionali e rischi concreti. Questa pagina può contenere link di affiliazione. Grappoli di Sole può ricevere un compenso per le azioni effettuate tramite questi collegamenti. Consulta la pagina Trasparenza E Affiliazioni per conoscere i rapporti commerciali e il loro ruolo nella presentazione degli operatori. Contenuto riservato ai maggiorenni. Se hai un’autoesclusione attiva o difficoltà a controllare il gioco, consulta le informazioni sul gioco responsabile . Licenza Anjouan Spin Lander 250% fino a 2700 € + 500 giri gratuiti 2.700 € Bonus 500 Giri Gioca ora Licenza Curaçao Mino Casino 250% fino a 2.300 € + 400 Giri Gratis 2.300 € Bonus 400 Giri Gioca ora Licenza Curaçao Wild Tokyo 250% fino a 3000 € + 600 giri gratuiti 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao Need for Spin 250% fino a 2500 € + 500 giri gratuiti 2.500 € Bonus 500 Giri Gioca ora Licenza Curaçao Nitrobet 500% + 350 Giri Gratis - Pacchetto NITRO Power Pack 500% Pacchetto 350 Giri Gioca ora Licenza Curaçao Spinsup Casino €5000 + 300 GIRI GRATUITI 5.000 € Bonus 300 Giri Gioca ora Licenza Curaçao Betlabel Fino a €1,500 + 150 Free Spins 1.500 € Bonus 150 Giri Gioca ora Licenza Curaçao Winnita Bonus di benvenuto – 1500 € + 300 Giri Gratis 1.500 € Bonus 300 Giri Gioca ora Licenza Costa Rica Ragnaro 350% fino €2500 +250 Giri gratis 2.500 € Bonus 250 Giri Gioca ora Licenza Costa Rica Smash Casino Offerta di benvenuto per le slot: 600% fino a 10.000 € + 25% di cashback 10.000 € Bonus — Giri Gioca ora Licenza Curaçao VOX Bonus di benvenuto - 3000 EUR + 600 Giri 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao TuffPuff Pacchetto di Benvenuto 240% Fino a €2 500 + 300 Giri Gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao Winshark Welcome Pack 240% Fino a €2500 + 300 giri gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao StoneVegas 100% up to €500 + 200 FS + 1 Bonus Crab 500 € Bonus 200 Giri Gioca ora Licenza Curaçao Playbaze Fino a 2500 euro o 450 giri ",
+  "link": [
+   [
+    "https://www.municipiodicarinola.it/",
+    ""
+   ],
+   [
+    "https://www.municipiodicarinola.it/",
+    ""
+   ],
+   [
+    "https://www.municipiodicarinola.it/",
+    "Casino Non AAMS"
+   ],
+   [
+    "https://www.municipiodicarinola.it/",
+    ""
+   ],
+   [
+    "https://www.municipiodicarinola.it/apre-a-milano-calipso-fishbar/",
+    ""
+   ],
+   [
+    "https://www.municipiodicarinola.it/",
+    "Home"
+   ],
+   [
+    "https://www.municipiodicarinola.it/trasparenza-affiliazioni/",
+    "Trasparenza E Affiliazioni"
+   ],
+   [
+    "https://www.municipiodicarinola.it/gioco-responsabile/",
+    "gioco responsabile"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinlander",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinlander",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=minocasino",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=minocasino",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=wildtokyo",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=wildtokyo",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=nfs",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=nfs",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=nitrobet",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=nitrobet",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinsup",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinsup",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=betlabel",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=betlabel",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=winnita",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=winnita",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=ragnaro",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=ragnaro",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=smash",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=smash",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=vox",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=vox",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=tuffpuff",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=tuffpuff",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=winshark",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=winshark",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=stnvgs",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=stnvgs",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=playbaze",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=playbaze",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinline",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=spinline",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsgem",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsgem",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=lucknation",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=lucknation",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=mafia",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=mafia",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsvader",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsvader",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsgallery",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=slotsgallery",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=ivibet",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=ivibet",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=wintino",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=wintino",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=rolleto",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=rolleto",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=megabet",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=megabet",
+    "Gioca ora"
+   ],
+   [
+    "https://link.aidoc.it/?subid4=rollingslots",
+    ""
+   ],
+   [
+    "https://link.aidoc.it/?subid4=rollingslots",
+    "Gioca ora"
+   ]
+  ],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Casal Velino",
   "dominio": "cstsistemisud.it",
   "pagina": "https://portale-casalvelino.cloud.cstsistemisud.it/",
@@ -543,6 +968,337 @@
    "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.bootgrid.min.js",
    "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap.min.js",
    "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap-datepicker.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Capri",
+  "dominio": "notizie del sito",
+  "pagina": "https://cittadicapri.it/",
+  "albo": "https://cittadicapri.it/",
+  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
+  "link": [
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://cittadicapri.it/?page_id=2",
+    "Sample Page"
+   ],
+   [
+    "https://cittadicapri.it/?p=1",
+    "Hello world!"
+   ],
+   [
+    "https://cittadicapri.it/?cat=1",
+    "Uncategorized"
+   ],
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://www.instagram.com/",
+    "Instagram"
+   ],
+   [
+    "https://www.facebook.com/",
+    "Facebook"
+   ],
+   [
+    "https://x.com/",
+    "X"
+   ]
+  ],
+  "script": [
+   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
+   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Cassano Irpino",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "albo": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "testo": "Comune di Cassano Irpino X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Cassano Irpino Menu Menu di navigazione Homepage Accesso agli atti Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Delibere Determine Ordinanze Intranet Accesso agli atti Delibere Determine Ordinanze Amministrazione trasparente Amministrazione trasparente Attraverso l'area \"Il comune informa\" si puo accedere a tutti quei servizi e a tutte quelle informazioni che riguardano l'Amministrazione Comunale ed il territorio. Informazioni immediate, aggiornate e di facile lettura. Lo scopo di quest'area e di rendere il sito Internet del Comune lo specchio di una Amministrazione trasparente al servizio del cittadino, lo strumento di un dialogo tra il Comune e la citta immediato ed aperto al confronto. Conoscere il Comune, chi lo amministra, chi ci lavora, conoscere i regolamenti che vigono su di un territorio, Bandi, Gare d'appalto, lavori pubblici, commissione edilizia e tutto quello che serve al professionista e all'impresa per essere sempre aggiornato sulle iniziative e sulle proposte del Comune. Sono solo alcune delle tante \"informazioni\" che si potranno acquisire per avere un quadro dettagliato, aggiornato e trasparente della realta comunale. Comune di Cassano Irpino Contatti Indirizzo via Croce n° 12, 83040 Cassanoo Irpino (AV) ITALY Telefono e posta Tel. 082766146 email: protocollo@comunecassanoirpino.it PEC: protocollo.cassanoirpino@cert.irpinianet.eu Altri dati Codice Fiscale: 00215570649 Codice difatturazione: UFH0RT Codice IBAN: IT97X0706675900000000424437 Codice Catastale: B997 Codice Istat: 064021 © 2026 Halley Informatica. Tutti i diritti riservati. Halley EG 041444. Note legali - Privacy torna all'inizio del contenuto",
+  "link": [
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "https://www.regione.campania.it",
+    "Regione Campania"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Accesso agli atti"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://halleyweb.com/c064021/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "http://www.w3.org/WAI/WCAG1AA-Conformance",
+    ""
+   ],
+   [
+    "http://jigsaw.w3.org/css-validator/",
+    ""
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/note-legali",
+    "Note legali"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "Privacy"
+   ]
+  ],
+  "script": [
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/c064021/km/scripts.js?041444&tm=1731971341",
+   "/c064021/km/bootstrap/js/bootstrap.min.js",
+   "/c064021/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/c064021/editor/CKeditor/ckeditor.js",
+   "/km/design-web-toolkit/build/vendor/respond.min.js",
+   "/km/design-web-toolkit/build/vendor/rem.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Castelnuovo Cilento",
+  "dominio": "notizie del sito",
+  "pagina": "https://castelnuovocilento.eu/",
+  "albo": "https://castelnuovocilento.eu/",
+  "testo": "Gioca le tue carte civiche nel casinò della tua città castelnuovocilento.eu Home Chi Siamo Contatti Privacy Politica Di: Andréa Silva , il 20 marzo Gioca le tue carte civiche nel casinò della tua città: una guida per coinvolgere localmente con un tocco di divertimento Impegnarsi con la tua comunità locale non deve sempre essere un affare serio. A volte, può essere eccitante come giocare a un gioco nel casinò della tua città . Immaginate questo: si cammina in un vivace casinò locale, le luci sono abbaglianti, i suoni sono esilaranti, e c'è un senso di anticipazione nell'aria. Ma questa volta, non sei qui solo per giocare a poker o girare la roulette; sei qui per interagire con la tua comunità in un modo divertente e significativo. In questa guida, esploreremo come puoi giocare le tue carte civiche nel casinò della tua città, combinando l'emozione del gioco con la soddisfazione dell'impegno civico. Che tu sia un esperto casinò frequentatore o un principiante civico, c'è qualcosa qui per voi casino non AAMS . Il brivido dell'impegno civico in un ambiente da casinò Comprendere l'impegno civico nei contesti moderni L'impegno civico consiste nel partecipare ad attività che migliorano la tua comunità e la vita di coloro che ti circondano. Tradizionalmente, ciò potrebbe comportare il volontariato, la partecipazione alle riunioni del municipio o la partecipazione alle elezioni locali. Tuttavia, nel mondo dinamico di oggi, l'impegno civico può assumere molte forme e uno dei modi più innovativi è attraverso eventi organizzati in luoghi non convenzionali come i casinò. L'idea è quella di sfruttare l'infrastruttura esistente di luoghi di intrattenimento per attirare le persone per cause che contano. Perché i casinò? Il luogo non convenzionale ma efficace I casinò non sono solo gioco d'azzardo; sono centri sociali che riuniscono diversi gruppi di persone. Hanno le strutture, lo spazio e la tecnologia per ospitare grandi raduni, rendendoli luoghi ideali per eventi civici. Inoltre, il fascino di un casinò può attirare persone che altrimenti non potrebbero partecipare a un evento civico. Integrando le attività civiche in un ambiente da casinò, crei un'atmosfera unica in cui l'impegno sembra meno un obbligo e più un'opportunità eccitante Riunire la comunità attraverso gli eventi del casinò Ospitare serate casinò a tema civico Un modo per coinvolgere la comunità è ospitare serate casinò a tema civico. Questi eventi possono essere personalizzati per aumentare la consapevolezz",
+  "link": [
+   [
+    "https://castelnuovocilento.eu/index.html",
+    "castelnuovocilento.eu"
+   ],
+   [
+    "https://castelnuovocilento.eu/index.html",
+    "Home"
+   ],
+   [
+    "https://castelnuovocilento.eu/about.html",
+    "Chi Siamo"
+   ],
+   [
+    "https://castelnuovocilento.eu/contact.html",
+    "Contatti"
+   ],
+   [
+    "https://castelnuovocilento.eu/privacy.html",
+    "Privacy Politica"
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-one.html",
+    "Andréa Silva"
+   ],
+   [
+    "https://www.igossip.io/",
+    "casino non AAMS"
+   ],
+   [
+    "https://castelnuovocilento.eu/author-one.html",
+    "Leggi di più"
+   ],
+   [
+    "javascript:void(0);",
+    ""
+   ],
+   [
+    "javascript:void(0);",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/bonus-municipali-o-cattive-scommesse-che-decidi.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Author"
+   ],
+   [
+    "https://castelnuovocilento.eu/bonus-municipali-o-cattive-scommesse-che-decidi.html",
+    "Bonus comunali o cattive scommesse? Decidi tu: navigare negl"
+   ],
+   [
+    "https://castelnuovocilento.eu/castelnuovo-cilento-il-tavolo-verde-delle.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Author"
+   ],
+   [
+    "https://castelnuovocilento.eu/castelnuovo-cilento-il-tavolo-verde-delle.html",
+    "Castelnuovo Cilento: alla scoperta della Tavola Verde delle "
+   ],
+   [
+    "https://castelnuovocilento.eu/servizi-pubblici-o-jackpot-civico-tutto-puo.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Author"
+   ],
+   [
+    "https://castelnuovocilento.eu/servizi-pubblici-o-jackpot-civico-tutto-puo.html",
+    "Servizi pubblici o Jackpot civico: tutto può accadere nelle "
+   ],
+   [
+    "https://castelnuovocilento.eu/il-tuo-comune-e-il-tuo-casino-di-scelte.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Author"
+   ],
+   [
+    "https://castelnuovocilento.eu/il-tuo-comune-e-il-tuo-casino-di-scelte.html",
+    "Esplora l'emozionante mondo dei casinò nel tuo comune: scelt"
+   ],
+   [
+    "https://castelnuovocilento.eu/ogni-voto-e-una-mano-nel-poker-amministrativo.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Author"
+   ],
+   [
+    "https://castelnuovocilento.eu/ogni-voto-e-una-mano-nel-poker-amministrativo.html",
+    "Ogni voto è una mano nel poker amministrativo: navigare nel "
+   ],
+   [
+    "https://castelnuovocilento.eu/de-spelers-van-de-gemeente-strategische-investeringen-in-de-lokale-casino-s-van-castelnuovo-cilento.html",
+    ""
+   ],
+   [
+    "https://castelnuovocilento.eu/author-two.html",
+    "Thijs van Zanten"
+   ],
+   [
+    "https://castelnuovocilento.eu/de-spelers-van-de-gemeente-strategische-investeringen-in-de-lokale-casino-s-van-castelnuovo-cilento.html",
+    "Casinò e Comunità: Giocare con Intelligenza a Castelnuovo Ci"
+   ],
+   [
+    "https://castelnuovocilento.eu/contact.html",
+    "Contatti"
+   ],
+   [
+    "https://castelnuovocilento.eu/about.html",
+    "Chi Siamo"
+   ],
+   [
+    "https://castelnuovocilento.eu/index.html",
+    "Portfolio"
+   ],
+   [
+    "https://castelnuovocilento.eu/privacy.html",
+    "Termini di servizio"
+   ],
+   [
+    "https://castelnuovocilento.eu/privacy.html",
+    "Informativa sulla privacy"
+   ],
+   [
+    "https://castelnuovocilento.eu/privacy.html",
+    "Servizio"
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    ""
+   ]
+  ],
+  "script": [
+   "js/core.min.js",
+   "js/search.js",
+   "js/main.js"
   ],
   "iframe": []
  },
@@ -736,6 +1492,236 @@
   "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: luogosano.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
   "link": [],
   "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Comiziano",
+  "dominio": "trasparenzapa.it",
+  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
+  "link": [
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "AlboPretorio OnLine"
+   ],
+   [
+    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
+    "AREA RISERVATA"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "TUTTE LE CATEGORIE"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/storico.aspx",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "javascript:history.back()",
+    "< INDIETRO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://www.trasparenzapa.it",
+    "trasparenzaPA.it"
+   ],
+   [
+    "http://www.asfweb.it",
+    "A Software Factory Srl"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "ALBO PRETORIO ON-LINE"
+   ],
+   [
+    "http://www.comune.comiziano.na.it/",
+    "Comune di Comiziano"
+   ]
+  ],
+  "script": [
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
+  ],
   "iframe": []
  },
  {
@@ -989,236 +1975,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
-  "link": [
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "AlboPretorio OnLine"
-   ],
-   [
-    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
-    "AREA RISERVATA"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "TUTTE LE CATEGORIE"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/storico.aspx",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "javascript:history.back()",
-    "< INDIETRO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.trasparenzapa.it",
-    "trasparenzaPA.it"
-   ],
-   [
-    "http://www.asfweb.it",
-    "A Software Factory Srl"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "ALBO PRETORIO ON-LINE"
-   ],
-   [
-    "http://www.comune.comiziano.na.it/",
-    "Comune di Comiziano"
-   ]
-  ],
-  "script": [
-   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
-   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Montemiletto",
@@ -1539,16 +2295,6 @@
   "iframe": []
  },
  {
-  "comune": "Pomigliano D'Arco",
-  "dominio": "soluzionipa.it",
-  "pagina": "http://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "http://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "404 Not Found 404 Not Found Microsoft-Azure-Application-Gateway/v2",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Quindici",
   "dominio": "halleyegov.it",
   "pagina": "https://quindici.halleyegov.it/mc/mc_p_ricerca.php",
@@ -1556,268 +2302,6 @@
   "testo": "Request denied by WatchGuard HTTP Proxy Request denied by WatchGuard HTTP Proxy. Reason: request URL denied rule='*.php*' Please contact your administrator for assistance. More Details: Method: GET Host: quindici.halleyegov.it Path: /mc/mc_p_ricerca.php WatchGuard Technologies, Inc.",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Sparanise",
-  "dominio": "publisys.it",
-  "pagina": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
-  "albo": "https://www.comunedisparanise.it/gov1/index.php/it/33-date-posts/1378-albo-pretorio-28022024",
-  "testo": "www.comunedisparanise.it - Albo Pretorio dal 28 Febbraio 2024 Questo sito web utilizza i cookie. Se si continua a navigare il sito, si suppone di dare il consenso a lla modalita' di utilizzo dei cookie sul questo sito web. Leggi privacy sui cookies ed altro Chiudi Leggi Login Registrazione Calendario Avcp Albo pretorio dal 28 Febbraio 2024 Archivio provvedimenti dal 28 Febbraio 2024 Albo Pretorio dal 3 marzo 2020 Amministrazione Trasparente Amministrazione Trasparente dal 19/06/2024 Nuovo sito Istituzionale del Comune di Sparanise Facebook Twitter Feed www.comunedisparanise.it Comune Organi istituzionali Sindaco Giunta Consiglio Convocazioni Consiglio Onoreficenze Statuto Regolamenti Albo Associazioni Struttura organizzativa Servizi e Uffici Servizio urbanistica Servizio C9 Servizio ecologia Servizio lavori pubblici Servizio di polizia municipale Servizio di Segreteria Info turismo Storia e Cultura Informazioni Generali Comunicazioni e trasporti Madonna del Torello Festa patronale di San Vitaliano Martiri 22 Ottobre Madonna del Carmelo Padre Giovanni Semeria Manifestazione Passione di Cristo Foto News Ambiente Aria Acqua Raccolta Differenziata Avvisi ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021 Bandi e Gare Ordinanze Suap Delibere Adottate Regolamenti comunali Recenti PROTEZIONE CIVILE Servizi Contatto Cittadino Area Download Informa Forum Link istituzionali Biblioteca Meteo sul comune Notizie dal mondo Cerca... AVVISI AVVISO CONSEGNA BANCO ALIMENTARE MESE DI OTTOBRE 2025 16 Ott 2025 by Antonio Martiello Avviso di convocazione ordinaria della seduta del Consiglio Comunale 23 Set 2025 by Antonio Martiello AVVISO CONSEGNA BANCO ALIMENTARE. MESE SETTEMBRE 2025 12 Set 2025 by Antonio Martiello TUTTI GLI AVVISI ELEZIONI COMUNALI - 17 E 18 NOVEMBRE 2024 ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI 21 Nov 2024 by Roberto Zanna ELEZIONI DIRETTA DEL SINDACO E DEL CONSIGLIO COMUNALE - VOTAZIONE DEL 17 E 18 NOVEMBRE 2024 - PROCLAMAZIONE SINDACO E CONSIGLIERI TUTTO ELEZIONI Stampa Email Albo Pretorio dal 28 Febbraio 2024 Visite: 124980 Vai a Albo Pretorio dal 28 Febbraio 2024 Nuovo link all' albo pretorio dal 28 Febbraio 2024 È attivo il nuovo link all'albo pretorio a partire dal 28 Febbraio per la consultazione. https://sparanise.publisys.it/sito/albo-pretorio Albo Pretorio SUEDI SUEDI 14 Gen 2022 Pagamenti Online Pagamenti Online al Comune di Sparanise E' attivo il link al paga",
-  "link": [
-   [
-    "http://windows.microsoft.com/en-US/internet-explorer/products/ie/home?ocid=ie6_countdown_bannercode",
-    ""
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/2-uncategorised/198-uso-dei-cookie-e-di-altre-tecnologie-simili-da-parte-del-sito-comunedisparanise-it",
-    "Leggi privacy sui cookies ed altro"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/privacy-policy",
-    "Leggi"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/user-registration",
-    "Registrazione"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/eventi",
-    "Calendario"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/avcp-2",
-    "Avcp"
-   ],
-   [
-    "https://sparanise.publisys.it/sito/albo-pretorio",
-    "Albo pretorio dal 28 Febbraio 2024"
-   ],
-   [
-    "https://sparanise.publisys.it/sito/trasparenza/5073/provvedimenti",
-    "Archivio provvedimenti dal 28 Febbraio 2024"
-   ],
-   [
-    "https://sparanise.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "Albo Pretorio dal 3 marzo 2020"
-   ],
-   [
-    "https://sparanise.publisys.it/sito/trasparenza",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://sparanise.publisys.it/sito/trasparenza",
-    "Amministrazione Trasparente dal 19/06/2024"
-   ],
-   [
-    "https://www.comune.sparanise.ce.it/sito",
-    "Nuovo sito Istituzionale del Comune di Sparanise"
-   ],
-   [
-    "https://www.facebook.com/profile.php?id=100010686333922",
-    "Facebook"
-   ],
-   [
-    "https://twitter.com/sparanisecomune/",
-    "Twitter"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1",
-    "www.comunedisparanise.it"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/",
-    "Comune"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2",
-    "Organi istituzionali"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/sindaco",
-    "Sindaco"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/giunta",
-    "Giunta"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/consiglio-comunale",
-    "Consiglio"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/consiglio-comunale/convocazioni-consiglio",
-    "Convocazioni Consiglio"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/onoreficenze",
-    "Onoreficenze"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/statuto",
-    "Statuto"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/regolamenti",
-    "Regolamenti"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/organi-istituzionali-2/albo-associazioni",
-    "Albo Associazioni"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/struttura-organizzativa",
-    "Struttura organizzativa"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune",
-    "Servizi e Uffici"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-urbanistica-menu",
-    "Servizio urbanistica"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-c9",
-    "Servizio C9"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-ecologia-menu-1",
-    "Servizio ecologia"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-documenti-lavori-pubblici-12",
-    "Servizio lavori pubblici"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-polizia-municipale-documenti",
-    "Servizio di polizia municipale"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/home/servizi-e-uffici-del-comune/servizio-segreteria-documenti-2",
-    "Servizio di Segreteria"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about",
-    "Info turismo"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/storia-e-cultura",
-    "Storia e Cultura"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/informazioni-generali",
-    "Informazioni Generali"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/comunicazioni-e-trasporti",
-    "Comunicazioni e trasporti"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/informazioni",
-    "Madonna del Torello"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/festa-patronale-1",
-    "Festa patronale di San Vitaliano"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/monumenti",
-    "Martiri 22 Ottobre"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/madonna-del-carmelo",
-    "Madonna del Carmelo"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/padre-giovanni-semeria",
-    "Padre Giovanni Semeria"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/about/manifestazione-passione-di-cristo-2",
-    "Manifestazione Passione di Cristo"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/foto",
-    "Foto"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news",
-    "News"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/ambiente-2",
-    "Ambiente"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/ambiente-2/ambiente-aria-3",
-    "Aria"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/ambiente-2/ambiente-acqua-4",
-    "Acqua"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/ambiente-2/ambiente-acqua-5",
-    "Raccolta Differenziata"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/avvisi-2",
-    "ELEZIONI AMMINISTRATIVE 2021 - 3 E 4 OTTOBRE 2021"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/bandi-e-gare",
-    "Bandi e Gare"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/suap-menu-new",
-    "Suap"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/delibere-adottate",
-    "Delibere Adottate"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/delibere-adottate-2",
-    "Regolamenti comunali"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/recenti",
-    "Recenti"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/news/protezione-civile-4",
-    "PROTEZIONE CIVILE"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/contacts",
-    "Servizi"
-   ],
-   [
-    "https://www.comunedisparanise.it/gov1/index.php/it/contacts/contatto-con-il-cittadino",
-    "Contatto Cittadino"
-   ]
-  ],
-  "script": [
-   "/gov1/media/system/js/mootools-core.js",
-   "/gov1/media/jui/js/jquery.min.js",
-   "/gov1/media/jui/js/jquery-noconflict.js",
-   "/gov1/media/jui/js/jquery-migrate.min.js",
-   "/gov1/media/system/js/core.js",
-   "/gov1/media/com_attachments/js/attachments_refresh.js",
-   "/gov1/media/system/js/caption.js",
-   "/gov1/media/jui/js/bootstrap.min.js",
-   "/gov1/templates/theme2018/js/jquery.easing.1.3.js",
-   "/gov1/templates/theme2018/js/jquery.mobile.customized.min.js"
-  ],
   "iframe": []
  }
 ]

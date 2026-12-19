@@ -48,7 +48,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;liKMp0E3q90nQhmqSVXz8UOa4MGkSpbXjfAme1ta08y8Sz93RUfIvNZIoM6MRDLYaLFn7hzNfPkJy-QpqeiHHn1K7PC2j3GbR6nDfLb9vZIXiaLnrhlXsqlsg1NXZoJSngSj15m10OQPy62fd1imzE56ehi2u9alxJdHMIkgZCCgWZxZM&lowbar;oOX1-nkz6fQwO3B4-&lowbar;g313dRUE5YXFAPa7TDQZQro&lowbar;Modda5YCxDXdxIA",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;NviEHIXDMZZhwmNa&lowbar;ypK-gsL0CH9aIE7V8gNbInmyU8ApHG75g5H1VKgVeRAwh-1IY4l54QxatByR2mu8R5S1aw2pXZmndaHcSSpjh2KU8-RV3NpjhpfIH5boom8DTzwAjQY7t&lowbar;BFTP7bAOkiUTWq4St4trws0rQ1Bf78wVuazXUUL4&lowbar;A&lowbar;6Qkk37c-yAq2nmhuB2oDeiWwFdFG1O-i4legTF5Nh7U84aYjBUuaIJU5A",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -82,7 +82,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;fE1BLxSsbVavyhbdJ2dQUJ25El6CAGge7NW8ZWIxWjdqxlfr&lowbar;AK72B7yeEljjIHijv1ir0cPJj4cz0ZFXGepytO3FLhOntOCf3jJa73nuRWaR-kSaZnhG7ty27YxPsb9g&lowbar;oQrRRKeh6xBN&lowbar;3X4iJ5sm1vrWqv0qXQlkcmGjJ8Avt&lowbar;TQ&lowbar;equO5QhhG3kegmoLUEzKlSv9vjIbDpMa1ZkiGS31K0wS5UsLDAlqj1sKi7s",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;F4Ul95SEPGnXTRclTI7hrrMe6W7A9snNsk5HWkF01pwuIecGyLcUYgtj8c3MBiL6-9G&lowbar;eSXfa&lowbar;je9cZACyjYFx3E7qsfBmSuZbfVpZyQd5VLin2K&lowbar;fMMfq18NNZNTly3lrWOc3ocq2yoPDXkDNFV6uiFjC3kWCv6FJtPntql6Gvd0KWIFRD8FM6it6TE5Y7sk1PB-iR2zAQcwK-SvE3S9qk6swfNkBMlwvfTYPKrYE8",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -248,6 +248,42 @@
    "punteggio": 90,
    "opportunita": true,
    "motivo": "Trattativa MEPA per organizzazione di un evento musicale in piazza."
+  }
+ },
+ {
+  "id": "albo-43bf90ff1de22574",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Avviso 11-11-2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 - CONCERTO DEL 31 DICEMBRE 2026 - CAPODANNO DI COMUNITA\u0019 - I EDIZIONE",
+  "descrizione": "",
+  "ente": "Comune di Moio della Civitella",
+  "pubblicato": "2026-11-11",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Moio della Civitella"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.moiodellacivitella.sa.it/novita/avvisi/novita_83.html",
+  "link_anac": null,
+  "albo": "https://www.comune.moiodellacivitella.sa.it/EG0/EGSCHTST6.HBL?en=eg192&MESSA=PUBBLICA",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "concert",
+   "\\bnatal",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 55,
+   "opportunita": true,
+   "motivo": "Sponsorizzazione del concerto di Capodanno, avviso aperto a sponsor."
   }
  },
  {
@@ -546,42 +582,6 @@
    "punteggio": 35,
    "opportunita": true,
    "motivo": "Avviso contributi ad associazioni per manifestazioni turistiche e culturali, non appalto"
-  }
- },
- {
-  "id": "albo-43bf90ff1de22574",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Avviso 11-11-2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 - CONCERTO DEL 31 DICEMBRE 2026 - CAPODANNO DI COMUNITA\u0019 - I EDIZIONE",
-  "descrizione": "",
-  "ente": "Comune di Moio della Civitella",
-  "pubblicato": "2026-11-11",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Moio della Civitella"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.moiodellacivitella.sa.it/novita/avvisi/novita_83.html",
-  "link_anac": null,
-  "albo": "https://www.comune.moiodellacivitella.sa.it/EG0/EGSCHTST6.HBL?en=eg192&MESSA=PUBBLICA",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "concert",
-   "\\bnatal",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 55,
-   "opportunita": true,
-   "motivo": "Sponsorizzazione del concerto di Capodanno, avviso aperto a sponsor."
   }
  },
  {

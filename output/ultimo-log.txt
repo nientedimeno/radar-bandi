@@ -1,5 +1,5 @@
 Periodo: 2026-11-19 -> 2026-12-19
-Sonda: 10 indirizzi salvati
+Sonda: 2 indirizzi salvati
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 6327
@@ -10,18 +10,20 @@ ANAC: atti unici raccolti in Italia: 6327
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
 MEPA RdO aperte lette: 348 (totale dichiarato: 348)
-12:58:34 UTC  Albi: 534 Comuni da leggere (Campania)
-12:58:40 UTC  Albi: 100/534 letti
-12:58:50 UTC  Albi: 200/534 letti
-12:59:00 UTC  Albi: 300/534 letti
-12:59:08 UTC  Albi: 400/534 letti
-12:59:20 UTC  Albi: 500/534 letti
-13:00:05 UTC  Albi: finito, 383/534 letti bene, 537 righe del settore
+13:04:34 UTC  Albi: 534 Comuni da leggere (Campania)
+13:04:40 UTC  Albi: 100/534 letti
+13:04:50 UTC  Albi: 200/534 letti
+13:04:59 UTC  Albi: 300/534 letti
+13:05:08 UTC  Albi: 400/534 letti
+13:05:21 UTC  Albi: 500/534 letti
+13:06:05 UTC  Albi: finito, 389/534 letti bene, 566 righe del settore
 MEPA candidati dopo pre-filtro: 9
-Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
-  AI: 2904 gia in cache, 0 da valutare
+Nelle 7 regioni (ANAC + MEPA): 3445, candidati dopo pre-filtro: 2933
+  AI: 2904 gia in cache, 29 da valutare
+  AI blocco 1/2 fatto (29s)
+  AI blocco 2/2 fatto (42s)
 {
-  "eseguito": "2026-12-19T13:00:05.506070+00:00",
+  "eseguito": "2026-12-19T13:06:47.331941+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -30,28 +32,32 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
   "mepa": "ok",
   "mepa_rdo_aperte_italia": 348,
   "mepa_rdo_regioni_o_nd": 274,
-  "nelle_7_regioni": 3416,
-  "candidati_prefiltro": 2904,
+  "nelle_7_regioni": 3445,
+  "candidati_prefiltro": 2933,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
   "albi": {
     "comuni": 534,
-    "albi_letti_bene": 383,
+    "albi_letti_bene": 389,
     "albi_con_poche_righe": 15,
-    "albi_vuoti_o_errore": 136,
-    "righe_del_settore": 537,
+    "albi_vuoti_o_errore": 130,
+    "righe_del_settore": 566,
     "per_dominio": {
       "sito del comune": {
-        "comuni": 194,
+        "comuni": 188,
         "letti": 120
       },
       "notizie del sito": {
-        "comuni": 174,
+        "comuni": 134,
         "letti": 120
       },
       "trasparenza-valutazione-merito.it": {
         "comuni": 41,
         "letti": 41
+      },
+      "publisys (/sito)": {
+        "comuni": 40,
+        "letti": 0
       },
       "halleyweb.it": {
         "comuni": 27,
@@ -62,20 +68,24 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
         "letti": 21
       },
       "soluzionipa.it": {
-        "comuni": 18,
+        "comuni": 17,
         "letti": 16
       },
       "halleyweb.com": {
         "comuni": 13,
         "letti": 13
       },
+      "hypersicapp.net": {
+        "comuni": 10,
+        "letti": 10
+      },
       "asmenet.it": {
         "comuni": 10,
         "letti": 6
       },
-      "hypersicapp.net": {
-        "comuni": 10,
-        "letti": 10
+      "indirizzo manuale": {
+        "comuni": 7,
+        "letti": 5
       },
       "halleyegov.it": {
         "comuni": 6,
@@ -87,7 +97,7 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
       },
       "publisys.it": {
         "comuni": 3,
-        "letti": 1
+        "letti": 2
       },
       "portaleservizipa.it": {
         "comuni": 2,
@@ -134,15 +144,15 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
         "letti": 1
       }
     },
-    "secondi": 90
+    "secondi": 91
   },
   "opportunita_aperte": 16,
   "opportunita_per_fonte": {
-    "ANAC pubblicita legale": 4,
-    "Albo pretorio": 12
+    "Albo pretorio": 12,
+    "ANAC pubblicita legale": 4
   },
-  "mercato_affidamenti_pertinenti": 1483,
-  "scartati_dall_ai": 1405,
+  "mercato_affidamenti_pertinenti": 1494,
+  "scartati_dall_ai": 1423,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -156,11 +166,11 @@ Nelle 7 regioni (ANAC + MEPA): 3416, candidati dopo pre-filtro: 2904
     "Abruzzo": 70,
     "Basilicata": 53,
     "Calabria": 85,
-    "Campania": 639,
+    "Campania": 650,
     "Lazio": 403,
     "Molise": 49,
     "Puglia": 184
   },
   "ricerche_troncate": [],
-  "secondi": 242
+  "secondi": 261
 }
