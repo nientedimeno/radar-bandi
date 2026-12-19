@@ -21,7 +21,7 @@ def esegui(log=print):
         try:
             r = S.get(url, timeout=(10, 20))
             out.append({"url": url, "stato": r.status_code, "finale": r.url,
-                        "intestazioni": dict(r.headers), "html": r.text[:40000]})
+                        "intestazioni": dict(r.headers), "html": r.text[:400000]})
         except Exception as e:  # noqa: BLE001
             out.append({"url": url, "errore": repr(e)[:300]})
     with open("output/sonda.json", "w", encoding="utf-8") as f:

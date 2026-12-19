@@ -12,7 +12,7 @@ import re
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import requests
 
@@ -80,6 +80,7 @@ def _testo(html):
     t = (t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&#39;", "'").replace("&quot;", '"')
           .replace("&agrave;", "a").replace("&egrave;", "e").replace("&eacute;", "e").replace("&igrave;", "i")
           .replace("&ograve;", "o").replace("&ugrave;", "u").replace("&rsquo;", "'"))
+    t = _html.unescape(t)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -101,7 +102,53 @@ def _con_date(righe):
     return [r for r in righe if r["date"]]
 
 
+# --- Urbi (cloud.urbi.it, asp.urbi.it): l'elenco arriva da una POST, non dalla pagina
+URBI_RIGA = re.compile(r"<tr>(.*?)</tr>", re.S)
+URBI_DATE = re.compile(r"in pubblicazione dal (\d\d)-(\d\d)-(\d{4}) al (\d\d)-(\d\d)-(\d{4})")
+
+
+def _post(S, url, dati, timeout=(8, 30)):
+    chiave = _host(url)
+    with _LOCK:
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+    with sem:
+        r = S.post(url, files={k: (None, v) for k, v in dati.items()}, timeout=timeout)
+        time.sleep(0.3)
+        return r
+
+
+def _urbi(S, url):
+    p = urlparse(_html.unescape(url))
+    db = (parse_qs(p.query).get("DB_NAME") or [None])[0]
+    if not db:
+        raise ValueError("Urbi senza DB_NAME")
+    base = f"{p.scheme}://{p.netloc}{p.path.rsplit('/', 1)[0]}/ur1ME001.sto"
+    pagina = f"{base}?DB_NAME={db}&w3cbt=S"
+    stato, _, html = _get(S, pagina)
+    radici = re.findall(r'data-w3cbt-treeview-item="(\d+)" data-w3cbt-treeview-item-type="1"', html) or ["1"]
+    righe = []
+    for radice in list(dict.fromkeys(radici))[:3]:
+        dati = {"OpenTreeSel": radice, "OpenTree": radice, "OpenTreeText": "albo", "Archivio": "",
+                "DB_NAME": db, "w3cbt": "S", "Stepper_StepAttivo": "1", "Stepper_NextStep": "2"}
+        _post(S, f"{base}?StwEvent=910001&DB_NAME={db}&w3cbt=S", dati)
+        r = _post(S, f"{base}?DB_NAME={db}&w3cbt=S&StwEvent=9100030"
+                     "&ElencoPubblicazioni_DimensionePagina=500&ElencoPubblicazioni_PaginaCorrente=1", dati)
+        for blocco in URBI_RIGA.findall(r.text):
+            d = URBI_DATE.search(blocco)
+            if not d:
+                continue
+            forti = [_testo(x) for x in re.findall(r"<strong>(.*?)</strong>", blocco, re.S)]
+            oggetto = forti[-1] if forti else _testo(blocco)
+            tipo = forti[1].split("/")[-1] if len(forti) > 2 else ""
+            g1, m1, a1, g2, m2, a2 = d.groups()
+            righe.append({"testo": (oggetto + (" [" + tipo + "]" if tipo else ""))[:1500], "link": [pagina],
+                          "date": [f"{g1}/{m1}/{a1}", f"{g2}/{m2}/{a2}"]})
+    return stato, pagina, righe
+
+
 def _leggi_albo(S, url):
+    if "urbi.it" in urlparse(url).netloc.lower():
+        return _urbi(S, url)
     stato, finale, html = _get(S, url)
     righe = _righe(html, finale)
     pagina = finale
