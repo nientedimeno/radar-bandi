@@ -3903,40 +3903,6 @@
   }
  },
  {
-  "id": "albo-7fa941f1163e5846",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/4670 DECRETI / DECRETO Patrocinio : Concerto di Natale 2026 18/12/2026 02/01/2027 2",
-  "descrizione": "",
-  "ente": "Comune di Ischia",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Ischia"
-  ],
-  "lotti": [],
-  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4564772?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
-  "regione": "Campania",
-  "segnali": [
-   "concert",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 30,
-   "opportunita": false,
-   "motivo": "Solo patrocinio di un concerto natalizio, nessun affidamento economico"
-  }
- },
- {
   "id": "albo-a610c1cbf2d232a3",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3970,6 +3936,40 @@
    "punteggio": 75,
    "opportunita": false,
    "motivo": "Affidamento di recital musicale con supporto service audio luci per evento natalizio."
+  }
+ },
+ {
+  "id": "albo-7fa941f1163e5846",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/4670 DECRETI / DECRETO Patrocinio : Concerto di Natale 2026 18/12/2026 02/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Ischia",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ischia"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4564772?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
+  "regione": "Campania",
+  "segnali": [
+   "concert",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 30,
+   "opportunita": false,
+   "motivo": "Solo patrocinio di un concerto natalizio, nessun affidamento economico"
   }
  },
  {
@@ -4040,39 +4040,6 @@
   }
  },
  {
-  "id": "albo-b0aeb5a5ce07c4e8",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002366 Esibizione musicale nell'ambito della manifestazione \"Notte Romantica 2026 \" - Liquidazione rimborso spese per il gruppo musicale \"Play Italy\" Determine nr.1708 del 18/12/2026 18/12/2026 02/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Montesarchio",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Montesarchio"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_dettagli.php?id=19903",
-  "link_anac": null,
-  "albo": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 40,
-   "opportunita": false,
-   "motivo": "Liquidazione rimborso a gruppo musicale per singola esibizione"
-  }
- },
- {
   "id": "albo-0834105a4f045f7d",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4105,6 +4072,39 @@
    "punteggio": 80,
    "opportunita": false,
    "motivo": "Affidamento di sfilata con banda musicale nel cartellone di eventi natalizi."
+  }
+ },
+ {
+  "id": "albo-b0aeb5a5ce07c4e8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002366 Esibizione musicale nell'ambito della manifestazione \"Notte Romantica 2026 \" - Liquidazione rimborso spese per il gruppo musicale \"Play Italy\" Determine nr.1708 del 18/12/2026 18/12/2026 02/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Montesarchio",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Montesarchio"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_dettagli.php?id=19903",
+  "link_anac": null,
+  "albo": "https://servizi.comune.montesarchio.bn.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Liquidazione rimborso a gruppo musicale per singola esibizione"
   }
  },
  {
@@ -4189,7 +4189,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=2ZdBzMQ0&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=qsnTSn09&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -4240,39 +4240,6 @@
    "punteggio": 90,
    "opportunita": false,
    "motivo": "Affidamento villaggio tematico di Babbo Natale, evento natalizio pienamente nel profilo."
-  }
- },
- {
-  "id": "albo-0fcecde0ed485e92",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AVVISO \"CRESCERE NEI PICCOLI COMUNI 2026\" – CPC2026. AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, ALL'OPERATORE ECONOMICO \"FESTOPOLIS DI GIOVANNI ANTENUCCI\" DEL SERVIZIO DI REALIZZAZIONE DI UN EVENTO NATALIZIO PREVISTO PER IL GIORNO 27 DICEMBRE 2026. CUP_H99I26001480001. CIG_BE60030969. (DETERMINA/2026/275/18-12-2026)(AREA AMMINISTRATIVA - 79) [Determinazioni]",
-  "descrizione": "",
-  "ente": "Comune di Gallo Matese",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Gallo Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200695&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200695&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 85,
-   "opportunita": false,
-   "motivo": "Affidamento diretto di realizzazione di evento natalizio, attività core del profilo."
   }
  },
  {
@@ -4548,6 +4515,39 @@
   }
  },
  {
+  "id": "albo-0fcecde0ed485e92",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AVVISO \"CRESCERE NEI PICCOLI COMUNI 2026\" – CPC2026. AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, ALL'OPERATORE ECONOMICO \"FESTOPOLIS DI GIOVANNI ANTENUCCI\" DEL SERVIZIO DI REALIZZAZIONE DI UN EVENTO NATALIZIO PREVISTO PER IL GIORNO 27 DICEMBRE 2026. CUP_H99I26001480001. CIG_BE60030969. (DETERMINA/2026/275/18-12-2026)(AREA AMMINISTRATIVA - 79) [Determinazioni]",
+  "descrizione": "",
+  "ente": "Comune di Gallo Matese",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Gallo Matese"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200695&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200695&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di realizzazione di evento natalizio, attività core del profilo."
+  }
+ },
+ {
   "id": "albo-a9e7454ace4ac5bb",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4684,39 +4684,6 @@
   }
  },
  {
-  "id": "albo-7bc2ee20a69065ee",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/1792 DETERMINAZIONI / DETERMINAZIONE AFFIDAMENTO IN FAVORE DELLA SOCIETÀ COOPERATIVA L’ISOLA CHE C’È PER L’ORGANIZZAZIONE DI UN EVENTO NATALIZIO INCLUSIVO. CIG. BE5C7CBF9D 18/12/2026 02/01/2027 2",
-  "descrizione": "",
-  "ente": "Comune di Montoro",
-  "pubblicato": "2026-12-18",
-  "scadenza": "2027-01-02",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Montoro"
-  ],
-  "lotti": [],
-  "link_documenti": "https://montoro.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2871101?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://montoro.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/244030",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 80,
-   "opportunita": false,
-   "motivo": "Affidamento a cooperativa per organizzazione di evento natalizio inclusivo."
-  }
- },
- {
   "id": "albo-8d3eb2d1143a6e21",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4747,6 +4714,39 @@
    "punteggio": 55,
    "opportunita": false,
    "motivo": "Liquidazione per prestazioni musicali di una singola associazione artistica."
+  }
+ },
+ {
+  "id": "albo-7bc2ee20a69065ee",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/1792 DETERMINAZIONI / DETERMINAZIONE AFFIDAMENTO IN FAVORE DELLA SOCIETÀ COOPERATIVA L’ISOLA CHE C’È PER L’ORGANIZZAZIONE DI UN EVENTO NATALIZIO INCLUSIVO. CIG. BE5C7CBF9D 18/12/2026 02/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Montoro",
+  "pubblicato": "2026-12-18",
+  "scadenza": "2027-01-02",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Montoro"
+  ],
+  "lotti": [],
+  "link_documenti": "https://montoro.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2871101?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://montoro.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/244030",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 80,
+   "opportunita": false,
+   "motivo": "Affidamento a cooperativa per organizzazione di evento natalizio inclusivo."
   }
  },
  {
@@ -7841,36 +7841,37 @@
   }
  },
  {
-  "id": "albo-cdabaa05a12d4072",
+  "id": "albo-4228e4296bd8b72e",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo DETERMINAZIONI Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZIONE DELLA SPESA. Numero atto 137 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo Determinazioni Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZ",
+  "titolo": "41531 17/12/2026 422 3015 Delibera: Giunta Comunale N.422 DEL 17/12/2026: ISTANZA PROT. 35254/2026- SUPPORTO LOGISTICO EVENTI NATALE 2026. Delibere di Giunta COMUNE DI BARONISSI 18/12/2026 02/01/2027",
   "descrizione": "",
-  "ente": "Comune di Bellosguardo",
+  "ente": "Comune di Baronissi",
   "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
+  "scadenza": "2027-01-02",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Bellosguardo"
+   "Baronissi"
   ],
   "lotti": [],
-  "link_documenti": "http://asmez.halley.it/c065015/mc/mc_p_dettaglio.php?id_pubbl=10536",
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "link_anac": null,
-  "albo": "http://asmez.halley.it/c065015/mc/mc_p_ricerca.php?x=e659b648b5bee8d0fe6a8483bd1133b4&",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "regione": "Campania",
   "segnali": [
-   "festival"
+   "\\beventi?\\b",
+   "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 55,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 50,
    "opportunita": false,
-   "motivo": "Contributo per realizzazione di festival artistico, già assegnato e liquidato."
+   "motivo": "Supporto logistico per eventi natalizi, delibera di giunta su istanza, non invito."
   }
  },
  {
@@ -7908,37 +7909,36 @@
   }
  },
  {
-  "id": "albo-4228e4296bd8b72e",
+  "id": "albo-cdabaa05a12d4072",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "41531 17/12/2026 422 3015 Delibera: Giunta Comunale N.422 DEL 17/12/2026: ISTANZA PROT. 35254/2026- SUPPORTO LOGISTICO EVENTI NATALE 2026. Delibere di Giunta COMUNE DI BARONISSI 18/12/2026 02/01/2027",
+  "titolo": "Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo DETERMINAZIONI Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZIONE DELLA SPESA. Numero atto 137 Data atto 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027 Documento Allegati 0 Numero pubblicazione 670 Mittente UFFICIO RAGIONERIA - SEDE Tipo Determinazioni Oggetto CONCESSIONE CONTRIBUTO ALL'ASSOCIAZIONE \"TEATRO PUBBLICO CAMPANO\" PER LA REALIZZAZIONE DEL FESTIVAL \"CILENTART FEST - EDIZIONE 2026\". IMPEGNO E LIQUIDAZ",
   "descrizione": "",
-  "ente": "Comune di Baronissi",
+  "ente": "Comune di Bellosguardo",
   "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-02",
+  "scadenza": "2027-01-01",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Baronissi"
+   "Bellosguardo"
   ],
   "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_documenti": "http://asmez.halley.it/c065015/mc/mc_p_dettaglio.php?id_pubbl=10536",
   "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "albo": "http://asmez.halley.it/c065015/mc/mc_p_ricerca.php?x=e659b648b5bee8d0fe6a8483bd1133b4&",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
+   "festival"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 50,
+   "categoria": "festival_spettacolo",
+   "punteggio": 55,
    "opportunita": false,
-   "motivo": "Supporto logistico per eventi natalizi, delibera di giunta su istanza, non invito."
+   "motivo": "Contributo per realizzazione di festival artistico, già assegnato e liquidato."
   }
  },
  {
@@ -8179,6 +8179,73 @@
   }
  },
  {
+  "id": "albo-15bc7660404824cc",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/1504 2026/767 ATTI / DETERMINAZIONE IMPEGNO DI SPESA DI € 500,00 PER LA REALIZZAZIONE DELLO SPETTACOLO \"BABBO NATALE FA META A META\" A CURA DI CARLO ALFARO DEL 15 DICEMBRE 2026. ATTUAZIONE DELLA DELIBERAZIONE DELLA GIUNTA COMUNALE N. 207 DEL 03 DICEMBRE 2026. 17/12/2026 01/01/2027 1",
+  "descrizione": "",
+  "ente": "Comune di Meta",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Meta"
+  ],
+  "lotti": [],
+  "link_documenti": "https://meta.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10724955?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://meta.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/1219305",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Impegno per singolo spettacolo teatrale natalizio affidato a un artista."
+  }
+ },
+ {
+  "id": "albo-402832db42f8b9a4",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000802 Festività natalizie 2026 – “Natale in scena: tra fiabe e teatro”. Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del d.lgs. n. 36/2023 – CIG: BE591F7403. Determine nr.472 del 17/12/2026 17/12/2026 01/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Mugnano del Cardinale",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Mugnano del Cardinale"
+  ],
+  "lotti": [],
+  "link_documenti": "https://mugnano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=5757",
+  "link_anac": null,
+  "albo": "https://mugnano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di spettacolo teatrale natalizio per bambini e famiglie."
+  }
+ },
+ {
   "id": "albo-1df170f865bcd1f5",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -8244,73 +8311,6 @@
    "punteggio": 85,
    "opportunita": false,
    "motivo": "Liquidazione service audio e luci per manifestazione di danza."
-  }
- },
- {
-  "id": "albo-15bc7660404824cc",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/1504 2026/767 ATTI / DETERMINAZIONE IMPEGNO DI SPESA DI € 500,00 PER LA REALIZZAZIONE DELLO SPETTACOLO \"BABBO NATALE FA META A META\" A CURA DI CARLO ALFARO DEL 15 DICEMBRE 2026. ATTUAZIONE DELLA DELIBERAZIONE DELLA GIUNTA COMUNALE N. 207 DEL 03 DICEMBRE 2026. 17/12/2026 01/01/2027 1",
-  "descrizione": "",
-  "ente": "Comune di Meta",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Meta"
-  ],
-  "lotti": [],
-  "link_documenti": "https://meta.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10724955?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://meta.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/1219305",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 40,
-   "opportunita": false,
-   "motivo": "Impegno per singolo spettacolo teatrale natalizio affidato a un artista."
-  }
- },
- {
-  "id": "albo-402832db42f8b9a4",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0000802 Festività natalizie 2026 – “Natale in scena: tra fiabe e teatro”. Affidamento diretto ai sensi dell'art. 50, comma 1, lett. b), del d.lgs. n. 36/2023 – CIG: BE591F7403. Determine nr.472 del 17/12/2026 17/12/2026 01/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Mugnano del Cardinale",
-  "pubblicato": "2026-12-17",
-  "scadenza": "2027-01-01",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Mugnano del Cardinale"
-  ],
-  "lotti": [],
-  "link_documenti": "https://mugnano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=5757",
-  "link_anac": null,
-  "albo": "https://mugnano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 60,
-   "opportunita": false,
-   "motivo": "Affidamento diretto di spettacolo teatrale natalizio per bambini e famiglie."
   }
  },
  {
@@ -16932,7 +16932,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;t30uWnWs062pxoJKFF08RWosYA8VvLHmfMOicVqUGzv7r9CgcnHbVbOqWZHaCrmSSCkF7vSF3M-fvxpG3qdMqf3MdXJie7W6sQZAUup15mjxh7XUGC08QFxqAzsmXyo04SGzRJzL3hmcM9y8DTLha0aZZVSU&lowbar;mahFMURup7Kj97Iq34g9GvtfM4XB&lowbar;HOzfdyMAAZgmJCxYJ9rvM06qyOCtkwjT6vxT8bq0q6vb8dUGI",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;saN1MqEmZ4CsAFFGDvjzqe1YiOimNE6eyID5ybAvDqvVTx5yiFW0c8gLW&lowbar;xZRA5hOq&lowbar;JVVMB0oc1V1cTlc7zllB23rj7mNj6uqPQRsAIoH1gTJApOL9MQlh01aPlC-5bBjjNfI7IvUfKlHovqZWvr3wupe4Zj0yA7tCI1d7FtQ7bOztl0fa6dpHVl1tsywDKA7pSgxGlXySKrjSrplDZv91PqWzcf-X1ke0rK9HJTO8",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -16967,7 +16967,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Ism&lowbar;dzSUl7&lowbar;gJR5njxH1MtyBc1wdCZPNEePhckJHUigNe8XJ027W7H8SwnViSk0Iqvp4DoJ1rLSQP1l5YumFWjnMnhFLWoW9Uf4PFXKyqVI-3VsL4ZwFCQ7FichLxScg&lowbar;0Xb8TFVGjgQzhQ7o3W9VydYRyEF5NeafnDbVh4cNUms&lowbar;v77tENm&lowbar;y1TYuq8NKqrxyZ6YOuMclsIPXKst1Y6JELLOQXJ9ooErOJu3sKWFKI",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;fSB7l1tw6Jk7r2rXHJvwdStREJXon5Bw49BFW70&lowbar;5ea1l4KHWv8Sp6LnrDI9E6378IudnguvWvR-MyR4YI2niAlO4e9PW81dZP4CxmjUDugBnPh8rJ10xjXgNCLNzpJsjTdI8is3&lowbar;9RNn1wzLZjEokK6hCOzuIoTy3hQFIQPeP4WMknxWPGz5BBGhJ&lowbar;digSTTrY1TWSzZzzHPcgqlKdZsWHcmOu9NG&lowbar;q3oq2PcZIkkk",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -17124,39 +17124,6 @@
   }
  },
  {
-  "id": "albo-b1dd7bdcb0b9b012",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Delibera di Giunta 130 15/12/2026 Manifestazioni Natale 2026-Atto di indirizzo. -",
-  "descrizione": "",
-  "ente": "Comune di Giffoni Sei Casali",
-  "pubblicato": "2026-12-15",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Giffoni Sei Casali"
-  ],
-  "lotti": [],
-  "link_documenti": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
-  "link_anac": null,
-  "albo": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 40,
-   "opportunita": false,
-   "motivo": "Atto di indirizzo su manifestazioni natalizie: contenuto generico, nessun invito diretto."
-  }
- },
- {
   "id": "albo-146c4573be3b0dbf",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -17189,6 +17156,39 @@
    "punteggio": 90,
    "opportunita": false,
    "motivo": "Servizio di animazione e intrattenimento itinerante per iniziative natalizie; affidamento gia effettuato."
+  }
+ },
+ {
+  "id": "albo-b1dd7bdcb0b9b012",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Delibera di Giunta 130 15/12/2026 Manifestazioni Natale 2026-Atto di indirizzo. -",
+  "descrizione": "",
+  "ente": "Comune di Giffoni Sei Casali",
+  "pubblicato": "2026-12-15",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Giffoni Sei Casali"
+  ],
+  "lotti": [],
+  "link_documenti": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
+  "link_anac": null,
+  "albo": "https://albopretorio.comune.giffoniseicasali.sa.it/albopretorio.aspx",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Atto di indirizzo su manifestazioni natalizie: contenuto generico, nessun invito diretto."
   }
  },
  {
@@ -17362,71 +17362,37 @@
   }
  },
  {
-  "id": "albo-77ac7774c0bb72e2",
+  "id": "albo-4941595346502f5d",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo DETERMINAZIONI Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo Determinazioni Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
+  "titolo": "Numero pubblicazione 614 Mittente Non definito Tipo DETERMINAZIONI Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero atto 58 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 614 Mittente Tipo Determinazioni Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero a",
   "descrizione": "",
-  "ente": "Comune di Sorbo Serpico",
+  "ente": "Comune di Villanova del Battista",
   "pubblicato": "2026-12-15",
   "scadenza": "2026-12-30",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Sorbo Serpico"
+   "Villanova del Battista"
   ],
   "lotti": [],
-  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2591",
+  "link_documenti": "https://villanovadelbattista.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=8196",
   "link_anac": null,
-  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
+  "albo": "https://villanovadelbattista.halleyweb.it/mc/mc_p_ricerca.php",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b",
+   "concert",
    "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 40,
+   "categoria": "spettacolo",
+   "punteggio": 70,
    "opportunita": false,
-   "motivo": "Contributo a eventi natalizi per bambini e ragazzi, non affidamento diretto di servizi."
-  }
- },
- {
-  "id": "albo-b9be0e5d40435092",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo DELIBERA DI GIUNTA Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 1 Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo Delibera Di Giunta Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Sorbo Serpico",
-  "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorbo Serpico"
-  ],
-  "lotti": [],
-  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2589",
-  "link_anac": null,
-  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "animazion",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "eventi_istituzionali",
-   "punteggio": 55,
-   "opportunita": false,
-   "motivo": "Delibera di approvazione calendario di iniziative natalizie e animazione, atto di programmazione."
+   "motivo": "Affidamento diretto di un singolo coro per concerto natalizio, informazione di mercato."
   }
  },
  {
@@ -17460,40 +17426,6 @@
    "punteggio": 55,
    "opportunita": false,
    "motivo": "Realizzazione di eventi per progetto dedicato ai bambini; possibile componente socio-educativa da verificare."
-  }
- },
- {
-  "id": "albo-4941595346502f5d",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 614 Mittente Non definito Tipo DETERMINAZIONI Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero atto 58 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 614 Mittente Tipo Determinazioni Oggetto Affidamento diretto e impegno di spesa per la realizzazione del Concerto di Natale \"STAND UP\" con il Coro MEV - Martinappi Ensemble Vocale del 17 dicembre 2026. CIG: BE4C622EE0 Numero a",
-  "descrizione": "",
-  "ente": "Comune di Villanova del Battista",
-  "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Villanova del Battista"
-  ],
-  "lotti": [],
-  "link_documenti": "https://villanovadelbattista.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=8196",
-  "link_anac": null,
-  "albo": "https://villanovadelbattista.halleyweb.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "concert",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "opportunita": false,
-   "motivo": "Affidamento diretto di un singolo coro per concerto natalizio, informazione di mercato."
   }
  },
  {
@@ -17628,6 +17560,74 @@
    "punteggio": 65,
    "opportunita": false,
    "motivo": "Liquidazione di uno spettacolo di magia per fiera, singolo spettacolo acquistato."
+  }
+ },
+ {
+  "id": "albo-77ac7774c0bb72e2",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo DETERMINAZIONI Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 0 Numero pubblicazione 425 Mittente DETERM.UFF.AA.GG. Tipo Determinazioni Oggetto CONTRIBUTO EVENTI DI NATALE 2026 PER BAMBINI E RAGAZZI SUI TERRITORI COMUNALI - DETERMINAZIONI - CIG: BE4D2FB90D Numero atto 59 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Sorbo Serpico",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sorbo Serpico"
+  ],
+  "lotti": [],
+  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2591",
+  "link_anac": null,
+  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Contributo a eventi natalizi per bambini e ragazzi, non affidamento diretto di servizi."
+  }
+ },
+ {
+  "id": "albo-b9be0e5d40435092",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo DELIBERA DI GIUNTA Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026 Documento Allegati 1 Numero pubblicazione 423 Mittente UFFICIO SEGRETERIA Tipo Delibera Di Giunta Oggetto CALENDARIO DELLE INIZIATIVE CULTURALI, RICREATIVE E DI ANIMAZIONE FESTIVITA' NATALIZIE 2026/2027: APPROVAZIONE Numero atto 60 Data atto 15/12/2026 Data inizio 15/12/2026 Data fine 30/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Sorbo Serpico",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sorbo Serpico"
+  ],
+  "lotti": [],
+  "link_documenti": "http://halleyweb.com/c064102/mc/mc_p_dettaglio.php?id_pubbl=2589",
+  "link_anac": null,
+  "albo": "http://halleyweb.com/c064102/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "animazion",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Delibera di approvazione calendario di iniziative natalizie e animazione, atto di programmazione."
   }
  },
  {
@@ -21757,7 +21757,7 @@
    "Casaletto Spartano"
   ],
   "lotti": [],
-  "link_documenti": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870650?p_auth=Ch74AD25&p_p_state=pop_up",
+  "link_documenti": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870650?p_auth=6ItvR76N&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/3046",
   "regione": "Campania",
@@ -22044,39 +22044,6 @@
   }
  },
  {
-  "id": "albo-01fa8d3da597433b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "APPROVAZIONE PROGRAMMA NATALIZIO 2026. ATTO D'INDIRIZZO. (GIUNTA/2026/239/11-12-2026) [Delibere di Giunta]",
-  "descrizione": "",
-  "ente": "Comune di Sala Consilina",
-  "pubblicato": "2026-12-14",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sala Consilina"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200585&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200585&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 65,
-   "opportunita": false,
-   "motivo": "Atto di indirizzo per il programma degli eventi natalizi comunali."
-  }
- },
- {
   "id": "albo-423d7214105c6287",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -22141,6 +22108,39 @@
    "punteggio": 35,
    "opportunita": false,
    "motivo": "Liquidazione contributo ad associazione per manifestazione estiva, evento concluso."
+  }
+ },
+ {
+  "id": "albo-01fa8d3da597433b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "APPROVAZIONE PROGRAMMA NATALIZIO 2026. ATTO D'INDIRIZZO. (GIUNTA/2026/239/11-12-2026) [Delibere di Giunta]",
+  "descrizione": "",
+  "ente": "Comune di Sala Consilina",
+  "pubblicato": "2026-12-14",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sala Consilina"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200585&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200585&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 65,
+   "opportunita": false,
+   "motivo": "Atto di indirizzo per il programma degli eventi natalizi comunali."
   }
  },
  {
@@ -26707,39 +26707,6 @@
   }
  },
  {
-  "id": "albo-b7a5a2cafdcaef65",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/857 ATTI AMMINISTRATIVI / DELIBERA DI GIUNTA ATTO DI INDIRIZZO AL RESPONSABILE DELL'AREA AMMINISTRATIVA PER ATTUAZIONE DEL PROGETTO \"VILLAGGIO DI NATALE\" 11/12/2026 26/12/2026 1",
-  "descrizione": "",
-  "ente": "Comune di Roccagloriosa",
-  "pubblicato": "2026-12-11",
-  "scadenza": "2026-12-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Roccagloriosa"
-  ],
-  "lotti": [],
-  "link_documenti": "https://roccagloriosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1846113?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://roccagloriosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/28236",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "animazione_intrattenimento",
-   "punteggio": 75,
-   "opportunita": false,
-   "motivo": "Atto di indirizzo per il progetto Villaggio di Natale, villaggio tematico."
-  }
- },
- {
   "id": "albo-5468ebf762a0ce73",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -26770,6 +26737,39 @@
    "punteggio": 55,
    "opportunita": false,
    "motivo": "Liquidazione per singolo spettacolo di gruppo musicale nell'ambito di una festa."
+  }
+ },
+ {
+  "id": "albo-b7a5a2cafdcaef65",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/857 ATTI AMMINISTRATIVI / DELIBERA DI GIUNTA ATTO DI INDIRIZZO AL RESPONSABILE DELL'AREA AMMINISTRATIVA PER ATTUAZIONE DEL PROGETTO \"VILLAGGIO DI NATALE\" 11/12/2026 26/12/2026 1",
+  "descrizione": "",
+  "ente": "Comune di Roccagloriosa",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Roccagloriosa"
+  ],
+  "lotti": [],
+  "link_documenti": "https://roccagloriosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1846113?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://roccagloriosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/28236",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Atto di indirizzo per il progetto Villaggio di Natale, villaggio tematico."
   }
  },
  {
@@ -31869,7 +31869,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;11Uxx5bWTiRA5Nx6za5WwSktDa6qNOJzasxN7uacsFISFOtXD1aMpeY0bngz54eH8oOpMJQO6aH-LaNwNC&lowbar;M36NplSZukIJQtGSf7PwzzYoJBuhYftGgWtl8ThA3BgmQYwX08BLBXJlxYeebrGtf&lowbar;rC3fbOUSyyjCEuvcLUVIUr1DGbGsYRZ&lowbar;GRAEbyvE1z8j6MO4Bo&lowbar;D2QBVbCCOQJwZfqucQnD2dl8DuGMoZWWMck",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;DIK36xoB31bMsC-8Z8ZHkTVAe2GzJgThsj8K4S6opHYXV4CCfRzIKsWO9rR123Lkd1rVUuHCek&lowbar;spvSjl0dIyZX7pnEcDQbACSSl5UQizA498rpGuSpfps&lowbar;Fz0gCxkfWi42aUHCr4uDGOopEQXOm&lowbar;hXyEPLfp1GPBrK6O11Aj&lowbar;JH5AQE7dampBaAP3-oXgR0kEeQbKx6p58-nUSeUCDIB-3qU5dsBgis2H3YEylmlKI",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -36207,7 +36207,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;PAo9EK9M0VyQv0-Qgk9CT9wvamBSoGkJMY&lowbar;t9aXkzC5XNJO9S60QErpgsDkYBHUUr7JaTRwqJVmdOUzYQTxSOZDijTDWkpRGBx-o-2AlBCIF-9hok3cV6MBpXKaO-n5z8cD&lowbar;QW&lowbar;m0FVyfudZfnuAN4O2daFzNsAdOifvV8OHAriTppSU9xa86QXO6nQE8SGAn4g4xMdNPH63bpdg5sVuIfm&lowbar;kqYxhjYmApFMf3bb2Lc",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;o-gb&lowbar;AJgS-OVSWbcGTrAU5KoG8yC22J7kesZYSGVTPMpLzQ9Po1UrjsnSyCnYYoKkZj470Nqwli6CWqK4VeMBy0&lowbar;VAWtuZeZkGyCbsFusR&lowbar;6aXUyEN&lowbar;GPOOri4Qb1PM18NpEtxaEkmni24m2DGiWuuSrqPVRUfr7Ubtw4xNZXkEoYXciToDDyK61ORzuHhm54GIKPmF&lowbar;fEdczK61McUzKF43ImLXoAJq&lowbar;ThzWO6xaNU",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -36532,40 +36532,6 @@
   }
  },
  {
-  "id": "albo-baf49243b6badb65",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023, ALL'A.S.D. ARTI IN MOVIMENTO DEL SERVIZIO DI REALIZZAZIONE DEGLI SPETTACOLI DEL PROGRAMMA NATALIZIO 2026 \"NATALE A PRESENZANO\" – IMPEGNO DI SPESA - CIG BE293B7FA5 (DETERMINA/2026/767/09-12-2026)(AREA AMMINISTRATIVA - 210)(UFFICIO AMMINISTRATIVO - 200) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Presenzano",
-  "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-24",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Presenzano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200591&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200591&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 85,
-   "opportunita": false,
-   "motivo": "Affidamento realizzazione di spettacoli del programma natalizio, gia aggiudicato"
-  }
- },
- {
   "id": "albo-04ad19169be235b4",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -36633,6 +36599,40 @@
   }
  },
  {
+  "id": "albo-baf49243b6badb65",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023, ALL'A.S.D. ARTI IN MOVIMENTO DEL SERVIZIO DI REALIZZAZIONE DEGLI SPETTACOLI DEL PROGRAMMA NATALIZIO 2026 \"NATALE A PRESENZANO\" – IMPEGNO DI SPESA - CIG BE293B7FA5 (DETERMINA/2026/767/09-12-2026)(AREA AMMINISTRATIVA - 210)(UFFICIO AMMINISTRATIVO - 200) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Presenzano",
+  "pubblicato": "2026-12-09",
+  "scadenza": "2026-12-24",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Presenzano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200591&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200591&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Affidamento realizzazione di spettacoli del programma natalizio, gia aggiudicato"
+  }
+ },
+ {
   "id": "albo-64465c6e8a5a1cd6",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -36648,7 +36648,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;KC69hSsLiW4NcHYiytBwJwwe8vz&lowbar;u5T8Nt-ppUQLveRLUr2D&lowbar;ShkRQVvdAEnAs&lowbar;LqOVqISyjhS9U3-BCujPLgKeeWh3kg35qFlSBvmEievUq&lowbar;GrLsIth8vVh6jdSpVhKs0aobZXAwyumMiAhVpe-rwjfv9sr9-fAsSzCFrlucKfC52P0ARLaO0M1&lowbar;PwnOLhgawPn3s2q6w5Jt4D2B&lowbar;0MtLN&lowbar;UK8FxhfI4EVd-Y5pitQ",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;W4vSkfbVc3ZSbGLZJgYHlu8GfHRKArfOrTOexQti4mz-YvGJ1zTXVPdEnTekvtxklGF3OmZ4CrDr9gcVK4ubxkWhyN5Mm1cBlx1982ekZoyZ15NxSIv-g1Ke7ytzxxlsO0U6ZIjjLWNEW8GUaRa&lowbar;omtBnZQ2YxY4S9sZ9EC5Nn1JyiS7-7pdkWxFTRWb5fMXFZ2prAPEYWXTEJdsnENGilaRD-K951hEM5TcEjj0kAs",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -39058,7 +39058,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;SvOlM46DcrStZMgJvBP6W7SlY5g52MWfRB0-7TF-B5H8GkemEEef5M0tbw9R7tnsTCiIfhnG4MwfgLs4IjFCI8AFUD&lowbar;4wbOmAcR1Ny22QNdlrtgyhQjNwP6yiRc0koqspewy1MBSykXR2L0GTfJP&lowbar;zdt4xfrFQ5J4AOXF1GIJ&lowbar;D-ODie2WV-lRL9XWaeX1dKultt9yG-yQzUwPw7bH4BvGkit0S9fiJJETQjTNFyOQc",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;pZSCqeBz5gb7whkQNuJ6OPti7O&lowbar;D5j3RiUbW9h6oGcodvrFJw-r8Z1xksEtH-NKeq9-aeEnoDgZG2BN9AjN9OBfq9QKoDlvPGWE&lowbar;ksumvhIFIpOllkQ&lowbar;GZlsAiDoxSaZ&lowbar;LpnHFP7TNKNCJPtZFZCHYd1UwogjPP3w1DSm4AYqJKbj14kO0BGj2DzxKGApriWsJAoUxATL6P&lowbar;L2XO1hnQZ&lowbar;pWec6CxuHZG21&lowbar;IhL6Kuw",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -43454,7 +43454,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;yASwV0xBvHuCPjDjD2iIPJDr18WcQLagwXdg-MQCvNMSonBo8q1rJgdJU1jJqXb6ZuQo&lowbar;JvboN7Qf2rMKlbeT9bLNsgFUO0PfVpZxic6-51Ipz-g&lowbar;1-pJ6mvWUABVv7mARS6E7VC5Mns48&lowbar;JQ1WNbbM9aPAqDF3yiphb-8LvcKzTX-7AfFmKxsPNtyBOTPmetHURlMhNf0nDodZzH&lowbar;8YDfDzgCsjtMJtcp8GQh4tDig",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;4iC-bBD&lowbar;Rs6LjGcUXIfV3iEqfQTP&lowbar;uoG9T5EIctJGG9&lowbar;VXGHjN1RqYLEf96q6uz0Kon3LmVuN16m45Q0JXs-wnX0GIAhcseK4n7BBJikeG&lowbar;wq7x43KWkUAiguQ9T9DRTjzN7BCl9IjJX27vRYvqrEdnam5F0nsCJdcByCbemF7n9Zda6&lowbar;Fe2cH5ioYZJC-SxWeGYEmDyalJMJd-tdNwl88TxRFHYAajq7qw0tbsqAsk",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -43522,7 +43522,7 @@
    "Camigliano"
   ],
   "lotti": [],
-  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;t85jJGIfh9z8Eae&lowbar;9lgZs7aKW0QG3vcCk38edqrbY2Y6WACnGhKH0ke35S9xFUBgJp4jFcn04eeDTsVGI6ARi489vHAGfeXOXAcS&lowbar;DSh6oQN4B&lowbar;CxmZF6LT5x0Saudg3WEecJG&lowbar;kF3AwygnYui2RQpnMWk8CpA3VHWfhE8c4gcgxwWnOyMWBRHpOzYqgfzY6s&lowbar;y4XGF81jmrXOxTIrdBmeKjKBlN03xb7ssavpFeM1Q",
+  "link_documenti": "https://servizionline.asmecal.it/camigliano/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;camigliano&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;5O27UzS&lowbar;a21oJ7y&lowbar;BU6ng3nJI2WWLthRZ4-jMxZmoRrmJBI91SSL9vRXJlq7wJrswtH9ll0W8OBtjwpiwQmx272alJLrnx9cmLE0ADCh2eDwCdXQ601E-5Kn-AZBX2lOzkyFnm7jvNXfJZj1lgdefvq6vy203bj6YmiO9EnYE7nwWON9JAoZa-2Ignrk8GvetjScB7bk91adbJCM5&lowbar;mETtoCVxZs0EcUaUZvhQNaUWI",
   "link_anac": null,
   "albo": "https://servizionline.asmecal.it/camigliano/?page_id=35624",
   "regione": "Campania",
@@ -43711,39 +43711,6 @@
   }
  },
  {
-  "id": "albo-5762363c6efeb085",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "39573 04/12/2026 1453 1926 DETERMINA N.1453 DEL 04/12/2026 - AREA DELLA GESTIONE AMBIENTALE, FINANZIARIA, TRIBUTARIA E DELLA SICUREZZA URBANA: LIQUIDAZIONE FATTURA N. FATTPA 33_26 DEL 04/12/2026 PER NOLEGGIO ATTREZZATURE ARENA DEI PINI RADIO 105 SUMME FESTIVAL - PROMOMUSIC ITALIA SRL CIG: BE14495037 DETERMINAZIONI Comune di Cellole 04/12/2026 19/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Cellole",
-  "pubblicato": "2026-12-04",
-  "scadenza": "2026-12-19",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Cellole"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 75,
-   "opportunita": false,
-   "motivo": "Liquidazione per noleggio attrezzature di festival musicale: attività di profilo, esito concluso"
-  }
- },
- {
   "id": "albo-84b9150a2c52dea7",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -43774,6 +43741,39 @@
    "punteggio": 40,
    "opportunita": false,
    "motivo": "Contributo a Pro Loco per programma di iniziative natalizie, affidamento a terzi"
+  }
+ },
+ {
+  "id": "albo-5762363c6efeb085",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "39573 04/12/2026 1453 1926 DETERMINA N.1453 DEL 04/12/2026 - AREA DELLA GESTIONE AMBIENTALE, FINANZIARIA, TRIBUTARIA E DELLA SICUREZZA URBANA: LIQUIDAZIONE FATTURA N. FATTPA 33_26 DEL 04/12/2026 PER NOLEGGIO ATTREZZATURE ARENA DEI PINI RADIO 105 SUMME FESTIVAL - PROMOMUSIC ITALIA SRL CIG: BE14495037 DETERMINAZIONI Comune di Cellole 04/12/2026 19/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Cellole",
+  "pubblicato": "2026-12-04",
+  "scadenza": "2026-12-19",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Cellole"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Liquidazione per noleggio attrezzature di festival musicale: attività di profilo, esito concluso"
   }
  },
  {

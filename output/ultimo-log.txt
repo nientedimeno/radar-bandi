@@ -1,5 +1,5 @@
 Periodo: 2026-11-19 -> 2026-12-19
-Sonda: 6 indirizzi salvati
+Sonda: 5 indirizzi salvati
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 6327
@@ -10,19 +10,18 @@ ANAC: atti unici raccolti in Italia: 6327
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
 MEPA RdO aperte lette: 348 (totale dichiarato: 348)
-12:15:52 UTC  Albi: 532 Comuni da leggere (Campania)
-12:16:01 UTC  Albi: 100/532 letti
-12:16:13 UTC  Albi: 200/532 letti
-12:16:23 UTC  Albi: 300/532 letti
-12:16:34 UTC  Albi: 400/532 letti
-12:16:46 UTC  Albi: 500/532 letti
-12:17:23 UTC  Albi: finito, 258/532 letti bene, 443 righe del settore
+12:27:08 UTC  Albi: 532 Comuni da leggere (Campania)
+12:27:17 UTC  Albi: 100/532 letti
+12:27:30 UTC  Albi: 200/532 letti
+12:27:41 UTC  Albi: 300/532 letti
+12:27:52 UTC  Albi: 400/532 letti
+12:28:04 UTC  Albi: 500/532 letti
+12:28:18 UTC  Albi: finito, 258/532 letti bene, 443 righe del settore
 MEPA candidati dopo pre-filtro: 9
 Nelle 7 regioni (ANAC + MEPA): 3322, candidati dopo pre-filtro: 2810
-  AI: 2808 gia in cache, 2 da valutare
-  AI blocco 1/1 fatto (4s)
+  AI: 2810 gia in cache, 0 da valutare
 {
-  "eseguito": "2026-12-19T12:17:28.249785+00:00",
+  "eseguito": "2026-12-19T12:28:19.269486+00:00",
   "periodo": [
     "2026-11-19",
     "2026-12-19"
@@ -131,7 +130,7 @@ Nelle 7 regioni (ANAC + MEPA): 3322, candidati dopo pre-filtro: 2810
         "letti": 1
       }
     },
-    "secondi": 91
+    "secondi": 70
   },
   "opportunita_aperte": 11,
   "opportunita_per_fonte": {
@@ -159,5 +158,5 @@ Nelle 7 regioni (ANAC + MEPA): 3322, candidati dopo pre-filtro: 2810
     "Puglia": 184
   },
   "ricerche_troncate": [],
-  "secondi": 223
+  "secondi": 206
 }
