@@ -1,5 +1,32 @@
 [
   {
+    "idBando": "2c478fcb78ea0863",
+    "titoloBando": "APPALTO DEI LAVORI DI ADEGUAMENTO DELLA RETE VIARIA INTERODERALE COMUNALE",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "124000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "COMUNE DI RIACE",
+    "descrizioneEnte": "COMUNE DI RIACE",
+    "dataPubblicazione": 1797634800000,
+    "dataScadenzaBando": 1798930800000,
+    "categoria": [
+      "Lavori di manutenzione e opere pubbliche"
+    ],
+    "numeroRdo": "7048743",
+    "riassuntoBando": "Lavori",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Lavori di manutenzione e opere pubbliche",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/lavori_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "e63bc596b073aa56",
     "titoloBando": "F043/2026 Procedura telematica negoziata ai sensi dell’art. 50, co.1, lett.e, del D.Lgs.n.36/2023 per l’affidamento dell’accordo quadro triennale (2027-2030) per  la fornitura triennale di cancelleria",
     "descrizioneBando": "",
@@ -97,25 +124,6 @@
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/attrezzature_Sfondato.svg"
       }
     ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "62dec1c1a9b7d19c",
-    "titoloBando": "Acquisto ex art 50 comma 1 lett. e) D.Lgs. 36/2023 mediante RdO semplice aperta n., per la fornitura di n.4 kit MIK-KEY GASTRONOMY FEEDING TUBE FR14, occorrenti al Distretto Sanitario di Mazara del Vallo (fabbisogno annuale).",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "1500",
-    "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA SANITARIA PROVINCIALE DI TRAPANI",
-    "descrizioneEnte": "AZIENDA SANITARIA PROVINCIALE DI TRAPANI",
-    "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1798477200000,
-    "categoria": [],
-    "numeroRdo": "7044153",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]
