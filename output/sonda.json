@@ -4,7 +4,7 @@
   "stato": 200,
   "finale": "https://www.comune.scafati.sa.it/sito/assets/env.js",
   "intestazioni": {
-   "Date": "Sun, 20 Dec 2026 05:59:59 GMT",
+   "Date": "Mon, 21 Dec 2026 06:25:53 GMT",
    "Content-Type": "application/javascript",
    "Content-Length": "368",
    "Connection": "keep-alive",
@@ -13,9 +13,9 @@
    "X-Content-Type-Options": "nosniff",
    "Referrer-Policy": "strict-origin-when-cross-origin",
    "Strict-Transport-Security": "max-age=15768000; includeSubDomains; preload",
-   "Last-Modified": "Mon, 14 Dec 2026 01:15:32 GMT",
+   "Last-Modified": "Mon, 21 Dec 2026 01:16:14 GMT",
    "Vary": "Accept-Encoding",
-   "ETag": "\"6b1f4334-36d-gzip\"",
+   "ETag": "\"6b287dde-36d-gzip\"",
    "Accept-Ranges": "bytes",
    "Via": "1.1 comune.scafati.sa.it",
    "Content-Encoding": "gzip"
@@ -27,7 +27,7 @@
   "stato": 200,
   "finale": "https://www.comune.marigliano.na.it/sito/assets/env.js",
   "intestazioni": {
-   "Date": "Sun, 20 Dec 2026 05:59:59 GMT",
+   "Date": "Mon, 21 Dec 2026 06:25:53 GMT",
    "Content-Type": "application/javascript",
    "Content-Length": "372",
    "Connection": "keep-alive",
@@ -36,9 +36,9 @@
    "X-Content-Type-Options": "nosniff",
    "Referrer-Policy": "strict-origin-when-cross-origin",
    "Strict-Transport-Security": "max-age=15768000; includeSubDomains; preload",
-   "Last-Modified": "Mon, 14 Dec 2026 01:14:51 GMT",
+   "Last-Modified": "Mon, 21 Dec 2026 01:15:16 GMT",
    "Vary": "Accept-Encoding",
-   "ETag": "\"6b1f430b-376-gzip\"",
+   "ETag": "\"6b287da4-376-gzip\"",
    "Accept-Ranges": "bytes",
    "Via": "1.1 comune.marigliano.na.it",
    "Content-Encoding": "gzip"

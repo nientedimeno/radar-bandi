@@ -1,5 +1,24 @@
 [
   {
+    "idBando": "ca38a96fc4b4d10b",
+    "titoloBando": "Due Workstation di refertazione cardiologica",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "12000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "AZIENDA SANITARIA PROVINCIALE DI CROTONE",
+    "descrizioneEnte": "AZIENDA SANITARIA PROVINCIALE DI CROTONE",
+    "dataPubblicazione": 1797721200000,
+    "dataScadenzaBando": 1798274400000,
+    "categoria": [],
+    "numeroRdo": "7049032",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "2c478fcb78ea0863",
     "titoloBando": "APPALTO DEI LAVORI DI ADEGUAMENTO DELLA RETE VIARIA INTERODERALE COMUNALE",
     "descrizioneBando": "",
@@ -95,33 +114,6 @@
         "id": null,
         "descrizione": "Servizi per il Funzionamento delle P.A.",
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "88f28208968a84c5",
-    "titoloBando": "Acquisto DPI e materiali vari in TNT per reparti ospedalieri",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "137350",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL NAPOLI 2 NORD",
-    "descrizioneEnte": "ASL NAPOLI 2 NORD",
-    "dataPubblicazione": 1797548400000,
-    "dataScadenzaBando": 1799319600000,
-    "categoria": [
-      "Attrezzature, indumenti e DPI "
-    ],
-    "numeroRdo": "7033893",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Attrezzature, indumenti e DPI ",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/attrezzature_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
