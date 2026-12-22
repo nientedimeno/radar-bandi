@@ -30,16 +30,6 @@
   "iframe": []
  },
  {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Arienzo",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
@@ -55,6 +45,16 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -250,6 +250,28 @@
   ]
  },
  {
+  "comune": "Bonito",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Boscoreale",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
@@ -290,28 +312,6 @@
   ]
  },
  {
-  "comune": "Bonito",
-  "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Capodrise",
   "dominio": "235.138:90",
   "pagina": "http://93.64.235.138:90/JSFService/faces/alboPretorio.xhtml",
@@ -338,24 +338,6 @@
    "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces",
    "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces",
    "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Cardito",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.cardito.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.cardito.na.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -387,6 +369,70 @@
    "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Cardito",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.cardito.na.it/sito/albo-pretorio",
+  "albo": "https://www.comune.cardito.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Capri",
+  "dominio": "notizie del sito",
+  "pagina": "https://cittadicapri.it/",
+  "albo": "https://cittadicapri.it/",
+  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
+  "link": [
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://cittadicapri.it/?page_id=2",
+    "Sample Page"
+   ],
+   [
+    "https://cittadicapri.it/?p=1",
+    "Hello world!"
+   ],
+   [
+    "https://cittadicapri.it/?cat=1",
+    "Uncategorized"
+   ],
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://www.instagram.com/",
+    "Instagram"
+   ],
+   [
+    "https://www.facebook.com/",
+    "Facebook"
+   ],
+   [
+    "https://x.com/",
+    "X"
+   ]
+  ],
+  "script": [
+   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
+   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
   ],
   "iframe": []
  },
@@ -722,52 +768,6 @@
   "iframe": []
  },
  {
-  "comune": "Capri",
-  "dominio": "notizie del sito",
-  "pagina": "https://cittadicapri.it/",
-  "albo": "https://cittadicapri.it/",
-  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
-  "link": [
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://cittadicapri.it/?page_id=2",
-    "Sample Page"
-   ],
-   [
-    "https://cittadicapri.it/?p=1",
-    "Hello world!"
-   ],
-   [
-    "https://cittadicapri.it/?cat=1",
-    "Uncategorized"
-   ],
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://www.instagram.com/",
-    "Instagram"
-   ],
-   [
-    "https://www.facebook.com/",
-    "Facebook"
-   ],
-   [
-    "https://x.com/",
-    "X"
-   ]
-  ],
-  "script": [
-   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
-   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Cassano Irpino",
   "dominio": "notizie del sito",
   "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
@@ -1053,285 +1053,10 @@
   "iframe": []
  },
  {
-  "comune": "Caserta",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://www.comune.caserta.it/pagina133704_avvisi.html",
-  "albo": "https://www.comune.caserta.it/pagina133704_avvisi.html",
-  "testo": "Comune di Caserta - Avvisi --> Regione Campania Comune di Caserta Un comune da vivere --> Seguici su RSS Cerca Nascondi la navigazione Comune di Caserta Amministrazione Novita Servizi Vivere il Comune Accesso all'informazione Assistenza sociale Tutti gli argomenti... Seguici su RSS --> Home / Novita / Avvisi Avvisi Archivio Esplora tutte le novita Argomento: cerca Invio elementi presenti Caricamento notizie in corso... Carica altri elementi Esplora per categoria Notizie Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune. Comunicati Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali. Avvisi Bandi di gara, avvisi di concorso e tutte le opportunita per cittadini e imprese. --> Esplora Novita Notizie Comunicati Avvisi Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiutera a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficolta? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Chiama il comune 0823273289 Problemi in citta Segnala disservizio Comune di Caserta Il portale del comune di Casertarealizzato sul nuovo modello Comuni di Designers Italia, con tutte le informazioni per i cittadini. Amministrazione Documenti e dati Uffici Organi di governo Politici Aree amministrative Personale amministrativo Enti e fondazioni Categorie di servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novita Notizie Comunicati Avvisi Vivere il Comune Galleria immagini Luoghi Eventi Dati e Documenti Accordi tra enti Atti normativi Dataset Documenti (tecnici) di supporto Documenti albo pretorio",
-  "link": [
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comune.caserta.it/",
-    "Comune di Caserta Un comune da vivere -->"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?pagsistema=rsskit",
-    "RSS"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?pagsistema=ricerca",
-    ""
-   ],
-   [
-    "https://www.comune.caserta.it/",
-    "Comune di Caserta"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133688_amministrazione.html",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133689_novit.html",
-    "Novita"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133691_servizi.html",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina134360_vivere-il-comune.html",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.caserta.it/area_areaTematica/9675/pagsistema.html",
-    "Accesso all'informazione"
-   ],
-   [
-    "https://www.comune.caserta.it/area_areaTematica/9681/pagsistema.html",
-    "Assistenza sociale"
-   ],
-   [
-    "https://www.comune.caserta.it/area_areaTematica/pagsistema.html",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?pagsistema=rsskit",
-    "RSS"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina0_home-page.html",
-    "Home"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133689_novit.html",
-    "Novita"
-   ],
-   [
-    "https://www.comune.caserta.it/notizia.url",
-    ""
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133701_notizie.html",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133702_comunicati.html",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.caserta.it/area_faq/pagsistema.html",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?id_sezione=174714",
-    "Richiedi assistenza"
-   ],
-   [
-    "https://www.comune.caserta.it/area_eagenda_servizi/pagsistema.html",
-    "Prenota appuntamento"
-   ],
-   [
-    "tel:0823273289",
-    "Chiama il comune 0823273289"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina143362_segnalazione-disservizio.html",
-    "Segnala disservizio"
-   ],
-   [
-    "https://www.comune.caserta.it/",
-    "Comune di Caserta Il portale del comune di Casertarealizzato"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaStruttura/pagsistema.html",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133692_documenti-e-dati.html",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133694_uffici.html",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133695_organi-di-governo.html",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133696_politici.html",
-    "Politici"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133697_aree-amministrative.html",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133698_personale-amministrativo.html",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133700_enti-e-fondazioni.html",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html",
-    "Categorie di servizio"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=36",
-    "Agricoltura e pesca"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=33",
-    "Ambiente"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=31",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=24",
-    "Appalti pubblici"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=35",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=23",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=26",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=27",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=32",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=34",
-    "Imprese e commercio"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=30",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=28",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=25",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=22",
-    "Turismo"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaServizio/pagsistema.html?type=29",
-    "Vita lavorativa"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaNotizia/pagsistema.html",
-    "Novita"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133701_notizie.html",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133702_comunicati.html",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133704_avvisi.html",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina134360_vivere-il-comune.html",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina134376_galleria-immagini.html",
-    "Galleria immagini"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133699_luoghi.html",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.caserta.it/pagina133703_eventi.html",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.caserta.it/area_letturaDocumento/pagsistema.html",
-    "Dati e Documenti"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=5",
-    "Accordi tra enti"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=4",
-    "Atti normativi"
-   ],
-   [
-    "https://www.comune.caserta.it/index.php?id_sezione=133692&type=9",
-    "Dataset"
-   ]
-  ],
-  "script": [
-   "https://www.comune.caserta.it/./etrasparenza/javascript/kit2022/path.js",
-   "https://www.comune.caserta.it/./etrasparenza/javascript/kit2022/scripts.js",
-   "https://www.comune.caserta.it/./etrasparenza/javascript/newlg/jquery-3.6.0.min.js",
-   "https://www.comune.caserta.it/./etrasparenza/javascript/alpinejs/alpine.min.js",
-   "https://www.comune.caserta.it/./bootstrap-italia-163/js/bootstrap-italia.bundle.min.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castel Volturno",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.castelvolturno.ce.it/sito/albo-pretorio",
   "albo": "https://www.comune.castelvolturno.ce.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Buonabitacolo",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
   "testo": "Portale istituzionale -->",
   "link": [],
   "script": [
@@ -1376,13 +1101,21 @@
   "iframe": []
  },
  {
-  "comune": "Frattamaggiore",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://frattamaggiore.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "comune": "Buonabitacolo",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "testo": "Portale istituzionale -->",
   "link": [],
-  "script": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
   "iframe": []
  },
  {
@@ -1520,16 +1253,6 @@
   "iframe": []
  },
  {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Lauro",
   "dominio": "asmenet.it",
   "pagina": "http://albolauro.asmenet.it/",
@@ -1637,6 +1360,16 @@
    "js/date.js",
    "js/fdue01.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Luogosano",
+  "dominio": "halleyegov.it",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1760,246 +1493,6 @@
   "iframe": []
  },
  {
-  "comune": "Mercato San Severino",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
-  "albo": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
-  "testo": "Albo pretorio - Comune di Mercato San Severino Salta al contenuto principale Regione Campania Accedi all'area personale Comune di Mercato San Severino Cerca Comune di Mercato San Severino Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Home > Albo pretorio Albo pretorio Ultimo aggiornamento : 18 giugno 2026, 19:08 Argomenti : Comunicazione istituzionale ALBO PRETORIO Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune +39 089 826801 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Mercato San Severino Seguici su Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Cultura e tempo libero Imprese e Commercio Catasto e urbanistica Mobilita e trasporti Educazione e formazione Giustizia e sicurezza pubblica Tributi,finanze e contravvenzioni Ambiente Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Mercato San Severino Piazza E. Imperio, 6 - 84085 - SA Codice Fiscale: 80020380657 Partita IVA: 00622520658 Codice IPA: c_f138 PEC: [email protetta] Centralino Unico: +39 089 826801 Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilita Meccanismo di feedback Accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Mercato San Severino • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Servizi Eventi Punt",
-  "link": [
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/private",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/",
-    "Comune di Mercato San Severino"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/menu/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/menu/news",
-    "Novità"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/menu/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/menu/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/topics",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/private",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it",
-    "Home"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/topics/13",
-    "Comunicazione istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmercatoseverino/listaservizi.aspx?U=1&amp;S=200",
-    "ALBO PRETORIO"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/faq",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/help",
-    "Richiedi Assistenza"
-   ],
-   [
-    "tel:+39 089 826801",
-    "Chiama il comune +39 089 826801"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/book",
-    "Prenota un appuntamento"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/new-issue",
-    "Segnala disservizio"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/",
-    "Comune di Mercato San Severino"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/organi-di-governo",
-    "Organi di Governo"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/aree-amministrative",
-    "Aree Amministrative"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/enti-e-fondazioni",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/personale-amministrativo",
-    "Personale Amministrativo"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/menu/documenti-e-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/anagrafe-e-stato-civile?fromService=1",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/cultura-e-tempo-libero?fromService=1",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/imprese-e-commercio?fromService=1",
-    "Imprese e Commercio"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/catasto-e-urbanistica?fromService=1",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/mobilita-e-trasporti?fromService=1",
-    "Mobilita e trasporti"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/educazione-e-formazione?fromService=1",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/giustizia-e-sicurezza-pubblica?fromService=1",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/tributi-finanze-e-contravvenzioni?fromService=1",
-    "Tributi,finanze e contravvenzioni"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/ambiente?fromService=1",
-    "Ambiente"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/salute-benessere-e-assistenza?fromService=1",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/autorizzazioni?fromService=1",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/news?type=1",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/news?type=2",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/news?type=3",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/point-of-interests",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/events",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/book",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/new-issue",
-    "Segnalazione disservizio"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/faq",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/help",
-    "Richiesta assistenza"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmercatoseverino/portale/trasparenza/trasparenzaamministrativa.aspx",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/privacy",
-    "Informativa privacy"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/legal_notices",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/c_f138/comune_di_mercato_san_severino-2/dichiarazione",
-    "Dichiarazione di accessibilita"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/page/meccanismo-di-feedback-accessibilita",
-    "Meccanismo di feedback Accessibilita"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/feeds",
-    "RSS"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/privacy",
-    "Privacy"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/cookie",
-    "Cookie"
-   ],
-   [
-    "https://www.comune.mercatosanseverino.sa.it/it/sitemap",
-    "Mappa del sito"
-   ],
-   [
-    "http://www.municipiumapp.it",
-    "Municipium"
-   ]
-  ],
-  "script": [
-   "//cdn.cookie-script.com/s/d52d2f15a4d792d2d0dba05c544b562b.js",
-   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
-   "/js/all-agid-home.js?id=94c8f09930846f70794d",
-   "/js/agid.js?id=e7e674689ba494b93976",
-   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
-   "/js/jquery-validation/dist/jquery.validate.min.js",
-   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
-   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
-  ],
-  "iframe": []
- },
- {
   "comune": "Montemarano",
   "dominio": "halley.it",
   "pagina": "http://asmez.halley.it/c064058/mc/mc_gridev_messi.php",
@@ -2020,16 +1513,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
  },
  {
   "comune": "Monteforte Irpino",
@@ -2071,27 +1554,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -2241,6 +1724,16 @@
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/c064054/editor/CKeditor/ckeditor.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {

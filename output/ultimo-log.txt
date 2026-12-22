@@ -1,5 +1,5 @@
 Periodo: 2026-11-22 -> 2026-12-22
-Sonda: 9 indirizzi salvati
+Sonda: 0 indirizzi salvati
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 6429
@@ -10,21 +10,21 @@ ANAC: atti unici raccolti in Italia: 6429
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
 MEPA RdO aperte lette: 303 (totale dichiarato: 303)
-11:23:05 UTC  Albi: 534 Comuni da leggere (Campania)
-11:23:14 UTC  Albi: 100/534 letti
-11:23:30 UTC  Albi: 200/534 letti
-11:23:43 UTC  Albi: 300/534 letti
-11:23:56 UTC  Albi: 400/534 letti
-11:24:10 UTC  Albi: 500/534 letti
-11:24:50 UTC  Albi: finito, 416/534 letti bene, 1048 righe del settore
+11:28:26 UTC  Albi: 534 Comuni da leggere (Campania)
+11:28:34 UTC  Albi: 100/534 letti
+11:28:46 UTC  Albi: 200/534 letti
+11:29:03 UTC  Albi: 300/534 letti
+11:29:19 UTC  Albi: 400/534 letti
+11:29:31 UTC  Albi: 500/534 letti
+11:30:13 UTC  Albi: finito, 419/534 letti bene, 1055 righe del settore
 MEPA candidati dopo pre-filtro: 9
-Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
-  AI: 3004 gia in cache, 433 da valutare
-  AI claude-haiku-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgSCnVWYTXoxFQ1Zzga"}
-  AI claude-sonnet-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgSEG3k6XuxBURoYFcp"}
-  AI errore: claude-sonnet-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgSEG3k6XuxBURoYFcp"}
+Nelle 7 regioni (ANAC + MEPA): 3929, candidati dopo pre-filtro: 3444
+  AI: 3002 gia in cache, 442 da valutare
+  AI claude-haiku-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgqzLZK8sCB1nrSCTmM"}
+  AI claude-sonnet-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgr27iRJ9iVCwwoqoyJ"}
+  AI errore: claude-sonnet-5-5: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CiGgr27iRJ9iVCwwoqoyJ"}
 {
-  "eseguito": "2026-12-22T11:24:51.554260+00:00",
+  "eseguito": "2026-12-22T11:30:14.334021+00:00",
   "periodo": [
     "2026-11-22",
     "2026-12-22"
@@ -33,16 +33,16 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
   "mepa": "ok",
   "mepa_rdo_aperte_italia": 303,
   "mepa_rdo_regioni_o_nd": 244,
-  "nelle_7_regioni": 3922,
-  "candidati_prefiltro": 3437,
-  "filtro_ai": "errore: claude-sonnet-5-5: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiGgSEG3k6XuxBURoYFcp\"}",
-  "ai_in_attesa": 433,
+  "nelle_7_regioni": 3929,
+  "candidati_prefiltro": 3444,
+  "filtro_ai": "errore: claude-sonnet-5-5: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiGgr27iRJ9iVCwwoqoyJ\"}",
+  "ai_in_attesa": 442,
   "albi": {
     "comuni": 534,
-    "albi_letti_bene": 416,
+    "albi_letti_bene": 419,
     "albi_con_poche_righe": 20,
-    "albi_vuoti_o_errore": 98,
-    "righe_del_settore": 1048,
+    "albi_vuoti_o_errore": 95,
+    "righe_del_settore": 1055,
     "per_dominio": {
       "sito del comune": {
         "comuni": 186,
@@ -76,17 +76,17 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
         "comuni": 13,
         "letti": 13
       },
-      "asmenet.it": {
-        "comuni": 10,
-        "letti": 6
-      },
       "hypersicapp.net": {
         "comuni": 10,
         "letti": 10
       },
-      "indirizzo manuale": {
+      "asmenet.it": {
         "comuni": 10,
-        "letti": 7
+        "letti": 6
+      },
+      "indirizzo manuale": {
+        "comuni": 8,
+        "letti": 8
       },
       "halleyegov.it": {
         "comuni": 6,
@@ -101,6 +101,10 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
         "letti": 2
       },
       "portaleservizipa.it": {
+        "comuni": 2,
+        "letti": 2
+      },
+      "notizie del sito (manuale)": {
         "comuni": 2,
         "letti": 2
       },
@@ -132,6 +136,10 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
         "comuni": 1,
         "letti": 1
       },
+      "netminds.it": {
+        "comuni": 1,
+        "letti": 1
+      },
       "app": {
         "comuni": 1,
         "letti": 1
@@ -139,27 +147,23 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
       "trasparenzapa.it": {
         "comuni": 1,
         "letti": 0
-      },
-      "netminds.it": {
-        "comuni": 1,
-        "letti": 1
       }
     },
-    "secondi": 105
+    "secondi": 106
   },
-  "opportunita_aperte": 268,
+  "opportunita_aperte": 277,
   "opportunita_per_fonte": {
-    "Albo pretorio": 259,
     "MEPA RdO aperte": 2,
-    "ANAC pubblicita legale": 7
+    "ANAC pubblicita legale": 7,
+    "Albo pretorio": 268
   },
-  "mercato_affidamenti_pertinenti": 1564,
+  "mercato_affidamenti_pertinenti": 1562,
   "scartati_dall_ai": 1422,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
     "Calabria": 0,
-    "Campania": 262,
+    "Campania": 271,
     "Lazio": 3,
     "Molise": 0,
     "Puglia": 2
@@ -168,11 +172,11 @@ Nelle 7 regioni (ANAC + MEPA): 3922, candidati dopo pre-filtro: 3437
     "Abruzzo": 67,
     "Basilicata": 47,
     "Calabria": 81,
-    "Campania": 774,
+    "Campania": 772,
     "Lazio": 373,
     "Molise": 49,
     "Puglia": 173
   },
   "ricerche_troncate": [],
-  "secondi": 246
+  "secondi": 247
 }
