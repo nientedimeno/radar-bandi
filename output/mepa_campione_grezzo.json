@@ -1,86 +1,47 @@
 [
   {
-    "idBando": "1fe66658d9950c75",
-    "titoloBando": "1 -2027- 4868/1  FORNITURA DI GAS ELIO E AZOTO PER I LABORATORI DEL RACIS",
+    "idBando": "f06af0ead67f6eed",
+    "titoloBando": "1502/2/12-2026-Approvvigionamento di nr 34 sottoscrizioni relative alla piattaforma di virtualizzazione Promox VE Premium",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "14748",
+    "valore": "149600",
     "stazioneAppaltante": null,
     "enteCommittente": "MINISTERO DELLA DIFESA",
     "descrizioneEnte": "MINISTERO DELLA DIFESA",
-    "dataPubblicazione": 1797807600000,
-    "dataScadenzaBando": 1799310600000,
-    "categoria": [],
-    "numeroRdo": "7052923",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "d2830c2588df8925",
-    "titoloBando": "ACQUISTO DI PERIFERICHE E HARDWARE AGGIUNTIVO 2",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "212670",
-    "stazioneAppaltante": null,
-    "enteCommittente": "COMUNE DI MILANO",
-    "descrizioneEnte": "COMUNE DI MILANO",
-    "dataPubblicazione": 1797807600000,
-    "dataScadenzaBando": 1800874800000,
-    "categoria": [],
-    "numeroRdo": "7043662",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "12b6b440c434d64a",
-    "titoloBando": "AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA SPECIALISTICA SCOLASTICA",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "123706,92",
-    "stazioneAppaltante": null,
-    "enteCommittente": "COMUNE DI FROSINONE",
-    "descrizioneEnte": "COMUNE DI FROSINONE",
-    "dataPubblicazione": 1797807600000,
-    "dataScadenzaBando": 1799498400000,
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1799658000000,
     "categoria": [
-      "Sanità, Ricerca e Welfare"
+      "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio"
     ],
-    "numeroRdo": "7051374",
-    "riassuntoBando": "Servizi",
+    "numeroRdo": "7050930",
+    "riassuntoBando": "Beni",
     "statoBando": null,
     "categorieMerceologiche": [
       {
         "id": null,
-        "descrizione": "Sanità, Ricerca e Welfare",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/sanitaWelfareRicerca_Sfondato.svg"
+        "descrizione": "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ict_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
   },
   {
-    "idBando": "febb3802f587a6f3",
-    "titoloBando": "AFFIDAMENTO DEL SERVIZIO DI TRASPORTO TERRESTRE DEI RIFIUTI SOLIDI URBANI DIFFERENZIATI E INDIFFERENZIATI, DEI RIFIUTI SPECIALI, FERROSI ED INGOMBRANTI E DELLE ATTREZZATURE CONNESSE AL SERVIZIO RIFIUTI SOLIDI URBANI NELLE ISOLE DEL COMUNE DI LIPARI E DAL PORTO DI MILAZZO E FINO AGLI IMPIANTI DI DESTINAZIONE SU TERRAFERMA DELLA DURATA DI MESI 3 (TRE). PERIODO GENNAIO-MARZO 2027",
+    "idBando": "e0d1e6f27051af63",
+    "titoloBando": "BS 1/2027. Servizio di lavanderia dei materiali di casermaggio a favore della Base Logistica Addestrativa Tempesti di Corvara in  Badia (BZ)",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "492885,51",
+    "valore": "34255,7",
     "stazioneAppaltante": null,
-    "enteCommittente": "SOCIETA' PER LA REGOLAMENTAZIONE DEL SERVIZIO DI GESTIONE RIFIUTI MESSINA - ISOLE",
-    "descrizioneEnte": "SOCIETA' PER LA REGOLAMENTAZIONE DEL SERVIZIO DI GESTIONE RIFIUTI MESSINA - ISOLE",
-    "dataPubblicazione": 1797807600000,
-    "dataScadenzaBando": 1798705800000,
+    "enteCommittente": "MINISTERO DELLA DIFESA",
+    "descrizioneEnte": "MINISTERO DELLA DIFESA",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1798538400000,
     "categoria": [
-      "Gestione degli Immobili",
-      "Rifiuti"
+      "Gestione degli Immobili"
     ],
-    "numeroRdo": "7051364",
+    "numeroRdo": "7053133",
     "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
@@ -88,40 +49,81 @@
         "id": null,
         "descrizione": "Gestione degli Immobili",
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
-      },
-      {
-        "id": null,
-        "descrizione": "Rifiuti",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/rifiuti_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
   },
   {
-    "idBando": "6ce6c9c2341b506b",
-    "titoloBando": "AFFIDAMENTO DELLA GESTIONE DEL CENTRO SERVIZI PER LE FAMIGLIE DI CUI AGLI ARTT. 93 E 94 DEL R.R. N. 4/2007 E S.M.I., COME MODIFICATO DAL R.R. N. 3/2021",
+    "idBando": "4d0185ca3d3dd07a",
+    "titoloBando": "Copia di Erasmus Canarie 2027",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "254098,36",
+    "valore": "12000",
     "stazioneAppaltante": null,
-    "enteCommittente": "COMUNE DI GAGLIANO DEL CAPO",
-    "descrizioneEnte": "COMUNE DI GAGLIANO DEL CAPO",
-    "dataPubblicazione": 1797807600000,
-    "dataScadenzaBando": 1799751600000,
+    "enteCommittente": "MINISTERO DELL'ISTRUZIONE",
+    "descrizioneEnte": "MINISTERO DELL'ISTRUZIONE",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1798909320000,
     "categoria": [
-      "Sanità, Ricerca e Welfare"
+      "Servizi per il Funzionamento delle P.A."
     ],
-    "numeroRdo": "7051545",
+    "numeroRdo": "7054219",
     "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
       {
         "id": null,
-        "descrizione": "Sanità, Ricerca e Welfare",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/sanitaWelfareRicerca_Sfondato.svg"
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
       }
     ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "20eec997e79bbb6f",
+    "titoloBando": "DIGITOUR 2.0 LA FACILITAZIONE DIGITALE DI PROSSIMITA",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "12726,23",
+    "stazioneAppaltante": null,
+    "enteCommittente": "UNIONE DEI COMUNI MODENESI AREA NORD",
+    "descrizioneEnte": "UNIONE DEI COMUNI MODENESI AREA NORD",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1798455600000,
+    "categoria": [
+      "Servizi per il Funzionamento delle P.A."
+    ],
+    "numeroRdo": "7054892",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "201b8cde70c2ed20",
+    "titoloBando": "FASC PTR 621.2026 RDO N 7050749 PER ACQUISTO DI STRUMENTARIO PER U.O.C. NEONATOLOGIA E T.I.N.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "15000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "AZIENDA OSPEDALIERA SAN PIO BENEVENTO",
+    "descrizioneEnte": "AZIENDA OSPEDALIERA SAN PIO BENEVENTO",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1801479600000,
+    "categoria": [],
+    "numeroRdo": "7050749",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]
