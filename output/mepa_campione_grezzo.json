@@ -27,6 +27,79 @@
     "categoriaPortale": []
   },
   {
+    "idBando": "5b28f09dbd6e883e",
+    "titoloBando": "AST ANCONA - licenze Veeam",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "51000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "AZIENDA SANITARIA TERRITORIALE DI ANCONA",
+    "descrizioneEnte": "AZIENDA SANITARIA TERRITORIALE DI ANCONA",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1798110000000,
+    "categoria": [
+      "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio"
+    ],
+    "numeroRdo": "7035399",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ict_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "4ece1437b0b4af14",
+    "titoloBando": "Acquisizione dei servizi per la realizzazione dell’immagine coordinata e degli strumenti informativi per la campagna di comunicazione “Case e ospedali di comunità\"",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "45000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "REGIONE PIEMONTE",
+    "descrizioneEnte": "REGIONE PIEMONTE",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1800529200000,
+    "categoria": [
+      "Editoria, Eventi e Comunicazione"
+    ],
+    "numeroRdo": "7055506",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Editoria, Eventi e Comunicazione",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/editoriaEtc_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "dc9022ad4d53b1b4",
+    "titoloBando": "Affidamento Incarico DPO e supporto NIS2",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "28000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "SANITASERVICE SRL",
+    "descrizioneEnte": "SANITASERVICE SRL",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1798979220000,
+    "categoria": [],
+    "numeroRdo": "7030751",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "e0d1e6f27051af63",
     "titoloBando": "BS 1/2027. Servizio di lavanderia dei materiali di casermaggio a favore della Base Logistica Addestrativa Tempesti di Corvara in  Badia (BZ)",
     "descrizioneBando": "",
@@ -51,79 +124,6 @@
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
       }
     ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "4d0185ca3d3dd07a",
-    "titoloBando": "Copia di Erasmus Canarie 2027",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "12000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELL'ISTRUZIONE",
-    "descrizioneEnte": "MINISTERO DELL'ISTRUZIONE",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1798909320000,
-    "categoria": [
-      "Servizi per il Funzionamento delle P.A."
-    ],
-    "numeroRdo": "7054219",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Servizi per il Funzionamento delle P.A.",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "20eec997e79bbb6f",
-    "titoloBando": "DIGITOUR 2.0 LA FACILITAZIONE DIGITALE DI PROSSIMITA",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "12726,23",
-    "stazioneAppaltante": null,
-    "enteCommittente": "UNIONE DEI COMUNI MODENESI AREA NORD",
-    "descrizioneEnte": "UNIONE DEI COMUNI MODENESI AREA NORD",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1798455600000,
-    "categoria": [
-      "Servizi per il Funzionamento delle P.A."
-    ],
-    "numeroRdo": "7054892",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Servizi per il Funzionamento delle P.A.",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "201b8cde70c2ed20",
-    "titoloBando": "FASC PTR 621.2026 RDO N 7050749 PER ACQUISTO DI STRUMENTARIO PER U.O.C. NEONATOLOGIA E T.I.N.",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "15000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA OSPEDALIERA SAN PIO BENEVENTO",
-    "descrizioneEnte": "AZIENDA OSPEDALIERA SAN PIO BENEVENTO",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1801479600000,
-    "categoria": [],
-    "numeroRdo": "7050749",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]
