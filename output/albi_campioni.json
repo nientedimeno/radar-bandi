@@ -20,16 +20,6 @@
   "iframe": []
  },
  {
-  "comune": "Apice",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Arienzo",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
@@ -45,6 +35,16 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Apice",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -437,86 +437,6 @@
   "iframe": []
  },
  {
-  "comune": "Casalduni",
-  "dominio": "halleyweb.it",
-  "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-  "albo": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-  "testo": "Comune di Casalduni X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Casalduni Menu Menu di navigazione Homepage Atti pubblicati Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Pubblicazioni di matrimonio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Atti pubblicati Albo pretorio Albo pretorio Cerca Errore 5052 Per la visualizzazione dei dati e' necessario effettuare un caricamento completo dei Messi Comunali. File: mc_p_ricerca.php",
-  "link": [
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/privacy",
-    "PRIVACY"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/cookie",
-    "INFORMATIVA COOKIE"
-   ],
-   [
-    "http://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://casalduni.halleyweb.it/c062015/",
-    ""
-   ],
-   [
-    "https://www.comune.casalduni.bn.it",
-    "Comune di Casalduni"
-   ],
-   [
-    "https://www.comune.casalduni.bn.it",
-    "Homepage"
-   ],
-   [
-    "javascript:void(0)",
-    "Atti pubblicati"
-   ],
-   [
-    "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-    "Albo pretorio"
-   ],
-   [
-    "https://casalduni.halleyweb.it/mc/mc_matri_p_ricerca.php",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/trasparenza/index/index",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.halleyweb.com/c062015/hh/login.php",
-    "Intranet"
-   ],
-   [
-    "https://casalduni.halleyweb.it/hh/index.php",
-    "Home"
-   ]
-  ],
-  "script": [
-   "/km/design-web-toolkit/build/vendor/modernizr.js",
-   "/km/design-web-toolkit/build/vendor/jquery.min.js",
-   "/km/scripts.js?041444&tm=1731971341",
-   "/km/bootstrap/js/bootstrap.min.js",
-   "/km/bootstrap/bootstrap.halley.js",
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
-   "/editor/CKeditor/ckeditor.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Carinola",
   "dominio": "notizie del sito",
   "pagina": "https://www.municipiodicarinola.it/",
@@ -765,6 +685,86 @@
    ]
   ],
   "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Casalduni",
+  "dominio": "halleyweb.it",
+  "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+  "albo": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+  "testo": "Comune di Casalduni X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Casalduni Menu Menu di navigazione Homepage Atti pubblicati Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Pubblicazioni di matrimonio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Atti pubblicati Albo pretorio Albo pretorio Cerca Errore 5052 Per la visualizzazione dei dati e' necessario effettuare un caricamento completo dei Messi Comunali. File: mc_p_ricerca.php",
+  "link": [
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "http://www.regione.campania.it",
+    "Regione Campania"
+   ],
+   [
+    "https://casalduni.halleyweb.it/c062015/",
+    ""
+   ],
+   [
+    "https://www.comune.casalduni.bn.it",
+    "Comune di Casalduni"
+   ],
+   [
+    "https://www.comune.casalduni.bn.it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Atti pubblicati"
+   ],
+   [
+    "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+    "Albo pretorio"
+   ],
+   [
+    "https://casalduni.halleyweb.it/mc/mc_matri_p_ricerca.php",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://www.halleyweb.com/c062015/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://casalduni.halleyweb.it/hh/index.php",
+    "Home"
+   ]
+  ],
+  "script": [
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/km/scripts.js?041444&tm=1731971341",
+   "/km/bootstrap/js/bootstrap.min.js",
+   "/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/editor/CKeditor/ckeditor.js"
+  ],
   "iframe": []
  },
  {
@@ -1253,6 +1253,16 @@
   "iframe": []
  },
  {
+  "comune": "Luogosano",
+  "dominio": "halleyegov.it",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Lauro",
   "dominio": "asmenet.it",
   "pagina": "http://albolauro.asmenet.it/",
@@ -1360,16 +1370,6 @@
    "js/date.js",
    "js/fdue01.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -1513,6 +1513,16 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
  },
  {
   "comune": "Monteforte Irpino",
@@ -1724,16 +1734,6 @@
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/c064054/editor/CKeditor/ckeditor.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
