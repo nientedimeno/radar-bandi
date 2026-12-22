@@ -1,25 +1,5 @@
 [
  {
-  "comune": "Apice",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Amalfi",
   "dominio": "soluzionipa.it",
   "pagina": "https://cittaamalfi.soluzionipa.it/",
@@ -37,6 +17,26 @@
    "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
    "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Apice",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -272,24 +272,6 @@
   ]
  },
  {
-  "comune": "Boscoreale",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.boscoreale.na.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Calitri",
   "dominio": "halley.it",
   "pagina": "http://asmez.halley.it/c064015/mc/mc_gridev_messi.php?x=3&servizio=&bck=",
@@ -395,7 +377,7 @@
   "dominio": "notizie del sito",
   "pagina": "https://www.municipiodicarinola.it/",
   "albo": "https://www.municipiodicarinola.it/",
-  "testo": "Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Vai al contenuto Casino Non AAMS Home › Casino Non AAMS Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Author: Lorenzo Trentarossi Consulente Normativo e Redattore Senior Aggiornamento al: 21 dicembre 2026 Questa guida confronta dieci operatori esteri rivolti anche al mercato italiano, valutati tra aprile e giugno 2026. L’obiettivo non è suggerire come superare il Registro Unico Autoesclusi. Serve invece a distinguere licenze, pagamenti, condizioni promozionali e rischi concreti. Questa pagina può contenere link di affiliazione. Grappoli di Sole può ricevere un compenso per le azioni effettuate tramite questi collegamenti. Consulta la pagina Trasparenza E Affiliazioni per conoscere i rapporti commerciali e il loro ruolo nella presentazione degli operatori. Contenuto riservato ai maggiorenni. Se hai un’autoesclusione attiva o difficoltà a controllare il gioco, consulta le informazioni sul gioco responsabile . Licenza Anjouan Spin Lander 250% fino a 2700 € + 500 giri gratuiti 2.700 € Bonus 500 Giri Gioca ora Licenza Curaçao Mino Casino 250% fino a 2.300 € + 400 Giri Gratis 2.300 € Bonus 400 Giri Gioca ora Licenza Curaçao Wild Tokyo 250% fino a 3000 € + 600 giri gratuiti 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao Need for Spin 250% fino a 2500 € + 500 giri gratuiti 2.500 € Bonus 500 Giri Gioca ora Licenza Curaçao Nitrobet 500% + 350 Giri Gratis - Pacchetto NITRO Power Pack 500% Pacchetto 350 Giri Gioca ora Licenza Curaçao Spinsup Casino €5000 + 300 GIRI GRATUITI 5.000 € Bonus 300 Giri Gioca ora Licenza Curaçao Betlabel Fino a €1,500 + 150 Free Spins 1.500 € Bonus 150 Giri Gioca ora Licenza Curaçao Winnita Bonus di benvenuto – 1500 € + 300 Giri Gratis 1.500 € Bonus 300 Giri Gioca ora Licenza Costa Rica Ragnaro 350% fino €2500 +250 Giri gratis 2.500 € Bonus 250 Giri Gioca ora Licenza Costa Rica Smash Casino Offerta di benvenuto per le slot: 600% fino a 10.000 € + 25% di cashback 10.000 € Bonus — Giri Gioca ora Licenza Curaçao VOX Bonus di benvenuto - 3000 EUR + 600 Giri 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao TuffPuff Pacchetto di Benvenuto 240% Fino a €2 500 + 300 Giri Gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao Winshark Welcome Pack 240% Fino a €2500 + 300 giri gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao StoneVegas 100% up to €500 + 200 FS + 1 Bonus Crab 500 € Bonus 200 Giri Gioca ora Licenza Curaçao Playbaze Fino a 2500 euro o 450 giri ",
+  "testo": "Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Vai al contenuto Casino Non AAMS Home › Casino Non AAMS Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Author: Lorenzo Trentarossi Consulente Normativo e Redattore Senior Aggiornamento al: 22 dicembre 2026 Questa guida confronta dieci operatori esteri rivolti anche al mercato italiano, valutati tra aprile e giugno 2026. L’obiettivo non è suggerire come superare il Registro Unico Autoesclusi. Serve invece a distinguere licenze, pagamenti, condizioni promozionali e rischi concreti. Questa pagina può contenere link di affiliazione. Grappoli di Sole può ricevere un compenso per le azioni effettuate tramite questi collegamenti. Consulta la pagina Trasparenza E Affiliazioni per conoscere i rapporti commerciali e il loro ruolo nella presentazione degli operatori. Contenuto riservato ai maggiorenni. Se hai un’autoesclusione attiva o difficoltà a controllare il gioco, consulta le informazioni sul gioco responsabile . Licenza Anjouan Spin Lander 250% fino a 2700 € + 500 giri gratuiti 2.700 € Bonus 500 Giri Gioca ora Licenza Curaçao Mino Casino 250% fino a 2.300 € + 400 Giri Gratis 2.300 € Bonus 400 Giri Gioca ora Licenza Curaçao Wild Tokyo 250% fino a 3000 € + 600 giri gratuiti 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao Need for Spin 250% fino a 2500 € + 500 giri gratuiti 2.500 € Bonus 500 Giri Gioca ora Licenza Curaçao Nitrobet 500% + 350 Giri Gratis - Pacchetto NITRO Power Pack 500% Pacchetto 350 Giri Gioca ora Licenza Curaçao Spinsup Casino €5000 + 300 GIRI GRATUITI 5.000 € Bonus 300 Giri Gioca ora Licenza Curaçao Betlabel Fino a €1,500 + 150 Free Spins 1.500 € Bonus 150 Giri Gioca ora Licenza Curaçao Winnita Bonus di benvenuto – 1500 € + 300 Giri Gratis 1.500 € Bonus 300 Giri Gioca ora Licenza Costa Rica Ragnaro 350% fino €2500 +250 Giri gratis 2.500 € Bonus 250 Giri Gioca ora Licenza Costa Rica Smash Casino Offerta di benvenuto per le slot: 600% fino a 10.000 € + 25% di cashback 10.000 € Bonus — Giri Gioca ora Licenza Curaçao VOX Bonus di benvenuto - 3000 EUR + 600 Giri 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao TuffPuff Pacchetto di Benvenuto 240% Fino a €2 500 + 300 Giri Gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao Winshark Welcome Pack 240% Fino a €2500 + 300 giri gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao StoneVegas 100% up to €500 + 200 FS + 1 Bonus Crab 500 € Bonus 200 Giri Gioca ora Licenza Curaçao Playbaze Fino a 2500 euro o 450 giri ",
   "link": [
    [
     "https://www.municipiodicarinola.it/",
@@ -414,7 +396,7 @@
     ""
    ],
    [
-    "https://www.municipiodicarinola.it/apre-a-milano-calipso-fishbar/",
+    "https://www.municipiodicarinola.it/recuperare-account-instagram-hackerato/",
     ""
    ],
    [
@@ -768,6 +750,24 @@
   "iframe": []
  },
  {
+  "comune": "Boscoreale",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.boscoreale.na.it/sito/albo-pretorio",
+  "albo": "https://www.comune.boscoreale.na.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Cassano Irpino",
   "dominio": "notizie del sito",
   "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
@@ -1075,7 +1075,7 @@
   "dominio": "indirizzo manuale",
   "pagina": "https://www.comune.caserta.it/pagina133704_avvisi.html",
   "albo": "https://www.comune.caserta.it/pagina133704_avvisi.html",
-  "testo": "Comune di Caserta - Avvisi --> Regione Campania Comune di Caserta Un comune da vivere --> Seguici su RSS Cerca Nascondi la navigazione Comune di Caserta Amministrazione Novita Servizi Vivere il Comune Accesso all'informazione Assistenza sociale Tutti gli argomenti... Seguici su RSS --> Home / Novita / Avvisi Avvisi Archivio Esplora tutte le novita Argomento: cerca Invio elementi presenti Caricamento notizie in corso... Carica altri elementi Esplora per categoria Notizie Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune. Comunicati Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali. Avvisi Bandi di gara, avvisi di concorso e tutte le opportunita per cittadini e imprese. --> Esplora Novita Notizie Comunicati Avvisi Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiutera a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficolta? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Chiama il comune 0823273289 Problemi in citta Segnala disservizio Comune di Caserta Il portale del comune di Casertarealizzato sul nuovo modello Comuni di Designers Italia, con tutte le informazioni per i cittadini. Amministrazione Documenti e dati Uffici Organi di governo Politici Aree amministrative Personale amministrativo Enti e fondazioni Categorie di servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novita Notizie Comunicati Avvisi Vivere il Comune Galleria immagini Luoghi Eventi Dati e Documenti Accordi tra enti Atti normativi Dataset Documenti (tecnici) di supporto Documenti albo pretorio",
+  "testo": "Comune di Caserta - Avvisi --> Regione Campania Comune di Caserta Un comune da vivere --> Seguici su RSS Cerca Nascondi la navigazione Comune di Caserta Amministrazione Novita Servizi Vivere il Comune Assistenza sociale Gestione rifiuti Tutti gli argomenti... Seguici su RSS --> Home / Novita / Avvisi Avvisi Archivio Esplora tutte le novita Argomento: cerca Invio elementi presenti Caricamento notizie in corso... Carica altri elementi Esplora per categoria Notizie Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune. Comunicati Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali. Avvisi Bandi di gara, avvisi di concorso e tutte le opportunita per cittadini e imprese. --> Esplora Novita Notizie Comunicati Avvisi Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiutera a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficolta? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Chiama il comune 0823273289 Problemi in citta Segnala disservizio Comune di Caserta Il portale del comune di Casertarealizzato sul nuovo modello Comuni di Designers Italia, con tutte le informazioni per i cittadini. Amministrazione Documenti e dati Uffici Organi di governo Politici Aree amministrative Personale amministrativo Enti e fondazioni Categorie di servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novita Notizie Comunicati Avvisi Vivere il Comune Galleria immagini Luoghi Eventi Dati e Documenti Accordi tra enti Atti normativi Dataset Documenti (tecnici) di supporto Documenti albo pretorio Documen",
   "link": [
    [
     "https://www.regione.campania.it/",
@@ -1114,12 +1114,12 @@
     "Vivere il Comune"
    ],
    [
-    "https://www.comune.caserta.it/area_areaTematica/9675/pagsistema.html",
-    "Accesso all'informazione"
-   ],
-   [
     "https://www.comune.caserta.it/area_areaTematica/9681/pagsistema.html",
     "Assistenza sociale"
+   ],
+   [
+    "https://www.comune.caserta.it/area_areaTematica/9697/pagsistema.html",
+    "Gestione rifiuti"
    ],
    [
     "https://www.comune.caserta.it/area_areaTematica/pagsistema.html",
@@ -1332,7 +1332,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
   "albo": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
-  "testo": "Albo pretorio on-line Conca Della Campania @ lbo p retorio o n- l ine Conca Della Campania(CE) LunedÃ¬ 21 Dicembre 2026 Home >> Cerca in archivio Cerca in archivio Seleziona i criteri di ricerca : Tipo Tutti Autorizzazioni Avvisi vari Bandi di gara - Esiti gare e appalti Concorsi - Sel. borse di studio Decreti Deliberazioni Consiglio Comunale Deliberazioni GiuntaÂ Comunale Determine Dirigenziali Ordinanze Permessi di costruzione Atti e Servizi Demografici Registro Parola da cercare Pubblicazione dal al",
+  "testo": "Albo pretorio on-line Conca Della Campania @ lbo p retorio o n- l ine Conca Della Campania(CE) MartedÃ¬ 22 Dicembre 2026 Home >> Cerca in archivio Cerca in archivio Seleziona i criteri di ricerca : Tipo Tutti Autorizzazioni Avvisi vari Bandi di gara - Esiti gare e appalti Concorsi - Sel. borse di studio Decreti Deliberazioni Consiglio Comunale Deliberazioni GiuntaÂ Comunale Determine Dirigenziali Ordinanze Permessi di costruzione Atti e Servizi Demografici Registro Parola da cercare Pubblicazione dal al",
   "link": [
    [
     "http://alboconcadellacampania.asmenet.it/index.php",
@@ -1390,7 +1390,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albolaurito.asmenet.it/",
   "albo": "http://albolaurito.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Lunedì 21 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Martedì 22 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
   "link": [
    [
     "http://albolaurito.asmenet.it/index.php",
@@ -1517,136 +1517,6 @@
    "js/date.js",
    "js/fdue01.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Lauro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolauro.asmenet.it/",
-  "albo": "http://albolauro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) LunedÃ¬ 21 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolauro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.lauro.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=4",
-    "Concorsi - borse di studio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=17",
-    "Anagrafe [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=21",
-    "Atti Commissario Straordinario di Liquidazione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Grottaminarda",
-  "dominio": "halleyegov.it",
-  "pagina": "https://grottaminarda.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://grottaminarda.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -1876,6 +1746,246 @@
   "script": [
    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
    "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Luogosano",
+  "dominio": "halleyegov.it",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Lauro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albolauro.asmenet.it/",
+  "albo": "http://albolauro.asmenet.it/",
+  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) MartedÃ¬ 22 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "link": [
+   [
+    "http://albolauro.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.lauro.av.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=4",
+    "Concorsi - borse di studio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=17",
+    "Anagrafe [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=18",
+    "Liste elettorali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=21",
+    "Atti Commissario Straordinario di Liquidazione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcampania.it",
+    "Asmenet Campania"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Grottaminarda",
+  "dominio": "halleyegov.it",
+  "pagina": "https://grottaminarda.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://grottaminarda.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Montaguto",
+  "dominio": "asmenet.it",
+  "pagina": "http://albomontaguto.asmenet.it/",
+  "albo": "http://albomontaguto.asmenet.it",
+  "testo": "Albo pretorio on-line Comune di Montaguto @ lbo p retorio o n- l ine Comune di Montaguto(AV) Martedì 22 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi pubblici - Bandi di gara - Esiti gare e appalti [0] Concorsi - Selezioni - Borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione - Rilevazioni Abusi [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Atti dell'Ufficio Elettorale [0] Convocazioni [0] Atti Amministrativi [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "link": [
+   [
+    "http://albomontaguto.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albomontaguto.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.montaguto.av.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=3",
+    "Bandi pubblici - Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=4",
+    "Concorsi - Selezioni - Borse di studio [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione - Rilevazioni Abusi [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=17",
+    "Anagrafe - mancata iscrizione anagrafica [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=18",
+    "Atti dell'Ufficio Elettorale [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=21",
+    "Atti Amministrativi [0]"
+   ],
+   [
+    "http://albomontaguto.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcampania.it",
+    "Asmenet Campania"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
   ],
   "iframe": []
  },
@@ -2116,116 +2226,6 @@
    "/js/jquery-validation/dist/jquery.validate.min.js",
    "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
    "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Montaguto",
-  "dominio": "asmenet.it",
-  "pagina": "http://albomontaguto.asmenet.it/",
-  "albo": "http://albomontaguto.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Montaguto @ lbo p retorio o n- l ine Comune di Montaguto(AV) Lunedì 21 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi pubblici - Bandi di gara - Esiti gare e appalti [0] Concorsi - Selezioni - Borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione - Rilevazioni Abusi [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Atti dell'Ufficio Elettorale [0] Convocazioni [0] Atti Amministrativi [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albomontaguto.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albomontaguto.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.montaguto.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=3",
-    "Bandi pubblici - Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=4",
-    "Concorsi - Selezioni - Borse di studio [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione - Rilevazioni Abusi [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=17",
-    "Anagrafe - mancata iscrizione anagrafica [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=18",
-    "Atti dell'Ufficio Elettorale [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=21",
-    "Atti Amministrativi [0]"
-   ],
-   [
-    "http://albomontaguto.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
   ],
   "iframe": []
  },
@@ -2474,6 +2474,62 @@
   "iframe": []
  },
  {
+  "comune": "Agropoli",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+  "albo": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+  "testo": "Albo Pretorio Accedi Albo Pretorio Storico Atti Albo Pretorio Lista completa Pubblicazioni di matrimonio Note legali Privacy policy",
+  "link": [
+   [
+    "https://portale-agropoli.cloud.cstsistemisud.it/c/portal/login?p_l_id=30884",
+    "Accedi"
+   ],
+   [
+    "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=49&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_49_struts_action=%2Fmy_sites%2Fview&amp;_49_groupId=30815&amp;_49_privateLayout=false",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    "Lista completa"
+   ],
+   [
+    "javascript:void(0)",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "http://notelegali.comune-online.it/",
+    "Note legali"
+   ],
+   [
+    "https://informativaprivacy.comune-online.it",
+    "Privacy policy"
+   ]
+  ],
+  "script": [
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.validate.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery-ui-1.12.0.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.countdown.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ui.datepicker-it.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ajaxfileupload.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.steps.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.bootgrid.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap.min.js",
+   "https://portale-agropoli.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap-datepicker.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Quindici",
+  "dominio": "halleyegov.it",
+  "pagina": "https://quindici.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://quindici.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Orria",
   "dominio": "halleyweb.it",
   "pagina": "https://orria.halleyweb.it/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -2570,23 +2626,61 @@
   "iframe": []
  },
  {
-  "comune": "Quindici",
-  "dominio": "halleyegov.it",
-  "pagina": "https://quindici.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://quindici.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Salerno",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio",
-  "albo": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio",
-  "testo": "no healthy upstream",
-  "link": [],
-  "script": [],
+  "comune": "Casal Velino",
+  "dominio": "cstsistemisud.it",
+  "pagina": "https://portale-casalvelino.cloud.cstsistemisud.it/",
+  "albo": "https://portale-casalvelino.cloud.cstsistemisud.it",
+  "testo": "Albo Pretorio Accedi Albo Pretorio Storico Atti Amministrazione Trasparente Albo Pretorio Lista completa Pubblicazioni di matrimonio Comune di Casal Velino Sede : Piazza XXIII Luglio, 6, Casal Velino (SA) Codice fiscale : 84001610652 Partita IVA : 00775930654 Telefono : +39 0974908811 PEC : protocollo@pec.comune.casalvelino.sa.it Note legali Privacy policy",
+  "link": [
+   [
+    "https://portale-casalvelino.cloud.cstsistemisud.it/c/portal/login?p_l_id=27082",
+    "Accedi"
+   ],
+   [
+    "https://www.comune.casalvelino.sa.it",
+    ""
+   ],
+   [
+    "javascript:void(0)",
+    "Lista completa"
+   ],
+   [
+    "javascript:void(0)",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://www.comune.casalvelino.sa.it",
+    ""
+   ],
+   [
+    "https://www.comune.casalvelino.sa.it",
+    "Comune di Casal Velino"
+   ],
+   [
+    "mailto:protocollo@pec.comune.casalvelino.sa.it",
+    "protocollo@pec.comune.casalvelino.sa.it"
+   ],
+   [
+    "https://notelegali.comune-online.it",
+    "Note legali"
+   ],
+   [
+    "https://informativaprivacy.comune-online.it",
+    "Privacy policy"
+   ]
+  ],
+  "script": [
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.validate.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery-ui-1.12.0.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.countdown.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ui.datepicker-it.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.ajaxfileupload.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.steps.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/jquery.bootgrid.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap.min.js",
+   "https://portale-casalvelino.cloud.cstsistemisud.it/jcitygov-service-theme/js/bootstrap-datepicker.min.js"
+  ],
   "iframe": []
  }
 ]
