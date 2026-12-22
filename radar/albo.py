@@ -607,7 +607,7 @@ def record(esito, r):
     }
 
 
-def esegui(regioni, log=print):
+def esegui(regioni, log=print, nome="albi"):
     t0 = time.time()
     try:
         with open("output/comuni.json", encoding="utf-8") as f:
@@ -615,7 +615,7 @@ def esegui(regioni, log=print):
     except Exception as e:  # noqa: BLE001
         progresso.segna(f"Albi: censimento non disponibile ({e})", forza=True)
         return [], {}
-    progresso.segna(f"Albi: {len(comuni)} Comuni da leggere ({', '.join(sorted(regioni))})", forza=True)
+    progresso.segna(f"{nome}: {len(comuni)} Comuni da leggere ({', '.join(sorted(regioni))})", forza=True)
     esiti = []
     ex = ThreadPoolExecutor(max_workers=32)
     futuri = {ex.submit(leggi_comune, c): c for c in comuni}
@@ -627,7 +627,7 @@ def esegui(regioni, log=print):
                 esiti.append({"comune": futuri[f]["comune"], "stato": "errore " + str(e)[:60], "righe": 0,
                               "righe_con_data": 0, "pertinenti": []})
             if len(esiti) % 100 == 0:
-                progresso.segna(f"Albi: {len(esiti)}/{len(comuni)} letti")
+                progresso.segna(f"{nome}: {len(esiti)}/{len(comuni)} letti")
     except Exception:  # noqa: BLE001
         progresso.segna("Albi: tempo massimo raggiunto", forza=True)
     ex.shutdown(wait=False, cancel_futures=True)
@@ -651,7 +651,7 @@ def esegui(regioni, log=print):
         "per_dominio": dict(sorted(per_dominio.items(), key=lambda kv: -kv[1]["comuni"])),
         "secondi": round(time.time() - t0),
     }
-    with open("output/albi_copertura.json", "w", encoding="utf-8") as f:
+    with open(f"output/{nome}_copertura.json", "w", encoding="utf-8") as f:
         json.dump([{k: v for k, v in e.items() if k not in ("pertinenti", "campione")}
                    | {"n_pertinenti": len(e.get("pertinenti") or [])} for e in esiti], f, ensure_ascii=False, indent=1)
     campioni, conta = [], Counter()
@@ -660,7 +660,7 @@ def esegui(regioni, log=print):
             conta[e.get("dominio")] += 1
             campioni.append({"comune": e["comune"], "dominio": e.get("dominio"), "pagina": e.get("pagina"),
                              "albo": e.get("albo"), **e["campione"]})
-    with open("output/albi_campioni.json", "w", encoding="utf-8") as f:
+    with open(f"output/{nome}_campioni.json", "w", encoding="utf-8") as f:
         json.dump(campioni, f, ensure_ascii=False, indent=1)
-    progresso.segna(f"Albi: finito, {len(letti)}/{len(comuni)} letti bene, {len(recs)} righe del settore", forza=True)
+    progresso.segna(f"{nome}: finito, {len(letti)}/{len(comuni)} letti bene, {len(recs)} righe del settore", forza=True)
     return recs, riepilogo

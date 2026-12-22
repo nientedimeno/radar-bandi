@@ -115,6 +115,18 @@ def main():
         riep_albi = {"errore": str(e)[:300]}
         print("Albi errore:", e)
 
+    # --- Solo copertura (senza AI) per le regioni in config/albo_copertura.txt: misura quali albi si leggono
+    if os.path.exists("config/albo_copertura.txt"):
+        regioni_cop = {x.strip() for x in open("config/albo_copertura.txt", encoding="utf-8")
+                       if x.strip() and not x.startswith("#")}
+        if regioni_cop:
+            try:
+                _, riep_cop = albo.esegui(regioni_cop, nome="albi_regioni")
+                with open("output/albi_regioni_riepilogo.json", "w", encoding="utf-8") as f:
+                    json.dump(riep_cop, f, ensure_ascii=False, indent=1)
+            except Exception as e:  # noqa: BLE001
+                print("Copertura regioni errore:", e)
+
     nelle_regioni = list(albo_rec)
     for rec in record:
         rec["regione"] = regione_di(rec, mappa)
