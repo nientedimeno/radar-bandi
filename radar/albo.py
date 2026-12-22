@@ -432,7 +432,7 @@ def _leggi_albo(S, url):
         ris = _isweb(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
             return ris
-    if "mc_p_ricerca.php" in finale and "&pag=" in html:  # Halley: 10 atti per pagina, dai piu recenti
+    if "mc_p_ricerca.php" in finale and re.search(r"&(?:amp;)?pag=\d", html):  # Halley: 10 atti per pagina, dai piu recenti
         righe = _righe(html, finale)
         base = finale.split("?")[0]
         ente = re.search(r"multiente=(\w+)", _html.unescape(html))
