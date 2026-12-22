@@ -27574,5 +27574,54 @@
 "punteggio": 12,
 "opportunita": false,
 "motivo": "Luminarie natalizie senza evidenza di eventi o animazione associati"
+},
+"albo-a8dc7632055bf6cd": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Adesione a fondo per sicurezza urbana, deliberazione di giunta, non attinente agli eventi."
+},
+"albo-eea1acfdcd77e430": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 80,
+"opportunita": false,
+"motivo": "Affidamento organizzazione manifestazioni natalizie a operatore specializzato, determina già conclusa."
+},
+"albo-4042156801f52e21": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 50,
+"opportunita": false,
+"motivo": "Affidamento diretto a Croce Rossa per evento natalizio, possibile componente di assistenza, determina conclusa."
+},
+"albo-4313b904166fed26": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Fornitura di scuolabus ecologici, anticipo su fondi POR, non legata a eventi."
+},
+"albo-c6cf0c2f219ed3d1": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 35,
+"opportunita": false,
+"motivo": "Supporto amministrativo alla stagione lirica del Verdi, solo liquidazione di acconto."
+},
+"mepa-eb5057bef5af60b9": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": true,
+"motivo": "RdO per biglietteria aerea per viaggi di istruzione, non attinente agli eventi."
+},
+"albo-16f934584259c0a5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Noleggio sala congressi per evento educativo, solo locazione spazi, affidamento concluso."
 }
 }

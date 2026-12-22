@@ -1,5 +1,15 @@
 [
  {
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Amalfi",
   "dominio": "soluzionipa.it",
   "pagina": "https://cittaamalfi.soluzionipa.it/",
@@ -35,16 +45,6 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -391,6 +391,52 @@
   "iframe": []
  },
  {
+  "comune": "Capri",
+  "dominio": "notizie del sito",
+  "pagina": "https://cittadicapri.it/",
+  "albo": "https://cittadicapri.it/",
+  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
+  "link": [
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://cittadicapri.it/?page_id=2",
+    "Sample Page"
+   ],
+   [
+    "https://cittadicapri.it/?p=1",
+    "Hello world!"
+   ],
+   [
+    "https://cittadicapri.it/?cat=1",
+    "Uncategorized"
+   ],
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://www.instagram.com/",
+    "Instagram"
+   ],
+   [
+    "https://www.facebook.com/",
+    "Facebook"
+   ],
+   [
+    "https://x.com/",
+    "X"
+   ]
+  ],
+  "script": [
+   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
+   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Carinola",
   "dominio": "notizie del sito",
   "pagina": "https://www.municipiodicarinola.it/",
@@ -639,52 +685,6 @@
    ]
   ],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Capri",
-  "dominio": "notizie del sito",
-  "pagina": "https://cittadicapri.it/",
-  "albo": "https://cittadicapri.it/",
-  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
-  "link": [
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://cittadicapri.it/?page_id=2",
-    "Sample Page"
-   ],
-   [
-    "https://cittadicapri.it/?p=1",
-    "Hello world!"
-   ],
-   [
-    "https://cittadicapri.it/?cat=1",
-    "Uncategorized"
-   ],
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://www.instagram.com/",
-    "Instagram"
-   ],
-   [
-    "https://www.facebook.com/",
-    "Facebook"
-   ],
-   [
-    "https://x.com/",
-    "X"
-   ]
-  ],
-  "script": [
-   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
-   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
-  ],
   "iframe": []
  },
  {
@@ -1253,6 +1253,126 @@
   "iframe": []
  },
  {
+  "comune": "Lauro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albolauro.asmenet.it/",
+  "albo": "http://albolauro.asmenet.it/",
+  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) MartedÃ¬ 22 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "link": [
+   [
+    "http://albolauro.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.lauro.av.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=4",
+    "Concorsi - borse di studio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=17",
+    "Anagrafe [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=18",
+    "Liste elettorali [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=21",
+    "Atti Commissario Straordinario di Liquidazione [0]"
+   ],
+   [
+    "http://albolauro.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcampania.it",
+    "Asmenet Campania"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Luogosano",
+  "dominio": "halleyegov.it",
+  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Comiziano",
   "dominio": "trasparenzapa.it",
   "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
@@ -1480,126 +1600,6 @@
    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
    "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Lauro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolauro.asmenet.it/",
-  "albo": "http://albolauro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) MartedÃ¬ 22 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolauro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.lauro.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=4",
-    "Concorsi - borse di studio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=17",
-    "Anagrafe [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=21",
-    "Atti Commissario Straordinario di Liquidazione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Luogosano",
-  "dominio": "halleyegov.it",
-  "pagina": "https://luogosano.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://luogosano.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
