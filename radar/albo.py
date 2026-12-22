@@ -19,7 +19,7 @@ import requests
 from radar import config, progresso
 from radar.censimento import UA, _famiglia, _scarica
 
-TEMPO_TOTALE = 15 * 60
+TEMPO_TOTALE = 25 * 60
 
 # Albi trovati a mano per i Comuni prioritari (il sito non li linka in modo riconoscibile)
 ALBO_MANUALI = {
@@ -29,8 +29,8 @@ ALBO_MANUALI = {
     "Pomigliano D'Arco": "https://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
     "Agropoli": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
     "Torre Annunziata": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
-    "Mercato San Severino": "https://www.comune.mercatosanseverino.sa.it/it/page/131010",
-    "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
+    "Mercato San Severino": "NOTIZIE",
+    "Frattamaggiore": "NOTIZIE",
     "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
     "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
 }
@@ -330,7 +330,13 @@ def _isweb(S, finale, html):
         for k, v in el.items():
             if isinstance(v, str) and re.search(r"data|date", k, re.I):
                 m = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
-                date += [f"{m.group(3)}/{m.group(2)}/{m.group(1)}"] if m else _date(v)
+                m2 = re.match(r"(\d{2})/(\d{2})/(\d{2})$", v.strip())
+                if m:
+                    date.append(f"{m.group(3)}/{m.group(2)}/{m.group(1)}")
+                elif m2:
+                    date.append(f"{m2.group(1)}/{m2.group(2)}/20{m2.group(3)}")
+                else:
+                    date += _date(v)
         link = [urljoin(finale, str(el[k])) for k in el if re.search(r"url|link", k, re.I) and isinstance(el[k], str)][:1]
         if testi:
             righe.append({"testo": _testo(" | ".join(dict.fromkeys(testi)))[:1500], "date": date[:2], "link": link})
@@ -426,6 +432,21 @@ def _leggi_albo(S, url):
         ris = _isweb(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
             return ris
+    if "mc_p_ricerca.php" in finale and "&pag=" in html:  # Halley: 10 atti per pagina, dai piu recenti
+        righe = _righe(html, finale)
+        base = finale.split("?")[0]
+        ente = re.search(r"multiente=(\w+)", _html.unescape(html))
+        for pag in range(1, 12):
+            u = f"{base}?{'multiente=' + ente.group(1) + '&' if ente else ''}pag={pag}"
+            try:
+                _, f3, h3 = _get(S, u)
+            except Exception:  # noqa: BLE001
+                break
+            nuove = _righe(h3, f3)
+            if not _con_date(nuove):
+                break
+            righe += nuove
+        return stato, finale, righe
     if "tabella_albo[page]" in html:  # Soluzionipa openweb: pagine dell'elenco
         righe = _righe(html, finale)
         for href in list(dict.fromkeys(re.findall(r'href="([^"]*tabella_albo\[page\]=\d+[^"]*)"', html)))[:14]:
@@ -503,7 +524,10 @@ def leggi_comune(c):
              "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
     tentativi = list(dict.fromkeys(_ritocca(u) for u in (c.get("albo") or [])))[:3]
-    if c["comune"] in ALBO_MANUALI:
+    if ALBO_MANUALI.get(c["comune"]) == "NOTIZIE" and c.get("url_finale"):
+        tentativi = _pagine_notizie(S, c["url_finale"])
+        esito["dominio"] = "notizie del sito (manuale)"
+    elif c["comune"] in ALBO_MANUALI:
         tentativi = [ALBO_MANUALI[c["comune"]]] + tentativi[:2]
         esito["dominio"] = "indirizzo manuale"
     elif (c.get("url_finale") or "").rstrip("/").endswith("/sito"):
