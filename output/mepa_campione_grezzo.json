@@ -1,5 +1,32 @@
 [
   {
+    "idBando": "34f544b98541b774",
+    "titoloBando": "ACCORDO QUADRO PER L’AFFIDAMENTO DI SERVIZI CONSEGNA PLICHI E PACCHI TRAMITE CORRIERE",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "210000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+    "descrizioneEnte": "ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA",
+    "dataPubblicazione": 1797980400000,
+    "dataScadenzaBando": 1801501200000,
+    "categoria": [
+      "Servizi per il Funzionamento delle P.A."
+    ],
+    "numeroRdo": "6734769",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "f06af0ead67f6eed",
     "titoloBando": "1502/2/12-2026-Approvvigionamento di nr 34 sottoscrizioni relative alla piattaforma di virtualizzazione Promox VE Premium",
     "descrizioneBando": "",
@@ -54,6 +81,33 @@
     "categoriaPortale": []
   },
   {
+    "idBando": "89bfb83b2a352952",
+    "titoloBando": "Accordo quadro di durata triennale avente ad oggetto i servizi di catering e ristorazione per eventi, sulla base del miglior rapporto qualità/prezzo",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "139000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "I.N.G.V. - ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA",
+    "descrizioneEnte": "I.N.G.V. - ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA",
+    "dataPubblicazione": 1797894000000,
+    "dataScadenzaBando": 1799766000000,
+    "categoria": [
+      "Alimenti, ristorazione e buoni pasto"
+    ],
+    "numeroRdo": "7055996",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Alimenti, ristorazione e buoni pasto",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "4ece1437b0b4af14",
     "titoloBando": "Acquisizione dei servizi per la realizzazione dell’immagine coordinata e degli strumenti informativi per la campagna di comunicazione “Case e ospedali di comunità\"",
     "descrizioneBando": "",
@@ -76,52 +130,6 @@
         "id": null,
         "descrizione": "Editoria, Eventi e Comunicazione",
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/editoriaEtc_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "dc9022ad4d53b1b4",
-    "titoloBando": "Affidamento Incarico DPO e supporto NIS2",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "28000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "SANITASERVICE SRL",
-    "descrizioneEnte": "SANITASERVICE SRL",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1798979220000,
-    "categoria": [],
-    "numeroRdo": "7030751",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "e0d1e6f27051af63",
-    "titoloBando": "BS 1/2027. Servizio di lavanderia dei materiali di casermaggio a favore della Base Logistica Addestrativa Tempesti di Corvara in  Badia (BZ)",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "34255,7",
-    "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELLA DIFESA",
-    "descrizioneEnte": "MINISTERO DELLA DIFESA",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1798538400000,
-    "categoria": [
-      "Gestione degli Immobili"
-    ],
-    "numeroRdo": "7053133",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Gestione degli Immobili",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
       }
     ],
     "categoriaPortale": []

@@ -1,17 +1,17 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1201,
- "albi_con_poche_righe": 65,
- "albi_vuoti_o_errore": 226,
- "righe_del_settore": 3948,
+ "albi_letti_bene": 1194,
+ "albi_con_poche_righe": 84,
+ "albi_vuoti_o_errore": 214,
+ "righe_del_settore": 3962,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 454
+   "letti": 453
   },
   "notizie del sito": {
    "comuni": 257,
-   "letti": 214
+   "letti": 207
   },
   "trasparenza-valutazione-merito.it": {
    "comuni": 106,
@@ -31,7 +31,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 47
+   "letti": 48
   },
   "asmenet.it": {
    "comuni": 49,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 347
+ "secondi": 303
 }
