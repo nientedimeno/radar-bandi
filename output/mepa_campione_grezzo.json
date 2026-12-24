@@ -1,5 +1,43 @@
 [
   {
+    "idBando": "e72da366f0642b41",
+    "titoloBando": "10/MF - intervento di noleggio auto-spazzatrice a freddo",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "40000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "MINISTERO DELLA DIFESA",
+    "descrizioneEnte": "MINISTERO DELLA DIFESA",
+    "dataPubblicazione": 1797980400000,
+    "dataScadenzaBando": 1798615800000,
+    "categoria": [],
+    "numeroRdo": "7058889",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "769b6f7b700b35e0",
+    "titoloBando": "425_Indizione di gara d’appalto, mediante procedura negoziata telematica aperta, su piattaforma MePA, per l’affidamento del servizio annuale di manutenzione full risk n. 3 videolaringoscopio, 1 fibroscopio,  vari sistema per intubazioni  omologati dalla ditta KARL STORZ in dotazione a varie UU.OO. dell'AOR San Carlo",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "110000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "AZIENDA OSPEDALIERA S. CARLO POTENZA",
+    "descrizioneEnte": "AZIENDA OSPEDALIERA S. CARLO POTENZA",
+    "dataPubblicazione": 1797980400000,
+    "dataScadenzaBando": 1799830800000,
+    "categoria": [],
+    "numeroRdo": "7060352",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "34f544b98541b774",
     "titoloBando": "ACCORDO QUADRO PER L’AFFIDAMENTO DI SERVIZI CONSEGNA PLICHI E PACCHI TRAMITE CORRIERE",
     "descrizioneBando": "",
@@ -27,109 +65,47 @@
     "categoriaPortale": []
   },
   {
-    "idBando": "f06af0ead67f6eed",
-    "titoloBando": "1502/2/12-2026-Approvvigionamento di nr 34 sottoscrizioni relative alla piattaforma di virtualizzazione Promox VE Premium",
+    "idBando": "c1313da00ced6430",
+    "titoloBando": "ACQUISTO  DI MANICI E LAME PER LARINGOSCOPIO, PER LE ESIGENZE DEL CO ORL, UOC MALATTIE METABOLICHE DEL PO CAVALLINO",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "149600",
+    "valore": "916",
     "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELLA DIFESA",
-    "descrizioneEnte": "MINISTERO DELLA DIFESA",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1799658000000,
-    "categoria": [
-      "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio"
-    ],
-    "numeroRdo": "7050930",
+    "enteCommittente": "AZIENDA OSPEDALIERA SANTOBONO PAUSILIPON NAPOLI",
+    "descrizioneEnte": "AZIENDA OSPEDALIERA SANTOBONO PAUSILIPON NAPOLI",
+    "dataPubblicazione": 1797980400000,
+    "dataScadenzaBando": 1799399700000,
+    "categoria": [],
+    "numeroRdo": "7059622",
     "riassuntoBando": "Beni",
     "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ict_Sfondato.svg"
-      }
-    ],
+    "categorieMerceologiche": [],
     "categoriaPortale": []
   },
   {
-    "idBando": "5b28f09dbd6e883e",
-    "titoloBando": "AST ANCONA - licenze Veeam",
+    "idBando": "dae776b820c14a58",
+    "titoloBando": "Affidamento dei servizi di organizzazione e gestione delle mobilità Erasmus+  Progetto Erasmus+ KA121-VET n. 2026-1-IT01-KA121-VET-000432950",
     "descrizioneBando": "",
     "strumento": "RDO Aperte",
     "strumentoSigla": "RDO",
-    "valore": "51000",
+    "valore": "161335",
     "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA SANITARIA TERRITORIALE DI ANCONA",
-    "descrizioneEnte": "AZIENDA SANITARIA TERRITORIALE DI ANCONA",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1798110000000,
+    "enteCommittente": "MINISTERO DELL'ISTRUZIONE",
+    "descrizioneEnte": "MINISTERO DELL'ISTRUZIONE",
+    "dataPubblicazione": 1797980400000,
+    "dataScadenzaBando": 1799652600000,
     "categoria": [
-      "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio"
+      "Servizi per il Funzionamento delle P.A."
     ],
-    "numeroRdo": "7035399",
+    "numeroRdo": "7056721",
     "riassuntoBando": "Servizi",
     "statoBando": null,
     "categorieMerceologiche": [
       {
         "id": null,
-        "descrizione": "Informatica, elettronica, telecomunicazioni e macchine per l'ufficio",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ict_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "89bfb83b2a352952",
-    "titoloBando": "Accordo quadro di durata triennale avente ad oggetto i servizi di catering e ristorazione per eventi, sulla base del miglior rapporto qualità/prezzo",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "139000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "I.N.G.V. - ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA",
-    "descrizioneEnte": "I.N.G.V. - ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1799766000000,
-    "categoria": [
-      "Alimenti, ristorazione e buoni pasto"
-    ],
-    "numeroRdo": "7055996",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Alimenti, ristorazione e buoni pasto",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "4ece1437b0b4af14",
-    "titoloBando": "Acquisizione dei servizi per la realizzazione dell’immagine coordinata e degli strumenti informativi per la campagna di comunicazione “Case e ospedali di comunità\"",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "45000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "REGIONE PIEMONTE",
-    "descrizioneEnte": "REGIONE PIEMONTE",
-    "dataPubblicazione": 1797894000000,
-    "dataScadenzaBando": 1800529200000,
-    "categoria": [
-      "Editoria, Eventi e Comunicazione"
-    ],
-    "numeroRdo": "7055506",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Editoria, Eventi e Comunicazione",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/editoriaEtc_Sfondato.svg"
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
       }
     ],
     "categoriaPortale": []

@@ -386,6 +386,72 @@
   }
  },
  {
+  "id": "albo-01beedb1993248e5",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003060 Realizzazione concerto POP Orchestra Mario Biondi – Avviso Manifestazione d’Interesse finalizzato ad acquisire proposte artistiche per la realizzazione di un concerto pop – IMPEGNO CONTRIBUTO ANAC Determinazioni nr.1584 del 23/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sorrento",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sorrento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170040",
+  "link_anac": null,
+  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 80,
+   "opportunita": true,
+   "motivo": "Avviso di manifestazione d'interesse per proposte artistiche di un concerto pop."
+  }
+ },
+ {
+  "id": "albo-01beedb1993248e5",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003060 Realizzazione concerto POP Orchestra Mario Biondi – Avviso Manifestazione d’Interesse finalizzato ad acquisire proposte artistiche per la realizzazione di un concerto pop – IMPEGNO CONTRIBUTO ANAC Determinazioni nr.1584 del 23/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sorrento",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sorrento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170040",
+  "link_anac": null,
+  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 80,
+   "opportunita": true,
+   "motivo": "Avviso di manifestazione d'interesse per proposte artistiche di un concerto pop."
+  }
+ },
+ {
   "id": "anac-6715024b-c36a-48f8-ae22-a2d6c456c65d",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "BANDI",

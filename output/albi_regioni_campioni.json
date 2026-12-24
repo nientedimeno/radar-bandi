@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -20,27 +41,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Acerenza",
@@ -78,44 +78,6 @@
    "polyfills.f68e44403f6a084b.js",
    "scripts.3cb064e8fd4b2716.js",
    "main.924192d7ca39c39b.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Acquaro",
-  "dominio": "sito del comune",
-  "pagina": "http://alboacquaro.asmenet.it/index.php?sez=p",
-  "albo": "http://alboacquaro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Acquaro @ lbo p retorio o n- l ine Comune di Acquaro(VV) MercoledÃ¬ 23 Dicembre 2026 Home >> Tutti gli atti in pubblicazione Torna al portale Tutti gli atti in pubblicazione N. Reg Tipo Ente Oggetto Data Pubblicazione Data Scadenza Dettagli 0735/2026 Avvisi vari Comune di ACQUARO Avviso di manifestazione di interesse per la formazione di un elenco di professionisti interessati allâaffidamento di incarichi di servizi di architettura e ingegneria diretti o tramite procedura negoziata, art. 50, comma 1, lett. b) ed e) del d.lgs. n. 36/2023 relativi alle attivitÃ tecnico - progettuali afferenti gli uffici tecnici del Comune di Acquaro 03/02/2026 03/02/2027 Pagina: [1]",
-  "link": [
-   [
-    "http://alboacquaro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://alboacquaro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://alboacquaro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.acquaro.vv.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://alboacquaro.asmenet.it/allegati.php?id_doc=3110221&sez=p&data1=03/02/2026&data2=03/02/2027",
-    ""
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
   ],
   "iframe": []
  },
@@ -203,6 +165,269 @@
   "iframe": []
  },
  {
+  "comune": "Amaseno",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "albo": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "testo": "Albo pretorio - Comune di Amaseno Salta al contenuto principale Regione Lazio Accedi all'area personale Comune di Amaseno Seguici su Cerca Comune di Amaseno Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Altre informazioni - pagine > Albo pretorio Albo pretorio Ultimo aggiornamento : 16 aprile 2024, 14:14 Argomenti : Trasparenza amministrativa Albo Pretorio Online fino al 15/01/2024 Albo Pretorio Online dal 16/01/2024 Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune +39 0775 65021 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amaseno Seguici su Facebook Twitter Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Cultura e tempo libero Vita lavorativa Imprese e Commercio Catasto e urbanistica Turismo Mobilita e trasporti Educazione e formazione Giustizia e sicurezza pubblica Tributi,finanze e contravvenzioni Ambiente Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amaseno Viale Umberto I - 3021 - Amaseno Codice Fiscale: 00281260604 Partita IVA: 00281260604 PEC: [email protetta] Centralino Unico: +39 0775 65021 Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amaseno • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Ser",
+  "link": [
+   [
+    "http://www.regione.lazio.it",
+    "Regione Lazio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/private",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
+   ],
+   [
+    "https://www.facebook.com/comunediamaseno/",
+    ""
+   ],
+   [
+    "https://twitter.com/comunediamaseno?lang=en",
+    ""
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/amministrazione",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/news",
+    "Novità"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/servizi",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/vivere-il-comune",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/topics",
+    "Tutti gli argomenti"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/private",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.facebook.com/comunediamaseno/",
+    ""
+   ],
+   [
+    "https://twitter.com/comunediamaseno?lang=en",
+    ""
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it",
+    "Home"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/275501",
+    "Altre informazioni - pagine"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/topics/56",
+    "Trasparenza amministrativa"
+   ],
+   [
+    "https://albo.apkappa.it/amaseno/albo/index.php",
+    "Albo Pretorio Online fino al 15/01/2024"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsamaseno/listaservizi.aspx?U=1&amp;S=200",
+    "Albo Pretorio Online dal 16/01/2024"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/faq",
+    "Leggi le domande frequenti"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/help",
+    "Richiedi Assistenza"
+   ],
+   [
+    "tel:+39 0775 65021",
+    "Chiama il comune +39 0775 65021"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/book",
+    "Prenota un appuntamento"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/new-issue",
+    "Segnala disservizio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
+   ],
+   [
+    "https://www.facebook.com/comunediamaseno/",
+    "Facebook"
+   ],
+   [
+    "https://twitter.com/comunediamaseno?lang=en",
+    "Twitter"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/organi-di-governo",
+    "Organi di Governo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/aree-amministrative",
+    "Aree Amministrative"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/uffici",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/enti-e-fondazioni",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/politici",
+    "Politici"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/personale-amministrativo",
+    "Personale Amministrativo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/253310",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114201?fromService=1",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114202?fromService=1",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114203?fromService=1",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114204?fromService=1",
+    "Imprese e Commercio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114206?fromService=1",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/7534?fromService=1",
+    "Turismo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114207?fromService=1",
+    "Mobilita e trasporti"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114208?fromService=1",
+    "Educazione e formazione"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114209?fromService=1",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114210?fromService=1",
+    "Tributi,finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114211?fromService=1",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114212?fromService=1",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114213?fromService=1",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=1",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=2",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=3",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/point-of-interests",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/events",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/book",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/new-issue",
+    "Segnalazione disservizio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/faq",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/help",
+    "Richiesta assistenza"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/amministrazione-trasparente-4",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/privacy",
+    "Informativa privacy"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/legal_notices",
+    "Note legali"
+   ],
+   [
+    "https://form.agid.gov.it/view/81db65b0-4362-11ef-bac0-77293996c97d",
+    "Dichiarazione di accessibilita"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/feeds",
+    "RSS"
+   ]
+  ],
+  "script": [
+   "/s3/0/sito/jquery/3.7.1/jquery.min.js",
+   "//cdn.cookie-script.com/s/eae5ecd868f04993fe8ccbefa4f54e68.js",
+   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
+   "/js/all-agid-home.js?id=94c8f09930846f70794d",
+   "/js/agid.js?id=e7e674689ba494b93976",
+   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
+   "/js/jquery-validation/dist/jquery.validate.min.js",
+   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
+   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
+  ],
+  "iframe": [
+   "https://www.meteoblue.com/it/tempo/widget/daily/amaseno_italia_3183124?geoloc=fixed&days=7&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&coloured=monochrome&pictoicon=0&pictoicon=1&maxtemperature=0&maxtemperature=1&mintemperature=0&mintemperature=1&windspeed=0&windspeed=1&windgust=0&winddirection=0&uv=0&humidity=0&precipitation=0&precipitationprobability=0&spot=0&pressure=0&layout=light"
+  ]
+ },
+ {
   "comune": "Barletta",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.barletta.bt.it/sito/albo-pretorio",
@@ -221,23 +446,16 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "502 Bad Gateway 502 Bad Gateway nginx",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Barrea",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.barrea.aq.it/",
   "albo": "https://www.comune.barrea.aq.it/",
-  "testo": "502 Bad Gateway 502 Bad Gateway nginx",
+  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
   "link": [],
-  "script": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
   "iframe": []
  },
  {
@@ -264,9 +482,67 @@
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.bellante.te.it/",
   "albo": "https://www.comune.bellante.te.it/",
-  "testo": "502 Bad Gateway 502 Bad Gateway nginx",
+  "testo": "Comune di Bellante You need to enable JavaScript to run this app.",
   "link": [],
-  "script": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Atella",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "testo": "servizi.comune.atella.pz.it - Portale dei servizi Per la completa fruizione del sito si devono abilitare i JavaScript. Home / Servizi / Albo Pretorio Albo Pretorio Consultazione Storico Albo Ricerca Data pubblicazione Data pubblicazione fino a fino a Oggetto Oggetto Tipo atto Tipo atto Avviso Bando di Gara Decreto Delibera del Direttore Generale Delibere di Consiglio Delibere Giunta Determina Determinazioni Direttore Generale Determinazioni Dirigenziali Ordinanze Ordinanze Sindaco Permesso di Costruire Provvedimanti Pubblicazione di Matrimonio Ufficio Ufficio Ufficio Ragioneria Ufficio Tributi SEGRETARIO COMUNALE Ufficio Vigilanza Ufficio Lavori Pubblici - Progettazione - Contratti Ufficio Urbanistica Edilizia -Ricostruzione COMMISSARIO Ufficio Risorse Umane Ufficio Patrimonio N.atto N.atto Da Da a a Nessun elemento. Torna al portale Visualizzazione per tipologia",
+  "link": [
+   [
+    "https://servizi.comune.atella.pz.it/portal",
+    "Home"
+   ],
+   [
+    "https://servizi.comune.atella.pz.it/portal/tutti_i_servizi",
+    "Servizi"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_full.php",
+    "Consultazione Storico Albo"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/portal/",
+    "Torna al portale"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_tipologia.php",
+    "Visualizzazione per tipologia"
+   ]
+  ],
+  "script": [
+   "/openweb/js/Jquery/jquery-3.5.1.min.js",
+   "/openweb/js/Jquery/jquery-ui.min.js",
+   "/openweb/js/tabelle_responsive.js",
+   "/openweb/js/popper.min.js",
+   "/openweb/js/bootstrap@4.3.1.min.js",
+   "/openweb/react_components/jquery.ui.datepicker-it-min.js",
+   "/openweb/js/FixTypeDate.js",
+   "/openweb/js/bootbox.min.js",
+   "/openweb/js/portal-php.js?v=24.12.26.07.am",
+   "js/albo_pretorio.js?v=24.12.26.07.am"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Basciano",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
   "iframe": []
  },
  {
@@ -284,7 +560,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albobelmontecalabro.asmenet.it/",
   "albo": "http://albobelmontecalabro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Belmonte Calabro @ lbo p retorio o n- l ine Comune di Belmonte Calabro(CS) MercoledÃ¬ 23 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Belmonte Calabro @ lbo p retorio o n- l ine Comune di Belmonte Calabro(CS) GiovedÃ¬ 24 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albobelmontecalabro.asmenet.it/index.php",
@@ -386,63 +662,11 @@
   "iframe": []
  },
  {
-  "comune": "Atella",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "servizi.comune.atella.pz.it - Portale dei servizi Per la completa fruizione del sito si devono abilitare i JavaScript. Home / Servizi / Albo Pretorio Albo Pretorio Consultazione Storico Albo Ricerca Data pubblicazione Data pubblicazione fino a fino a Oggetto Oggetto Tipo atto Tipo atto Avviso Bando di Gara Decreto Delibera del Direttore Generale Delibere di Consiglio Delibere Giunta Determina Determinazioni Direttore Generale Determinazioni Dirigenziali Ordinanze Ordinanze Sindaco Permesso di Costruire Provvedimanti Pubblicazione di Matrimonio Ufficio Ufficio Ufficio Ragioneria Ufficio Tributi SEGRETARIO COMUNALE Ufficio Vigilanza Ufficio Lavori Pubblici - Progettazione - Contratti Ufficio Urbanistica Edilizia -Ricostruzione COMMISSARIO Ufficio Risorse Umane Ufficio Patrimonio N.atto N.atto Da Da a a Nessun elemento. Torna al portale Visualizzazione per tipologia",
-  "link": [
-   [
-    "https://servizi.comune.atella.pz.it/portal",
-    "Home"
-   ],
-   [
-    "https://servizi.comune.atella.pz.it/portal/tutti_i_servizi",
-    "Servizi"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_full.php",
-    "Consultazione Storico Albo"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/portal/",
-    "Torna al portale"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_tipologia.php",
-    "Visualizzazione per tipologia"
-   ]
-  ],
-  "script": [
-   "/openweb/js/Jquery/jquery-3.5.1.min.js",
-   "/openweb/js/Jquery/jquery-ui.min.js",
-   "/openweb/js/tabelle_responsive.js",
-   "/openweb/js/popper.min.js",
-   "/openweb/js/bootstrap@4.3.1.min.js",
-   "/openweb/react_components/jquery.ui.datepicker-it-min.js",
-   "/openweb/js/FixTypeDate.js",
-   "/openweb/js/bootbox.min.js",
-   "/openweb/js/portal-php.js?v=23.12.26.07.am",
-   "js/albo_pretorio.js?v=23.12.26.07.am"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Anagni",
-  "dominio": "halleyegov.it",
-  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Bianchi",
   "dominio": "asmenet.it",
   "pagina": "http://albobianchi.asmenet.it/",
   "albo": "http://albobianchi.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Bianchi @ lbo p retorio o n- l ine Comune di Bianchi(CS) MercoledÃ¬ 23 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] interventi straordinari e di urgenza [0] Centrale di committenza [0] Altri Enti [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Bianchi @ lbo p retorio o n- l ine Comune di Bianchi(CS) GiovedÃ¬ 24 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] interventi straordinari e di urgenza [0] Centrale di committenza [0] Altri Enti [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albobianchi.asmenet.it/index.php",
@@ -560,7 +784,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albobelsito.asmenet.it/",
   "albo": "http://belsito.asmenet.it/index.php?action=index&p=332",
-  "testo": "Albo pretorio on-line Comune di Belsito @ lbo p retorio o n- l ine Comune di Belsito(CS) MercoledÃ¬ 23 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Belsito @ lbo p retorio o n- l ine Comune di Belsito(CS) GiovedÃ¬ 24 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albobelsito.asmenet.it/index.php",
@@ -663,6 +887,16 @@
    "js/date.js",
    "js/fdue01.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Anagni",
+  "dominio": "halleyegov.it",
+  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -779,7 +1013,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albocaloveto.asmenet.it/",
   "albo": "http://albocaloveto.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Caloveto @ lbo p retorio o n- l ine Comune di Caloveto(CS) MercoledÃ¬ 23 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti sindacali [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze sindacali [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] DIA e SCIA [0] CIL e CILA [0] Ordinanze dirigenziali [0] Decreti dirigenziali [0] Disposizioni di servizio organizzative [0] [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Caloveto @ lbo p retorio o n- l ine Comune di Caloveto(CS) GiovedÃ¬ 24 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti sindacali [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze sindacali [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] DIA e SCIA [0] CIL e CILA [0] Ordinanze dirigenziali [0] Decreti dirigenziali [0] Disposizioni di servizio organizzative [0] [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albocaloveto.asmenet.it/index.php",
@@ -962,13 +1196,13 @@
   ],
   "script": [
    "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
    "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
@@ -1003,13 +1237,13 @@
   ],
   "script": [
    "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/casalvecchiodipuglia/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
    "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
@@ -1066,6 +1300,44 @@
    "https://trasparenza.parsec326.it/en/widget/web/carapelle/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
    "https://trasparenza.parsec326.it/en/widget/web/carapelle/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
    "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Castelbottaccio",
+  "dominio": "urbi.it",
+  "pagina": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n202176&w3cbt=S",
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n202176",
+  "testo": "Albo Pretorio Ente superiore non disponibile Accedi all'area personale COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCIO Home / Servizi On Line / Albo Pretorio Attendere prego... Indice pubblicazioni in corso Ricerca pubblicazioni in corso e storiche Tipologia Atto Tutte ALTRO / Altro ATTI DI DEPOSITO / Atti di deposito ATTI DI STATO CIVILE / Atti di stato civile AVVISI / Avvisi BANDI E GARE / Bandi e gare CAMBIO NOME E COGNOME / Cambio nome e cognome Comunicazioni Anagrafiche / Comunicazioni Anagrafiche CONVOCAZIONI DEL CONSIGLIO / Convocazioni del Consiglio DECRETI / Decreti DELIBERAZIONI / Deliberazioni DELIBERAZIONE DEL SINDACO / Deliberazioni del Sindaco DELIBERE DI CONSIGLIO / Delibere di Consiglio DETERMINAZIONI / Determinazioni ORDINANZE / Ordinanze PROVVEDIMENTI DI EDILIZIA ED URBANISTICA / Provvedimenti di edilizia ed urbanistica PUBBLICAZIONI DI ALTRI ENTI / Pubblicazioni di altri Enti PUBBLICAZIONI DI LEVA / Pubblicazioni di leva PUBBLICAZIONI DI MATRIMONIO / Pubblicazioni di matrimonio PUBBLICAZIONI ELETTORALI / Pubblicazioni elettorali SELEZIONI E CONCORSI / Selezioni e concorsi Ente Mittente Tutti AGENZIA DEL DEMANIO DIREZ.AREA OPERATI... AGENZIA DEL TERRITORIO AGENZIA DELLE ENTRATE AGENZIA DELLE ENTRATE - UFFICIO PROVIN... AGENZIA DELLE ENTRATE - UFFICIO PROVIN... AGENZIA DELLE ENTRATE DIREZIONE PROVIN... AGENZIA DELLE ENTRATE E DELLE RISCOSSI... AGENZIA REGIONALE PER LO SVILUPPO AGRI... ALBO PRETORIO ALBO PRETORIO - ALBO PRETORI ON LINE AMBITO TERRITORIALE SOCIALE DI \"CAMPOB... AMBITO TERRITORIALE SOCIALE DI CAMPOBA... ANAS SPA SEDE COMPARTIMENTALE DEL MOLI... ANCI CASILLI CITTADELLOLIO.UNO.IT COLLEGIO NAZIONALE DEGLI AGROTECNICI E... COMMISSIONE ASSEGNAZIONE ALLOGGI PROVI... COMUNE DI AGNONE COMUNE DI CASTELBOTTACCIO COMUNE DI CASTELLINO DEL BIFERNO COMUNE DI CERCEPICCOLA COMUNE DI MONTEFALCONE DEL SANNIO COMUNE DI TERMOLI COMUNITA' MONTANA \"MOLISE CENTRALE\" COMUNITA' MONTANA \"TRIGNO - MONTE MAUR... COMUNITA' MONTANA \"TRIGNO MEDIO BIFERN... COMUNITA' MONTANA MOLISE CENTRALE CSFO DE LISIO DE LISIO DIREZIONE TERRITORIALE DEL LAVORO - SE... EQUITALIA POLIS S.P.A. AGENTE RISCOSSI... EQUITALIA SUD SPA FOPI GROUP GIOVANNELLI IDREG MOLISE INTERNATIONAL ONLINE UNIVERSITY ISPETTORATO DEL LAVORO ISTITUTO VENDITE GIUDIZIARIE MOLISE ACQUE AZIENDA SPECIALE REGIONAL... ORDINE NAZIONE DEGLI AGROTECNICI E AGR... POSTE ITALIA SPA T.S.C. POSTE ITALIANE POSTE ITALIANE AGENZIA DI BASE PT CAST... PREFETTURA - UFFICIO TERRITORIALE DEL ... PROVINCIA",
+  "link": [
+   [
+    "https://asp.urbi.it/urbi/progs/urp/solhome.sto",
+    "COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCI"
+   ],
+   [
+    "javascript:w3cbt_BreadCrumb_OnClickItem(",
+    "Servizi On Line"
+   ],
+   [
+    "https://asp.urbi.it/urbi/progs/urp/solhome.sto",
+    "COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCI"
+   ],
+   [
+    "javascript:Void(0)",
+    "Contatti"
+   ],
+   [
+    "javascript:Void(0)",
+    "Cookie Policy"
+   ]
+  ],
+  "script": [
+   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
+   "/form.js?20261224",
+   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
+   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
+   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
+   "/urbi/progs/urp/stjsfuncbt2.js?20261224"
   ],
   "iframe": []
  },
@@ -1154,40 +1426,52 @@
   "iframe": []
  },
  {
-  "comune": "Castelbottaccio",
-  "dominio": "urbi.it",
-  "pagina": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n202176&w3cbt=S",
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n202176",
-  "testo": "Albo Pretorio Ente superiore non disponibile Accedi all'area personale COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCIO Home / Servizi On Line / Albo Pretorio Attendere prego... Indice pubblicazioni in corso Ricerca pubblicazioni in corso e storiche Tipologia Atto Tutte ALTRO / Altro ATTI DI DEPOSITO / Atti di deposito ATTI DI STATO CIVILE / Atti di stato civile AVVISI / Avvisi BANDI E GARE / Bandi e gare CAMBIO NOME E COGNOME / Cambio nome e cognome Comunicazioni Anagrafiche / Comunicazioni Anagrafiche CONVOCAZIONI DEL CONSIGLIO / Convocazioni del Consiglio DECRETI / Decreti DELIBERAZIONI / Deliberazioni DELIBERAZIONE DEL SINDACO / Deliberazioni del Sindaco DELIBERE DI CONSIGLIO / Delibere di Consiglio DETERMINAZIONI / Determinazioni ORDINANZE / Ordinanze PROVVEDIMENTI DI EDILIZIA ED URBANISTICA / Provvedimenti di edilizia ed urbanistica PUBBLICAZIONI DI ALTRI ENTI / Pubblicazioni di altri Enti PUBBLICAZIONI DI LEVA / Pubblicazioni di leva PUBBLICAZIONI DI MATRIMONIO / Pubblicazioni di matrimonio PUBBLICAZIONI ELETTORALI / Pubblicazioni elettorali SELEZIONI E CONCORSI / Selezioni e concorsi Ente Mittente Tutti AGENZIA DEL DEMANIO DIREZ.AREA OPERATI... AGENZIA DEL TERRITORIO AGENZIA DELLE ENTRATE AGENZIA DELLE ENTRATE - UFFICIO PROVIN... AGENZIA DELLE ENTRATE - UFFICIO PROVIN... AGENZIA DELLE ENTRATE DIREZIONE PROVIN... AGENZIA DELLE ENTRATE E DELLE RISCOSSI... AGENZIA REGIONALE PER LO SVILUPPO AGRI... ALBO PRETORIO ALBO PRETORIO - ALBO PRETORI ON LINE AMBITO TERRITORIALE SOCIALE DI \"CAMPOB... AMBITO TERRITORIALE SOCIALE DI CAMPOBA... ANAS SPA SEDE COMPARTIMENTALE DEL MOLI... ANCI CASILLI CITTADELLOLIO.UNO.IT COLLEGIO NAZIONALE DEGLI AGROTECNICI E... COMMISSIONE ASSEGNAZIONE ALLOGGI PROVI... COMUNE DI AGNONE COMUNE DI CASTELBOTTACCIO COMUNE DI CASTELLINO DEL BIFERNO COMUNE DI CERCEPICCOLA COMUNE DI MONTEFALCONE DEL SANNIO COMUNE DI TERMOLI COMUNITA' MONTANA \"MOLISE CENTRALE\" COMUNITA' MONTANA \"TRIGNO - MONTE MAUR... COMUNITA' MONTANA \"TRIGNO MEDIO BIFERN... COMUNITA' MONTANA MOLISE CENTRALE CSFO DE LISIO DE LISIO DIREZIONE TERRITORIALE DEL LAVORO - SE... EQUITALIA POLIS S.P.A. AGENTE RISCOSSI... EQUITALIA SUD SPA FOPI GROUP GIOVANNELLI IDREG MOLISE INTERNATIONAL ONLINE UNIVERSITY ISPETTORATO DEL LAVORO ISTITUTO VENDITE GIUDIZIARIE MOLISE ACQUE AZIENDA SPECIALE REGIONAL... ORDINE NAZIONE DEGLI AGROTECNICI E AGR... POSTE ITALIA SPA T.S.C. POSTE ITALIANE POSTE ITALIANE AGENZIA DI BASE PT CAST... PREFETTURA - UFFICIO TERRITORIALE DEL ... PROVINCIA",
+  "comune": "Civitella Roveto",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00216210666",
+  "albo": "https://albo.tinnvision.cloud/?ente=00216210666",
+  "testo": "COMUNE DI CIVITELLA ROVETO Albo pretorio web 100% Complete albo pretorio COMUNE DI CIVITELLA ROVETO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> Powered by × Dettaglio pubblicazione numero Periodo pubblicazione {%periodo%} ({%durata%} giorni) Tipologia {%tipo%} Numero {%settore%} Data {%dataAtto%} Provenienza {%provenienza%} Numero registro generale {%generale%} Data registro generale {%dataEs%} Oggetto {%oggetto%} Num. prot {%prot%} Note {%note%} Chiudi",
   "link": [
    [
-    "https://asp.urbi.it/urbi/progs/urp/solhome.sto",
-    "COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCI"
+    "https://www.comune.civitella-roveto.aq.it/",
+    ""
    ],
    [
-    "javascript:w3cbt_BreadCrumb_OnClickItem(",
-    "Servizi On Line"
+    "https://albo.tinnvision.cloud/archivio?ente=00216210666",
+    "Ricerca avanzata"
    ],
    [
-    "https://asp.urbi.it/urbi/progs/urp/solhome.sto",
-    "COMUNE DI CASTELBOTTACCIO Comune di COMUNE DI CASTELBOTTACCI"
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00216210666",
+    ".csv"
    ],
    [
-    "javascript:Void(0)",
-    "Contatti"
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00216210666",
+    ".xml"
    ],
    [
-    "javascript:Void(0)",
-    "Cookie Policy"
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00216210666",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
    ]
   ],
   "script": [
-   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261223",
-   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
-   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261223"
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
@@ -1293,65 +1577,15 @@
   ],
   "script": [
    "/cmsbisceglie/script/common.js",
-   "/cmsbisceglie/assets/externals/easepick.min.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apktools.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apklocaldb.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkinputs.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkatom.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkform.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkmodals.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkoutputs.js?v=202612201551",
-   "/cmsbisceglie/assets/scripts/apkcontainers.js?v=202612201551"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Civitella Roveto",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00216210666",
-  "albo": "https://albo.tinnvision.cloud/?ente=00216210666",
-  "testo": "COMUNE DI CIVITELLA ROVETO Albo pretorio web 100% Complete albo pretorio COMUNE DI CIVITELLA ROVETO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> Powered by × Dettaglio pubblicazione numero Periodo pubblicazione {%periodo%} ({%durata%} giorni) Tipologia {%tipo%} Numero {%settore%} Data {%dataAtto%} Provenienza {%provenienza%} Numero registro generale {%generale%} Data registro generale {%dataEs%} Oggetto {%oggetto%} Num. prot {%prot%} Note {%note%} Chiudi",
-  "link": [
-   [
-    "https://www.comune.civitella-roveto.aq.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00216210666",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00216210666",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00216210666",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00216210666",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "/cmsbisceglie/assets/externals/easepick.min.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apktools.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apklocaldb.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkinputs.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkatom.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkform.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkmodals.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkoutputs.js?v=202612201235",
+   "/cmsbisceglie/assets/scripts/apkcontainers.js?v=202612201235"
   ],
   "iframe": []
  },
@@ -1396,6 +1630,143 @@
   "iframe": []
  },
  {
+  "comune": "Amendolara",
+  "dominio": "archive.org",
+  "pagina": "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_content&view=article&id=48&Itemid=56",
+  "albo": "https://web.archive.org/web/20180307130143/http://albopretorioamendolara.it/",
+  "testo": "Privacy Policy Domenica, 16.07.2017 Home Privacy Policy Albo pretorio | Amendolara Menu Principale Albo pretorio Privacy Policy Accedi Nome utente Password Ricordami Password dimenticata? Nome utente dimenticato? Utenti online 8 visitatori online News FERR (ATTI DI PUBBLICAZIONE MATRIMONIO) zacc (ATTI DI PUBBLICAZIONE MATRIMONIO) GUAS (ATTI DI PUBBLICAZIONE MATRIMONIO) GOL (ATTI DI PUBBLICAZIONE MATRIMONIO) de ferd (ALBO PRETORIO) I più scaricati Codici_entrata (5995) Verbale gara wifi (4450) Avviso ricognizione professionisti (4354) Determina N.81/2012 (3936) Avviso avvenuta aggiudicazione (3926) Privacy Policy Scritto da Administrator Martedì 02 Giugno 2015 20:51 Privacy Policy e Cookie Policy Questo sito web (www.albopretorioamendolara.it) è di proprietà della Società Codimm Srl, con sede operativa in Contrada Cuppo 2, 87071 Amendolara (CS) P.IVA 02472320783 e con sede legale presso Studio Golia, Via Nazionale 1, 87071 Amendolara (CS) P.IVA 07340110019 e rilasciato in licenza d'uso esclusiva a \"Comune di Amendolara\" P.IVA 81000650788, con sede in Via Roma 1, 87071 Amendolara (CS), tel +39 0981 911050 fax +39 0981 911900 email Questo indirizzo e-mail è protetto dallo spam bot. Abilita Javascript per vederlo. . Poichè questo sito web si avvale di cookie, in questa normativa spieghiamo come tali cookie vengono utilizzati e per quali finalità. Verrà inoltre spiegato il trattamento dei dati immessi volontariamente ai sensi dell’art. 13 del d.lgs. 196/2003, pertanto ti invitiamo alla lettura della presente in ogni sua parte. Cookie Policy Cosa sono i cookie? Un \"cookie\" è un file di testo che il sito invia al computer o altro dispositivo connesso a internet per identificare in modo univoco il browser dell'utente o per salvare informazioni o configurazioni nel browser. Quanti tipi di cookie esistono? Esistono due categorie di cookie: cookie tecnici e cookie di profilazione. I cookie tecnici sono generalmente necessari per il corretto funzionamento del sito web e per permettere la navigazione; senza di essi potresti non essere in grado di visualizzare correttamente le pagine oppure di utilizzare alcuni servizi. Per esempio, un cookie tecnico è indispensabile per mantenere l'utente collegato durante tutta la visita a un sito web, oppure per memorizzare le impostazioni della lingua, della visualizzazione, e così via. I cookie tecnici possono essere ulteriormente distinti in: Cookie di navigazione: garantiscono la normale navigazione e fruizione del sito web (perm",
+  "link": [
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/",
+    "Home"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/",
+    "Albo pretorio | Amendolara"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/",
+    "Albo pretorio"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_content&amp;view=article&amp;id=48&amp;Itemid=56",
+    "Privacy Policy"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_user&amp;view=reset",
+    "Password dimenticata?"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_user&amp;view=remind",
+    "Nome utente dimenticato?"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=49&amp;orderby=dmdate_published",
+    "FERR (ATTI DI PUBBLICAZIONE MATRIMONIO)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=49&amp;orderby=dmdate_published",
+    "zacc (ATTI DI PUBBLICAZIONE MATRIMONIO)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=49&amp;orderby=dmdate_published",
+    "GUAS (ATTI DI PUBBLICAZIONE MATRIMONIO)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=49&amp;orderby=dmdate_published",
+    "GOL (ATTI DI PUBBLICAZIONE MATRIMONIO)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=50&amp;orderby=dmdate_published",
+    "de ferd (ALBO PRETORIO)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=43",
+    "Codici_entrata (5995)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=45",
+    "Verbale gara wifi (4450)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=45",
+    "Avviso ricognizione professionisti (4354)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=45",
+    "Determina N.81/2012 (3936)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_docman&amp;task=cat_view&amp;Itemid=0&amp;gid=45",
+    "Avviso avvenuta aggiudicazione (3926)"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?view=article&amp;catid=152%3Atest-c&amp;id=48%3Aprivacy-policy&amp;format=pdf&amp;option=com_content&amp;Itemid=56",
+    ""
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?view=article&amp;catid=152%3Atest-c&amp;id=48%3Aprivacy-policy&amp;tmpl=component&amp;print=1&amp;layout=default&amp;page=&amp;option=com_content&amp;Itemid=56",
+    ""
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_mailto&amp;tmpl=component&amp;link=aHR0cDovL3d3dy5hbGJvcHJldG9yaW9hbWVuZG9sYXJhLml0L2luZGV4LnBocD9vcHRpb249Y29tX2NvbnRlbnQmdmlldz1hcnRpY2xlJmlkPTQ4OnByaXZhY3ktcG9saWN5JmNhdGlkPTE1Mjp0ZXN0LWMmSXRlbWlkPTU2",
+    ""
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://windows.microsoft.com/it-it/windows7/how-to-manage-cookies-in-internet-explorer-9",
+    "Internet Explorer"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.mozilla.org/it/kb/Gestione%20dei%20cookie",
+    "Firefox"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.google.com/chrome/answer/95647?hl=it",
+    "Chrome"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.apple.com/it-it/HT201265",
+    "Safari"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://help.opera.com/Windows/10.00/it/cookies.html",
+    "Opera"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.mozilla.org/it/kb/Navigazione%20anonima",
+    "Firefox"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.google.com/chrome/answer/95464?hl=it",
+    "Chrome"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/https://support.apple.com/it-it/HT6074",
+    "Safari"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://help.opera.com/Windows/12.10/it/notrack.html",
+    "Opera"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.albopretorioamendolara.it/index.php?option=com_content&amp;view=article&amp;id=48&amp;Itemid=56",
+    "Privacy Policy"
+   ],
+   [
+    "https://web.archive.org/web/20170716063425/http://www.codimm.it/",
+    "Codimm Srl"
+   ]
+  ],
+  "script": [
+   "https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro",
+   "https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK",
+   "https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js",
+   "/web/20170716063425js_/http://www.albopretorioamendolara.it/media/system/js/mootools.js",
+   "/web/20170716063425js_/http://www.albopretorioamendolara.it/media/system/js/caption.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Genazzano",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/genazzano/sol/pubblicazioni_albo",
@@ -1419,7 +1790,7 @@
   "dominio": "publisys.it",
   "pagina": "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania",
   "albo": "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania",
-  "testo": "Comune di Genzano di Lucania --> --> --> --> Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Basilicata Toggle navigation Comune di Genzano di Lucania Menu principale Comune di Genzano di Lucania Comune di Genzano di Lucania Albo Pretorio PUBBLICATO PAP-00960-2026 del 22/12/2026 Determinazione Dirigenziale SERVIZIO DI VIGILANZA PRIVATA TRAMITE CONTROL TOWER INSTALLATE PRESSO GLI IMMOBILI COMUNALI – CIG BE50122F17 – AFFIDAMENTO DIRETTO EX ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 – DECISIONE A CONTRARRE E IMPEGNO DI SPESA. Valido dal 22/12/2026 al 06/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00655/2026 del 22/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00960-2026 Allegati originali frontespizio testo-determina parere-impegno PUBBLICATO PAP-00959-2026 del 22/12/2026 Determinazione Dirigenziale NOLO MEZZI PER PIANO NEVE (SPARGIMENTO SALE E PULIZIA STRADE). DECISIONE A CONTRARRE, AFFIDAMENTO DIRETTO EX ART. 50, C. 1, LETT. A) E B) D.LGS. 36/2023 E IMPEGNO DI SPESA. Valido dal 22/12/2026 al 06/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00654/2026 del 22/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00959-2026 Allegati originali frontespizio testo-determina parere-impegno PUBBLICATO PAP-00958-2026 del 22/12/2026 Determinazione Dirigenziale RETTIFICA E INTEGRAZIONE DELLA DETERMINA RCG N°643/2026 -DET.SET.290/2026 DEL 17/12/2026.“INTERVENTI DI MIGLIORAMENTO SISMICO ED EFFICIENTAMENTO ENERGETICO DEL FABBRICATO SITO IN VIA SAN GIOVANNI-LARGO PISANELLI” APPROVAZIONE PERIZIA DI ASSESTAMENTO Valido dal 22/12/2026 al 06/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00653/2026 del 22/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00958-2026 Allegati originali frontespizio testo-determina PUBBLICATO PAP-00957-2026 del 22/12/2026 Determinazione Dirigenziale LAVORI DI REALIZZAZIONE SEGNALETICA STRADALE NELL'ABITATO CITTADINO – CIG BE4FAD8E7A – AFFIDAMENTO DIRETTO EX ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 – DECISIONE A CONTRARRE E IMPEGNO DI SPESA. Valido dal 22/12/2026 al 06/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00652/2026 del 22/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00957-2026 Allegati originali frontespizio testo-determina parere-impegno PUBBLICATO PAP-00956-2026 del 22/12/2026 Determinazione Dirigenziale D.G.R. N. 701/2026 – FORNITURA GRATUITA E SEMIGRATUITA DEI LIBRI DI TESTO PER GLI AL",
+  "testo": "Comune di Genzano di Lucania --> --> --> --> Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Basilicata Toggle navigation Comune di Genzano di Lucania Menu principale Comune di Genzano di Lucania Comune di Genzano di Lucania Albo Pretorio PUBBLICATO PAP-00971-2026 del 23/12/2026 Decreto Sindacale DECRETO N. 7 DEL 23.12.2026 NOMINA DEL DIPENDENTE DESIGNATO ALLA GESTIONE E AL TRATTAMENTO DEI DATI PERSONALI RILEVATI MEDIANTE IL SISTEMA COMUNALE DI VIDEOSORVEGLIANZA Valido dal 23/12/2026 al 07/01/2027 Pubblicazione richiesta da VIVIANA CERVELLINO Responsabile CERVELLINO VIVIANA Unità organizzativa AREA ORGANI POLITICI Documento di Consultazione PAP-00971-2026 Allegati originali Decreto n. 7 -signed.pdf PUBBLICATO PAP-00970-2026 del 23/12/2026 Decreto Sindacale DECRETO N. 6 DEL 23.12.2026 CHIUSURA DEGLI UFFICI COMUNALI NELLE GIORNATE DI MERCOLEDÌ 24 E MERCOLEDÌ 31 DICEMBRE 2026 Valido dal 23/12/2026 al 07/01/2027 Pubblicazione richiesta da VIVIANA CERVELLINO Responsabile CERVELLINO VIVIANA Unità organizzativa AREA ORGANI POLITICI Documento di Consultazione PAP-00970-2026 Allegati originali Decreto n. 13-signed.pdf PUBBLICATO PAP-00969-2026 del 23/12/2026 Determinazione Dirigenziale FORNITURA DI MATERIALE VARIO PER LA MANUTENZIONE AL PATRIMONIO IMMOBILIARE COMUNALE E VERDE PUBBLICO - CIG BE6F2D12B0 – AFFIDAMENTO DIRETTO EX ART 50, COMMA 1, LETT. B) DEL D. LGS.36/2023, MEDIANTE TRATTATIVA DIRETTA NEL MEPA - DECISIONE DI CONTRARRE Valido dal 23/12/2026 al 07/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00662/2026 del 23/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00969-2026 Allegati originali frontespizio testo-determina parere-impegno PUBBLICATO PAP-00968-2026 del 23/12/2026 Determinazione Dirigenziale MANUTENZIONE STRAORDINARIA IMPIANTI SCUOLA SECONDARIA \"PAPA ANGELO RONCALLI\" - AFFIDAMENTO DIRETTO (ART. 50, C. 1, LETT. A, D.LGS. 36/2023), DECISIONE A CONTRARRE (ART. 17, CC. 1-2) E IMPEGNO DI SPESA. Valido dal 23/12/2026 al 07/01/2027 Responsabile ROSSINI MARIA VITA Numero Atto 00661/2026 del 23/12/2026 Unità organizzativa AREA TECNICA Documento di Consultazione PAP-00968-2026 Allegati originali frontespizio testo-determina parere-impegno PUBBLICATO PAP-00967-2026 del 23/12/2026 Determinazione Dirigenziale LAVORI DI MANUTENZIONE STRAORDINARIA DEL PATRIMONIO COMUNALE E IMMOBILI COMUNALI (FONTANA CAVALLINA – VILLA COMUNALE – AUDITORIUM COMUNALE - VIABILITÀ URBANA ECC.) - AFFIDAMENTO DIRETTO MEDIANTE TRATTATIVA D",
   "link": [
    [
     "https://www.regione.basilicata.it",
@@ -1440,6 +1811,190 @@
    [
     "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania",
     "Comune di Genzano di Lucania"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200183",
+    "Decreto Sindacale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205594",
+    "PAP-00971-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205594/6b2bd0ddeda8f7670d5edf3a/Decreto_n._7__signed.pdf",
+    "Decreto n. 7 -signed.pdf"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200183",
+    "Decreto Sindacale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205592",
+    "PAP-00970-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205592/6b2bccb53634365009803e1e/Decreto_n._13_signed.pdf",
+    "Decreto n. 13-signed.pdf"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205328",
+    "PAP-00969-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205328/6b2bc83fe4c617092d56abb2/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205328/6b2b94cdf28c626fec7b5c15/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205328/6b2b94cee4c617092d56459a/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205321",
+    "PAP-00968-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205321/6b2bc822f28c626fec7bc25b/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205321/6b2b90e236343650097fcc48/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205321/6b2b90e236343650097fcc4a/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205314",
+    "PAP-00967-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205314/6b2bc7e4ddf23b13c3a856b8/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205314/6b2b90cae4c617092d563c12/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205314/6b2b90cbeda8f7670d5e6a45/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205307",
+    "PAP-00966-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205307/6b2bc7c53634365009803b28/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205307/6b2b90aceda8f7670d5e6a00/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205307/6b2b90acddf23b13c3a7e77f/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205300",
+    "PAP-00965-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205300/6b2bc79eddf23b13c3a85696/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205300/6b2b908eeda8f7670d5e69ba/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205300/6b2b908e36343650097fcb83/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205293",
+    "PAP-00964-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205293/6b2bc778eda8f7670d5ed972/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205293/6b2b9077ddf23b13c3a7e6f5/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205293/6b2b9077f28c626fec7b51df/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
+    "Determinazione Dirigenziale"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205102",
+    "PAP-00963-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205102/6b2b8f98ddf23b13c3a7e463/frontespizio.docx.pdf",
+    "frontespizio"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205102/6b2b7bea36343650097fa93a/testo-determina.docx.pdf",
+    "testo-determina"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205102/6b2b7bea2971193c61301005/parere-impegno.docx.pdf",
+    "parere-impegno"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200174",
+    "Avviso"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3205275",
+    "PAP-00962-2026"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205275/6b2b8bc8e4c617092d5631c2/SKM_C36826121815590_-_Prot_Par_0001363_del_19-12-2026_-_Allegato_AVVISO_ED_OPPONENDUM_GENZANO.pdf",
+    "SKM-C36826121815590 - Prot-Par-0001363-del-19-12-2026---Alle"
+   ],
+   [
+    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200174",
+    "Avviso"
+   ],
+   [
+    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3205228/6b2b8a34ddf23b13c3a7db04/Avviso_di_deposito.png",
+    "Avviso di deposito.png"
    ],
    [
     "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
@@ -1476,190 +2031,6 @@
    [
     "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3204813/6b2aabfa2c5aa2421315b24d/testo-determina.docx.pdf",
     "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3204813/6b2aabfaf5a3381bf25e34b8/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3204518",
-    "PAP-00958-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3204518/6b2a8734f5a3381bf25e03bc/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3204518/6b2a74a60bf7c12455ca4cff/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3203689",
-    "PAP-00957-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203689/6b2a86fa4b5e4823404d0171/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203689/6b2a3e334b5e4823404c94a3/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203689/6b2a3e332c5aa2421315143e/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3203681",
-    "PAP-00956-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203681/6b2a86dc2c5aa2421315813c/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203681/6b2a3e1a0bf7c12455c9ec59/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203681/6b2a3e1a4b5e4823404c9461/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203681/6b2a3e1a0bf7c12455c9ec5c/parere-accertamento.docx.pdf",
-    "parere-accertamento"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3203673",
-    "PAP-00955-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203673/6b2a86bb4b5e4823404d0141/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203673/6b2a3e01081f470240dbde5f/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203673/6b2a3e014b5e4823404c9431/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3203236",
-    "PAP-00954-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203236/6b2a3b6c61f9431b2e6e9a8e/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203236/6b2938151af9b655f2907840/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203236/6b293815489ead66956cfc00/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203236/6b2938151af9b655f2907843/parere-liquidazione.docx.pdf",
-    "parere-liquidazione"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3201761",
-    "PAP-00953-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201761/6b2913e9b1cbdf177d810125/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201761/6b28db761af9b655f28fcd76/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201761/6b28db76b1cbdf177d808102/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3201768",
-    "PAP-00952-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201768/6b291327409cd01e206cd65f/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201768/6b28db8ffc6385044b7d37e2/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201768/6b28db8f409cd01e206c5789/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200174",
-    "Avviso"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3203090/6b2912affc6385044b7db5c4/canvas.png",
-    "canvas.png"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3201754",
-    "PAP-00950-2026"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201754/6b28fca31af9b655f29018f1/frontespizio.docx.pdf",
-    "frontespizio"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201754/6b28db5ffc6385044b7d3783/testo-determina.docx.pdf",
-    "testo-determina"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/single/6500/3201754/6b28db5facc20909b5d6f361/parere-impegno.docx.pdf",
-    "parere-impegno"
-   ],
-   [
-    "https://siopi.publisys.it/kweb-genzanodilucania/ap/genzanodilucania/200184",
-    "Determinazione Dirigenziale"
-   ],
-   [
-    "https://siopi.publisys.it/katti-genzanodilucania/public/pap/edoc/download/unico/6500/3201775",
-    "PAP-00949-2026"
    ]
   ],
   "script": [
@@ -1752,15 +2123,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612201359"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612201351"
   ],
   "iframe": []
  },
@@ -1968,108 +2339,126 @@
   "iframe": []
  },
  {
-  "comune": "Parghelia",
-  "dominio": "hypersicapp.net",
-  "pagina": "http://alboparghelia.asmenet.it/",
-  "albo": "http://alboparghelia.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Parghelia @ lbo p retorio o n- l ine Comune di Parghelia(VV) Mercoledì 23 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Servizio Elettorale [0] Convocazioni [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "comune": "Nocciano",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00221360688",
+  "albo": "https://albo.tinnvision.cloud/?ente=00221360688",
+  "testo": "COMUNE DI NOCCIANO Albo pretorio web 100% Complete albo pretorio COMUNE DI NOCCIANO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/573 SINDACO - UFFICIO DEL SINDACO CONVOCAZIONE CONSIGLIO COMUNALE NR. 5762 DEL 23/12/2026 CONVOCAZIONE CONSIGLIO COMUNALE GIORNO 29.12.2026 5762 5762 0 23/12/2026 - 29/12/2026 2026/572 SINDACO - UFFICIO DEL SINDACO ORDINANZA NR. 26 DEL 21/12/2026 ORDINANZA N.26 DEL 21.12.2026 26 26 0 21/12/2026 - 19/01/2027 2026/569 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 353 DEL 18/12/2026 LEGGE REGIONALE 14.09.1999 n. 68 e S.M.I. ARTT. 2 E 3 - AFFRANCAZIONE DI TERRENI GRAVATI DA CANONE LIVELLARE A FAVORE DEL COMUNE. DITTA Filippone Daniele 353 176 0 18/12/2026 - 01/01/2027 2026/568 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 352 DEL 17/12/2026 RIMBORSO DELLE SOMME VERSATE A TITOLO DI CONTRIBUTO DI COSTRUZIONE, DISTINTO IN COSTO DI COSTRUZIONE E ONERI DI URBANIZZAZIONE, RELATIVE AL PERMESSO DI COSTRUIRE (P.D.C.) N. 18/2023. DITTA: DI FILIPPO OLGA. 352 175 0 18/12/2026 - 01/01/2027 2026/567 SETTORE FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 351 DEL 16/12/2026 COSTITUZIONE FONDO RISORSE DECENTRATE 2026 351 34 0 18/12/2026 - 01/01/2027 2026/566 SINDACO - UFFICIO DEL SINDACO DELIBERAZIONE DI CONSIGLIO NR. 21 DEL 27/11/2026 RILASCIO DELL'ATTESTAZIONE DI INUTILIZZABILITA' DEI VEICOLI FUORI USO AI FINI DELLA ROTTAMAZIONE AI SENSI DELLA LEGGE 26 GENNAIO 2026, N. 14 ISTITUZIONE DEL SERVIZIO A DOMANDA INDIVIDUALE 21 21 0 17/12/2026 - 31/12/2026 2026/565 SINDACO - UFFICIO DEL SINDACO DELIBERAZIONE DI CONSIGLIO NR. 20 DEL 27/11/2026 APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2027-2029 (ART. 170, DEL DLGS N.267/2000) 20 20 0 17/12/2026 - 31/12/2026 2026/564 SINDACO - UFFICIO DEL SINDACO DELIBERAZIONE DI CONSIGLIO NR. 19 DEL 27/11/2026 VARIAZIONE AL BILANCIO DI PREVISIONE FINANZIARIO 2026/2028 (ART.175,COM2,DLGS N267/2000) 19 19 0 17/12/2026 - 31/12/2026 2026/563 SINDACO - UFFICIO DEL SINDACO DELIBERAZIONE DI CONSIGLIO NR. 18 DEL 27/11/2026 APPROVAZIONE VERBALI SEDUTA PRECEDENTE 18 18 0 17/12/2026 - 31/12/2026 2026/562 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 350 DEL 09/12/2026 Realizzazione polo dell'infanzia - Liquidazione competenze professionali di DL e RSE 350 159 0 10/12/2026 - 24/12/2026 2026/561 SETTORE TECNICO DETERMINAZIONE DI",
   "link": [
    [
-    "http://alboparghelia.asmenet.it/index.php",
+    "http://www.comune.nocciano.pe.it/",
     ""
    ],
    [
-    "http://alboparghelia.asmenet.it/rss.php",
+    "https://albo.tinnvision.cloud/archivio?ente=00221360688",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00221360688",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00221360688",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00221360688",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
     ""
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.parghelia.vv.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=4",
-    "Concorsi - Sel. borse di studio [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=17",
-    "Anagrafe - mancata iscrizione anagrafica [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=18",
-    "Servizio Elettorale [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://alboparghelia.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcalabria.it",
-    "Asmenet Calabria"
    ]
   ],
   "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Parghelia",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - Comune di Parghelia Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI Comune di Parghelia Parghelia Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... Comune di Parghelia Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti Comune di Parghelia Piazza Europa 89861 PARGHELIA (VV) CF: 00324940790 P.IVA: 00324940790 Telefono: 0963/600338 FAX: 0963/601941 PEC: protocollo.parghelia@asmepec.it Powered by APKAPPA s.r.l. Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "link": [
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
+    "Comune di Parghelia Parghelia"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+    "Cittadini"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx",
+    "Tutti i servizi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
+    "Servizi online"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
+   ],
+   [
+    "mailto:protocollo.parghelia@asmepec.it",
+    "PEC: protocollo.parghelia@asmepec.it"
+   ],
+   [
+    "http://www.apsystems.it",
+    "Powered by APKAPPA s.r.l."
+   ]
+  ],
+  "script": [
+   "/cmsparghelia/script/common.js",
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612201526",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612201526"
   ],
   "iframe": []
  },
@@ -2108,28 +2497,6 @@
    "//cookieinfoscript.com/js/cookieinfo.min.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2392,6 +2759,28 @@
   "iframe": []
  },
  {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "San Pietro in Guarano",
   "dominio": "soluzionipa.it",
   "pagina": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
@@ -2402,10 +2791,56 @@
   "iframe": []
  },
  {
-  "comune": "Trivigno",
+  "comune": "Terelle",
+  "dominio": "urbi.it",
+  "pagina": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034972&w3cbt=S",
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00034972",
+  "testo": "Albo Pretorio Ente superiore non disponibile Accedi all'area personale COMUNE DI TERELLE Comune di COMUNE DI TERELLE Home / Servizi On Line / Albo Pretorio Albo Pretorio Attendere prego... Indice pubblicazioni in corso Ricerca pubblicazioni in corso e storiche Tipologia Atto Tutte ATTI / ATTI AVVISI / AVVISI Albo/Elenco elettorale / Albi ed Elenchi BANDI / BANDI Comunicazioni Anagrafiche / Comunicazioni Anagrafiche DECRETI / DECRETI DELIBERAZIONI DI CONSIGLIO / DELIBERAZIONI DI CONSIGLIO DELIBERAZIONI DI GIUNTA / DELIBERAZIONI DI GIUNTA DETERMINAZIONI / DETERMINAZIONI ORDINANZE / ORDINANZE PUBBLICAZIONI DI MATRIMONIO / PUBBLICAZIONI DI MATRIMONIO Liste Leva / UFFICIO LEVA VARIE / VARIE Ente Mittente Tutti AGENZIA DELLE RISCOSSIONI AGENZIA RISCOSSIONE COMUNE DI TERELLE CONSORZIO INDUSTRIALE DEL LAZIO TRIBUNALE DI CASSINO XV COMUNITA' MONTANA \"VALLE DEL LIRI\" Da Data Pubblicazione A Data Pubblicazione Oggetto Contiene Uguale a Inizia per Finisce con Testo da cercare Atto Amministrativo -- Anno -- 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 Numero Indietro Avanti Conferma Invia COMUNE DI TERELLE Comune di COMUNE DI TERELLE Contatti COMUNE DI TERELLE Amministrazione trasparente Cookie Policy Nessun dato personale degli utenti viene di proposito acquisito dal sito. L'uso di c.d. cookies di sessione (che non vengono memorizzati in modo persistente sul computer dell'utente e svaniscono con la chiusura del browser) e strettamente limitato alla trasmissione di identificativi di sessione (costituiti da numeri casuali generati dal server) necessari per consentire l'esplorazione sicura ed efficiente del sito. I c.d. cookies di sessione utilizzati in questo sito evitano il ricorso ad altre tecniche informatiche potenzialmente pregiudizievoli per la riservatezza della navigazione degli utenti e non consentono l'acquisizione di dati personali identificativi dell'utente. Chiudi Sezione Link Utili Cookie Policy",
+  "link": [
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/solhome.sto",
+    "COMUNE DI TERELLE Comune di COMUNE DI TERELLE"
+   ],
+   [
+    "javascript:w3cbt_BreadCrumb_OnClickItem(",
+    "Servizi On Line"
+   ],
+   [
+    "javascript:w3cbt_BreadCrumb_OnClickItem(",
+    "Albo Pretorio"
+   ],
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/solhome.sto",
+    "COMUNE DI TERELLE Comune di COMUNE DI TERELLE"
+   ],
+   [
+    "javascript:Void(0)",
+    "Contatti"
+   ],
+   [
+    "javascript:ctx.directLink(",
+    "Amministrazione trasparente"
+   ],
+   [
+    "javascript:Void(0)",
+    "Cookie Policy"
+   ]
+  ],
+  "script": [
+   "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
+   "/form.js?20261224",
+   "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
+   "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
+   "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
+   "/urbi/progs/urp/stjsfuncbt2.js?20261224"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Viggiano",
   "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-trivigno/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-trivigno/albo-pretorio",
+  "pagina": "https://siopi.publisys.it/sito-viggiano/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-viggiano/albo-pretorio",
   "testo": "Portale istituzionale -->",
   "link": [],
   "script": [

@@ -1,17 +1,17 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1194,
- "albi_con_poche_righe": 84,
- "albi_vuoti_o_errore": 214,
- "righe_del_settore": 3962,
+ "albi_letti_bene": 1163,
+ "albi_con_poche_righe": 68,
+ "albi_vuoti_o_errore": 261,
+ "righe_del_settore": 4045,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 453
+   "letti": 419
   },
   "notizie del sito": {
    "comuni": 257,
-   "letti": 207
+   "letti": 214
   },
   "trasparenza-valutazione-merito.it": {
    "comuni": 106,
@@ -27,11 +27,11 @@
   },
   "urbi.it": {
    "comuni": 52,
-   "letti": 51
+   "letti": 50
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 48
+   "letti": 47
   },
   "asmenet.it": {
    "comuni": 49,
@@ -43,7 +43,7 @@
   },
   "halleyegov.it": {
    "comuni": 32,
-   "letti": 2
+   "letti": 1
   },
   "publisys (/sito)": {
    "comuni": 25,
@@ -101,10 +101,6 @@
    "comuni": 2,
    "letti": 2
   },
-  "archive.org": {
-   "comuni": 1,
-   "letti": 1
-  },
   "outlook.com": {
    "comuni": 1,
    "letti": 0
@@ -116,6 +112,10 @@
   "t.me": {
    "comuni": 1,
    "letti": 1
+  },
+  "archive.org": {
+   "comuni": 1,
+   "letti": 0
   },
   "immediaspa.com": {
    "comuni": 1,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 303
+ "secondi": 360
 }
