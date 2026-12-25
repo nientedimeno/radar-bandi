@@ -67,69 +67,36 @@
   }
  },
  {
-  "id": "albo-a75e6dfa0fb65c68",
+  "id": "albo-64d34d83dfc9c5ab",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003311 Impegno di spesa per il noleggio del Teatro Di Costanzo Mattiello - per n.3 eventi: 27.12.2026, 02.01.2027, 03.01.2027. DETERMINA nr.1933 del 23/12/2026 23/12/2026 07/01/2027",
+  "titolo": "Numero pubblicazione 814 Mittente POLIZIA LOCALE - PROTEZIONE CIVILE Tipo ORDINANZA Oggetto Chiusura temporanea strade per festa \"Il Villaggio di Babbo Natale\" giorno 27-12-2026 dalle ore 14,30 alle ore 19,30- Piazza Garibaldi - Visciano Registro generale 69 Data registro generale 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027 Documento Allegati 0 Numero pubblicazione 814 Mittente POLIZIA LOCALE - PROTEZIONE CIVILE Tipo Ordinanza Oggetto Chiusura temporanea strade per festa \"Il Villaggio di Babbo Natale\" giorno 27-12-2026 dalle ore 14,30 alle ore 19,30- Piazza Garibaldi - Visciano N.Re",
   "descrizione": "",
-  "ente": "Comune di Pompei",
+  "ente": "Comune di Calvi Risorta",
   "pubblicato": "2026-12-27",
-  "scadenza": "2027-01-07",
+  "scadenza": "2027-01-08",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Pompei"
+   "Calvi Risorta"
   ],
   "lotti": [],
-  "link_documenti": "https://servizi.comune.pompei.na.it/openweb/albo/albo_dettagli.php?id=32038",
+  "link_documenti": "https://www.comune.calvirisorta.ce.it/mc/mc_p_dettaglio.php?id_pubbl=10930",
   "link_anac": null,
-  "albo": "https://servizi.comune.pompei.na.it/openweb/albo/albo_pretorio.php?layout=true",
+  "albo": "https://www.comune.calvirisorta.ce.it/mc/mc_p_ricerca.php",
   "regione": "Campania",
   "segnali": [
-   "\\beventi?\\b"
+   "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 25,
+   "punteggio": 15,
    "opportunita": false,
-   "motivo": "Noleggio di teatro per eventi, senza servizi di organizzazione o tecnica."
-  }
- },
- {
-  "id": "albo-a75e6dfa0fb65c68",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003311 Impegno di spesa per il noleggio del Teatro Di Costanzo Mattiello - per n.3 eventi: 27.12.2026, 02.01.2027, 03.01.2027. DETERMINA nr.1933 del 23/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Pompei",
-  "pubblicato": "2026-12-27",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pompei"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.pompei.na.it/openweb/albo/albo_dettagli.php?id=32038",
-  "link_anac": null,
-  "albo": "https://servizi.comune.pompei.na.it/openweb/albo/albo_pretorio.php?layout=true",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Noleggio di teatro per eventi, senza servizi di organizzazione o tecnica."
+   "motivo": "Ordinanza di chiusura strade per evento natalizio, senza affidamento di servizi."
   }
  },
  {
@@ -166,6 +133,73 @@
   }
  },
  {
+  "id": "albo-a75e6dfa0fb65c68",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003311 Impegno di spesa per il noleggio del Teatro Di Costanzo Mattiello - per n.3 eventi: 27.12.2026, 02.01.2027, 03.01.2027. DETERMINA nr.1933 del 23/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pompei",
+  "pubblicato": "2026-12-27",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pompei"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.pompei.na.it/openweb/albo/albo_dettagli.php?id=32038",
+  "link_anac": null,
+  "albo": "https://servizi.comune.pompei.na.it/openweb/albo/albo_pretorio.php?layout=true",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Noleggio di teatro per eventi, senza servizi di organizzazione o tecnica."
+  }
+ },
+ {
+  "id": "albo-50e37be6b6875921",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000518 Impegno per Contributo Associazioni Culturali per Manifestazioni Natalizie da tenersi il 26/12/2026. CIG: DIVERSI. Determine nr.288 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sacco",
+  "pubblicato": "2026-12-26",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sacco"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.sacco.sa.it/openweb/albo/albo_dettagli.php?id=1699",
+  "link_anac": null,
+  "albo": "https://servizi.comune.sacco.sa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Contributo economico ad associazioni, non affidamento di servizi di evento."
+  }
+ },
+ {
   "id": "albo-c7b8fa34af2467af",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -196,6 +230,341 @@
    "punteggio": 3,
    "opportunita": false,
    "motivo": "Ordinanza di circolazione stradale per mercatino; non attinente ai servizi."
+  }
+ },
+ {
+  "id": "albo-6ffa7ed3f9e3b5d9",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36169 24/12/2026 2065 2837 DETERMINA N.2065 DEL 24/12/2026 - SETTORE 1: AMMINISTRAZIONE: IMPEGNO DI SPESA SERVIZIO ECONOMATO. MANIFESTAZIONI NATALIZIE DETERMINE UFFICIO SEGRETERIA 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Impegno di spesa economale generico, senza descrizione di servizi di evento."
+  }
+ },
+ {
+  "id": "albo-d4a359fd594aca3b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "DIVIETO DI UTILIZZO DI PETARDI, BOTTI, FUOCHI D'ARTIFICIO E ARTICOLI PIROTECNICI DI QUALSIASI TIPOLOGIA SULL'INTERO TERRITORIO COMUNALE, NEL PERIODO COMPRESO TRA IL 24/12/2026 E IL 06/01/2027 | Ordinanza Sindacale | 202287",
+  "descrizione": "",
+  "ente": "Comune di Afragola",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Afragola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.afragola.na.it/sito/albo-pretorio/dettaglio/14610649",
+  "link_anac": null,
+  "albo": "https://www.comune.afragola.na.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "\\bfuochi\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza sul divieto di artifici pirotecnici, nessuna attinenza al profilo."
+  }
+ },
+ {
+  "id": "albo-555ec4f0f957e372",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "41555 24/12/2026 4 3039 TRASMISSIONE LICENZA DI PUBBLICO SPETTACOLO N.4/2026 - DISSONANZE SRLS. Varie UFFICIO SUAP 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Baronissi",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Baronissi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbaronissi/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Trasmissione di licenza di pubblico spettacolo a terzi, nessun affidamento."
+  }
+ },
+ {
+  "id": "albo-83de9a44ce09f13d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003551 Servizio di presidio sanitario mediante ambulanza e personale soccorritore in occasione delle manifestazioni natalizie del 27, 28 e 29 dicembre 2026. Impegno di spesa. CIG: BE7C26B427. Determinazioni nr.1417 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Acerra",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Acerra"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale.comune.acerra.na.it/openweb/albo/albo_dettagli.php?id=14700",
+  "link_anac": null,
+  "albo": "https://portale.comune.acerra.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Presidio sanitario con ambulanza per manifestazioni, servizio non rientrante nel profilo."
+  }
+ },
+ {
+  "id": "albo-1314e0ce394a0ce7",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003549 Regolamentazione della circolazione e della sosta dei veicoli per gli eventi natalizi programmati per i giorni 26-27-28 Dicembre 202 Ordinanza Polizia Municipale nr.230 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Acerra",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Acerra"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale.comune.acerra.na.it/openweb/albo/albo_dettagli.php?id=14698",
+  "link_anac": null,
+  "albo": "https://portale.comune.acerra.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di circolazione e sosta per eventi, senza affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-83de9a44ce09f13d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003551 Servizio di presidio sanitario mediante ambulanza e personale soccorritore in occasione delle manifestazioni natalizie del 27, 28 e 29 dicembre 2026. Impegno di spesa. CIG: BE7C26B427. Determinazioni nr.1417 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Acerra",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Acerra"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale.comune.acerra.na.it/openweb/albo/albo_dettagli.php?id=14700",
+  "link_anac": null,
+  "albo": "https://portale.comune.acerra.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Presidio sanitario con ambulanza per manifestazioni, servizio non rientrante nel profilo."
+  }
+ },
+ {
+  "id": "albo-1314e0ce394a0ce7",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003549 Regolamentazione della circolazione e della sosta dei veicoli per gli eventi natalizi programmati per i giorni 26-27-28 Dicembre 202 Ordinanza Polizia Municipale nr.230 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Acerra",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Acerra"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale.comune.acerra.na.it/openweb/albo/albo_dettagli.php?id=14698",
+  "link_anac": null,
+  "albo": "https://portale.comune.acerra.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di circolazione e sosta per eventi, senza affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-9948659e8c18df8b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003043 SPETTANZE PROFESSIONALI PER SERIVIZI DI INGEGNERIA ED ARCHITETTURA RELATIVI ALLA REDAZIONE DI PUA DI UN'AREA INDUSTRIALE PREVISTA NEL VIGENTE PUC COME ZONA D2 \"PRODUTTIVA INDUSTRIALE GIÀ PROGRAMMATA\" SITA NELLA ZONA OCCIDENTALE DEL COMUNE DI CAPUA, A RIDOSSO DEL CIRA E ALL’AGGIORNAMENTO DELLO STRUMENTO COMUNALE DI INTERVENTO PER L'APPARATO DISTRIBUTIVO (SIAD) AI SENSI DELLA L.R. 7/2020 – III° ACCONTO Arch. Paolo Natale. CIG: B51AAA24A3. Determine Dirigenziali nr.1603 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Capua",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Capua"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.capua.ce.it/openweb/albo/albo_dettagli.php?id=20581",
+  "link_anac": null,
+  "albo": "https://servizi.comune.capua.ce.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Spettanze per servizi di ingegneria e architettura, non pertinenti."
+  }
+ },
+ {
+  "id": "albo-9948659e8c18df8b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003043 SPETTANZE PROFESSIONALI PER SERIVIZI DI INGEGNERIA ED ARCHITETTURA RELATIVI ALLA REDAZIONE DI PUA DI UN'AREA INDUSTRIALE PREVISTA NEL VIGENTE PUC COME ZONA D2 \"PRODUTTIVA INDUSTRIALE GIÀ PROGRAMMATA\" SITA NELLA ZONA OCCIDENTALE DEL COMUNE DI CAPUA, A RIDOSSO DEL CIRA E ALL’AGGIORNAMENTO DELLO STRUMENTO COMUNALE DI INTERVENTO PER L'APPARATO DISTRIBUTIVO (SIAD) AI SENSI DELLA L.R. 7/2020 – III° ACCONTO Arch. Paolo Natale. CIG: B51AAA24A3. Determine Dirigenziali nr.1603 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Capua",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Capua"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.capua.ce.it/openweb/albo/albo_dettagli.php?id=20581",
+  "link_anac": null,
+  "albo": "https://servizi.comune.capua.ce.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Spettanze per servizi di ingegneria e architettura, non pertinenti."
+  }
+ },
+ {
+  "id": "albo-40218457151e978c",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AVVISO PUBBLICO DELLA DIREZIONE GENERALE PER LE POLITICHE CULTURALI E IL TURISMO, DECRETO DIRIGENZIALE N. 255 DEL 28/05/2026 AVENTE AD OGGETTO “DELIBERA CIPESS N. 70/2024. ACCORDO PER LA COESIONE. FONDO DI ROTAZIONE EX LEGE N. 183/1987. DGR N. 641/2025 \"PIANO STRATEGICO CULTURA E TURISMO”. DGR N. 191/2026. LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027. PROGRAMMA DI PERCORSI TURISTICI DI TIPO CULTURALE, NATURALISTICO ED ENOGASTRONOMICO PER LA PROMOZIONE TURISTICA. - PROVVEDIMENTI [DETERMINE]",
+  "descrizione": "",
+  "ente": "Comune di Casal Velino",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casal Velino"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portale-casalvelino.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=08%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=7&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fportale-casalvelino.cloud.cstsistemisud.it%2Fweb%2Ftrasparenza%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D7%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D17669%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D4001%26p_r_p_564233524_menuItemId%3D501&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=24%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=17669&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=4001&p_r_p_564233524_menuItemId=501",
+  "link_anac": null,
+  "albo": "https://portale-casalvelino.cloud.cstsistemisud.it/?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=7&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=4001&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=501&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
+  "regione": "Campania",
+  "segnali": [
+   "promozione turistica"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": true,
+   "motivo": "Avviso su percorsi turistici regionali, senza componente di eventi."
   }
  },
  {
@@ -233,6 +602,537 @@
   }
  },
  {
+  "id": "albo-8babe34734cf4499",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "MISURE CONTINGIBILI E URGENTI A TUTELA DELL'INCOLUMITÀ PUBBLICA IN OCCASIONE DEI FESTEGGIAMENTI PER LA \"VIGILIA DI NATALE\" E PER LA NOTTE DI CAPODANNO (24-25 DICEMBRE 2026 E 31 DICEMBRE 2026 - 1° GENNAIO 2027). DIVIETI IN MATERIA DI VENDITA, SOMMINISTRAZIONE E CONSUMO DI BEVANDE IN CONTENITORI DI VETRO E LATTINE E LIMITAZIONI ALL'UTILIZZO DI ARTICOLI PIROTECNICI. (ORD SIND/2026/197/24-12-2026) [Ordinanze Sindacali]",
+  "descrizione": "",
+  "ente": "Comune di Casoria",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casoria"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza di sicurezza su vendita di bevande e pirotecnici, non pertinente."
+  }
+ },
+ {
+  "id": "albo-a5161a6ec0d931bd",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Notizia 24-12-2026 Buon Natale e felice anno nuovo Auguri",
+  "descrizione": "",
+  "ente": "Comune di Conza della Campania",
+  "pubblicato": "2026-12-24",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Conza della Campania"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.conzadellacampania.av.it/novita/notizie/novita_63.html",
+  "link_anac": null,
+  "albo": "https://www.comune.conzadellacampania.av.it/EG0/EGSCHTST6.HBL?en=eg575&MESSA=PUBBLICA",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Comunicato di auguri, nessun contenuto di gara o affidamento."
+  }
+ },
+ {
+  "id": "albo-02f87391b3165bdb",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "DETERMINA N. 549 DEL 18.12.2026 AD OGGETTO: SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE E SUCCESSIVOSMONTAGGIO DELLE LUMINARIE NATALIZIE NELLE ZONE PERIFERICHE DEL TERRITORIOCOMUNALE IN OCCASIONE DELLE FESTIVITÀ NATALIZIE 2026. DETERMINAZIONE ACONTRARRE E AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS.N. 36/2023 E IMPEGNO DI SPESA.CIG: BE5FC2C914 [Determinazioni]",
+  "descrizione": "",
+  "ente": "Comune di Casamarciano",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casamarciano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "luminari"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Solo noleggio e installazione luminarie, senza eventi o animazione."
+  }
+ },
+ {
+  "id": "albo-b2c514a6d91134da",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 832 Mittente SINDACO Tipo AVVISO Oggetto AVVISO DI CHIUSURA ANTICIPATA UFFICI COMUNALI PER LA FESTIVITA' DEL SANTO NATALE Numero atto Non definito Data atto Non definita Data inizio 24/12/2026 Data fine 25/12/2026 Documento Allegati 0 Numero pubblicazione 832 Mittente SINDACO Tipo Avviso Oggetto AVVISO DI CHIUSURA ANTICIPATA UFFICI COMUNALI PER LA FESTIVITA' DEL SANTO NATALE Numero atto 0 Data atto Data inizio 24/12/2026 Data fine 25/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Dragoni",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-25",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Dragoni"
+  ],
+  "lotti": [],
+  "link_documenti": "https://dragoni.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=5972",
+  "link_anac": null,
+  "albo": "https://dragoni.halleyweb.it/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Avviso di chiusura uffici comunali, nessuna attinenza al profilo."
+  }
+ },
+ {
+  "id": "albo-3589d1f5046212e7",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 1060 Mittente COMUNE DI FLUMERI- POLIZIA MUNICIPALE Tipo ORDINANZA Oggetto ORDINANZA N. 60- Temporanee modifiche alla sosta e alla circolazione veicolare - Manifestazione \"Festival d'inverno - arti e degustazioni: Sapori d'inverno a Flumeri\" - Domenica 27 Dicembre 2026. Numero atto Non definito Data atto 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027 Documento Allegati 0 Numero pubblicazione 1060 Mittente COMUNE DI FLUMERI- POLIZIA MUNICIPALE Tipo Ordinanza Oggetto ORDINANZA N. 60- Temporanee modifiche alla sosta e alla circolazione veicolare - Manifestazione \"Fest",
+  "descrizione": "",
+  "ente": "Comune di Flumeri",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Flumeri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://halleyweb.com/c064032/mc/mc_p_dettaglio.php?id_pubbl=17882",
+  "link_anac": null,
+  "albo": "https://halleyweb.com/c064032/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilità per manifestazione, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-2816ee5562f0db33",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ORDINANZA SINDACALE DI APERTURA STRAORDINARIA DEL CIMITERO COMUNALE IN OCCASIONE DELLE FESTIVITÀ NATALIZIE 2026/2027 (ORDINANZA/2026/123/23-12-2026)(SETTORE LAVORI PUBBLICI E AMBIENTE - 15) [ORDINANZE]",
+  "descrizione": "",
+  "ente": "Comune di Casal di Principe",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Casal di Principe"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00001830&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza di apertura straordinaria del cimitero, non attinente."
+  }
+ },
+ {
+  "id": "albo-2279b610cea6b7dc",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/4744 ORDINANZE / ORDINANZA Manifestazioni Natalizie: “Presepe Vivente Natale 2026” a Campagnano - Provvedimenti 24/12/2026 08/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Ischia",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ischia"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4578271?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Ordinanza di provvedimenti per manifestazione, non un affidamento."
+  }
+ },
+ {
+  "id": "albo-880108ed12460f7d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/4743 ORDINANZE / ORDINANZA Orari ZTL festività natalizie - Provvedimenti 24/12/2026 08/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Ischia",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ischia"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4578268?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza orari ZTL festività, non attinente al profilo."
+  }
+ },
+ {
+  "id": "albo-e8b2ea867892bce0",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/4742 ORDINANZE / ORDINANZA Evento “Chiara Galeazzo” in concerto Piazza Antica Reggia – Provvedimenti 24/12/2026 08/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Ischia",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ischia"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4578256?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
+  "regione": "Campania",
+  "segnali": [
+   "concert"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Ordinanza per concerto, nessun affidamento di artista o servizi."
+  }
+ },
+ {
+  "id": "albo-a9f4f1b7c8a1f814",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 818 Mittente COMUNE DI MONTE SAN GIACOMO Tipo AVVISO Oggetto avviso orari uffici comunali in occasione festivita' natalizie Numero atto Non definito Data atto Non definita Data inizio 24/12/2026 Data fine 31/12/2026 Allegati 1 Numero pubblicazione 818 Mittente COMUNE DI MONTE SAN GIACOMO Tipo Avviso Oggetto avviso orari uffici comunali in occasione festivita' natalizie Numero atto 0 Data atto Data inizio 24/12/2026 Data fine 31/12/2026",
+  "descrizione": "",
+  "ente": "Comune di Monte San Giacomo",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Monte San Giacomo"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.halleyweb.com/c065075/mc/mc_p_dettaglio.php?id_pubbl=2825",
+  "link_anac": null,
+  "albo": "http://www.halleyweb.com/c065075/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Avviso orari uffici comunali per festività, non attinente."
+  }
+ },
+ {
+  "id": "albo-45befbbe34c6431c",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000566 Modifiche temporanee alla circolazione stradale in Rampa Cappuccini e in Piazza Cappuccini nei giorni 26 e 27 dicembre 2026 in occasione dei mercatini di Natale. Ordinanze del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Piaggine",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piaggine"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_dettagli.php?id=7683",
+  "link_anac": null,
+  "albo": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_pretorio.php?serv_id=7",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilità per mercatini, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-ce457f93377255a5",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000565 Modifiche temporanee alla circolazione stradale in Rampa Cappuccini e in Piazza Cappuccini nei giorni 26 e 27 dicembre 2026 in occasione dei mercatini di Natale. Ordinanze del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Piaggine",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piaggine"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_dettagli.php?id=7682",
+  "link_anac": null,
+  "albo": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_pretorio.php?serv_id=7",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola ordinanza di viabilità per mercatini natalizi, nessuna attività del profilo."
+  }
+ },
+ {
+  "id": "albo-45befbbe34c6431c",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000566 Modifiche temporanee alla circolazione stradale in Rampa Cappuccini e in Piazza Cappuccini nei giorni 26 e 27 dicembre 2026 in occasione dei mercatini di Natale. Ordinanze del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Piaggine",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piaggine"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_dettagli.php?id=7683",
+  "link_anac": null,
+  "albo": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_pretorio.php?serv_id=7",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilità per mercatini, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-ce457f93377255a5",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000565 Modifiche temporanee alla circolazione stradale in Rampa Cappuccini e in Piazza Cappuccini nei giorni 26 e 27 dicembre 2026 in occasione dei mercatini di Natale. Ordinanze del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Piaggine",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Piaggine"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_dettagli.php?id=7682",
+  "link_anac": null,
+  "albo": "https://servizi.comune.piaggine.sa.it/openweb/albo/albo_pretorio.php?serv_id=7",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola ordinanza di viabilità per mercatini natalizi, nessuna attività del profilo."
+  }
+ },
+ {
+  "id": "albo-a3634c91c69a1d7b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 1393 Mittente SETTORE POLIZIA MUNICIPALE Tipo ORDINANZA DIRIGENZIALE Oggetto Chiusura tratto di strada di via Gobetti compreso tra via Nenni e via Puccini per Test Musicale. Numero atto 127 Data atto 24/12/2026 Registro generale 156 Data registro generale 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027 Documento Allegati 1 Numero pubblicazione 1393 Mittente SETTORE POLIZIA MUNICIPALE Tipo Ordinanza Dirigenziale Oggetto Chiusura tratto di strada di via Gobetti compreso tra via Nenni e via Puccini per Test Musicale. Numero atto 127 Data atto 24/12/2026 N.Registro gene",
+  "descrizione": "",
+  "ente": "Comune di Macerata Campania",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Macerata Campania"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.maceratacampania.caserta.it/c061047_s/mc/mc_p_dettaglio.php?id_pubbl=7458",
+  "link_anac": null,
+  "albo": "https://www.comune.maceratacampania.caserta.it/c061047_s/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ordinanza di chiusura stradale per test musicale, non affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-8e79b0ed5a0fc37e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 559 Mittente POLIZIA MUNICIPALE Tipo ORDINANZA Oggetto Dispositivo di traffico in occasione della manifestazione natalizia denominata Presepe Vivente Pietravairano 2026. Numero atto 27 Data atto 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027 Documento Allegati 1 Numero pubblicazione 559 Mittente POLIZIA MUNICIPALE Tipo Ordinanza Oggetto Dispositivo di traffico in occasione della manifestazione natalizia denominata Presepe Vivente Pietravairano 2026. Numero atto 27 Data atto 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pietravairano",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pietravairano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.pietravairano.ce.it/c061059/mc/mc_p_dettaglio.php?id_pubbl=3914",
+  "link_anac": null,
+  "albo": "https://www.comune.pietravairano.ce.it/c061059/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola ordinanza di traffico per presepe vivente, nessun servizio di organizzazione."
+  }
+ },
+ {
   "id": "albo-fe509459fd321b03",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -266,6 +1166,373 @@
   }
  },
  {
+  "id": "albo-f9cacef1ea73754f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002506 Prescrizioni temporanee di viabilità in occasione dell’evento VLE presso il sagrato della Chiesa SS. Maria Assunta in Cielo, nel giorno 26 Dicembre 2026. Ordinanze nr.131 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Monte di Procida",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Monte di Procida"
+  ],
+  "lotti": [],
+  "link_documenti": "https://monteprocida.soluzionipa.it/openweb/albo/albo_dettagli.php?id=27051",
+  "link_anac": null,
+  "albo": "https://monteprocida.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bsagra"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola prescrizione di viabilità per evento religioso, nessun servizio del profilo."
+  }
+ },
+ {
+  "id": "albo-f9cacef1ea73754f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002506 Prescrizioni temporanee di viabilità in occasione dell’evento VLE presso il sagrato della Chiesa SS. Maria Assunta in Cielo, nel giorno 26 Dicembre 2026. Ordinanze nr.131 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Monte di Procida",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Monte di Procida"
+  ],
+  "lotti": [],
+  "link_documenti": "https://monteprocida.soluzionipa.it/openweb/albo/albo_dettagli.php?id=27051",
+  "link_anac": null,
+  "albo": "https://monteprocida.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bsagra"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola prescrizione di viabilità per evento religioso, nessun servizio del profilo."
+  }
+ },
+ {
+  "id": "albo-25f38c8bc4f4002b",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/1465 2026/18043 ATTI AMMINISTRATIVI / AVVISO RENDE NOTO: DISPOSIZIONE CHIUSURA DEGLI UFFICI COMUNALI IN OCCASIONE DELLE FESTIVITÀ NATALIZIE 24/12/2026 08/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Roccarainola",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Roccarainola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://roccarainola.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4891160?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://roccarainola.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37885",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Avviso di chiusura uffici comunali, nessuna attività del profilo."
+  }
+ },
+ {
+  "id": "albo-41ecdc6bc4e4c2ac",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003329 Festività natalizie 2026/2027 – Affidamento diretto a Gestioni Alberghi S.r.l. del servizio di ospitalità alberghiera e ristorazione per gli artisti e gli ospiti delle manifestazioni di dicembre 2026. CIG BE7A341C7D DETERMINA nr.1943 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pompei",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pompei"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.pompei.na.it/openweb/albo/albo_dettagli.php?id=32056",
+  "link_anac": null,
+  "albo": "https://servizi.comune.pompei.na.it/openweb/albo/albo_pretorio.php?layout=true",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ospitalità alberghiera e ristorazione per artisti, non organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-41ecdc6bc4e4c2ac",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003329 Festività natalizie 2026/2027 – Affidamento diretto a Gestioni Alberghi S.r.l. del servizio di ospitalità alberghiera e ristorazione per gli artisti e gli ospiti delle manifestazioni di dicembre 2026. CIG BE7A341C7D DETERMINA nr.1943 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pompei",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pompei"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.pompei.na.it/openweb/albo/albo_dettagli.php?id=32056",
+  "link_anac": null,
+  "albo": "https://servizi.comune.pompei.na.it/openweb/albo/albo_pretorio.php?layout=true",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ospitalità alberghiera e ristorazione per artisti, non organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-c0d80f940fc4334a",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002484 PROVVEDIMENTI DI MODIFICA TEMPORANEA DELLA DISCIPLINA DELLA CIRCOLAZIONE STRADALE ADOTTATI IN OCCASIONE DELLE MANIFESTAZIONI NATALIZIE PREVISTE PER IL GIORNO DOMENICA 27 DICEMBRE 2026. Ordinanze Dirigenziali nr.373 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di San Giuseppe Vesuviano",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Giuseppe Vesuviano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=5064",
+  "link_anac": null,
+  "albo": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola ordinanza di viabilità per manifestazioni natalizie, nessun servizio."
+  }
+ },
+ {
+  "id": "albo-c0d80f940fc4334a",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002484 PROVVEDIMENTI DI MODIFICA TEMPORANEA DELLA DISCIPLINA DELLA CIRCOLAZIONE STRADALE ADOTTATI IN OCCASIONE DELLE MANIFESTAZIONI NATALIZIE PREVISTE PER IL GIORNO DOMENICA 27 DICEMBRE 2026. Ordinanze Dirigenziali nr.373 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di San Giuseppe Vesuviano",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Giuseppe Vesuviano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=5064",
+  "link_anac": null,
+  "albo": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Sola ordinanza di viabilità per manifestazioni natalizie, nessun servizio."
+  }
+ },
+ {
+  "id": "albo-768224a0190a07c3",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "SERATA MUSICALE DURANTE IL GIORNO 24 DICEMBRE 2026 - PROROGA ORARIO DI CHIUSURA DEL PUBBLICO ESERCIZIO \"IL MONELLO RISTOPUB\" E PROROGA ORARIO PER DIFFUSIONE MUSICALE (ORDINANZA/2026/12/24-12-2026) [ORDINANZE SINDACALI]",
+  "descrizione": "",
+  "ente": "Comune di Sant'Angelo d'Alife",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant'Angelo d'Alife"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201272&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza sindacale su orari di un pubblico esercizio, nessuna gara."
+  }
+ },
+ {
+  "id": "albo-1e2219e1325db360",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0023459 Ordinanza Dirigenziale rep.n.2221/26- Ordine di sospensione e di temporanea rimozione delle attrazioni dello spettacolo viaggiante e delle attività di noleggio bici e risciò insistenti nelle aree interessate dalla realizzazione dell’evento denominato \"Festa di Capodanno – Italstage srl”, che si svolgerà presso la Rotonda Diaz nei giorni dal 28 dicembre 2026 al 03 gennaio 2027 Ordinanza del Dirigente nr.2221 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Napoli",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-03",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Napoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://napoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=59832",
+  "link_anac": null,
+  "albo": "https://napoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Ordinanza di rimozione attrazioni per evento di terzi, non un affidamento."
+  }
+ },
+ {
+  "id": "albo-e11a9dddb3642069",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0023454 Istituzione di un particolare dispositivo di traffico per consentire i festeggiamenti del Capodanno 2026/207 a Napoli Ordinanza del Dirigente nr.2228/2026 del 24/12/2026 24/12/2026 08/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Napoli",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Napoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://napoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=59836",
+  "link_anac": null,
+  "albo": "https://napoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilita per Capodanno, nessuna attivita di servizio."
+  }
+ },
+ {
+  "id": "albo-372b0fb4a3dd7d58",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Notizia 24-12-2026 NATALE A SAN MARZANO SUL SARNO - Programma eventi dicembre 2026 - gennaio 2027 Storie di Santi e tradizioni, IV edizione: prossimi appuntamenti il 3 e il 5 gennaio 2027",
+  "descrizione": "",
+  "ente": "Comune di San Marzano sul Sarno",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Marzano sul Sarno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/",
+  "link_anac": null,
+  "albo": "https://comune.sanmarzanosulsarno.sa.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Notizia sul programma eventi comunali, nessun affidamento o invito a operatori."
+  }
+ },
+ {
   "id": "albo-ca90c1037cc750f2",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -281,7 +1548,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5903082?p_auth=mZeYJ61t&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5903082?p_auth=gOO15Sxf&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -296,6 +1563,139 @@
    "punteggio": 3,
    "opportunita": false,
    "motivo": "Chiusura uffici comunali per festivita, non attinente al profilo."
+  }
+ },
+ {
+  "id": "albo-3b822f2985eb53fe",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/3481 2026/433 ATTI AMMINISTRATIVI / ORDINANZE REGOLAMENTAZIONE DELLA CIRCOLAZIONE STRADALE IN ALCUNE STRADE DEL CENTRO URBANO PER EVENTO CAPODANNO IN PIAZZA- 24/12/2026 08/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Vico Equense",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Vico Equense"
+  ],
+  "lotti": [],
+  "link_documenti": "https://vicoequense.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2143869?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://vicoequense.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/11472",
+  "regione": "Campania",
+  "segnali": [
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di circolazione stradale per evento, nessuna attivita di servizio."
+  }
+ },
+ {
+  "id": "albo-b2d440f6385d8693",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "IMPEGNO DI SPESA EDICOLA \"PALOMBA\" PER FORNITURA QUOTIDIANI ANNO 2027 PER REALIZZAZIONE RASSEGNA STAMPA DELL'ENTE (DETERMINA/2026/4077/23-12-2026) [DETERMINAZIONI DIRIGENZIALI]",
+  "descrizione": "",
+  "ente": "Comune di Torre del Greco",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Torre del Greco"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Fornitura quotidiani per rassegna stampa, non legata a eventi."
+  }
+ },
+ {
+  "id": "albo-5acd54b71b53bb21",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "\"EVENTI NATALIZI 2026\": AFFIDAMENTO SERVIZIO DI VIGILANZA AL COMANDO PROVINCIALE DEI VIGILI DEL FUOCO DI NAPOLI. IMPEGNO DI SPESA. (DETERMINA/2026/4081/23-12-2026) [DETERMINAZIONI DIRIGENZIALI]",
+  "descrizione": "",
+  "ente": "Comune di Torre del Greco",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Torre del Greco"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Affidamento di servizio di vigilanza, attivita non presente nel profilo."
+  }
+ },
+ {
+  "id": "albo-0b2076d0c8d82cb1",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "COMUNE DI CASOLA DIO NAPOLI - ORDINANZA N. 34 DEL 24.12.2026 AD OGGETTO: REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE STRADALE PER L'EVENTO NATALIZIO INTITOLATO \"LA MAGIA DE PRESEPE 2026\" - [ORDINANZE]",
+  "descrizione": "",
+  "ente": "Comune di Santa Maria La Carita'",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-27",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Santa Maria La Carita'"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.santamarialacarita.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200219&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://servizi.comune.santamarialacarita.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200219&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di regolamentazione della circolazione per evento natalizio."
   }
  },
  {
@@ -314,7 +1714,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;eatGcg9hTiQaLlOOsbJbLlan9JzX0QgvP319EdPGY87ObV4S6GCE6SDyXzqb1xJ1j8MK3tiMIfHgiZWgFCYDlDsb9rXpm90j&lowbar;&lowbar;Q4fUjwdTcbkzQwWYJYACtbixvwitCNPiSXRYaFA1S0Lzi7&lowbar;ktUOWJvil8hAJ2LkamCJQk8dNLrOrx9FmBx0FPOy-XFGaUCDG&lowbar;cPbKs1h89VTB2KuQi&lowbar;auHzD9l9v5n6Ai-aquuswo",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;QjuU1WuuHSC5A5UjCr6PyKg1OjyyK8ni5SnEq2aF0R9XIoGqaYVbRE2oDtoMBg23EgNJMB&lowbar;yYyk0Srp&lowbar;-gL88PzUdmBtCZEYoufwDd47f3ghF4CA1LffdG&lowbar;xK5uqUHvRUQoV&lowbar;6p2rVMuAEXEym1ZrLrq5xhMdvEiwFZYW4KGWRDFyBQJHB2tj1iKakN-yJVHe&lowbar;brFQY0HMgzAJW6o66btFT5gSQ9-syESI0vduHQatc",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -330,6 +1730,39 @@
    "punteggio": 8,
    "opportunita": false,
    "motivo": "Ordinanza sull'uso di fuochi d'artificio, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-228e452459d7bd73",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Determinazione Dirigenziale | 201637 | FESTIVITÀ NATALIZIE 2026. DETERMINA A CONTRARRE DI AFFIDAMENTO DELLA FORNITURA DI DOLCI NATALIZI CONFEZIONATI. IMPEGNO DI SPESA",
+  "descrizione": "",
+  "ente": "Comune di Bonea",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Bonea"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.bonea.bn.it/sito/albo-pretorio/dettaglio/1074853",
+  "link_anac": null,
+  "albo": "https://www.comune.bonea.bn.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Fornitura di dolci natalizi, bene non legato a eventi."
   }
  },
  {
@@ -396,39 +1829,6 @@
    "punteggio": 10,
    "opportunita": false,
    "motivo": "Ordinanza di divieto di sosta e transito, nessun affidamento di servizi."
-  }
- },
- {
-  "id": "albo-228e452459d7bd73",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Determinazione Dirigenziale | 201637 | FESTIVITÀ NATALIZIE 2026. DETERMINA A CONTRARRE DI AFFIDAMENTO DELLA FORNITURA DI DOLCI NATALIZI CONFEZIONATI. IMPEGNO DI SPESA",
-  "descrizione": "",
-  "ente": "Comune di Bonea",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Bonea"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.bonea.bn.it/sito/albo-pretorio/dettaglio/1074853",
-  "link_anac": null,
-  "albo": "https://www.comune.bonea.bn.it/sito/albo-pretorio",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Fornitura di dolci natalizi, bene non legato a eventi."
   }
  },
  {
@@ -736,6 +2136,40 @@
   }
  },
  {
+  "id": "albo-0b000f817a2d387c",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 7011 Mittente Sindaco Tipo ORDINANZA Oggetto Misure contingibili e urgenti a tutela dell'incolumità pubblica in occasione dei festeggiamenti per la \"Vigilia di Natale\" e per la notte di Capodanno (24-25 dicembre 2026 e 31 dicembre 2026 - 1° gennaio 2027). Divieti in materia di vendita, somministrazione e consumo di bevande in contenitori di vetro e lattine e limitazioni all'utilizzo di articoli pirotecnici Numero atto 96 Data atto 23/12/2026 Data inizio 23/12/2026 Data fine 07/01/2027 Documento Allegati 0 Numero pubblicazione 7011 Mittente Sindaco Tipo Ordinanza Oggetto Mi",
+  "descrizione": "",
+  "ente": "Comune di Benevento",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Benevento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://albo.comune.benevento.it/mc/mc_p_dettaglio.php?id_pubbl=81535",
+  "link_anac": null,
+  "albo": "https://albo.comune.benevento.it/mc/mc_p_ricerca.php?noHeaderFooter=1&",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza su divieti di vendita e pirotecnica, nessun affidamento di servizi."
+  }
+ },
+ {
   "id": "albo-4c2dbdcbbbfdc049",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -832,40 +2266,6 @@
    "punteggio": 35,
    "opportunita": true,
    "motivo": "Concessione di gestione di sala teatrale, non organizzazione di eventi; valutare caso per caso."
-  }
- },
- {
-  "id": "albo-0b000f817a2d387c",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 7011 Mittente Sindaco Tipo ORDINANZA Oggetto Misure contingibili e urgenti a tutela dell'incolumità pubblica in occasione dei festeggiamenti per la \"Vigilia di Natale\" e per la notte di Capodanno (24-25 dicembre 2026 e 31 dicembre 2026 - 1° gennaio 2027). Divieti in materia di vendita, somministrazione e consumo di bevande in contenitori di vetro e lattine e limitazioni all'utilizzo di articoli pirotecnici Numero atto 96 Data atto 23/12/2026 Data inizio 23/12/2026 Data fine 07/01/2027 Documento Allegati 0 Numero pubblicazione 7011 Mittente Sindaco Tipo Ordinanza Oggetto Mi",
-  "descrizione": "",
-  "ente": "Comune di Benevento",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Benevento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://albo.comune.benevento.it/mc/mc_p_dettaglio.php?id_pubbl=81535",
-  "link_anac": null,
-  "albo": "https://albo.comune.benevento.it/mc/mc_p_ricerca.php?noHeaderFooter=1&",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza su divieti di vendita e pirotecnica, nessun affidamento di servizi."
   }
  },
  {
@@ -1002,6 +2402,39 @@
   }
  },
  {
+  "id": "albo-372e67957392dcea",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 738 Mittente UFFICIO AMMINISTRATIVO - SEDE Tipo DETERMINAZIONI Oggetto Manifestazione turistica e culturale per gli alunni frequentanti la scuola primaria e secondaria di primo grado di questo Comune in occasione delle festività natalizie - Affidamento \"Cinema Nuovo di D'Amelio Nicola & C. s.n.c. - Impegno di spesa Numero atto 87 Data atto 23/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027 Documento Allegati 2 Numero pubblicazione 738 Mittente UFFICIO AMMINISTRATIVO - SEDE Tipo Determinazioni Oggetto Manifestazione turistica e culturale per gli alunni frequentanti la s",
+  "descrizione": "",
+  "ente": "Comune di Castelvetere Sul Calore",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-08",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Castelvetere Sul Calore"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.halleyweb.com/c064024/mc/mc_p_dettaglio.php?id_pubbl=10595",
+  "link_anac": null,
+  "albo": "https://www.halleyweb.com/c064024/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Affidamento cinematografico per scolari, piu vicino a servizi educativi che a eventi."
+  }
+ },
+ {
   "id": "albo-ba51f99044a446dc",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1069,39 +2502,6 @@
   }
  },
  {
-  "id": "albo-9f19ddd7fb021839",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Notizia 23-12-2026 Chiusura uffici per la vigilia di Natale Chiusura straordinaria degli uffici del Comune",
-  "descrizione": "",
-  "ente": "Comune di Lioni",
-  "pubblicato": "2026-12-23",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Lioni"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.lioni.av.it/novita/notizie/novita_154.html",
-  "link_anac": null,
-  "albo": "https://www.comune.lioni.av.it/EG0/EGSCHTST6.HBL?en=eg175&MESSA=PUBBLICA",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Chiusura straordinaria uffici comunali per vigilia di Natale, nessun affidamento."
-  }
- },
- {
   "id": "albo-454533cbe3922c92",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1132,39 +2532,6 @@
    "punteggio": 20,
    "opportunita": false,
    "motivo": "Patrocinio e promozione via programma televisivo, non organizzazione di eventi."
-  }
- },
- {
-  "id": "albo-e9a97bba966582af",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Notizia 23-12-2026 NATALE IN COMUNITA' AL CASTELLO MERCOLEDI' 23 DICEMBRE 2026",
-  "descrizione": "",
-  "ente": "Comune di Manocalzati",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2026-12-23",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Manocalzati"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.manocalzati.av.it/novita/notizie/novita_419.html",
-  "link_anac": null,
-  "albo": "https://www.comune.manocalzati.av.it/EG0/EGSCHTST6.HBL?en=eg620&MESSA=PUBBLICA",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Semplice notizia su evento comunale, senza affidamento o invito a operatori."
   }
  },
  {
@@ -1200,39 +2567,6 @@
    "punteggio": 30,
    "opportunita": false,
    "motivo": "Patrocinio e contributo ad associazione bandistica, non affidamento di servizi di evento."
-  }
- },
- {
-  "id": "albo-476bdf6c271b3072",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "ORDINANZA DIVIETO DI SOSTA E TRANSITO IN PIAZZA SAN PIETRO PER LE FESTIVITA' NATALIZIE (ORDINANZA/2026/55/23-12-2026)(AREA VIGILANZA - 49) [Ordinanze]",
-  "descrizione": "",
-  "ente": "Comune di Falciano del Massico",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Falciano del Massico"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilita e divieto di sosta, nessuna attivita del profilo."
   }
  },
  {
@@ -1335,73 +2669,6 @@
   }
  },
  {
-  "id": "albo-c321be652ebe465d",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/2880 DETERMINAZIONI / DETERMINAZIONE iniziative natalizie 2026 dal Forum dei giovani. evento “cineforum date del 2/14/21 Gennaio 2027 ” .Pagamento diritti di proiezione. Impegno di spesa. 23/12/2026 07/01/2027 3",
-  "descrizione": "",
-  "ente": "Comune di Ottaviano",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-21",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Ottaviano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905552?p_auth=m163oo6r&p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Pagamento diritti di proiezione per cineforum, non riconducibile al profilo."
-  }
- },
- {
-  "id": "albo-804dd369f2cdd998",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/2879 DETERMINAZIONI / DETERMINAZIONE Programma eventi natalizi denominato “Natale ad Ottaviano 2026”. Deliberazione di G. C. n. 120/2026. Evento “Lettura fiabe e libri dedicati ai bambini” . ATHREO A.P.S. da Ottaviano. Affidamento incarico. Impegno di spesa. 23/12/2026 07/01/2027 3",
-  "descrizione": "",
-  "ente": "Comune di Ottaviano",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Ottaviano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905549?p_auth=m163oo6r&p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Lettura educativa affidata ad APS, assimilabile ad animazione socio-educativa esclusa."
-  }
- },
- {
   "id": "albo-37aacaad77c764e1",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1436,6 +2703,73 @@
   }
  },
  {
+  "id": "albo-c321be652ebe465d",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/2880 DETERMINAZIONI / DETERMINAZIONE iniziative natalizie 2026 dal Forum dei giovani. evento “cineforum date del 2/14/21 Gennaio 2027 ” .Pagamento diritti di proiezione. Impegno di spesa. 23/12/2026 07/01/2027 3",
+  "descrizione": "",
+  "ente": "Comune di Ottaviano",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-21",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ottaviano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905552?p_auth=t8Bbjnoy&p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Pagamento diritti di proiezione per cineforum, non riconducibile al profilo."
+  }
+ },
+ {
+  "id": "albo-804dd369f2cdd998",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/2879 DETERMINAZIONI / DETERMINAZIONE Programma eventi natalizi denominato “Natale ad Ottaviano 2026”. Deliberazione di G. C. n. 120/2026. Evento “Lettura fiabe e libri dedicati ai bambini” . ATHREO A.P.S. da Ottaviano. Affidamento incarico. Impegno di spesa. 23/12/2026 07/01/2027 3",
+  "descrizione": "",
+  "ente": "Comune di Ottaviano",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ottaviano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905549?p_auth=t8Bbjnoy&p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Lettura educativa affidata ad APS, assimilabile ad animazione socio-educativa esclusa."
+  }
+ },
+ {
   "id": "albo-ec58993f6d751382",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1501,6 +2835,39 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Ordinanza di circolazione stradale per manifestazioni, oggetto non e un servizio di evento."
+  }
+ },
+ {
+  "id": "albo-476bdf6c271b3072",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ORDINANZA DIVIETO DI SOSTA E TRANSITO IN PIAZZA SAN PIETRO PER LE FESTIVITA' NATALIZIE (ORDINANZA/2026/55/23-12-2026)(AREA VIGILANZA - 49) [Ordinanze]",
+  "descrizione": "",
+  "ente": "Comune di Falciano del Massico",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Falciano del Massico"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilita e divieto di sosta, nessuna attivita del profilo."
   }
  },
  {
@@ -1638,6 +3005,72 @@
   }
  },
  {
+  "id": "albo-84b07956eeb70397",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000493 Chiusura anticipata degli uffici comunali nelle giornate del 24 e del 31 dicembre 2026, in occasione delle festività natalizie e di fine anno. Ordinanze nr.21 del 23/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Quadrelle",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Quadrelle"
+  ],
+  "lotti": [],
+  "link_documenti": "https://quadrelle.soluzionipa.it/openweb/albo/albo_dettagli.php?id=3800",
+  "link_anac": null,
+  "albo": "https://quadrelle.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza di chiusura anticipata degli uffici comunali, non pertinente."
+  }
+ },
+ {
+  "id": "albo-84b07956eeb70397",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000493 Chiusura anticipata degli uffici comunali nelle giornate del 24 e del 31 dicembre 2026, in occasione delle festività natalizie e di fine anno. Ordinanze nr.21 del 23/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Quadrelle",
+  "pubblicato": "2026-12-23",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Quadrelle"
+  ],
+  "lotti": [],
+  "link_documenti": "https://quadrelle.soluzionipa.it/openweb/albo/albo_dettagli.php?id=3800",
+  "link_anac": null,
+  "albo": "https://quadrelle.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza di chiusura anticipata degli uffici comunali, non pertinente."
+  }
+ },
+ {
   "id": "albo-ed9e379e5b31a043",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1672,72 +3105,6 @@
   }
  },
  {
-  "id": "albo-84b07956eeb70397",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0000493 Chiusura anticipata degli uffici comunali nelle giornate del 24 e del 31 dicembre 2026, in occasione delle festività natalizie e di fine anno. Ordinanze nr.21 del 23/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Quadrelle",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Quadrelle"
-  ],
-  "lotti": [],
-  "link_documenti": "https://quadrelle.soluzionipa.it/openweb/albo/albo_dettagli.php?id=3800",
-  "link_anac": null,
-  "albo": "https://quadrelle.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza di chiusura anticipata degli uffici comunali, non pertinente."
-  }
- },
- {
-  "id": "albo-84b07956eeb70397",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0000493 Chiusura anticipata degli uffici comunali nelle giornate del 24 e del 31 dicembre 2026, in occasione delle festività natalizie e di fine anno. Ordinanze nr.21 del 23/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Quadrelle",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Quadrelle"
-  ],
-  "lotti": [],
-  "link_documenti": "https://quadrelle.soluzionipa.it/openweb/albo/albo_dettagli.php?id=3800",
-  "link_anac": null,
-  "albo": "https://quadrelle.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza di chiusura anticipata degli uffici comunali, non pertinente."
-  }
- },
- {
   "id": "albo-68ca4edc3cf33021",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1753,7 +3120,7 @@
    "Salerno"
   ],
   "lotti": [],
-  "link_documenti": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=07%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fservizi.comune.salerno.it%2Fweb%2Fservizi%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D144126%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D23%26p_r_p_564233524_menuItemId%3D23&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=23%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=144126&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&p_r_p_564233524_menuItemId=23",
+  "link_documenti": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=07%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fservizi.comune.salerno.it%2Fweb%2Fservizi%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D144126%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D23%26p_r_p_564233524_menuItemId%3D23&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=23%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=144126&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&p_r_p_564233524_menuItemId=23",
   "link_anac": null,
   "albo": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
   "regione": "Campania",
@@ -2085,7 +3452,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;7D413fvWvNjWPm5w-9TwjEhVNzevJzesib83lh54CivIbNQbtx8Rwa2vNTWbKV8Jpt26Q6qtutBfMfrUcxYOPAmSbkhfVPp5ESHdikkKnkqnoa&lowbar;-UsPivblCOY&lowbar;CxY-xKA7yxslnLjZS8TqyHnhEbznlyTH7wwnnmeOx-FmKjuq8xse&lowbar;9vGVQmoWI5Lnqmm8ZRjr8NfT2lZYocHrUXc5dxR8GxaFb7n-ngD0DBPxxP0",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;pD1Lm6i4Igzp5F9xjky9TE1vzatlpW9HIRgZLlIJLLLcS0ZqUXWaOlWXA1pIpIXr7E0&lowbar;gg1VZtR9ZSUwVWgyu2se1KKIY37RiNIZ6u1XQ3w5QAZcBL&fjlig;LyX8yLp26w1-fQ8vCVAVZpcPIUV9GfE8bv7UIFoBw5Sb8J&lowbar;tbQdzaCPo3eotODjGFG5AQTopZulQwzEVU&lowbar;-XFqBcC3rlNW1HCkYJZOJDBnNswb2RVstoNeI",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -2118,7 +3485,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;V6ENySbBy7s6B0gfOXFZJqP0SEhMuQet85T&lowbar;IONuohKk0xOxnRvwAPSa05CkmPwsJX-dCvVbUCaHHKlg3wqsAOvtk&lowbar;OK&lowbar;nUN60ze3NhS2qelj&lowbar;LbshS8g-dKy48sz1dSjMXdC8YvIuU5TTaBY-cn79Qs8a7Z3RmH5QwF1nn6R8691VC3GoqIfs31FKMN1sJ9qarUXQIHwBaqfG8xc7RNgnQYK-7ZWugujaT8dHUSPkM",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;XBxI-U8F-Uozm1ffKBM20ODnhIInte6i-0-7S2SZS5LYslUVnB6rCjRD7ieJ7bvjQwK4nblgX5FR6d&lowbar;N8HbfOgflrP5af8kclVR&lowbar;fS&lowbar;-Oa&lowbar;&lowbar;FhqUo-X3o1WPXZ7oxWB6Y7TfgWWe-rwfhDkU-JfYOcBxQDLLu97WrG8&lowbar;wAlP7xNg4W&lowbar;5dYuapqutrh3wbyyyUdAr1gKwXwyFdrkA5QiM3xw3o7fSjq2ZC3McygZs8Zw",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -2252,7 +3619,7 @@
    "Agropoli"
   ],
   "lotti": [],
-  "link_documenti": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=06%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fportale-agropoli.cloud.cstsistemisud.it%2Fweb%2Ftrasparenza%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D11%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D26847%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D6001%26p_r_p_564233524_menuItemId%3D901&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=22%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=26847&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&p_r_p_564233524_menuItemId=901",
+  "link_documenti": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=06%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fportale-agropoli.cloud.cstsistemisud.it%2Fweb%2Ftrasparenza%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D11%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D26847%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D6001%26p_r_p_564233524_menuItemId%3D901&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=22%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=26847&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&p_r_p_564233524_menuItemId=901",
   "link_anac": null,
   "albo": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=901&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
   "regione": "Campania",
@@ -2285,7 +3652,7 @@
    "Agropoli"
   ],
   "lotti": [],
-  "link_documenti": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=06%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fportale-agropoli.cloud.cstsistemisud.it%2Fweb%2Ftrasparenza%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D11%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D26841%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D6001%26p_r_p_564233524_menuItemId%3D901&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=22%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=26841&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&p_r_p_564233524_menuItemId=901",
+  "link_documenti": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=06%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fportale-agropoli.cloud.cstsistemisud.it%2Fweb%2Ftrasparenza%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D11%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D26841%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D6001%26p_r_p_564233524_menuItemId%3D901&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=22%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=26841&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&p_r_p_564233524_menuItemId=901",
   "link_anac": null,
   "albo": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=11&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=6001&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=901&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
   "regione": "Campania",
@@ -2567,39 +3934,6 @@
   }
  },
  {
-  "id": "albo-5d8edad592721edb",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0004533 Istituzione della Zona a Traffico Limitato nel territorio cittadino, ai sensi dell'art. 7, comma 9, del D.Lgs. n. 285/1992 (Codice della Strada), finalizzata a garantire la libera fruizione delle zone interessate dalle attività commerciali e dalle manifestazioni programmate in occasione delle festività natalizie - Atto di indirizzo. Deliberazione Commissariale nr.66 del 22/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Castellammare di Stabia",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Castellammare di Stabia"
-  ],
-  "lotti": [],
-  "link_documenti": "https://castellammare.soluzionipa.it/openweb/albo/albo_dettagli.php?id=84328",
-  "link_anac": null,
-  "albo": "https://castellammare.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Istituzione ZTL per viabilita, non attinente a servizi di organizzazione eventi."
-  }
- },
- {
   "id": "albo-7f37b1a5bbbcc6ae",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -2634,24 +3968,58 @@
   }
  },
  {
-  "id": "albo-4a736a4f9345458f",
+  "id": "albo-fc9c4d9def230dfc",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "INIZIATIVA \"NATALE SOLIDALE A CALVIZZANO – VOUCHER SOCIALI 2026\". APPROVAZIONE DELLE RISULTANZE ISTRUTTORIE, COSTITUZIONE DELLA SHORT LIST DEGLI ESERCIZI COMMERCIALI ABILITATI ALL'ACCETTAZIONE DEI BUONI SPESA E APPROVAZIONE DELLO SCHEMA DI CONVENZIONE (DETERMINA/2026/838/22-12-2026)( I SETTORE- AFFARI GENERALI - SERVIZI ALLA PERSONA - 352) [DETERMINE]",
+  "titolo": "DETERMINAZIONE N.563 DEL 22.12.2026 AD OGGETTO: CARTELLONE DEGLI EVENTI NATALIZI “CASAMARCIANO IN FESTA” – NATALE 2026/EPIFANIA 2027 – AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, DELLA FORNITURA DI VALIGETTE NATALIZIE IN FAVORE DELLA SOCIETÀ MARIGAL S.R.L. –DETERMINAZIONE A CONTRARRE E IMPEGNO DI SPESA.CIG: BE6F32472DCUP: F29I26001810003 [Determinazioni]",
   "descrizione": "",
-  "ente": "Comune di Calvizzano",
+  "ente": "Comune di Casamarciano",
   "pubblicato": "2026-12-22",
   "scadenza": "2027-01-06",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Calvizzano"
+   "Casamarciano"
   ],
   "lotti": [],
-  "link_documenti": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
   "link_anac": null,
-  "albo": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 15,
+   "opportunita": false,
+   "motivo": "Fornitura di valigette natalizie, bene non riconducibile a servizi di evento; affidamento concluso."
+  }
+ },
+ {
+  "id": "albo-3540d8307c499784",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 828 Mittente SETTORE AMMINISTRATIVO Tipo ORDINANZA Oggetto DISCIPLINA TEMPORANEA DELLA CIRCOLAZIONE STRADALE E CHIUSURA AL TRAFFICO VEICOLARE DAL 22.12.2026 AL 06.01.2027 (NELLE DATE DEL PROGRAMMA) PER LA MANIFESTAZIONE \"MAGIE DI NATALE AL BORGO SAN GIORGIO\" - PIAZZA SAN GIORGIO E VIE LIMITROFE. Numero atto 37 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 0 Numero pubblicazione 828 Mittente SETTORE AMMINISTRATIVO Tipo Ordinanza Oggetto DISCIPLINA TEMPORANEA DELLA CIRCOLAZIONE STRADALE E CHIUSURA AL TRAFFICO VEICOLARE DAL 22.12.2026 AL ",
+  "descrizione": "",
+  "ente": "Comune di Dragoni",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Dragoni"
+  ],
+  "lotti": [],
+  "link_documenti": "https://dragoni.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=5968",
+  "link_anac": null,
+  "albo": "https://dragoni.halleyweb.it/mc/mc_p_ricerca.php",
   "regione": "Campania",
   "segnali": [
    "\\bnatal"
@@ -2661,43 +4029,9 @@
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 0,
+   "punteggio": 5,
    "opportunita": false,
-   "motivo": "Buoni spesa sociali con convenzione commerciale, nessuna attivita di organizzazione eventi."
-  }
- },
- {
-  "id": "albo-741f4bccb234290f",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 618 Mittente SERVIZIO AFFARI GENERALI - SEDE Tipo DETERMINAZIONI Oggetto Manifestazioni natalizie. Impegno di spesa per conferimento incarico cena di convivialità con nonni e anziani - anno 2026 - CIG BE74ECDB1A Numero atto 101 Data atto 22/12/2026 Data inizio 23/12/2026 Data fine 07/01/2027 Documento Allegati 1 Numero pubblicazione 618 Mittente SERVIZIO AFFARI GENERALI - SEDE Tipo Determinazioni Oggetto Manifestazioni natalizie. Impegno di spesa per conferimento incarico cena di convivialità con nonni e anziani - anno 2026 - CIG BE74ECDB1A Numero atto 101 Data atto 22/12/",
-  "descrizione": "",
-  "ente": "Comune di Corleto Monforte",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Corleto Monforte"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.corletomonforte.sa.it/mc/mc_p_dettaglio.php?id_pubbl=8209",
-  "link_anac": null,
-  "albo": "https://www.comune.corletomonforte.sa.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Incarico per cena di convivialità, sembra solo servizio pasti senza organizzazione evento."
+   "motivo": "Ordinanza di chiusura al traffico per manifestazione natalizia, nessun affidamento di servizi."
   }
  },
  {
@@ -2801,24 +4135,58 @@
   }
  },
  {
-  "id": "albo-3540d8307c499784",
+  "id": "albo-741f4bccb234290f",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 828 Mittente SETTORE AMMINISTRATIVO Tipo ORDINANZA Oggetto DISCIPLINA TEMPORANEA DELLA CIRCOLAZIONE STRADALE E CHIUSURA AL TRAFFICO VEICOLARE DAL 22.12.2026 AL 06.01.2027 (NELLE DATE DEL PROGRAMMA) PER LA MANIFESTAZIONE \"MAGIE DI NATALE AL BORGO SAN GIORGIO\" - PIAZZA SAN GIORGIO E VIE LIMITROFE. Numero atto 37 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 0 Numero pubblicazione 828 Mittente SETTORE AMMINISTRATIVO Tipo Ordinanza Oggetto DISCIPLINA TEMPORANEA DELLA CIRCOLAZIONE STRADALE E CHIUSURA AL TRAFFICO VEICOLARE DAL 22.12.2026 AL ",
+  "titolo": "Numero pubblicazione 618 Mittente SERVIZIO AFFARI GENERALI - SEDE Tipo DETERMINAZIONI Oggetto Manifestazioni natalizie. Impegno di spesa per conferimento incarico cena di convivialità con nonni e anziani - anno 2026 - CIG BE74ECDB1A Numero atto 101 Data atto 22/12/2026 Data inizio 23/12/2026 Data fine 07/01/2027 Documento Allegati 1 Numero pubblicazione 618 Mittente SERVIZIO AFFARI GENERALI - SEDE Tipo Determinazioni Oggetto Manifestazioni natalizie. Impegno di spesa per conferimento incarico cena di convivialità con nonni e anziani - anno 2026 - CIG BE74ECDB1A Numero atto 101 Data atto 22/12/",
   "descrizione": "",
-  "ente": "Comune di Dragoni",
+  "ente": "Comune di Corleto Monforte",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Corleto Monforte"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.corletomonforte.sa.it/mc/mc_p_dettaglio.php?id_pubbl=8209",
+  "link_anac": null,
+  "albo": "https://www.comune.corletomonforte.sa.it/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Incarico per cena di convivialità, sembra solo servizio pasti senza organizzazione evento."
+  }
+ },
+ {
+  "id": "albo-4a736a4f9345458f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "INIZIATIVA \"NATALE SOLIDALE A CALVIZZANO – VOUCHER SOCIALI 2026\". APPROVAZIONE DELLE RISULTANZE ISTRUTTORIE, COSTITUZIONE DELLA SHORT LIST DEGLI ESERCIZI COMMERCIALI ABILITATI ALL'ACCETTAZIONE DEI BUONI SPESA E APPROVAZIONE DELLO SCHEMA DI CONVENZIONE (DETERMINA/2026/838/22-12-2026)( I SETTORE- AFFARI GENERALI - SERVIZI ALLA PERSONA - 352) [DETERMINE]",
+  "descrizione": "",
+  "ente": "Comune di Calvizzano",
   "pubblicato": "2026-12-22",
   "scadenza": "2027-01-06",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Dragoni"
+   "Calvizzano"
   ],
   "lotti": [],
-  "link_documenti": "https://dragoni.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=5968",
+  "link_documenti": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
   "link_anac": null,
-  "albo": "https://dragoni.halleyweb.it/mc/mc_p_ricerca.php",
+  "albo": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
   "regione": "Campania",
   "segnali": [
    "\\bnatal"
@@ -2828,9 +4196,9 @@
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 5,
+   "punteggio": 0,
    "opportunita": false,
-   "motivo": "Ordinanza di chiusura al traffico per manifestazione natalizia, nessun affidamento di servizi."
+   "motivo": "Buoni spesa sociali con convenzione commerciale, nessuna attivita di organizzazione eventi."
   }
  },
  {
@@ -2864,73 +4232,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Ordinanza di chiusura anticipata degli uffici, nessuna attinenza al profilo."
-  }
- },
- {
-  "id": "albo-fc9c4d9def230dfc",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DETERMINAZIONE N.563 DEL 22.12.2026 AD OGGETTO: CARTELLONE DEGLI EVENTI NATALIZI “CASAMARCIANO IN FESTA” – NATALE 2026/EPIFANIA 2027 – AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, DELLA FORNITURA DI VALIGETTE NATALIZIE IN FAVORE DELLA SOCIETÀ MARIGAL S.R.L. –DETERMINAZIONE A CONTRARRE E IMPEGNO DI SPESA.CIG: BE6F32472DCUP: F29I26001810003 [Determinazioni]",
-  "descrizione": "",
-  "ente": "Comune di Casamarciano",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casamarciano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Fornitura di valigette natalizie, bene non riconducibile a servizi di evento; affidamento concluso."
-  }
- },
- {
-  "id": "albo-3ff3fcfef0a3e7e1",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 734 Mittente Area Amministrativa Tipo DETERMINAZIONI Oggetto Impegno di spesa per il servizio Sicurezza Sanitaria in occasione delle feste natalizie 2026- CIG n. BE70013381 Numero atto 139 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 2 Numero pubblicazione 734 Mittente Area Amministrativa Tipo Determinazioni Oggetto Impegno di spesa per il servizio Sicurezza Sanitaria in occasione delle feste natalizie 2026- CIG n. BE70013381 Numero atto 139 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Greci",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Greci"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.halleyweb.com/c064037/mc/mc_p_dettaglio.php?id_pubbl=2134",
-  "link_anac": null,
-  "albo": "http://www.halleyweb.com/c064037/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Impegno di spesa per servizio di sicurezza sanitaria, non legato a eventi del profilo."
   }
  },
  {
@@ -3068,6 +4369,40 @@
   }
  },
  {
+  "id": "albo-ca03624defa40dbd",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002462 ORDINANZA N. 120 DEL 22.12.2026 - CHIUSURA AL TRAFFICO DI VIA NUOVA CHIUNZI PER MANIFESTAZIONI NATALIZIE. Ordinanze nr.120/2026 del 22/12/2026 22/12/2026 21/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Maiori",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-21",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Maiori"
+  ],
+  "lotti": [],
+  "link_documenti": "https://maiori.soluzionipa.it/openweb/albo/albo_dettagli.php?id=13931",
+  "link_anac": null,
+  "albo": "https://maiori.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Ordinanza di chiusura al traffico per manifestazioni natalizie, nessun affidamento di servizi."
+  }
+ },
+ {
   "id": "albo-22ab2e6dd504b7eb",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3170,40 +4505,6 @@
   }
  },
  {
-  "id": "albo-ca03624defa40dbd",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002462 ORDINANZA N. 120 DEL 22.12.2026 - CHIUSURA AL TRAFFICO DI VIA NUOVA CHIUNZI PER MANIFESTAZIONI NATALIZIE. Ordinanze nr.120/2026 del 22/12/2026 22/12/2026 21/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Maiori",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-21",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Maiori"
-  ],
-  "lotti": [],
-  "link_documenti": "https://maiori.soluzionipa.it/openweb/albo/albo_dettagli.php?id=13931",
-  "link_anac": null,
-  "albo": "https://maiori.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di chiusura al traffico per manifestazioni natalizie, nessun affidamento di servizi."
-  }
- },
- {
   "id": "albo-f2c5100df7b045e7",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3234,39 +4535,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Autorizzazione lavoro straordinario personale cimiteriale, non attinente."
-  }
- },
- {
-  "id": "albo-da4c8f472f996a40",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/2094 2026/102 ATTI AMMINISTRATIVI / ORDINANZE DISCIPLINA DEGLI ORARI DI APERTURA DEL CIVICO CIMITERO IN OCCASIONE DELLE FESTIVITA’ NATALIZIE 22/12/2026 06/01/2027 1",
-  "descrizione": "",
-  "ente": "Comune di San Cipriano D' Aversa",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Cipriano D' Aversa"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sanciprianodaversa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3271523?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://sanciprianodaversa.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/8488",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza sugli orari del cimitero, non attinente al profilo."
   }
  },
  {
@@ -3334,72 +4602,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Ordinanza sull'orario del cimitero comunale, attività anagrafica"
-  }
- },
- {
-  "id": "albo-d1e46706640fa457",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0006817 “Cartellone degli Eventi Metropolitani 2026-2027”. Affidamento diretto ai sensi dell’art. 50 co.1, lett. b) del D. Lgs. 36/2023 per il servizio di organizzazione e realizzazione di laboratori creativi di fotografia e incontri a tema nell’ambito del Progetto “Insieme…”. Determinazione nr.2609 del 22/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Pozzuoli",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pozzuoli"
-  ],
-  "lotti": [],
-  "link_documenti": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=61658",
-  "link_anac": null,
-  "albo": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Laboratori creativi di fotografia e incontri tematici, attività assimilabili a formazione."
-  }
- },
- {
-  "id": "albo-08377226548c5da6",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0006806 Modifica degli orari dei parcheggi a sosta libera istituiti nell’ambito delle aree scoperte di pertinenza del Molo Caligoliano e del SMS G.B. Pergolesi, in occasione delle festività natalizie 2026-2027. Ordinanza Sindacale nr.1483 del 22/12/2026 22/12/2026 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Pozzuoli",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pozzuoli"
-  ],
-  "lotti": [],
-  "link_documenti": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=61647",
-  "link_anac": null,
-  "albo": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza sulla modifica degli orari dei parcheggi"
   }
  },
  {
@@ -3536,40 +4738,6 @@
   }
  },
  {
-  "id": "albo-9b1d49960cd636ca",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0000050 DISPOSIZIONI TEMPORANEE IN MATERIA DI TUTELA DELLA QUIETE PUBBLICA, DELLA SICUREZZA URBANA, DELLA SALUTE, DELL'AMBIENTE E DEL PATRIMONIO DIVIETO DI VENDITA PER ASPORTO E SOMMINISTRAZIONE DI BEVANDE IN CONTENITORI DI VETRO E METALLO DIVIETO DI VENDITA E UTILIZZO DI FUOCHI DARTIFICIO FESTIVITÀ NATALIZIE 2026/2027 ORDINANZA nr.13 del 22/12/2026 22/12/2026 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Saviano",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Saviano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_dettagli.php?id=50",
-  "link_anac": null,
-  "albo": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "\\bfuochi\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza su divieti di vendita e fuochi d'artificio"
-  }
- },
- {
   "id": "albo-4313b904166fed26",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3635,6 +4803,40 @@
    "punteggio": 15,
    "opportunita": false,
    "motivo": "Ordinanza di viabilita e divieto di sosta, nessun affidamento di servizi"
+  }
+ },
+ {
+  "id": "albo-9b1d49960cd636ca",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0000050 DISPOSIZIONI TEMPORANEE IN MATERIA DI TUTELA DELLA QUIETE PUBBLICA, DELLA SICUREZZA URBANA, DELLA SALUTE, DELL'AMBIENTE E DEL PATRIMONIO DIVIETO DI VENDITA PER ASPORTO E SOMMINISTRAZIONE DI BEVANDE IN CONTENITORI DI VETRO E METALLO DIVIETO DI VENDITA E UTILIZZO DI FUOCHI DARTIFICIO FESTIVITÀ NATALIZIE 2026/2027 ORDINANZA nr.13 del 22/12/2026 22/12/2026 06/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Saviano",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Saviano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_dettagli.php?id=50",
+  "link_anac": null,
+  "albo": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal",
+   "\\bfuochi\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza su divieti di vendita e fuochi d'artificio"
   }
  },
  {
@@ -3704,28 +4906,126 @@
   }
  },
  {
-  "id": "albo-05eecdee512bb9bb",
+  "id": "albo-b537de0994f9458d",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0023235 Ordinanza sindacale n. 1466 /2026:: divieti in occasione dei tradizionali festeggiamenti per la “Vigilia di Natale\" e la “Vigilia di Capodanno” del 24 dicembre 2026 e del 31 dicembre 2026. Ordinanza del Sindaco nr.1466 del 22/12/2026 22/12/2026 06/01/2027",
+  "titolo": "Notizie 22-12-2026 ORARIO DI APERTURA DEL CIMITERO COMUNALE \u0013 FESTIVITÃ NATALIZIE AVVISO ALLA CITTADINANZA Tutte le novita",
   "descrizione": "",
-  "ente": "Comune di Napoli",
+  "ente": "Comune di San Marzano sul Sarno",
   "pubblicato": "2026-12-22",
-  "scadenza": "2026-12-31",
+  "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Napoli"
+   "San Marzano sul Sarno"
   ],
   "lotti": [],
-  "link_documenti": "https://napoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=59599",
+  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/",
   "link_anac": null,
-  "albo": "https://napoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://comune.sanmarzanosulsarno.sa.it/",
   "regione": "Campania",
   "segnali": [
-   "\\bnatal",
-   "capodanno"
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Avviso sugli orari del cimitero comunale, nessuna attivita di servizio."
+  }
+ },
+ {
+  "id": "albo-b384e0f07d61dab7",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Notizia 22-12-2026 ORARIO DI APERTURA DEL CIMITERO COMUNALE \u0013 FESTIVITÃ NATALIZIE AVVISO ALLA CITTADINANZA",
+  "descrizione": "",
+  "ente": "Comune di San Marzano sul Sarno",
+  "pubblicato": "2026-12-22",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Marzano sul Sarno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/",
+  "link_anac": null,
+  "albo": "https://comune.sanmarzanosulsarno.sa.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Avviso sugli orari del cimitero comunale, nessun affidamento"
+  }
+ },
+ {
+  "id": "albo-d1e46706640fa457",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0006817 “Cartellone degli Eventi Metropolitani 2026-2027”. Affidamento diretto ai sensi dell’art. 50 co.1, lett. b) del D. Lgs. 36/2023 per il servizio di organizzazione e realizzazione di laboratori creativi di fotografia e incontri a tema nell’ambito del Progetto “Insieme…”. Determinazione nr.2609 del 22/12/2026 23/12/2026 07/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pozzuoli",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pozzuoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=61658",
+  "link_anac": null,
+  "albo": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Laboratori creativi di fotografia e incontri tematici, attività assimilabili a formazione."
+  }
+ },
+ {
+  "id": "albo-08377226548c5da6",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0006806 Modifica degli orari dei parcheggi a sosta libera istituiti nell’ambito delle aree scoperte di pertinenza del Molo Caligoliano e del SMS G.B. Pergolesi, in occasione delle festività natalizie 2026-2027. Ordinanza Sindacale nr.1483 del 22/12/2026 22/12/2026 06/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pozzuoli",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pozzuoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=61647",
+  "link_anac": null,
+  "albo": "https://pozzuoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
   ],
   "esclusioni": [],
   "aperto": true,
@@ -3734,7 +5034,7 @@
    "categoria": "nessuna",
    "punteggio": 5,
    "opportunita": false,
-   "motivo": "Ordinanza di divieti e ordine pubblico, non affidamento di servizi."
+   "motivo": "Ordinanza sulla modifica degli orari dei parcheggi"
   }
  },
  {
@@ -3806,39 +5106,6 @@
   }
  },
  {
-  "id": "albo-b384e0f07d61dab7",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Notizia 22-12-2026 ORARIO DI APERTURA DEL CIMITERO COMUNALE \u0013 FESTIVITÃ NATALIZIE AVVISO ALLA CITTADINANZA",
-  "descrizione": "",
-  "ente": "Comune di San Marzano sul Sarno",
-  "pubblicato": "2026-12-22",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Marzano sul Sarno"
-  ],
-  "lotti": [],
-  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/",
-  "link_anac": null,
-  "albo": "https://comune.sanmarzanosulsarno.sa.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Avviso sugli orari del cimitero comunale, nessun affidamento"
-  }
- },
- {
   "id": "albo-3125ea54f6c9df79",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3854,7 +5121,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5897607?p_auth=mZeYJ61t&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5897607?p_auth=gOO15Sxf&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -3869,6 +5136,39 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Ordinanza di viabilita per mercatini natalizi, nessun affidamento di servizi"
+  }
+ },
+ {
+  "id": "albo-c07032b01214f5cf",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 1627 Mittente SINDACO Tipo ORDINANZA Oggetto Sospensione temporanea dei lavori e dei cantieri stradali su strade comunali, provinciali, statali e private ad uso pubblico ricadenti nel tenimento comunale in occasione delle festività natalizie. Numero atto 21 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 0 Numero pubblicazione 1627 Mittente SINDACO Tipo Ordinanza Oggetto Sospensione temporanea dei lavori e dei cantieri stradali su strade comunali, provinciali, statali e private ad uso pubblico ricadenti nel tenimento comunale in occasion",
+  "descrizione": "",
+  "ente": "Comune di Vairano Patenora",
+  "pubblicato": "2026-12-22",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Vairano Patenora"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.vairano-patenora.ce.it/mc/mc_p_dettaglio.php?id_pubbl=20524",
+  "link_anac": null,
+  "albo": "https://www.comune.vairano-patenora.ce.it/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Ordinanza di sospensione dei cantieri stradali"
   }
  },
  {
@@ -3968,39 +5268,6 @@
    "punteggio": 30,
    "opportunita": false,
    "motivo": "Noleggio sala per premiazione, locazione spazi senza organizzazione dell'evento"
-  }
- },
- {
-  "id": "albo-c07032b01214f5cf",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 1627 Mittente SINDACO Tipo ORDINANZA Oggetto Sospensione temporanea dei lavori e dei cantieri stradali su strade comunali, provinciali, statali e private ad uso pubblico ricadenti nel tenimento comunale in occasione delle festività natalizie. Numero atto 21 Data atto 22/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 0 Numero pubblicazione 1627 Mittente SINDACO Tipo Ordinanza Oggetto Sospensione temporanea dei lavori e dei cantieri stradali su strade comunali, provinciali, statali e private ad uso pubblico ricadenti nel tenimento comunale in occasion",
-  "descrizione": "",
-  "ente": "Comune di Vairano Patenora",
-  "pubblicato": "2026-12-22",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Vairano Patenora"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.vairano-patenora.ce.it/mc/mc_p_dettaglio.php?id_pubbl=20524",
-  "link_anac": null,
-  "albo": "https://www.comune.vairano-patenora.ce.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza di sospensione dei cantieri stradali"
   }
  },
  {
@@ -4162,6 +5429,106 @@
   }
  },
  {
+  "id": "albo-b14521dcfef9b270",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36133 21/12/2026 2040 2801 DETERMINA N.2040 DEL 21/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE671FD2BB - CUP F69I26001580005 - PROGETTO ANACAPRI SOUND CHECK V EDIZIONE - VOCE A - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, ALLA DITTA SUPERCAPRI SRL PER FORNITURA GENERI ALIMENTARI IN OCCASIONE DELL’EVENTO ANACAPRI MUSIC FESTIVAL VI EDIZIONE DETERMINE UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-21",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Fornitura di generi alimentari per evento, servizio solo catering non pertinente"
+  }
+ },
+ {
+  "id": "albo-bbca4159e90044b0",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36132 21/12/2026 271 2800 Delibera: Giunta Comunale N.271 DEL 21/12/2026: CAPRI FILM FESTIVAL 2026 - 31 EDIZIONE CAPRI HOLLYWOOD CONCESSIONE PATROCINIO MORALE E INDIRIZZI AL RESPONSABILE DEL SETTORE AMMINISTRAZIONE DELIBERE DI GIUNTA UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-21",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Patrocinio morale e indirizzi per film festival, nessun affidamento di servizi."
+  }
+ },
+ {
+  "id": "albo-bd1d4dfc630ed5e8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "36123 21/12/2026 66 2791 Delibera: Consiglio Comunale N.66 DEL 21/12/2026: APPROVAZIONE NUOVO REGOLAMENTO SUI PROCEDIMENTI AMMINISTRATIVI E MODALITA' DI SVOLGIMENTO RELATIVI ALLA DIFFUSIONE SONORA, SPETTACOLO NON DANZANTE E TRATTENIMENTO MUSICALE, ETC. AI SENSI DEL T.U.L.P.S. DELIBERE DI CONSIGLIO UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Anacapri",
+  "pubblicato": "2026-12-21",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Anacapri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "link_anac": null,
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 5,
+   "opportunita": false,
+   "motivo": "Regolamento comunale su diffusione sonora e procedimenti, non un affidamento."
+  }
+ },
+ {
   "id": "albo-4b77cf1416e19021",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4292,106 +5659,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Fornitura di panettoni per scuole, nessuna attinenza al profilo."
-  }
- },
- {
-  "id": "albo-b14521dcfef9b270",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "36133 21/12/2026 2040 2801 DETERMINA N.2040 DEL 21/12/2026 - SETTORE 1: AMMINISTRAZIONE: CIG BE671FD2BB - CUP F69I26001580005 - PROGETTO ANACAPRI SOUND CHECK V EDIZIONE - VOCE A - DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023, ALLA DITTA SUPERCAPRI SRL PER FORNITURA GENERI ALIMENTARI IN OCCASIONE DELL’EVENTO ANACAPRI MUSIC FESTIVAL VI EDIZIONE DETERMINE UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Anacapri",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Anacapri"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Fornitura di generi alimentari per evento, servizio solo catering non pertinente"
-  }
- },
- {
-  "id": "albo-bbca4159e90044b0",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "36132 21/12/2026 271 2800 Delibera: Giunta Comunale N.271 DEL 21/12/2026: CAPRI FILM FESTIVAL 2026 - 31 EDIZIONE CAPRI HOLLYWOOD CONCESSIONE PATROCINIO MORALE E INDIRIZZI AL RESPONSABILE DEL SETTORE AMMINISTRAZIONE DELIBERE DI GIUNTA UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Anacapri",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Anacapri"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Patrocinio morale e indirizzi per film festival, nessun affidamento di servizi."
-  }
- },
- {
-  "id": "albo-bd1d4dfc630ed5e8",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "36123 21/12/2026 66 2791 Delibera: Consiglio Comunale N.66 DEL 21/12/2026: APPROVAZIONE NUOVO REGOLAMENTO SUI PROCEDIMENTI AMMINISTRATIVI E MODALITA' DI SVOLGIMENTO RELATIVI ALLA DIFFUSIONE SONORA, SPETTACOLO NON DANZANTE E TRATTENIMENTO MUSICALE, ETC. AI SENSI DEL T.U.L.P.S. DELIBERE DI CONSIGLIO UFFICIO SEGRETERIA 21/12/2026 05/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Anacapri",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Anacapri"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Regolamento comunale su diffusione sonora e procedimenti, non un affidamento."
   }
  },
  {
@@ -4660,6 +5927,39 @@
   }
  },
  {
+  "id": "albo-5c1c3ae9a5109ad0",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/1077 ATTI AMMINISTRATIVI / DETERMINE impegno di spesa polizze assicurative mediante affidamento del servizio di brokeraggio assicurativo ai sensi dell'art. 50 c. 1 lett. b) del D.lgs.vo n. 36/2023 - CIG n. BC6828CC46 – polizza RCT eventi cartellone- progetto “CISTERNA E’ ” - importo € 1.521,50. 21/12/2026 05/01/2027 2",
+  "descrizione": "",
+  "ente": "Comune di Castello di Cisterna",
+  "pubblicato": "2026-12-21",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Castello di Cisterna"
+  ],
+  "lotti": [],
+  "link_documenti": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4568123?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/8190",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Brokeraggio assicurativo con polizza RCT, servizio amministrativo non riconducibile agli eventi."
+  }
+ },
+ {
   "id": "albo-04e268d3e3dacc81",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -4723,39 +6023,6 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Contributo ad associazione di volontariato per supporto a sagra, non affidamento di servizi."
-  }
- },
- {
-  "id": "albo-5c1c3ae9a5109ad0",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/1077 ATTI AMMINISTRATIVI / DETERMINE impegno di spesa polizze assicurative mediante affidamento del servizio di brokeraggio assicurativo ai sensi dell'art. 50 c. 1 lett. b) del D.lgs.vo n. 36/2023 - CIG n. BC6828CC46 – polizza RCT eventi cartellone- progetto “CISTERNA E’ ” - importo € 1.521,50. 21/12/2026 05/01/2027 2",
-  "descrizione": "",
-  "ente": "Comune di Castello di Cisterna",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Castello di Cisterna"
-  ],
-  "lotti": [],
-  "link_documenti": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4568123?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://castellodicisterna.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/8190",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Brokeraggio assicurativo con polizza RCT, servizio amministrativo non riconducibile agli eventi."
   }
  },
  {
@@ -4992,36 +6259,37 @@
   }
  },
  {
-  "id": "albo-3fe446b772c293cb",
+  "id": "albo-8a113cbab91fb4e6",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "INIZIATIVA «NATALE SOLIDALE A CALVIZZANO – VOUCHER SOCIALI». CONCESSIONE DI BUONI SPESA A FAVORE DI PERSONE E NUCLEI FAMILIARI IN CONDIZIONI DI DISAGIO ECONOMICO E SOCIALE. APPROVAZIONE DELLE RISULTANZE ISTRUTTORIE, DELLA GRADUATORIA DELLE ISTANZE AMMESSE E DELL'ELENCO DELLE ISTANZE NON AMMESSE. (DETERMINA/2026/835/21-12-2026)( I SETTORE- AFFARI GENERALI - SERVIZI ALLA PERSONA - 351) [DETERMINE]",
+  "titolo": "DETERMINA N. 509 DEL 04.12.2026 AD OGGETTO: SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE E SUCCESSIVOSMONTAGGIO DELLE LUMINARIE NATALIZIE IN VARIE ZONE DEL TERRITORIO COMUNALE INOCCASIONE DELLE FESTIVITÀ NATALIZIE 2026. DETERMINAZIONE A CONTRARRE EAFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023MEDIANTE PIATTAFORMA TELEMATICA TUTTOGARE (CUC AREA NOLANA – ID GARA:2038) E IMPEGNO DI SPESA.CIG: BE2758008A [Determinazioni]",
   "descrizione": "",
-  "ente": "Comune di Calvizzano",
+  "ente": "Comune di Casamarciano",
   "pubblicato": "2026-12-21",
   "scadenza": "2027-01-05",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Calvizzano"
+   "Casamarciano"
   ],
   "lotti": [],
-  "link_documenti": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
   "link_anac": null,
-  "albo": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
   "regione": "Campania",
   "segnali": [
-   "\\bnatal"
+   "\\bnatal",
+   "luminari"
   ],
   "esclusioni": [],
   "aperto": true,
   "ai": {
    "pertinente": false,
    "categoria": "nessuna",
-   "punteggio": 0,
+   "punteggio": 15,
    "opportunita": false,
-   "motivo": "Buoni spesa sociali; nessuna attinenza con eventi del profilo."
+   "motivo": "Solo noleggio, installazione e manutenzione di luminarie natalizie, senza eventi o animazione."
   }
  },
  {
@@ -5191,6 +6459,39 @@
   }
  },
  {
+  "id": "albo-3fe446b772c293cb",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "INIZIATIVA «NATALE SOLIDALE A CALVIZZANO – VOUCHER SOCIALI». CONCESSIONE DI BUONI SPESA A FAVORE DI PERSONE E NUCLEI FAMILIARI IN CONDIZIONI DI DISAGIO ECONOMICO E SOCIALE. APPROVAZIONE DELLE RISULTANZE ISTRUTTORIE, DELLA GRADUATORIA DELLE ISTANZE AMMESSE E DELL'ELENCO DELLE ISTANZE NON AMMESSE. (DETERMINA/2026/835/21-12-2026)( I SETTORE- AFFARI GENERALI - SERVIZI ALLA PERSONA - 351) [DETERMINE]",
+  "descrizione": "",
+  "ente": "Comune di Calvizzano",
+  "pubblicato": "2026-12-21",
+  "scadenza": "2027-01-05",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Calvizzano"
+  ],
+  "lotti": [],
+  "link_documenti": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "link_anac": null,
+  "albo": "http://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200669&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": false,
+   "motivo": "Buoni spesa sociali; nessuna attinenza con eventi del profilo."
+  }
+ },
+ {
   "id": "albo-35bc221c54f6918c",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -5221,40 +6522,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Avviso di chiusura uffici comunali, nessuna attinenza al profilo"
-  }
- },
- {
-  "id": "albo-8a113cbab91fb4e6",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DETERMINA N. 509 DEL 04.12.2026 AD OGGETTO: SERVIZIO DI NOLEGGIO, INSTALLAZIONE, MANUTENZIONE E SUCCESSIVOSMONTAGGIO DELLE LUMINARIE NATALIZIE IN VARIE ZONE DEL TERRITORIO COMUNALE INOCCASIONE DELLE FESTIVITÀ NATALIZIE 2026. DETERMINAZIONE A CONTRARRE EAFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D. LGS. N. 36/2023MEDIANTE PIATTAFORMA TELEMATICA TUTTOGARE (CUC AREA NOLANA – ID GARA:2038) E IMPEGNO DI SPESA.CIG: BE2758008A [Determinazioni]",
-  "descrizione": "",
-  "ente": "Comune di Casamarciano",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casamarciano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n201891&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Solo noleggio, installazione e manutenzione di luminarie natalizie, senza eventi o animazione."
   }
  },
  {
@@ -5457,39 +6724,6 @@
   }
  },
  {
-  "id": "albo-1468c05e70013b99",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "CENTRO DI AGGREGAZIONE GIOVANILE: PROVVEDIMENTI DI LIQUIDAZIONE PER ADDOBBI NATALIZI (DETERMINA/2026/1823/21-12-2026) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Piedimonte Matese",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Piedimonte Matese"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200740a&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Liquidazione di addobbi natalizi per centro giovanile; fornitura non legata a eventi."
-  }
- },
- {
   "id": "albo-3baeb501644d9e50",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -5520,1292 +6754,6 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Ordinanza di viabilità per evento scolastico; nessun affidamento di servizi di evento."
-  }
- },
- {
-  "id": "albo-7393f0b2d433d123",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DECISIONE A CONTRARRE, AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023 E IMPEGNO DI SPESA PER IL SERVIZIO DI NOLEGGIO, INSTALLAZIONE E SMONTAGGIO DI \"LUMINARIE NATALIZIE\" – DITTA \"C.R. LUMINARIE\" DI RICCI LORENZO & C. S.A.S. – CIG: BE6CC2E061. (DETERMINA/2026/814/21-12-2026)(SETTORE TECNICO-URBANISTICA-MANUTENZIONE-PATRIMONIO-CIMITERO-VIGILANZA - 636) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di San Bartolomeo In Galdo",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Bartolomeo In Galdo"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Solo noleggio, installazione e smontaggio di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "albo-ea49996f7eb690a4",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "REGOLAMENTAZIONE TEMPORANEA DELLA CIRCOLAZIONE VEICOLARE IN OCCASIONE DELLE FESTIVITA' NATALIZIE 2026-2027. (ORDINANZA/2026/55/21-12-2026) [ORDINANZA]",
-  "descrizione": "",
-  "ente": "Comune di San Bartolomeo In Galdo",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Bartolomeo In Galdo"
-  ],
-  "lotti": [],
-  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1202500&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilita per festivita; nessun oggetto di gara."
-  }
- },
- {
-  "id": "albo-329d970687b533e6",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Ordinanza Sindacale n. 33/2026. Istituzione temporanea del divieto di sosta e del divieto di transito in Piazza Nazionale e via Chiesa in occasione dello spettacolo natalizio denominato 'La Casa di Babbo Natale'. Affisso il 21 Dic 2026 Fino al 10 Gen 2027 Stato: In pubblicazione Numero pubblicazione: 1135 Tipologia: Ordinanze Atto Numero: 33 del 21/12/2026 Emittente: Comune di San Salvatore Telesino Organo/responsabile: Sindaco Mostra dettagli pubblicazione",
-  "descrizione": "",
-  "ente": "Comune di San Salvatore Telesino",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-10",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Salvatore Telesino"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo/8485",
-  "link_anac": null,
-  "albo": "https://sansalvatoretelesino.portaleservizipa.it/ente/albo",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Ordinanza di divieti di sosta per spettacolo; nessun affidamento a operatori."
-  }
- },
- {
-  "id": "albo-7d73478289639c60",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 1591 Mittente CORPO UFFICIO DI POLIZIA MUNICIPALE Tipo ORDINANZA Oggetto Disciplina temporanea della circolazione stradale in Piazza Giovanni Paolo II/ svolgimento del mercato - vigilia Natale. Numero atto 70 Data atto 21/12/2026 Data inizio 21/12/2026 Data fine 05/01/2027 Documento Allegati 0 Numero pubblicazione 1591 Mittente CORPO UFFICIO DI POLIZIA MUNICIPALE Tipo Ordinanza Oggetto Disciplina temporanea della circolazione stradale in Piazza Giovanni Paolo II/ svolgimento del mercato - vigilia Natale. Numero atto 70 Data atto 21/12/2026 Data inizio 21/12/2026 Data fine ",
-  "descrizione": "",
-  "ente": "Comune di Sant'Agata de'Goti",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sant'Agata de'Goti"
-  ],
-  "lotti": [],
-  "link_documenti": "https://santagatadegoti.halleyweb.it/mc/mc_p_dettaglio.php?id_pubbl=25858",
-  "link_anac": null,
-  "albo": "https://santagatadegoti.halleyweb.it/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza di circolazione per mercato; nessun affidamento a operatori."
-  }
- },
- {
-  "id": "albo-cf26f6eb5f28ff57",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003920 SPETTACOLO TEATRALE E DI BENEFICENZA “NOTRE DAME DE PARIS” - TEATRO GARIBALDI - 28 DICEMBRE 2026 - CONCESSIONE PATROCINIO MORALE ED AUTORIZZAZIONE UTILIZZO LOGO Delibera di Giunta nr.316 del 21/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Santa Maria Capua Vetere",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2026-12-28",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Santa Maria Capua Vetere"
-  ],
-  "lotti": [],
-  "link_documenti": "https://santamaria.soluzionipa.it/openweb/albo/albo_dettagli.php?id=23523",
-  "link_anac": null,
-  "albo": "https://santamaria.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "teatral"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Solo patrocinio e utilizzo logo per spettacolo, nessun affidamento di servizi."
-  }
- },
- {
-  "id": "albo-cf26f6eb5f28ff57",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003920 SPETTACOLO TEATRALE E DI BENEFICENZA “NOTRE DAME DE PARIS” - TEATRO GARIBALDI - 28 DICEMBRE 2026 - CONCESSIONE PATROCINIO MORALE ED AUTORIZZAZIONE UTILIZZO LOGO Delibera di Giunta nr.316 del 21/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Santa Maria Capua Vetere",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2026-12-28",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Santa Maria Capua Vetere"
-  ],
-  "lotti": [],
-  "link_documenti": "https://santamaria.soluzionipa.it/openweb/albo/albo_dettagli.php?id=23523",
-  "link_anac": null,
-  "albo": "https://santamaria.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "teatral"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Solo patrocinio e utilizzo logo per spettacolo, nessun affidamento di servizi."
-  }
- },
- {
-  "id": "albo-9cb713992cec5fff",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/1394 ORDINANZE / ORDINANZA ANTICIPO RIENTRO POMERIDIANO DEGLI UFFICI COMUNALI DEL 24 DICEMBRE 2026 (VIGILIA DI NATALE) E 31 DICEMBRE 2026 (VIGILIA DI CAPODANNO) A MERCOLEDI’ 23 DICEMBRE 2026 E MERCOLEDI’ 30 DICEMBRE 2026. 21/12/2026 05/01/2027 2",
-  "descrizione": "",
-  "ente": "Comune di Scisciano",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Scisciano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://scisciano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3269813?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://scisciano.trasparenza-valutazione-merito.it:443/web/trasparenza/papca-ap/-/papca/igrid/9263",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ordinanza sul rientro anticipato degli uffici comunali; nessuna gara."
-  }
- },
- {
-  "id": "albo-dcae7d5644bc5c5b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Determinazione Dirigenziale | 200121 | Servizio animazione apertura anno scolastico 2026-2027: diritti SIAE - affidamento diretto – Liquidazione fattura n. 1626037844. CIG: BCEEB6C818.",
-  "descrizione": "",
-  "ente": "Comune di Terzigno",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Terzigno"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.terzigno.na.it/sito/albo-pretorio/dettaglio/7369679",
-  "link_anac": null,
-  "albo": "https://www.comune.terzigno.na.it/sito/albo-pretorio",
-  "regione": "Campania",
-  "segnali": [
-   "animazion"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Servizio di animazione scolastica con liquidazione diritti SIAE; servizio socio-educativo."
-  }
- },
- {
-  "id": "albo-c23cd57684f49fe7",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Determinazione Dirigenziale | 200121 | Fornitura in nolo e installazione luminarie natalizie in via amati ed ampliamento di quelle esistenti",
-  "descrizione": "",
-  "ente": "Comune di Terzigno",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Terzigno"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.terzigno.na.it/sito/albo-pretorio/dettaglio/7365050",
-  "link_anac": null,
-  "albo": "https://www.comune.terzigno.na.it/sito/albo-pretorio",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Sola fornitura in nolo e installazione di luminarie natalizie, senza eventi."
-  }
- },
- {
-  "id": "albo-675f6dbfcad63cbf",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0004682 ORDINANZA N. 378-2026 - VIA PAPA GIOVANNI XXIII - SVOLGIMENTO EVENTO DI INTRATTENIMENTO PRESSO PUBBLICO ESERCIZIO ORDINANZA DIRIGENZIALE nr.378 del 21/12/2026 22/12/2026 21/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Nocera Inferiore",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-21",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Nocera Inferiore"
-  ],
-  "lotti": [],
-  "link_documenti": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_dettagli.php?id=32189",
-  "link_anac": null,
-  "albo": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "intratteniment"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Ordinanza autorizzativa per intrattenimento in locale; nessuna gara."
-  }
- },
- {
-  "id": "albo-e91511a83362f7e2",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0004680 ORDINANZA N. 376-2026 - VIA CANALE - SVOLGIMENTO EVENTO DI INTRATTENIMENTO PRESSO PUBBLICO ESERCIZIO ORDINANZA DIRIGENZIALE nr.376 del 21/12/2026 22/12/2026 21/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Nocera Inferiore",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-21",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Nocera Inferiore"
-  ],
-  "lotti": [],
-  "link_documenti": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_dettagli.php?id=32187",
-  "link_anac": null,
-  "albo": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "intratteniment"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Ordinanza autorizzativa per intrattenimento in locale; nessuna gara."
-  }
- },
- {
-  "id": "albo-12084143c5c40061",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0004679 ORDINANZA N. 375-2026 - VIA ISAIA ROSSI - SVOLGIMENTO EVENTO DI INTRATTENIMENTO PRESSO PUBBLICO ESERCIZIO ORDINANZA DIRIGENZIALE nr.375 del 21/12/2026 22/12/2026 21/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Nocera Inferiore",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-21",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Nocera Inferiore"
-  ],
-  "lotti": [],
-  "link_documenti": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_dettagli.php?id=32186",
-  "link_anac": null,
-  "albo": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "intratteniment"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Ordinanza autorizzativa per intrattenimento in locale; nessuna gara."
-  }
- },
- {
-  "id": "albo-b575866ee89fbb85",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003067 Commercio su aree pubbliche in forma itinerante per il periodo natalizio. Deliberazioni di Giunta nr.130 del 21/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170047",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Disciplina del commercio su aree pubbliche, non attinente agli eventi."
-  }
- },
- {
-  "id": "albo-b575866ee89fbb85",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003067 Commercio su aree pubbliche in forma itinerante per il periodo natalizio. Deliberazioni di Giunta nr.130 del 21/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170047",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Disciplina del commercio su aree pubbliche, non attinente agli eventi."
-  }
- },
- {
-  "id": "albo-1b81cea4bf6bc449",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003044 Approvazione dell’Avviso Pubblico e del relativo Modello di Domanda per l’assegnazione temporanea di n. 27 postazioni di sosta destinate all’esercizio del commercio su aree pubbliche in forma itinerante – “Mercatino Natalizio” – giornate del 29 dicembre 2026 e del 5 gennaio 2027 lungo Via Califano. Esecuzione della Deliberazione di Giunta Comunale n. 130 del 21.12.2026. Determinazioni nr.1568 del 22/12/2026 22/12/2026 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170024",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": true,
-   "motivo": "Avviso per postazioni di commercio ambulante, non attinente agli eventi."
-  }
- },
- {
-  "id": "albo-190f9647ea97feea",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003042 Provvedimenti di modifica temporanea della circolazione stradale in Piazza T. Tasso - svolgimento evento musicale \"Sorrento Soul - a night with Mario Biondi\" per il giorno 22 dicembre 2026 Ordinanze Dirigenziali nr.300 del 21/12/2026 21/12/2026 05/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2026-12-22",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170022",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilita per evento musicale, non affidamento di servizi di evento."
-  }
- },
- {
-  "id": "albo-a84840aea7b6bf4b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 439 Mittente UFFICIO RAGIONERIA Tipo DETERMINAZIONI Oggetto Affidamento diretto alla ditta OFFICINA DEL DOLCE SRLS per la fornitura di panettoni natalizi da destinare ai bambini delle scuole del Comune di Zungoli. Impegno di spesa di  350,00 IVA compresa. CIG: BE6C895856. Numero atto 52 Data atto 21/12/2026 Registro generale 192 Data registro generale 21/12/2026 Data inizio 21/12/2026 Data fine 05/01/2027 Documento Allegati 0 Numero pubblicazione 439 Mittente UFFICIO RAGIONERIA Tipo Determinazioni Oggetto Affidamento diretto alla ditta OFFICINA DEL DOLCE SRLS per la forni",
-  "descrizione": "",
-  "ente": "Comune di Zungoli",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Zungoli"
-  ],
-  "lotti": [],
-  "link_documenti": "https://zungoli.halleyweb.it/c064120/mc/mc_p_dettaglio.php?id_pubbl=7158",
-  "link_anac": null,
-  "albo": "https://zungoli.halleyweb.it/c064120/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c064120",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 2,
-   "opportunita": false,
-   "motivo": "Fornitura di panettoni per bambini delle scuole, non legata a eventi."
-  }
- },
- {
-  "id": "albo-7670f932f0d9c2cc",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "PARCHEGGIO \" PALATUCCI \" - DISPOSITIVO TEMPORANEO DI VIABILITÀ - EVENTI NATALIZI (ORD.DIRIG/2026/476/21-12-2026) [ORDINANZE DI VIABILITA']",
-  "descrizione": "",
-  "ente": "Comune di Torre del Greco",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Torre del Greco"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Dispositivo di viabilita per parcheggio, non attivita del profilo."
-  }
- },
- {
-  "id": "albo-844de922cf5dc846",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "LUCI DI NATALE - IMPEGNO DEL CONTRIBUTO CONCESSO ALL'ASSOCIAZIONE CHIAMAMI PER NOME ODV IN ESECUZIONE DELLA DELIBERA DI GIUNTA COMUNALE N. 288 DEL 02.12.2026 (DETERMINA/2026/3980/18-12-2026) [DETERMINAZIONI DIRIGENZIALI]",
-  "descrizione": "",
-  "ente": "Comune di Torre del Greco",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Torre del Greco"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Contributo per luci di Natale, senza eventi, animazione o spettacoli."
-  }
- },
- {
-  "id": "albo-58db7897bc0ae66c",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027 - PROGRAMMA DI PERCORSI TURISTICI DI TIPO CULTURALE, NATURALISTICO ED ENOGASTRONOMICO PER LA PROMOZIONE TURISTICA - ACCORDO PER LA COESIONE DELLA REGIONE CAMPANIA DGR N° 504 DEL 24.09.2024 - FONDO DI ROTAZIONE EX LEGE 183/1987 - AFFIDAMENTO E RELATIVO IMPEGNO DI SPESA IN FAVORE DI NEON PARTENOVA S.R.L. PER LA FORNITURA DI SUPPORTI INFORMATIVI RIMOVIBILI(VOCE A5 CRONOPROGRAMMA DI SPESA) A CORREDO DEI PERCORSI TURISTICI PREVISTI NEL PROGETTO \"LE STAGIONI DELLA CAMPANIA DAL MARE AL VESUVIO\" - CUP J29I26001520005 – CIG BE5E012867 (DETERMINA/2",
-  "descrizione": "",
-  "ente": "Comune di Torre del Greco",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Torre del Greco"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://servizionline.comune.torredelgreco.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00038560&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "promozione turistica"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Fornitura di supporti informativi per percorsi turistici, non attivita di evento."
-  }
- },
- {
-  "id": "albo-56a2a48ad1166d79",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 862 Mittente RESPONSABILE SERVIZIO POLIZIA MUNICIPALE Tipo ORDINANZA Oggetto AUTORIZZAZIONE IN DEROGA AI LIMITI DI EMISSIONE SONORA PREVISTI DAL VIGENTE PIANO DI ZONIZZAZIONE ACUSTICA PER LO SVOLGIMENTO DI EVENTI TEMPORANEI INSERITI NEL PROGRAMMA DELLE INIZIATIVE NATALIZIE 2026, ORGANIZZATE DAL COMUNE DI VENTICANO E DALLE ASS Numero atto Non definito Data atto 21/12/2026 Data inizio 22/12/2026 Data fine 07/01/2027 Documento Allegati 0 Numero pubblicazione 862 Mittente RESPONSABILE SERVIZIO POLIZIA MUNICIPALE Tipo Ordinanza Oggetto AUTORIZZAZIONE IN DEROGA AI LIMITI DI EMIS",
-  "descrizione": "",
-  "ente": "Comune di Venticano",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Venticano"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.halleyweb.com/c064116/mc/mc_p_dettaglio.php?id_pubbl=8902",
-  "link_anac": null,
-  "albo": "http://www.halleyweb.com/c064116/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Ordinanza di deroga acustica, non affidamento di servizi di evento."
-  }
- },
- {
-  "id": "albo-76e96291ba3fc3f8",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 854 Mittente COMUNE DI VENTICANO Tipo DETERMINAZIONI Oggetto Approvazione contabilità finale, Certificato di Regolare Esecuzione e liquidazione spesa in favore della ditta Ambrosino Costruzioni per l'intervento di ripristino di un tratto di condotta fognaria con annesso pozzetto di ispezione sulla strada comunale Ilici, danneggiati a seguito degli eventi atmosferici del 18 e 19 settembre 2026. CIG: BD3EB60848. Numero atto 204 Data atto 21/12/2026 Data inizio 21/12/2026 Data fine 05/01/2027 Documento Allegati 2 Numero pubblicazione 854 Mittente COMUNE DI VENTICANO Tipo Dete",
-  "descrizione": "",
-  "ente": "Comune di Venticano",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2026-09-19",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Venticano"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.halleyweb.com/c064116/mc/mc_p_dettaglio.php?id_pubbl=8894",
-  "link_anac": null,
-  "albo": "http://www.halleyweb.com/c064116/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Ripristino di condotta fognaria, lavori e eventi atmosferici."
-  }
- },
- {
-  "id": "albo-9d36ab4e2e67d100",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Numero pubblicazione 717 Mittente SETTORE AMMINISTRATIVO Tipo DETERMINA Oggetto Affidamento diretto fornitura di n. 350 biglietti augurali per le festività natalizie 2026. Liquidazione di spesa. Numero atto 95 Data atto 21/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027 Documento Allegati 0 Numero pubblicazione 717 Mittente SETTORE AMMINISTRATIVO Tipo Determina Oggetto Affidamento diretto fornitura di n. 350 biglietti augurali per le festività natalizie 2026. Liquidazione di spesa. Numero atto 95 Data atto 21/12/2026 Data inizio 22/12/2026 Data fine 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Solopaca",
-  "pubblicato": "2026-12-21",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Solopaca"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.halleyweb.com/c062073/mc/mc_p_dettaglio.php?id_pubbl=4760",
-  "link_anac": null,
-  "albo": "https://www.halleyweb.com/c062073/mc/mc_p_ricerca.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 2,
-   "opportunita": false,
-   "motivo": "Fornitura di biglietti augurali, non legata a eventi."
-  }
- },
- {
-  "id": "anac-c0bd877f-b24d-405e-9e8a-0e64153ca85c",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "BANDI",
-  "codice_scheda": "P1_16",
-  "titolo": "Avviso pubblico del Ministero dell&#8217;Istruzione e del Merito &#8211; Unit&#224; di Missione del PNRR, prot. n. 22870 del 03/02/2026, per la fornitura di arredi didattici innovativi destinati ai servizi educativi per la fascia di et&#224; 0-6 anni, nell&#8217;ambito del PN &#8220;Scuola e competenze&#8221; 2021-2027.",
-  "descrizione": "Allestimento polo infanzia 0-6 anni P. Emilio Stasi di Spongano e asilo nido comunale sito in Diso al fine di rafforzare e migliorare l’offerta educativa nella fascia di età da zero a sei anni mediante la fornitura di arredi didattici",
-  "ente": "COMUNE DI CURSI",
-  "pubblicato": "2026-12-21T07:00:00.455+00:00",
-  "scadenza": "2026-12-31T07:00:00.000+00:00",
-  "importo": 304515.54000000004,
-  "cig": [
-   "BE5B63E3E3",
-   "BE5B63F4B6"
-  ],
-  "cpv": [
-   "Arredo per scuole d'infanzia"
-  ],
-  "luoghi": [
-   "DISO",
-   "SPONGANO"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BE5B63E3E3",
-    "descrizione": "Fornitura di arredi didattici innovativi per l'allestimento :- Polo infanzia P. Emilio Stasi &#8211; Spongano",
-    "cpv": "Arredo per scuole d'infanzia",
-    "importo": 244660.54,
-    "luogo_istat": "SPONGANO",
-    "luogo_nuts": "Lecce",
-    "termine": "2026-12-31+02:00",
-    "link": "https://cucentroterraidruntino.tuttogare.it/",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   },
-   {
-    "cig": "BE5B63F4B6",
-    "descrizione": "Fornitura di arredi didattici innovativi per l'allestimento degli asili nido:- Asilo nido comunale &#8211; Diso",
-    "cpv": "Arredo per scuole d'infanzia",
-    "importo": 59855.0,
-    "luogo_istat": "DISO",
-    "luogo_nuts": "Lecce",
-    "termine": "2026-12-31+02:00",
-    "link": "https://cucentroterraidruntino.tuttogare.it/gare/dettaglio.php?codice=546",
-    "natura": "Forniture",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://cucentroterraidruntino.tuttogare.it/",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c0bd877f-b24d-405e-9e8a-0e64153ca85c",
-  "regione": "Puglia",
-  "segnali": [
-   "allestiment"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 3,
-   "opportunita": true,
-   "motivo": "Bando per fornitura di arredi didattici per servizi educativi 0-6 anni."
-  }
- },
- {
-  "id": "anac-c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "codice_scheda": "P7_1_3",
-  "titolo": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica",
-  "descrizione": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica",
-  "ente": "COMUNE DI NAPOLI",
-  "pubblicato": "2026-12-21T07:00:00.430+00:00",
-  "scadenza": "2027-01-18T08:00:00.000+00:00",
-  "importo": 400000.0,
-  "cig": [
-   "BE5FD9C8C3"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di eventi"
-  ],
-  "luoghi": [
-   "NAPOLI"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BE5FD9C8C3",
-    "descrizione": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica",
-    "cpv": "Servizi di organizzazione di eventi",
-    "importo": 400000.0,
-    "luogo_istat": "NAPOLI",
-    "luogo_nuts": "Napoli",
-    "termine": "2027-01-18T09:00:00+01:00",
-    "link": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4",
-  "regione": "Campania",
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 35,
-   "opportunita": true,
-   "motivo": "Core formativo di laboratori; spettacolo finale solo accessorio, prevalenza formazione."
-  }
- },
- {
-  "id": "mepa-89bfb83b2a352952",
-  "fonte": "MEPA RdO aperte",
-  "tipologia": "RDO_APERTA_MEPA",
-  "titolo": "Accordo quadro di durata triennale avente ad oggetto i servizi di catering e ristorazione per eventi, sulla base del miglior rapporto qualità/prezzo",
-  "descrizione": "",
-  "ente": "I.N.G.V. - ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA",
-  "pubblicato": "2026-12-21T23:00:00+00:00",
-  "scadenza": "2027-01-12T15:00:00+00:00",
-  "importo": 139000.0,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [],
-  "lotti": [],
-  "categoria_mepa": [
-   "Alimenti, ristorazione e buoni pasto"
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
-  "link_anac": null,
-  "id_mepa": "89bfb83b2a352952",
-  "regione": null,
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": true,
-   "motivo": "Accordo quadro limitato a catering e ristorazione, escluso dal profilo."
-  }
- },
- {
-  "id": "mepa-eb5057bef5af60b9",
-  "fonte": "MEPA RdO aperte",
-  "tipologia": "RDO_APERTA_MEPA",
-  "titolo": "Preventivo per biglietteria aerea VOLO A/R DALLA SARDEGNA PER VIENNA - PERIODO DAL 24 AL 29 GENNAIO 2027-VOLO A/R DALLA SARDEGNA PER FRANCOFORTE - PERIODO DAL 14 AL 19 FEBBRAIO 2027 per n. 10 alunni e n. 2 docenti",
-  "descrizione": "",
-  "ente": "MINISTERO DELL'ISTRUZIONE",
-  "pubblicato": "2026-12-21T23:00:00+00:00",
-  "scadenza": "2027-01-08T10:00:00+00:00",
-  "importo": 0.0,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [],
-  "lotti": [],
-  "categoria_mepa": [
-   "Servizi per il Funzionamento delle P.A."
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
-  "link_anac": null,
-  "id_mepa": "eb5057bef5af60b9",
-  "regione": null,
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": true,
-   "motivo": "RdO per biglietteria aerea per viaggi di istruzione, non attinente agli eventi."
-  }
- },
- {
-  "id": "mepa-18ef71bbeec12845",
-  "fonte": "MEPA RdO aperte",
-  "tipologia": "RDO_APERTA_MEPA",
-  "titolo": "RICHIESTA PREVENTIVO PER RINNOVO POLIZZE RCA VEICOLI SORICAL DISTRETTO 3",
-  "descrizione": "",
-  "ente": "SO.RI.CAL. S.P.A.",
-  "pubblicato": "2026-12-21T23:00:00+00:00",
-  "scadenza": "2026-12-29T11:00:00+00:00",
-  "importo": 7000.0,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [],
-  "lotti": [],
-  "categoria_mepa": [
-   "Servizi per il Funzionamento delle P.A."
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
-  "link_anac": null,
-  "id_mepa": "18ef71bbeec12845",
-  "regione": null,
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": true,
-   "motivo": "Rinnovo polizze assicurative RCA veicoli, nessun legame con eventi."
-  }
- },
- {
-  "id": "mepa-1d7cdd97ef1a8f18",
-  "fonte": "MEPA RdO aperte",
-  "tipologia": "RDO_APERTA_MEPA",
-  "titolo": "Richiesta preventivo Toner",
-  "descrizione": "",
-  "ente": "MINISTERO DELL'ISTRUZIONE",
-  "pubblicato": "2026-12-21T23:00:00+00:00",
-  "scadenza": "2026-12-28T22:59:00+00:00",
-  "importo": 2000.0,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [],
-  "lotti": [],
-  "categoria_mepa": [
-   "Cancelleria, carta e consumabili"
-  ],
-  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
-  "link_anac": null,
-  "id_mepa": "1d7cdd97ef1a8f18",
-  "regione": null,
-  "segnali": [
-   "event"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": true,
-   "motivo": "Fornitura di toner per stampanti, non attinente agli eventi."
-  }
- },
- {
-  "id": "albo-3c96755948c04614",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Ordinanza Dirigenziale | 201602 | Provvedimenti di disciplina della circolazione e sosta in occasione degli eventi di Natale che si terranno nel Comune di Camerota (SA).",
-  "descrizione": "",
-  "ente": "Comune di Camerota",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2027-01-04",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Camerota"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.camerota.sa.it/sito/albo-pretorio/dettaglio/7259415",
-  "link_anac": null,
-  "albo": "https://www.comune.camerota.sa.it/sito/albo-pretorio",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilità per eventi natalizi, non è un affidamento di servizi."
-  }
- },
- {
-  "id": "albo-c44f8363a6339d14",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0000046 Eventi “Natale a Saviano – NATALE 2026” – Cartellone degli Eventi Metropolitani 2026/2027 – Progetto “Cultura e Tradizioni a portata di mano – IV Edizione”. Differimento della manifestazione “Villaggio di Babbo Natale” e disciplina temporanea della circolazione stradale per il giorno 23 dicembre 2026. ORDINANZA nr.272 del 20/12/2026 22/12/2026 06/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Saviano",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2026-12-23",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Saviano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_dettagli.php?id=46",
-  "link_anac": null,
-  "albo": "https://portaletributi.comune.saviano.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Ordinanza di differimento e viabilità, non è un affidamento di servizi."
-  }
- },
- {
-  "id": "albo-4304dc5bed8a3fd5",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/2944 2026/386 ATTI AMMINISTRATIVI / ORDINANZE ORDINANZA N. 386_2026 DEL 20.12.2026 DIVIETO DI SOSTA E CHIUSURA AL TRANSITO MANIFESTAZIONE “NATALE AI CORSI” C/SO GRIBALDI E C/SO UMBERTO I° PER IL GIORNO 23.12.2026 DALLE ORE 13,30 A FINE MANIFESTAZIONE 21/12/2026 05/01/2027 1",
-  "descrizione": "",
-  "ente": "Comune di Sapri",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sapri"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sapri.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3268901?p_p_state=pop_up",
-  "link_anac": null,
-  "albo": "https://sapri.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/499",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 8,
-   "opportunita": false,
-   "motivo": "Ordinanza di divieto di sosta e chiusura al transito, non un affidamento."
-  }
- },
- {
-  "id": "albo-d7f123aa54f5bec2",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003762 Eventi natalizi del 20/12/2026 - \"V^ giornata dello sport\". Disciplina traffico Ordinanza nr.256 del 15/12/2026 15/12/2026 30/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Santa Maria Capua Vetere",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2026-12-30",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Santa Maria Capua Vetere"
-  ],
-  "lotti": [],
-  "link_documenti": "https://santamaria.soluzionipa.it/openweb/albo/albo_dettagli.php?id=23365",
-  "link_anac": null,
-  "albo": "https://santamaria.soluzionipa.it/openweb/albo/albo_pretorio.php?layout=true",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Ordinanza di disciplina del traffico, nessun affidamento di servizi di evento."
-  }
- },
- {
-  "id": "albo-541af85a204f9286",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0004639 ORDINANZA N. 373-2026 - VIA A. BARBARULO, VIA G. GARIBALDI, CORSO V. EMANUELE II, VIA AMATO E VIA ORIGLIA - VIGILIE NOCERINE - FESTIVITÀ NATALIZIE 2026 ORDINANZA DIRIGENZIALE nr.373 del 20/12/2026 20/12/2026 19/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Nocera Inferiore",
-  "pubblicato": "2026-12-20",
-  "scadenza": "2027-01-19",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Nocera Inferiore"
-  ],
-  "lotti": [],
-  "link_documenti": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_dettagli.php?id=32146",
-  "link_anac": null,
-  "albo": "https://nocerainferiore.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di viabilità e vigilanza per festività, non è un affidamento."
-  }
- },
- {
-  "id": "mepa-6127aff44b326ed0",
-  "fonte": "MEPA RdO aperte",
-  "tipologia": "RDO_APERTA_MEPA",
-  "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO ANNUALE, CON OPZIONE DI RINNOVO PER ALTRI 12 MESI, DELLA FORNITURA DI PRESIDI PER FISSAGGI ACCESSI VASCOLARI NEONATALI DESTINATI ALLA U.O.C. TERAPIA INTENSIVA NEONATALE",
-  "descrizione": "",
-  "ente": "AZIENDA OSPEDALIERA OSPEDALI RIUNITI SAN GIOVANNI DI DIO E RUGGI D'ARAGONA SALERNO",
-  "pubblicato": "2026-12-20T23:00:00+00:00",
-  "scadenza": "2027-01-20T09:00:00+00:00",
-  "importo": 185400.0,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [],
-  "lotti": [],
-  "categoria_mepa": [],
-  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
-  "link_anac": null,
-  "id_mepa": "6127aff44b326ed0",
-  "regione": "Campania",
-  "segnali": [
-   "natal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": true,
-   "motivo": "Fornitura di presidi sanitari per terapia intensiva neonatale, non attinente."
-  }
- },
- {
-  "id": "albo-5e6d694749679b41",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "200177 | Determinazione Dirigenziale | Liquidazione fattura ditta LEO PASQUALE per fornitura e installazione delle luminarie natalizie anno 2026",
-  "descrizione": "",
-  "ente": "Comune di San Gregorio Magno",
-  "pubblicato": "2026-12-19",
-  "scadenza": "2027-01-03",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Gregorio Magno"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.sangregoriomagno.sa.it/sito/albo-pretorio/dettaglio/2980027",
-  "link_anac": null,
-  "albo": "https://www.comune.sangregoriomagno.sa.it/sito/albo-pretorio",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "luminari"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 10,
-   "opportunita": false,
-   "motivo": "Liquidazione per sola fornitura e installazione di luminarie natalizie."
-  }
- },
- {
-  "id": "albo-50f25483f4f11c03",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "43002 19/12/2026 137 2221 ORDINANZA DIRIGENZIALE N.137 DEL 19/12/2026 - POLIZIA LOCALE: Cerimonia in occasione dell’anniversario del naufragio della M/N Marina Equa - interventi correttivi alla sosta ed alla viabilità ORDINANZE ATTI Polizia Locale 19/12/2026 03/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sant 'Agnello",
-  "pubblicato": "2026-12-19",
-  "scadenza": "2027-01-03",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sant 'Agnello"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "link_anac": null,
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssantagnello/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "regione": "Campania",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Ordinanza di polizia locale per cerimonia, solo sosta e viabilità."
   }
  }
 ]

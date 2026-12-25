@@ -1,13 +1,13 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1163,
- "albi_con_poche_righe": 68,
- "albi_vuoti_o_errore": 261,
- "righe_del_settore": 4045,
+ "albi_letti_bene": 1203,
+ "albi_con_poche_righe": 66,
+ "albi_vuoti_o_errore": 223,
+ "righe_del_settore": 4060,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 419
+   "letti": 456
   },
   "notizie del sito": {
    "comuni": 257,
@@ -19,15 +19,15 @@
   },
   "hypersicapp.net": {
    "comuni": 85,
-   "letti": 78
-  },
-  "halleyweb.com": {
-   "comuni": 52,
-   "letti": 48
+   "letti": 79
   },
   "urbi.it": {
    "comuni": 52,
    "letti": 50
+  },
+  "halleyweb.com": {
+   "comuni": 52,
+   "letti": 48
   },
   "tinnvision.cloud": {
    "comuni": 49,
@@ -43,7 +43,7 @@
   },
   "halleyegov.it": {
    "comuni": 32,
-   "letti": 1
+   "letti": 2
   },
   "publisys (/sito)": {
    "comuni": 25,
@@ -101,6 +101,10 @@
    "comuni": 2,
    "letti": 2
   },
+  "archive.org": {
+   "comuni": 1,
+   "letti": 1
+  },
   "outlook.com": {
    "comuni": 1,
    "letti": 0
@@ -112,10 +116,6 @@
   "t.me": {
    "comuni": 1,
    "letti": 1
-  },
-  "archive.org": {
-   "comuni": 1,
-   "letti": 0
   },
   "immediaspa.com": {
    "comuni": 1,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 360
+ "secondi": 298
 }

@@ -33,39 +33,6 @@
   }
  },
  {
-  "id": "albo-3841550971649a89",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'ACQUISIZIONE DI PROPOSTE PROGETTUALI FINALIZZATE ALL'ORGANIZZAZIONE E REALIZZAZIONE DEGLI EVENTI DEL PROGRAMMA CASORIA EVENTI METROPOLITANI 2026-2027 \"CASORIA NOW 2027 – LA CITTÀ CHE VIVE\" AI SENSI DELL'ART. 50, COMMA 1, LETTERA B), DEL D.LGS. 36/2023, MEDIANTE MERCATO ELETTRONICO DELLA PUBBLICA AMMINISTRAZIONE (MEPA) (DETERMINA/2026/3578/02-12-2026)(4 - SERVIZI DIRETTI ALLA PERSONA - 695) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casoria",
-  "pubblicato": "2026-12-09",
-  "scadenza": "2026-12-24",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casoria"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 95,
-   "opportunita": true,
-   "motivo": "Manifestazione di interesse su MEPA per organizzazione eventi metropolitani, forte affinita"
-  }
- },
- {
   "id": "albo-493fbb241d0dc35e",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -234,42 +201,6 @@
   }
  },
  {
-  "id": "albo-43bf90ff1de22574",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Avviso 11-11-2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 SPONSORIZZAZIONE EVENTI NATALIZI 2026 - CONCERTO DEL 31 DICEMBRE 2026 - CAPODANNO DI COMUNITA\u0019 - I EDIZIONE",
-  "descrizione": "",
-  "ente": "Comune di Moio della Civitella",
-  "pubblicato": "2026-11-11",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Moio della Civitella"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.moiodellacivitella.sa.it/novita/avvisi/novita_83.html",
-  "link_anac": null,
-  "albo": "https://www.comune.moiodellacivitella.sa.it/EG0/EGSCHTST6.HBL?en=eg192&MESSA=PUBBLICA",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "concert",
-   "\\bnatal",
-   "capodanno"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 55,
-   "opportunita": true,
-   "motivo": "Sponsorizzazione del concerto di Capodanno, avviso aperto a sponsor."
-  }
- },
- {
   "id": "albo-c6f215e66d6f7669",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -383,39 +314,6 @@
    "categoria": "eventi_istituzionali",
    "punteggio": 55,
    "motivo": "Organizzazione di evento sportivo di grande portata, fuori dal core ma attinente."
-  }
- },
- {
-  "id": "albo-01beedb1993248e5",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003060 Realizzazione concerto POP Orchestra Mario Biondi – Avviso Manifestazione d’Interesse finalizzato ad acquisire proposte artistiche per la realizzazione di un concerto pop – IMPEGNO CONTRIBUTO ANAC Determinazioni nr.1584 del 23/12/2026 23/12/2026 07/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170040",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "concert"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 80,
-   "opportunita": true,
-   "motivo": "Avviso di manifestazione d'interesse per proposte artistiche di un concerto pop."
   }
  },
  {
