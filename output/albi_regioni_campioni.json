@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -20,27 +41,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Acerenza",
@@ -82,376 +82,321 @@
   "iframe": []
  },
  {
-  "comune": "Alliste",
+  "comune": "Fiuggi",
   "dominio": "sito del comune",
-  "pagina": "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/albo-pretorio",
-  "albo": "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/albo-pretorio",
-  "testo": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.1a3c9a8ebcc58dac607cdcc47329d03d-gdprlock/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-NB6SWSR'); --> o dal repository locale (src/fonts) --> WebFontConfig = { google: { families: ['Titillium+Web:400,600,700,400italic:latin'] } }; (function() { var wf = document.createElement('script'); wf.src = 'https://ajax.e10f949fcaacdb195442bfb5062d59de-gdprlock/ajax/libs/webfont/1/webfont.js'; wf.type = 'text/javascript'; wf.async = 'true'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(wf, s); })(); Albo pretorio bubble earth fax joomla lock mobile office phone question star-full telegram user Vai al Contenuto Vai alla navigazione del sito Regione Puglia Regione Puglia Comune di Alliste Il portale ufficiale del Comune di Alliste Città della ceramica --> Cerca... --> Menu Home Servizi Atti e pubblicazioni Albo pretorio Avvisi pubblici Delibere Consiglio Comunale Delibere Giunta Comunale Convocazione consiglio comunale Concorsi e mobilità Ordinanza Consultazioni elettorali Determinazioni Regolamenti Avvisi di Aggiudicazione - esiti Notizie Dal Comune Ambito Territoriale Sociale di Gallipoli Coronavirus Sportello ambiente INGOMBRANTI Calendario disinfestazione Tributi Comunali IMU TASI TARI Occupazione Suolo Pubblico Imposta Comunale sulla Pubblicità Addizionale Comunale IRPEF AIRE L'Amministrazione L'Amministrazione Sindaco Giunta Comunale Presidente del Consiglio Comunale Consiglieri con delega Consiglio Comunale Consiglieri di minoranza Commissioni consiliari Uffici e servizi Segretario Generale Organigramma dei settori comunali Uffici e contatti Statuto Comunale Modulistica on line Trasparenza Albo pretorio on line Amministrazione trasparente Vecchio sito Vivere Alliste Scheda della città Visita Alliste Consulta giovani Come raggiungerci Ricettività Eventi Accedi Menu di navigazione Home Servizi Atti e pubblicazioni Albo pretorio Avvisi pubblici Delibere Consiglio Comunale Delibere Giunta Comunale Convocazione consiglio comunale Concorsi e mobilità Ordinanza Consultazioni elettorali Determinazioni Regolamenti Avvisi di Aggiudicazione - esiti Notizie Dal Comune Ambito Territoriale Sociale di Gallipoli Coronavirus Sportello ambiente INGOMBRANTI Calendario disinfestazione Tribu",
+  "pagina": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
+  "albo": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
+  "testo": "Albo Pretorio | Comune di Fiuggi Caricamento... Regione Lazio Lingua attiva: ITA ITA Accedi all'area personale Impostazioni Gestione Menu Utente Area Personale Cambio Email Cambio Password Logout Comune di Fiuggi Seguici su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere il Comune Prenotazioni Comunicazione istituzionale Imposte Tutti gli argomenti... <input type=\"hidden\" name=\"__VIEWSTATE29\" id=\"__VIEWSTA",
   "link": [
    [
-    "http://www.regione.puglia.it/",
-    "Regione Puglia Regione Puglia"
+    "http://www.regione.lazio.it",
+    "Regione Lazio"
    ],
    [
-    "https://www.comunedialliste.le.it/",
+    "https://servizi.comune.fiuggi.fr.it/Account/Profile",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://servizi.comune.fiuggi.fr.it/Account/Profile.aspx",
+    "Area Personale"
+   ],
+   [
+    "https://servizi.comune.fiuggi.fr.it/Content/ChangeEmail.aspx",
+    "Cambio Email"
+   ],
+   [
+    "https://servizi.comune.fiuggi.fr.it/Content/ChangePassword.aspx",
+    "Cambio Password"
+   ],
+   [
+    "https://www.comune.fiuggi.fr.it/home",
+    "Comune di Fiuggi"
+   ],
+   [
+    "https://www.facebook.com/comunedifiuggi",
     ""
    ],
    [
-    "https://www.comunedialliste.le.it/",
-    "Comune di Alliste Il portale ufficiale del Comune di Alliste"
+    "https://www.youtube.com/channel/UCf-zVAbF99cGthjR5-9I_hQ",
+    ""
    ],
    [
-    "https://www.comunedialliste.le.it/",
-    "Home"
+    "https://twitter.com/CFiuggi",
+    ""
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni",
-    "Atti e pubblicazioni"
+    "https://comune.fiuggi.fr.it/amministrazione",
+    "Amministrazione"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/albo-pretorio",
-    "Albo pretorio"
+    "https://comune.fiuggi.fr.it/novita",
+    "Novità"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/avvisi-pubblici",
-    "Avvisi pubblici"
+    "https://comune.fiuggi.fr.it/servizi",
+    "Servizi"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/delibere-consiglio-comunale",
-    "Delibere Consiglio Comunale"
+    "https://comune.fiuggi.fr.it/vivere-il-comune",
+    "Vivere il Comune"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/delibere-giunta-comunale",
-    "Delibere Giunta Comunale"
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2545032",
+    "Prenotazioni"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/convocazione-consiglio-comunale",
-    "Convocazione consiglio comunale"
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458451",
+    "Comunicazione istituzionale"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/concorsi-e-mobilita",
-    "Concorsi e mobilità"
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458465",
+    "Imposte"
    ],
    [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/ordinanza",
-    "Ordinanza"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/consultazioni-elettorali",
-    "Consultazioni elettorali"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/determinazioni",
-    "Determinazioni"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/regolamenti",
-    "Regolamenti"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/avvisi-di-aggiudicazione-esiti",
-    "Avvisi di Aggiudicazione - esiti"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/notizie/dal-comune",
-    "Dal Comune"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/notizie/ambito-territoriale-sociale-di-gallipoli",
-    "Ambito Territoriale Sociale di Gallipoli"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/notizie/coronavirus",
-    "Coronavirus"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/sportello-ambiente",
-    "Sportello ambiente"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/sportello-ambiente/ingombranti",
-    "INGOMBRANTI"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/sportello-ambiente/calendario-disinfestazione",
-    "Calendario disinfestazione"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali",
-    "Tributi Comunali"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/imu",
-    "IMU"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/tasi",
-    "TASI"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/tari",
-    "TARI"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/occupazione-suolo-pubblico",
-    "Occupazione Suolo Pubblico"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/imposta-comunale-sulla-pubblicita",
-    "Imposta Comunale sulla Pubblicità"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/addizionale-comunale-irpef",
-    "Addizionale Comunale IRPEF"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/tributi-comunali/aire",
-    "AIRE"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione",
-    "L'Amministrazione"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/sindaco",
-    "Sindaco"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/giunta-comunale",
-    "Giunta Comunale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/presidente-del-consiglio-comunale",
-    "Presidente del Consiglio Comunale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/consiglieri-con-delega",
-    "Consiglieri con delega"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/consiglio-comunale",
-    "Consiglio Comunale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/consiglieri-di-minoranza",
-    "Consiglieri di minoranza"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/l-amministrazione/commissioni-consiliari",
-    "Commissioni consiliari"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/uffici-e-servizi/segretario-generale",
-    "Segretario Generale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/uffici-e-servizi/organigramma-dei-settori-comunali",
-    "Organigramma dei settori comunali"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/uffici-e-servizi/uffici-e-contatti",
-    "Uffici e contatti"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/uffici-e-servizi/statuto-comunale",
-    "Statuto Comunale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/uffici-e-servizi/modulistica-on-line",
-    "Modulistica on line"
-   ],
-   [
-    "https://trasparenza.parsec326.it/en/widget/web/alliste/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-    "Albo pretorio on line"
-   ],
-   [
-    "https://www.comunedialliste.le.it/l-amministrazione/trasparenza/amministrazione-trasparente",
-    "Amministrazione trasparente"
-   ],
-   [
-    "http://www.comunedialliste.le.it/vecchio-sito/",
-    "Vecchio sito"
-   ],
-   [
-    "https://www.comunedialliste.le.it/vivere-alliste",
-    "Vivere Alliste"
-   ],
-   [
-    "https://www.comunedialliste.le.it/vivere-alliste/scheda-della-citta",
-    "Scheda della città"
-   ],
-   [
-    "https://www.comunedialliste.le.it/vivere-alliste/visita-alliste",
-    "Visita Alliste"
-   ],
-   [
-    "https://www.giovaniallistefelline.it/",
-    "Consulta giovani"
-   ],
-   [
-    "https://visitcutrofiano.it/guida/",
-    "Come raggiungerci"
-   ],
-   [
-    "https://www.comunedialliste.le.it/vivere-alliste/ricettivita",
-    "Ricettività"
-   ],
-   [
-    "https://www.comunedialliste.le.it/vivere-alliste/eventi",
-    "Eventi"
-   ],
-   [
-    "https://www.comunedialliste.le.it/accedi",
-    "Accedi"
-   ],
-   [
-    "https://www.comunedialliste.le.it/",
-    "Home"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni",
-    "Atti e pubblicazioni"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/albo-pretorio",
-    "Albo pretorio"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/avvisi-pubblici",
-    "Avvisi pubblici"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/delibere-consiglio-comunale",
-    "Delibere Consiglio Comunale"
-   ],
-   [
-    "https://www.comunedialliste.le.it/servizi/atti-e-pubblicazioni/delibere-giunta-comunale",
-    "Delibere Giunta Comunale"
+    "https://comune.fiuggi.fr.it/argomenti",
+    "Tutti gli argomenti..."
    ]
   ],
   "script": [
-   "/media/jui/js/html5.js",
-   "/templates/italiapa/build/vendor/modernizr.js",
-   "/templates/italiapa/js/tether.min.js",
-   "/templates/italiapa/js/drop.min.js",
-   "/templates/italiapa/js/tooltip.min.js",
-   "/media/jui/js/jquery.min.js?c2706cfe49c639ea8bc696ad7ab9b703",
-   "/media/jui/js/jquery-noconflict.js?c2706cfe49c639ea8bc696ad7ab9b703",
-   "/media/jui/js/jquery-migrate.min.js?c2706cfe49c639ea8bc696ad7ab9b703",
-   "/media/system/js/caption.js?c2706cfe49c639ea8bc696ad7ab9b703",
-   "/media/jui/js/bootstrap.min.js?c2706cfe49c639ea8bc696ad7ab9b703"
+   "/Scripts/jquery-3.6.0.min.js",
+   "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
+   "/Scripts/main-all.js?v-1.0.61"
   ],
-  "iframe": [
-   "https://www.1a3c9a8ebcc58dac607cdcc47329d03d-gdprlock/ns.html?id=GTM-NB6SWSR"
-  ]
+  "iframe": []
  },
  {
   "comune": "Amato",
   "dominio": "sito del comune",
-  "pagina": "http://alboamato.asmenet.it/",
+  "pagina": "https://www.comune.amato.cz.it/it/page/138334",
   "albo": "https://www.comune.amato.cz.it/it/page/138334",
-  "testo": "Albo pretorio on-line Comune di Amato @ lbo p retorio o n- l ine Comune di Amato(CZ) VenerdÃ¬ 25 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Atti di terzi [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo Pretorio - Comune di Amato Salta al contenuto principale Regione Calabria Accedi all'area personale Comune di Amato Seguici su Cerca Comune di Amato Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Albo Pretorio Albo Pretorio Albo pretorio Ultimo aggiornamento : 10 ottobre 2024, 16:03 LINK ALBO PRETORIO SINO AL 09/10/2024 LINK ALBO PRETORIO DAL 10/10/2024 Vedi azioni Invia Stampa Ascolta Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune 0961 993045 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amato Seguici su Facebook Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Imprese e Commercio Catasto e urbanistica Mobilita e trasporti Educazione e formazione Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amato Via G. Marconi 14 - 88040 - Amato Codice Fiscale: 00297380792 Partita IVA: 00297380792 PEC: [email protetta] Centralino Unico: 0961 068085 EMAIL: [email protetta] Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Albo Pretorio Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amato • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Servizi Eventi Punti di interesse Eventi della vita Pagine Rifiuti FAQ Argomenti cerca nel sito",
   "link": [
    [
-    "http://alboamato.asmenet.it/index.php",
+    "https://www.regione.calabria.it/website/",
+    "Regione Calabria"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/private",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.comune.amato.cz.it/",
+    "Comune di Amato"
+   ],
+   [
+    "https://www.facebook.com/comunediamato/",
     ""
    ],
    [
-    "http://alboamato.asmenet.it/rss.php",
+    "https://www.comune.amato.cz.it/it/menu/amministrazione",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/menu/news",
+    "Novità"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/menu/servizi",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/menu/vivere-il-comune",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/topics",
+    "Tutti gli argomenti"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/private",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.facebook.com/comunediamato/",
     ""
    ],
    [
-    "http://alboamato.asmenet.it/index.php",
+    "https://www.comune.amato.cz.it/it",
     "Home"
    ],
    [
-    "http://www.comune.amato.cz.it/",
-    "Torna al portale"
+    "http://alboamato.asmenet.it/",
+    "LINK ALBO PRETORIO SINO AL 09/10/2024"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
+    "https://amato.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "LINK ALBO PRETORIO DAL 10/10/2024"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
+    "https://www.comune.amato.cz.it/it/faq",
+    "Leggi le domande frequenti"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
+    "https://www.comune.amato.cz.it/it/help",
+    "Richiedi Assistenza"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=4",
-    "Concorsi - Sel. borse di studio [0]"
+    "tel:0961 993045",
+    "Chiama il comune 0961 993045"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
+    "https://www.comune.amato.cz.it/it/book",
+    "Prenota un appuntamento"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
+    "https://www.comune.amato.cz.it/it/new-issue",
+    "Segnala disservizio"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
+    "https://www.comune.amato.cz.it/",
+    "Comune di Amato"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
+    "https://www.facebook.com/comunediamato/",
+    "Facebook"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
+    "https://www.comune.amato.cz.it/it/page/organi-di-governo-298",
+    "Organi di Governo"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
+    "https://www.comune.amato.cz.it/it/page/aree-amministrative-296",
+    "Aree Amministrative"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
+    "https://www.comune.amato.cz.it/it/page/uffici-327",
+    "Uffici"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
+    "https://www.comune.amato.cz.it/it/page/enti-e-fondazioni-299",
+    "Enti e fondazioni"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
+    "https://www.comune.amato.cz.it/it/page/politici-301",
+    "Politici"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=17",
-    "Anagrafe - mancata iscrizione anagrafica [0]"
+    "https://www.comune.amato.cz.it/it/page/personale-amministrativo-301",
+    "Personale Amministrativo"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
+    "https://www.comune.amato.cz.it/it/menu/191911",
+    "Documenti e dati"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
+    "https://www.comune.amato.cz.it/it/page/anagrafe-e-stato-civile-303?fromService=1",
+    "Anagrafe e stato civile"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=23",
-    "Atti di terzi [0]"
+    "https://www.comune.amato.cz.it/it/page/imprese-e-commercio-295?fromService=1",
+    "Imprese e Commercio"
    ],
    [
-    "http://alboamato.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
+    "https://www.comune.amato.cz.it/it/page/catasto-e-urbanistica-293?fromService=1",
+    "Catasto e urbanistica"
    ],
    [
-    "http://www.asmenetcalabria.it",
-    "Asmenet Calabria"
+    "https://www.comune.amato.cz.it/it/page/mobilita-e-trasporti-297?fromService=1",
+    "Mobilita e trasporti"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/page/educazione-e-formazione-295?fromService=1",
+    "Educazione e formazione"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/page/salute-benessere-e-assistenza-289?fromService=1",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/page/autorizzazioni-289?fromService=1",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/news?type=1",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/news?type=2",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/news?type=3",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/point-of-interests",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/events",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/book",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/new-issue",
+    "Segnalazione disservizio"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/faq",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/help",
+    "Richiesta assistenza"
+   ],
+   [
+    "http://trasparenzaamato.asmenet.it/",
+    "Amministrazione trasparente"
+   ],
+   [
+    "http://alboamato.asmenet.it/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/privacy",
+    "Informativa privacy"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/legal_notices",
+    "Note legali"
+   ],
+   [
+    "https://form.agid.gov.it/view/3df5f770-9fde-11ee-86a5-0daa745a18b2",
+    "Dichiarazione di accessibilita"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/feeds",
+    "RSS"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/privacy",
+    "Privacy"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/cookie",
+    "Cookie"
+   ],
+   [
+    "https://www.comune.amato.cz.it/it/sitemap",
+    "Mappa del sito"
+   ],
+   [
+    "http://www.municipiumapp.it",
+    "Municipium"
    ]
   ],
   "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
+   "//cdn.cookie-script.com/s/cea0f9d15f511c4d24e39037bec4bff3.js",
+   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
+   "/js/all-agid-home.js?id=94c8f09930846f70794d",
+   "/js/agid.js?id=e7e674689ba494b93976",
+   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
+   "/js/jquery-validation/dist/jquery.validate.min.js",
+   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
+   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
   ],
   "iframe": []
  },
@@ -532,6 +477,48 @@
   "iframe": []
  },
  {
+  "comune": "Atella",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "albo": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "testo": "servizi.comune.atella.pz.it - Portale dei servizi Per la completa fruizione del sito si devono abilitare i JavaScript. Home / Servizi / Albo Pretorio Albo Pretorio Consultazione Storico Albo Ricerca Data pubblicazione Data pubblicazione fino a fino a Oggetto Oggetto Tipo atto Tipo atto Avviso Bando di Gara Decreto Delibera del Direttore Generale Delibere di Consiglio Delibere Giunta Determina Determinazioni Direttore Generale Determinazioni Dirigenziali Ordinanze Ordinanze Sindaco Permesso di Costruire Provvedimanti Pubblicazione di Matrimonio Ufficio Ufficio Ufficio Ragioneria Ufficio Tributi SEGRETARIO COMUNALE Ufficio Vigilanza Ufficio Lavori Pubblici - Progettazione - Contratti Ufficio Urbanistica Edilizia -Ricostruzione COMMISSARIO Ufficio Risorse Umane Ufficio Patrimonio N.atto N.atto Da Da a a Nessun elemento. Torna al portale Visualizzazione per tipologia",
+  "link": [
+   [
+    "https://servizi.comune.atella.pz.it/portal",
+    "Home"
+   ],
+   [
+    "https://servizi.comune.atella.pz.it/portal/tutti_i_servizi",
+    "Servizi"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_full.php",
+    "Consultazione Storico Albo"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/portal/",
+    "Torna al portale"
+   ],
+   [
+    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_tipologia.php",
+    "Visualizzazione per tipologia"
+   ]
+  ],
+  "script": [
+   "/openweb/js/Jquery/jquery-3.5.1.min.js",
+   "/openweb/js/Jquery/jquery-ui.min.js",
+   "/openweb/js/tabelle_responsive.js",
+   "/openweb/js/popper.min.js",
+   "/openweb/js/bootstrap@4.3.1.min.js",
+   "/openweb/react_components/jquery.ui.datepicker-it-min.js",
+   "/openweb/js/FixTypeDate.js",
+   "/openweb/js/bootbox.min.js",
+   "/openweb/js/portal-php.js?v=26.12.26.07.am",
+   "js/albo_pretorio.js?v=26.12.26.07.am"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Atina",
   "dominio": "halleyegov.it",
   "pagina": "https://atina.halleyegov.it/EG0/EGHOMEPAGE.HBL",
@@ -546,7 +533,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albobelmontecalabro.asmenet.it/",
   "albo": "http://albobelmontecalabro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Belmonte Calabro @ lbo p retorio o n- l ine Comune di Belmonte Calabro(CS) VenerdÃ¬ 25 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Belmonte Calabro @ lbo p retorio o n- l ine Comune di Belmonte Calabro(CS) Sabato 26 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albobelmontecalabro.asmenet.it/index.php",
@@ -648,173 +635,11 @@
   "iframe": []
  },
  {
-  "comune": "Anagni",
-  "dominio": "halleyegov.it",
-  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Atella",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "albo": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "testo": "servizi.comune.atella.pz.it - Portale dei servizi Per la completa fruizione del sito si devono abilitare i JavaScript. Home / Servizi / Albo Pretorio Albo Pretorio Consultazione Storico Albo Ricerca Data pubblicazione Data pubblicazione fino a fino a Oggetto Oggetto Tipo atto Tipo atto Avviso Bando di Gara Decreto Delibera del Direttore Generale Delibere di Consiglio Delibere Giunta Determina Determinazioni Direttore Generale Determinazioni Dirigenziali Ordinanze Ordinanze Sindaco Permesso di Costruire Provvedimanti Pubblicazione di Matrimonio Ufficio Ufficio Ufficio Ragioneria Ufficio Tributi SEGRETARIO COMUNALE Ufficio Vigilanza Ufficio Lavori Pubblici - Progettazione - Contratti Ufficio Urbanistica Edilizia -Ricostruzione COMMISSARIO Ufficio Risorse Umane Ufficio Patrimonio N.atto N.atto Da Da a a Nessun elemento. Torna al portale Visualizzazione per tipologia",
-  "link": [
-   [
-    "https://servizi.comune.atella.pz.it/portal",
-    "Home"
-   ],
-   [
-    "https://servizi.comune.atella.pz.it/portal/tutti_i_servizi",
-    "Servizi"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_full.php",
-    "Consultazione Storico Albo"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/portal/",
-    "Torna al portale"
-   ],
-   [
-    "https://atella.soluzionipa.it/openweb/albo/albo_pretorio_tipologia.php",
-    "Visualizzazione per tipologia"
-   ]
-  ],
-  "script": [
-   "/openweb/js/Jquery/jquery-3.5.1.min.js",
-   "/openweb/js/Jquery/jquery-ui.min.js",
-   "/openweb/js/tabelle_responsive.js",
-   "/openweb/js/popper.min.js",
-   "/openweb/js/bootstrap@4.3.1.min.js",
-   "/openweb/react_components/jquery.ui.datepicker-it-min.js",
-   "/openweb/js/FixTypeDate.js",
-   "/openweb/js/bootbox.min.js",
-   "/openweb/js/portal-php.js?v=25.12.26.07.am",
-   "js/albo_pretorio.js?v=25.12.26.07.am"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Belsito",
-  "dominio": "asmenet.it",
-  "pagina": "http://albobelsito.asmenet.it/",
-  "albo": "http://belsito.asmenet.it/index.php?action=index&p=332",
-  "testo": "Albo pretorio on-line Comune di Belsito @ lbo p retorio o n- l ine Comune di Belsito(CS) VenerdÃ¬ 25 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
-  "link": [
-   [
-    "http://albobelsito.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albobelsito.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.belsito.cs.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=4",
-    "Concorsi - Sel. borse di studio [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=17",
-    "Anagrafe - mancata iscrizione anagrafica [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=18",
-    "Elettorale [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=21",
-    "C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0]"
-   ],
-   [
-    "http://albobelsito.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcalabria.it",
-    "Asmenet Calabria"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Bianchi",
   "dominio": "asmenet.it",
   "pagina": "http://albobianchi.asmenet.it/",
   "albo": "http://albobianchi.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Bianchi @ lbo p retorio o n- l ine Comune di Bianchi(CS) VenerdÃ¬ 25 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] interventi straordinari e di urgenza [0] Centrale di committenza [0] Altri Enti [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Bianchi @ lbo p retorio o n- l ine Comune di Bianchi(CS) Sabato 26 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] interventi straordinari e di urgenza [0] Centrale di committenza [0] Altri Enti [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albobianchi.asmenet.it/index.php",
@@ -928,6 +753,126 @@
   "iframe": []
  },
  {
+  "comune": "Anagni",
+  "dominio": "halleyegov.it",
+  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Belsito",
+  "dominio": "asmenet.it",
+  "pagina": "http://albobelsito.asmenet.it/",
+  "albo": "http://belsito.asmenet.it/index.php?action=index&p=332",
+  "testo": "Albo pretorio on-line Comune di Belsito @ lbo p retorio o n- l ine Comune di Belsito(CS) Sabato 26 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "link": [
+   [
+    "http://albobelsito.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albobelsito.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.belsito.cs.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=4",
+    "Concorsi - Sel. borse di studio [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=17",
+    "Anagrafe - mancata iscrizione anagrafica [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=18",
+    "Elettorale [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=21",
+    "C.U.C. Belsito, Santo Stefano di Rogliano, Mangone [0]"
+   ],
+   [
+    "http://albobelsito.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcalabria.it",
+    "Asmenet Calabria"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Brienza",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
@@ -953,51 +898,6 @@
   "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Cagnano Varano",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "Pubblicazioni Online Pubblicazioni Online Options Add to any Website Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionali",
-  "link": [
-   [
-    "javascript:;",
-    "Options"
-   ],
-   [
-    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
-    "manuale utente"
-   ],
-   [
-    "http://get.adobe.com/it/reader/",
-    ""
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    ""
-   ],
-   [
-    "mailto:posta@parsec326.it",
-    "Parsec 3.26"
-   ],
-   [
-    "javascript:;",
-    ""
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
-  ],
   "iframe": []
  },
  {
@@ -1037,6 +937,51 @@
   "iframe": []
  },
  {
+  "comune": "Cagnano Varano",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "Pubblicazioni Online Pubblicazioni Online Options Add to any Website Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionali",
+  "link": [
+   [
+    "javascript:;",
+    "Options"
+   ],
+   [
+    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
+    "manuale utente"
+   ],
+   [
+    "http://get.adobe.com/it/reader/",
+    ""
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    ""
+   ],
+   [
+    "mailto:posta@parsec326.it",
+    "Parsec 3.26"
+   ],
+   [
+    "javascript:;",
+    ""
+   ]
+  ],
+  "script": [
+   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6102&amp;t=1386675927267",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Baragiano",
   "dominio": "outlook.com",
   "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
@@ -1059,7 +1004,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albocaloveto.asmenet.it/",
   "albo": "http://albocaloveto.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Caloveto @ lbo p retorio o n- l ine Comune di Caloveto(CS) VenerdÃ¬ 25 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti sindacali [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze sindacali [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] DIA e SCIA [0] CIL e CILA [0] Ordinanze dirigenziali [0] Decreti dirigenziali [0] Disposizioni di servizio organizzative [0] [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "testo": "Albo pretorio on-line Comune di Caloveto @ lbo p retorio o n- l ine Comune di Caloveto(CS) Sabato 26 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti sindacali [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze sindacali [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Elettorale [0] Convocazioni [0] DIA e SCIA [0] CIL e CILA [0] Ordinanze dirigenziali [0] Decreti dirigenziali [0] Disposizioni di servizio organizzative [0] [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
   "link": [
    [
     "http://albocaloveto.asmenet.it/index.php",
@@ -1224,16 +1169,30 @@
   ],
   "script": [
    "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/en/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
    "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Castel del Monte",
+  "dominio": "net4market.com",
+  "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
+  "albo": "https://asmel.net4market.com/alboeproc/albo_asmel",
+  "testo": "Net4market Your web browser must have JavaScript enabled in order for this application to display correctly.",
+  "link": [],
+  "script": [
+   "alboeproc/alboeproc.nocache.js"
+  ],
+  "iframe": [
+   "javascript:''"
+  ]
  },
  {
   "comune": "Casalvecchio di Puglia",
@@ -1275,20 +1234,6 @@
    "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
- },
- {
-  "comune": "Castel del Monte",
-  "dominio": "net4market.com",
-  "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
-  "albo": "https://asmel.net4market.com/alboeproc/albo_asmel",
-  "testo": "Net4market Your web browser must have JavaScript enabled in order for this application to display correctly.",
-  "link": [],
-  "script": [
-   "alboeproc/alboeproc.nocache.js"
-  ],
-  "iframe": [
-   "javascript:''"
-  ]
  },
  {
   "comune": "Carapelle",
@@ -1445,125 +1390,11 @@
   ],
   "script": [
    "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261225",
+   "/form.js?20261226",
    "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261225"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Bisceglie",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=200",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=200",
-  "testo": "Albo pretorio: servizi per cittadini - Comune di Bisceglie Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Sito istituzionale Avatar utente ACCEDI Comune di Bisceglie Bisceglie Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Altri Enti Sito istituzionale Tutti i servizi Home / Servizi online / Cittadini / Albo pretorio Albo pretorio Consultazione documenti pubblicati per obbligo di legge Esplora tutta l'area albo pretorio Consultazione dei documenti pubblicati all'albo pretorio dell'ente. Consultazione storica degli atti pubblicati all'albo pretorio dell'ente. Esplora le categorie dei servizi online Cittadini Altri Enti Comune di Bisceglie Cittadini Albo pretorio Atti amministrativi Trasparenza Elezioni online Altri Enti Servizi anagrafici Consultazione Sedute Informazioni e contatti Comune di Bisceglie v. Trento, 8 76011 BISCEGLIE (BT) CF: 83001630728 P.IVA: 00973800725 PEC: protocollogenerale@cert.comune.bisceglie.bt.it https://www.comune.bisceglie.bt.it Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://www.comune.bisceglie.bt.it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/",
-    "Comune di Bisceglie Bisceglie"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listautenti.aspx?U=3",
-    "Altri Enti"
-   ],
-   [
-    "https://www.comune.bisceglie.bt.it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://www.comune.bisceglie.bt.it",
-    "Home"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-    "Consultazione dei documenti pubblicati all'albo pretorio del"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/portale/albopretorio/archivioalbopretorio.aspx?P=500",
-    "Consultazione storica degli atti pubblicati all'albo pretori"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listautenti.aspx?U=3",
-    "Altri Enti"
-   ],
-   [
-    "https://www.comune.bisceglie.bt.it",
-    "Comune di Bisceglie"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=1&S=600",
-    "Elezioni online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=3&S=3100",
-    "Servizi anagrafici"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsbisceglie/listaservizi.aspx?U=3&S=5005",
-    "Consultazione Sedute"
-   ],
-   [
-    "mailto:protocollogenerale@cert.comune.bisceglie.bt.it",
-    "PEC: protocollogenerale@cert.comune.bisceglie.bt.it"
-   ],
-   [
-    "https://www.comune.bisceglie.bt.it",
-    "https://www.comune.bisceglie.bt.it"
-   ]
-  ],
-  "script": [
-   "/cmsbisceglie/script/common.js",
-   "/cmsbisceglie/assets/externals/easepick.min.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apktools.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apklocaldb.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkinputs.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkatom.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkform.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkmodals.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkoutputs.js?v=202612201235",
-   "/cmsbisceglie/assets/scripts/apkcontainers.js?v=202612201235"
+   "/urbi/progs/urp/stjsfuncbt2.js?20261226"
   ],
   "iframe": []
  },
@@ -2014,15 +1845,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612201359",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612201359"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612201351",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612201351"
   ],
   "iframe": []
  },
@@ -2217,15 +2048,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612201535",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612201535"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612201537",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612201537"
   ],
   "iframe": []
  },
@@ -2622,6 +2453,16 @@
   "iframe": []
  },
  {
+  "comune": "Roccasecca",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+  "testo": "Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "San Pietro in Guarano",
   "dominio": "soluzionipa.it",
   "pagina": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
@@ -2629,56 +2470,6 @@
   "testo": "404 Not Found Not Found The requested URL was not found on this server.",
   "link": [],
   "script": [],
-  "iframe": []
- },
- {
-  "comune": "Spoltore",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00128340684",
-  "albo": "https://albo.tinnvision.cloud/?ente=00128340684",
-  "testo": "CITTÀ DI SPOLTORE Albo pretorio web 100% Complete albo pretorio CITTÀ DI SPOLTORE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4015 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3001 DEL 23/12/2026 Determina a contrarre per la fornitura del servizio di assistenza e manutenzione al programma “Concilia”, anno 2027, per l’importo di € 2.975,00 Iva esclusa CIG BE49AD426F 3001 159 0 24/12/2026 - 08/01/2027 2026/4014 PREFETTURA DI FOGGIA PUBBLICAZIONE ISTANZA DI CAMBIAMENTO DEL COGNOME SIG.AGUIARI LORENZO DA \" AGUIARI \" IN \"VENTRELLA \" 0 0 43283 24/12/2026 - 23/01/2027 2026/4013 SETTORE I - SERVIZI GENERALI ED ISTITUZIONALI, CULTURA E CONTENZIOSO DETERMINAZIONE DIRIGENZIALE NR. 3000 DEL 23/12/2026 Affidamento quinquennale del servizio di deposito, custodia e gestione dell’archivio documentale del Comune di Spoltore – decisione a contrarre – parziale modifica della determinazione n. 394 del 22.12.2026. 3000 398 0 23/12/2026 - 07/01/2027 2026/4012 SETTORE I - SERVIZI GENERALI ED ISTITUZIONALI, CULTURA E CONTENZIOSO DETERMINAZIONE DIRIGENZIALE NR. 2996 DEL 23/12/2026 Decisione a contrarre e affidamento per realizzazione Presepe vivente in programma il 6 gennaio 2027 nell’ambito delle iniziative natalizie 2026 – assunzione impegno di spesa – CIG BE6E8F5FCD; 2996 397 0 23/12/2026 - 07/01/2027 2026/4011 SETTORE I - SERVIZI GENERALI ED ISTITUZIONALI, CULTURA E CONTENZIOSO DETERMINAZIONE DIRIGENZIALE NR. 2995 DEL 22/12/2026 Affidamento quinquennale del servizio di deposito, custodia e gestione dell’archivio documentale del Comune di Spoltore – decisione a contrarre”. 2995 394 0 23/12/2026 - 07/01/2027 2026/4010 SETTORE I - SERVIZI GENERALI ED ISTITUZIONALI, CULTURA E CONTENZIOSO DETERMINAZIONE DIRIGENZIALE NR. 2983 DEL 21/12/2026 Liquidazione realizzazione “Villaggio di Babbo Natale” del 11 dicembre 2026 –nell’ambito delle iniziative natalizie - CIG BDED019BEC 2983 392 0 23/12/2026 - 07/01/2027 2026/4009 SETTORE VI - PATRIMONIO E PROVVEDITORATO DETERMINAZIONE DIRIGENZIALE NR. 2998 DEL 23/12/2026 “Liquidazione ditta CIRCUITO GRAFICO s.n.c. per servizi vari di tipografia CIG: BC930FD471” 2998 550 0 23/12/2026 - 07/01/2027 2026/4008 SETTORE VI - PATRIMONIO E PROVVEDITORATO DETERMINAZIONE DIRIGENZIALE NR. 2997 DEL 23/12/2026 Decisione a contrarre per l’ affidamento di servizi v",
-  "link": [
-   [
-    "https://www.comune.spoltore.pe.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00128340684",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00128340684",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00128340684",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00128340684",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
-  ],
   "iframe": []
  },
  {
@@ -2737,11 +2528,11 @@
   ],
   "script": [
    "/urbi/bootstrap-italia/2.3.8/js/bootstrap-italia.bundle.min.js?2.3.8",
-   "/form.js?20261225",
+   "/form.js?20261226",
    "/urbi/bootstrap-italia/2.3.8/js/jquery.min.js?2.3.8",
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
-   "/urbi/progs/urp/stjsfuncbt2.js?20261225"
+   "/urbi/progs/urp/stjsfuncbt2.js?20261226"
   ],
   "iframe": []
  },

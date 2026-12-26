@@ -1,13 +1,13 @@
 {
  "comuni": 1492,
  "albi_letti_bene": 1203,
- "albi_con_poche_righe": 66,
- "albi_vuoti_o_errore": 223,
- "righe_del_settore": 4060,
+ "albi_con_poche_righe": 50,
+ "albi_vuoti_o_errore": 239,
+ "righe_del_settore": 3819,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 456
+   "letti": 454
   },
   "notizie del sito": {
    "comuni": 257,
@@ -19,19 +19,19 @@
   },
   "hypersicapp.net": {
    "comuni": 85,
-   "letti": 79
-  },
-  "urbi.it": {
-   "comuni": 52,
-   "letti": 50
+   "letti": 80
   },
   "halleyweb.com": {
    "comuni": 52,
    "letti": 48
   },
+  "urbi.it": {
+   "comuni": 52,
+   "letti": 50
+  },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 47
+   "letti": 48
   },
   "asmenet.it": {
    "comuni": 49,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 298
+ "secondi": 294
 }

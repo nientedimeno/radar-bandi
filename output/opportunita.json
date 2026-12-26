@@ -33,39 +33,6 @@
   }
  },
  {
-  "id": "albo-493fbb241d0dc35e",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "AVVISO DI MANIFESTAZIONE DI INTERESSE CASORIA EVENTI METROPOLITANI 2026-2027 \"CASORIA NOW 2027 – LA CITTÀ CHE VIVE\". RETTIFICA – AVVISO PUBBLICO (DETERMINA/2026/3656/10-12-2026)(4 - SERVIZI DIRETTI ALLA PERSONA - 713) [DETERMINAZIONI]",
-  "descrizione": "",
-  "ente": "Comune di Casoria",
-  "pubblicato": "2026-12-10",
-  "scadenza": "2026-12-25",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Casoria"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://servizionline.comune.casoria.na.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201650&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "festival_spettacolo",
-   "punteggio": 85,
-   "opportunita": true,
-   "motivo": "Manifestazione di interesse per eventi metropolitani, rettifica di avviso aperto."
-  }
- },
- {
   "id": "albo-2daf6f75a86ac9e1",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -347,58 +314,6 @@
    "punteggio": 80,
    "opportunita": true,
    "motivo": "Avviso di manifestazione d'interesse per proposte artistiche di un concerto pop."
-  }
- },
- {
-  "id": "anac-6715024b-c36a-48f8-ae22-a2d6c456c65d",
-  "fonte": "ANAC pubblicita legale",
-  "tipologia": "BANDI",
-  "codice_scheda": "P1_16",
-  "titolo": "SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-  "descrizione": "PROCEDURA TELEMATICA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON DUE OPERATORI ECONOMICI, AI SENSI DELL’ARTICOLO 59, COMMA 4, LETTERA A), DEL D.LGS. 36/2023, AVENTE AD OGGETTO IL SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-  "ente": "SPORT E SALUTE S.P.A.",
-  "pubblicato": "2026-11-25T07:00:00.497+00:00",
-  "scadenza": "2027-01-07T11:00:00.000+00:00",
-  "importo": 10881600.0,
-  "cig": [
-   "BDEEC93BD2"
-  ],
-  "cpv": [
-   "Servizi di organizzazione di mostre, fiere e congressi"
-  ],
-  "luoghi": [
-   "ROMA"
-  ],
-  "aggiudicatari": [],
-  "lotti": [
-   {
-    "cig": "BDEEC93BD2",
-    "descrizione": "Servizio di noleggio di allestimenti temporanei per eventi, anche di carattere non sportivo",
-    "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-    "importo": 10881600.0,
-    "luogo_istat": "ROMA",
-    "luogo_nuts": "Roma",
-    "termine": "2027-01-07+01:00",
-    "link": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-    "natura": "Servizi",
-    "aggiudicatari": []
-   }
-  ],
-  "link_documenti": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d",
-  "regione": "Lazio",
-  "segnali": [
-   "event",
-   "allestiment",
-   "congress"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "scenografie_tecnica",
-   "punteggio": 65,
-   "motivo": "Noleggio allestimenti temporanei per eventi, anche non sportivi, su tutto il territorio."
   }
  },
  {
