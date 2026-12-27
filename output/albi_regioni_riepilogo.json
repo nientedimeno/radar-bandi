@@ -1,13 +1,13 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1203,
- "albi_con_poche_righe": 50,
- "albi_vuoti_o_errore": 239,
- "righe_del_settore": 3819,
+ "albi_letti_bene": 1193,
+ "albi_con_poche_righe": 95,
+ "albi_vuoti_o_errore": 204,
+ "righe_del_settore": 3577,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 454
+   "letti": 452
   },
   "notizie del sito": {
    "comuni": 257,
@@ -35,7 +35,7 @@
   },
   "asmenet.it": {
    "comuni": 49,
-   "letti": 36
+   "letti": 31
   },
   "soluzionipa.it": {
    "comuni": 46,
@@ -59,7 +59,7 @@
   },
   "halleysud.it": {
    "comuni": 18,
-   "letti": 17
+   "letti": 14
   },
   "apkappa.it": {
    "comuni": 15,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 294
+ "secondi": 285
 }
