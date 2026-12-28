@@ -1,26 +1,5 @@
 [
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -43,26 +22,25 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
   "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
  },
  {
   "comune": "Abbateggio",
@@ -113,6 +91,28 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Acquaro",
@@ -371,87 +371,267 @@
   "iframe": []
  },
  {
-  "comune": "Fiuggi",
+  "comune": "Amaseno",
   "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
-  "albo": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
-  "testo": "Albo Pretorio | Comune di Fiuggi Caricamento... Regione Lazio Lingua attiva: ITA ITA Accedi all'area personale Impostazioni Gestione Menu Utente Area Personale Cambio Email Cambio Password Logout Comune di Fiuggi Seguici su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere il Comune Prenotazioni Comunicazione istituzionale Imposte Tutti gli argomenti... <input type=\"hidden\" name=\"__VIEWSTATE29\" id=\"__VIEWSTA",
+  "pagina": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "albo": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "testo": "Albo pretorio - Comune di Amaseno Salta al contenuto principale Regione Lazio Accedi all'area personale Comune di Amaseno Seguici su Cerca Comune di Amaseno Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Altre informazioni - pagine > Albo pretorio Albo pretorio Ultimo aggiornamento : 16 aprile 2024, 14:14 Argomenti : Trasparenza amministrativa Albo Pretorio Online fino al 15/01/2024 Albo Pretorio Online dal 16/01/2024 Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune +39 0775 65021 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amaseno Seguici su Facebook Twitter Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Cultura e tempo libero Vita lavorativa Imprese e Commercio Catasto e urbanistica Turismo Mobilita e trasporti Educazione e formazione Giustizia e sicurezza pubblica Tributi,finanze e contravvenzioni Ambiente Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amaseno Viale Umberto I - 3021 - Amaseno Codice Fiscale: 00281260604 Partita IVA: 00281260604 PEC: [email protetta] Centralino Unico: +39 0775 65021 Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amaseno • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Ser",
   "link": [
    [
     "http://www.regione.lazio.it",
     "Regione Lazio"
    ],
    [
-    "https://servizi.comune.fiuggi.fr.it/Account/Profile",
+    "https://www.comune.amaseno.fr.it/it/private",
     "Accedi all'area personale"
    ],
    [
-    "https://servizi.comune.fiuggi.fr.it/Account/Profile.aspx",
-    "Area Personale"
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
    ],
    [
-    "https://servizi.comune.fiuggi.fr.it/Content/ChangeEmail.aspx",
-    "Cambio Email"
-   ],
-   [
-    "https://servizi.comune.fiuggi.fr.it/Content/ChangePassword.aspx",
-    "Cambio Password"
-   ],
-   [
-    "https://www.comune.fiuggi.fr.it/home",
-    "Comune di Fiuggi"
-   ],
-   [
-    "https://www.facebook.com/comunedifiuggi",
+    "https://www.facebook.com/comunediamaseno/",
     ""
    ],
    [
-    "https://www.youtube.com/channel/UCf-zVAbF99cGthjR5-9I_hQ",
+    "https://twitter.com/comunediamaseno?lang=en",
     ""
    ],
    [
-    "https://twitter.com/CFiuggi",
-    ""
-   ],
-   [
-    "https://comune.fiuggi.fr.it/amministrazione",
+    "https://www.comune.amaseno.fr.it/it/menu/amministrazione",
     "Amministrazione"
    ],
    [
-    "https://comune.fiuggi.fr.it/novita",
+    "https://www.comune.amaseno.fr.it/it/menu/news",
     "Novità"
    ],
    [
-    "https://comune.fiuggi.fr.it/servizi",
+    "https://www.comune.amaseno.fr.it/it/menu/servizi",
     "Servizi"
    ],
    [
-    "https://comune.fiuggi.fr.it/vivere-il-comune",
+    "https://www.comune.amaseno.fr.it/it/menu/vivere-il-comune",
     "Vivere il Comune"
    ],
    [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2545032",
-    "Prenotazioni"
+    "https://www.comune.amaseno.fr.it/it/topics",
+    "Tutti gli argomenti"
    ],
    [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458451",
-    "Comunicazione istituzionale"
+    "https://www.comune.amaseno.fr.it/it/private",
+    "Accedi all'area personale"
    ],
    [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458465",
-    "Imposte"
+    "https://www.facebook.com/comunediamaseno/",
+    ""
    ],
    [
-    "https://comune.fiuggi.fr.it/argomenti",
-    "Tutti gli argomenti..."
+    "https://twitter.com/comunediamaseno?lang=en",
+    ""
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it",
+    "Home"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/275501",
+    "Altre informazioni - pagine"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/topics/56",
+    "Trasparenza amministrativa"
+   ],
+   [
+    "https://albo.apkappa.it/amaseno/albo/index.php",
+    "Albo Pretorio Online fino al 15/01/2024"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsamaseno/listaservizi.aspx?U=1&amp;S=200",
+    "Albo Pretorio Online dal 16/01/2024"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/faq",
+    "Leggi le domande frequenti"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/help",
+    "Richiedi Assistenza"
+   ],
+   [
+    "tel:+39 0775 65021",
+    "Chiama il comune +39 0775 65021"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/book",
+    "Prenota un appuntamento"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/new-issue",
+    "Segnala disservizio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
+   ],
+   [
+    "https://www.facebook.com/comunediamaseno/",
+    "Facebook"
+   ],
+   [
+    "https://twitter.com/comunediamaseno?lang=en",
+    "Twitter"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/organi-di-governo",
+    "Organi di Governo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/aree-amministrative",
+    "Aree Amministrative"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/uffici",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/enti-e-fondazioni",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/politici",
+    "Politici"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/personale-amministrativo",
+    "Personale Amministrativo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/253310",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114201?fromService=1",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114202?fromService=1",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114203?fromService=1",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114204?fromService=1",
+    "Imprese e Commercio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114206?fromService=1",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/7534?fromService=1",
+    "Turismo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114207?fromService=1",
+    "Mobilita e trasporti"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114208?fromService=1",
+    "Educazione e formazione"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114209?fromService=1",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114210?fromService=1",
+    "Tributi,finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114211?fromService=1",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114212?fromService=1",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114213?fromService=1",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=1",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=2",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/news?type=3",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/point-of-interests",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/events",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/book",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/new-issue",
+    "Segnalazione disservizio"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/faq",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/help",
+    "Richiesta assistenza"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/amministrazione-trasparente-4",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/privacy",
+    "Informativa privacy"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/legal_notices",
+    "Note legali"
+   ],
+   [
+    "https://form.agid.gov.it/view/81db65b0-4362-11ef-bac0-77293996c97d",
+    "Dichiarazione di accessibilita"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/feeds",
+    "RSS"
    ]
   ],
   "script": [
-   "/Scripts/jquery-3.6.0.min.js",
-   "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
-   "/Scripts/main-all.js?v-1.0.61"
+   "/s3/0/sito/jquery/3.7.1/jquery.min.js",
+   "//cdn.cookie-script.com/s/eae5ecd868f04993fe8ccbefa4f54e68.js",
+   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
+   "/js/all-agid-home.js?id=94c8f09930846f70794d",
+   "/js/agid.js?id=e7e674689ba494b93976",
+   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
+   "/js/jquery-validation/dist/jquery.validate.min.js",
+   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
+   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
   ],
-  "iframe": []
+  "iframe": [
+   "https://www.meteoblue.com/it/tempo/widget/daily/amaseno_italia_3183124?geoloc=fixed&days=7&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&coloured=monochrome&pictoicon=0&pictoicon=1&maxtemperature=0&maxtemperature=1&mintemperature=0&mintemperature=1&windspeed=0&windspeed=1&windgust=0&winddirection=0&uv=0&humidity=0&precipitation=0&precipitationprobability=0&spot=0&pressure=0&layout=light"
+  ]
  },
  {
   "comune": "Barletta",
@@ -532,11 +712,16 @@
  {
   "comune": "Bari",
   "dominio": "indirizzo manuale",
-  "pagina": "https://albo.comune.bari.it/",
-  "albo": "https://albo.comune.bari.it/",
-  "testo": "Redirecting...",
+  "pagina": "https://albobari.egov.ba.it/AlboPretorio/",
+  "albo": "https://albobari.egov.ba.it/AlboPretorio/",
+  "testo": "AlboOnline",
   "link": [],
-  "script": [],
+  "script": [
+   "runtime.7b63b9fd40098a2e8207.js",
+   "polyfills.94daefd414b8355106ab.js",
+   "scripts.37dabe324c5f7dcd567b.js",
+   "main.90caece212e83d93c0e7.js"
+  ],
   "iframe": []
  },
  {
@@ -764,6 +949,80 @@
   "iframe": []
  },
  {
+  "comune": "Acquafondata",
+  "dominio": "gazzettaamministrativa.it",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+  "testo": "Albo Pretorio Comune di Acquafondata - Gazzetta Amministrativa Albo Pretorio Comune di Acquafondata / Home / Albo Pretorio / Acquafondata Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Varie Albo Pretorio Comune di Acquafondata --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
+  "link": [
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
+    "Home"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+    "Acquafondata"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/atti/",
+    "Atti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/bandi/",
+    "Bandi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/concorsi/",
+    "Concorsi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/delibere/",
+    "Delibere"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/determinazioni/",
+    "Determinazioni"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/ordinanze/",
+    "Ordinanze"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/pubblicazioni_matrimoniali/",
+    "Pubblicazioni Matrimoniali"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/varie/",
+    "Varie"
+   ],
+   [
+    "javascript:void(0);",
+    "Ricerca Avanzata"
+   ]
+  ],
+  "script": [
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
+   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Belsito",
   "dominio": "asmenet.it",
   "pagina": "http://albobelsito.asmenet.it/",
@@ -870,80 +1129,6 @@
    "js/jquery.metadata.js",
    "js/date.js",
    "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Acquafondata",
-  "dominio": "gazzettaamministrativa.it",
-  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
-  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
-  "testo": "Albo Pretorio Comune di Acquafondata - Gazzetta Amministrativa Albo Pretorio Comune di Acquafondata / Home / Albo Pretorio / Acquafondata Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Varie Albo Pretorio Comune di Acquafondata --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
-  "link": [
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
-    "Home"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
-    "Acquafondata"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/atti/",
-    "Atti"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/avvisi/",
-    "Avvisi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/bandi/",
-    "Bandi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/concorsi/",
-    "Concorsi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/delibere/",
-    "Delibere"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/determinazioni/",
-    "Determinazioni"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/ordinanze/",
-    "Ordinanze"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/pubblicazioni_matrimoniali/",
-    "Pubblicazioni Matrimoniali"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/varie/",
-    "Varie"
-   ],
-   [
-    "javascript:void(0);",
-    "Ricerca Avanzata"
-   ]
-  ],
-  "script": [
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
-   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
  },
@@ -1265,6 +1450,46 @@
   "iframe": []
  },
  {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Castelmauro",
+  "dominio": "hseweb.it",
+  "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
+  "albo": "http://egov.hseweb.it/cmauro/mc/mc_p_ricerca.php?",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Castelmauro Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://egov.hseweb.it/cmauro/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://egov.hseweb.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://egov.hseweb.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Chieti",
   "dominio": "indirizzo manuale (piu pagine)",
   "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
@@ -1299,46 +1524,6 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Castelmauro",
-  "dominio": "hseweb.it",
-  "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
-  "albo": "http://egov.hseweb.it/cmauro/mc/mc_p_ricerca.php?",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Castelmauro Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://egov.hseweb.it/cmauro/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://egov.hseweb.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://egov.hseweb.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -2082,15 +2267,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -2550,6 +2735,30 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Reggio Calabria",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
+  "albo": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
+  "testo": "AlboOnline Questo sito web utilizza cookie tecnici necessari per il corretto funzionamento delle pagine; NON sono utilizzati cookie di profilazione finalizzati all'invio di messaggi pubblicitari in linea con le preferenze manifestate dall'utente nell'ambito della navigazione in Rete. Il sito web consente l'invio di cookie di terze parti (tramite i social network). Accedi all' informativa estesa , per leggere le informazioni sull'uso dei cookie e su come scegliere quale cookie autorizzare. Cliccando sul tasto Accetto o proseguendo nella navigazione, si acconsente all'uso dei cookie. Accetto i cookies Privacy policy",
+  "link": [
+   [
+    "http://www.reggiocal.it/on-line/Home/Privacy.html",
+    "informativa estesa"
+   ],
+   [
+    "http://www.reggiocal.it/on-line/Home/Privacy.html",
+    "Privacy policy"
+   ]
+  ],
+  "script": [
+   "runtime.7b63b9fd40098a2e8207.js",
+   "polyfills.94daefd414b8355106ab.js",
+   "scripts.f51eaa6d8733be4b383c.js",
+   "main.2c6b044ec393f1424c3b.js"
   ],
   "iframe": []
  }

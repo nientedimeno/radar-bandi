@@ -1,13 +1,13 @@
 {
  "comuni": 1495,
- "albi_letti_bene": 1257,
- "albi_con_poche_righe": 47,
- "albi_vuoti_o_errore": 191,
- "righe_del_settore": 4794,
+ "albi_letti_bene": 1274,
+ "albi_con_poche_righe": 45,
+ "albi_vuoti_o_errore": 176,
+ "righe_del_settore": 4826,
  "per_dominio": {
   "sito del comune": {
    "comuni": 591,
-   "letti": 466
+   "letti": 468
   },
   "notizie del sito": {
    "comuni": 256,
@@ -51,7 +51,7 @@
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 5
+   "letti": 20
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -138,5 +138,5 @@
    "letti": 0
   }
  },
- "secondi": 408
+ "secondi": 373
 }
