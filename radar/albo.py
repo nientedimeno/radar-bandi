@@ -457,7 +457,11 @@ def _alboonline(S, url):
                headers={"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
                         "Accept": "application/json, text/plain, */*",
                         "Content-Type": "application/x-www-form-urlencoded"})
-    dati = r.json()
+    try:
+        dati = r.json()
+    except ValueError:
+        _CAMPIONI_API[url] = f"HTTP {r.status_code} {r.headers.get('Content-Type')} " + r.text[:1500]
+        return r.status_code, base, []
     el = dati.get("data") if isinstance(dati, dict) else dati
     el = el if isinstance(el, list) else ([el] if el else [])
     righe = []
