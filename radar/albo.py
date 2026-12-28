@@ -33,9 +33,27 @@ ALBO_MANUALI = {
     "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
     "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
     "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
+    "Roma": "https://www.comune.roma.it/gedalbonet/",
+    "Lecce": "https://lecce.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
+    "Reggio Calabria": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
+    "Bari": "https://albobari.egov.ba.it/AlboPretorio/",
+    "Rieti": "https://rieti-albo.palgpi.it/AlboRieti/atto/incorso.html",
+    "Chieti": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
+    "Catanzaro": "https://albo.comunecatanzaro.it/albopa/alboonline/avvioalbo.jsf",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
-CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it"}
+CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it", "www.comune.lecce.it",
+                          "ww2.gazzettaamministrativa.it"}
+# server con TLS vecchio: servono cifrari meno recenti per aprire la connessione (solo lettura di pagine pubbliche)
+TLS_VECCHIO = {"ww2.gazzettaamministrativa.it"}
+# Comuni che il censimento non trova (nome diverso nell'IPA o sito che non risponde alla home)
+COMUNI_EXTRA = [
+    {"comune": "Roma", "regione": "Lazio", "provincia": "RM", "stato": 200, "url_finale": "https://www.comune.roma.it/", "albo": []},
+    {"comune": "Reggio Calabria", "regione": "Calabria", "provincia": "RC", "stato": 200,
+     "url_finale": "https://www.comune.reggio-calabria.it/", "albo": []},
+    {"comune": "Lecce", "regione": "Puglia", "provincia": "LE", "stato": 200, "url_finale": "https://www.comune.lecce.it/", "albo": []},
+]
 _CAMPIONI_API = {}
 DATA = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b")
 BLOCCHI = re.compile(r"<(tr|li|article)\b[^>]*>(.*?)</\1>", re.I | re.S)
@@ -398,6 +416,88 @@ def _halley_egov(S, url):
     return r.status_code, url, righe
 
 
+# --- Albo "albopa" PrimeFaces (es. Catanzaro): categorie da aprire con richieste AJAX JSF
+PF_UTILI = re.compile(r"AVVIS|DETERMIN|BANDI|ATTI E PROVV|DELIBER|MANIFEST", re.I)
+
+
+def _albopa(S, url):
+    stato, finale, html = _get(S, url)
+    voci = re.findall(r'<a id="(formPrincipale:[^"]+)"[^>]*aria-label="([^"]+)"[^>]*onclick="[^"]*PrimeFaces\.ab', html)
+    righe = []
+    for ident, etichetta in voci:
+        if not PF_UTILI.search(etichetta):
+            continue
+        try:
+            _, f1, h1 = _get(S, url)  # pagina fresca: ViewState valido
+            vs = re.search(r'name="javax\.faces\.ViewState"[^>]*value="([^"]+)"', h1)
+            az = re.search(r'<form id="formPrincipale"[^>]*action="([^"]+)"', h1)
+            if not vs or not az:
+                break
+            dati = {"javax.faces.partial.ajax": "true", "javax.faces.source": ident,
+                    "javax.faces.partial.execute": "@all", "javax.faces.partial.render": "formPrincipale",
+                    ident: ident, "formPrincipale": "formPrincipale", "javax.faces.ViewState": vs.group(1)}
+            r = S.post(urljoin(f1, _html.unescape(az.group(1))), data=dati, timeout=(8, 45),
+                       headers={"Faces-Request": "partial/ajax", "X-Requested-With": "XMLHttpRequest"})
+            pezzi = re.findall(r"<!\[CDATA\[(.*?)\]\]>", r.text, re.S)
+            for p in pezzi:
+                righe += [{**x, "testo": x["testo"] + f" [{etichetta.title()}]"} for x in _righe(p, f1)]
+        except Exception:  # noqa: BLE001
+            continue
+    return stato, finale, righe
+
+
+# --- "AlboOnline" Angular con dispatcher/alboPretorioServlet (Reggio Calabria, Bari)
+def _alboonline(S, url):
+    base = url if url.endswith("/") else url.rsplit("/", 1)[0] + "/"
+    disp = base + "dispatcher/alboPretorioServlet/invoke"
+    filtro = '<?xml version="1.0" encoding="UTF-8" ?><filtriAlboPretorio></filtriAlboPretorio>'
+    r = S.post(disp, data={"dataInputXml": filtro, "nameService": "search"}, timeout=(8, 45),
+               headers={"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
+                        "Accept": "application/json"})
+    dati = r.json()
+    el = dati.get("data") if isinstance(dati, dict) else dati
+    el = el if isinstance(el, list) else ([el] if el else [])
+    righe = []
+
+    def data_it(v):
+        v = str(v or "")
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
+        if m:
+            return f"{m.group(3)}/{m.group(2)}/{m.group(1)}"
+        d = _date(v)
+        if d:
+            return d[0]
+        if v.isdigit() and len(v) >= 12:  # millisecondi
+            from datetime import datetime
+            return datetime.utcfromtimestamp(int(v) / 1000).strftime("%d/%m/%Y")
+        return None
+
+    for x in el:
+        if not isinstance(x, dict):
+            continue
+        testo = " | ".join(str(x[k]) for k in ("oggetto", "tipo", "richiedente") if x.get(k))
+        date = [d for d in (data_it(x.get(k)) for k in ("dataInizioPubbl", "inizioPubbl", "dataPubblicazione",
+                                                         "tsPubblicazione", "dataFinePubbl", "finePubbl")) if d]
+        if testo:
+            righe.append({"testo": _testo(testo)[:1500], "date": date, "link": [base + "#/albo/atto/" + str(x.get("idUd", ""))]})
+    return r.status_code, base, righe
+
+
+# --- PAL GPI (es. Rieti): ricerca POST degli atti in corso
+def _palgpi(S, url):
+    stato, finale, html = _get(S, url)
+    az = re.search(r"<form action='([^']+)'", html) or re.search(r'<form action="([^"]+)"', html)
+    if not az:
+        return stato, finale, _righe(html, finale)
+    campi = {n: v for n, v in re.findall(r'<input[^>]*name="([^"]+)"[^>]*value="([^"]*)"', html)}
+    for n in re.findall(r'<(?:input|select)[^>]*name="([^"]+)"', html):
+        campi.setdefault(n, "")
+    campi.pop("annulla", None)
+    campi["cerca"] = campi.get("cerca") or "Cerca"
+    r = S.post(urljoin(finale, _html.unescape(az.group(1))), data=campi, timeout=(8, 45))
+    return r.status_code, r.url, _righe(r.text, r.url)
+
+
 # --- Plone / io-Comune (siti con ++api++): elenco via API REST
 def _plone(S, url):
     p = urlparse(url)
@@ -459,6 +559,12 @@ def _leggi_albo(S, url):
         return stato, pagina, righe
     if "redirect.html?F=" in url:
         return _halley_egov(S, url)
+    if "/albopa/alboonline/" in url:
+        return _albopa(S, url)
+    if url.rstrip("/").endswith(("albopretorioreggiocalabria", "egov.ba.it/AlboPretorio")):
+        return _alboonline(S, url)
+    if "palgpi.it" in url:
+        return _palgpi(S, url)
     stato, finale, html = _get(S, url)
     if "++api++" in html[:300000]:
         ris = _plone(S, finale)
@@ -557,6 +663,21 @@ PERCORSI = ["albo-pretorio", "albo-pretorio-online", "albo_pretorio", "albopreto
             "it/albo-pretorio", "pagina/albo-pretorio"]
 
 
+class _TLSVecchio(requests.adapters.HTTPAdapter):
+    def init_poolmanager(self, *a, **k):
+        import ssl
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        ctx.set_ciphers("DEFAULT@SECLEVEL=0")
+        try:
+            ctx.minimum_version = ssl.TLSVersion.TLSv1
+        except Exception:  # noqa: BLE001
+            pass
+        k["ssl_context"] = ctx
+        return super().init_poolmanager(*a, **k)
+
+
 def leggi_comune(c):
     S = requests.Session()
     S.headers.update({"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
@@ -573,6 +694,9 @@ def leggi_comune(c):
     elif (c.get("url_finale") or "").rstrip("/").endswith("/sito"):
         tentativi = [c["url_finale"]]
         esito["dominio"] = "publisys (/sito)"
+    for h in TLS_VECCHIO:
+        if any(urlparse(u).netloc == h for u in tentativi):
+            S.mount(f"https://{h}", _TLSVecchio())
     if any(urlparse(u).netloc in CERTIFICATO_NON_VALIDO for u in tentativi):
         import urllib3
         urllib3.disable_warnings()
@@ -652,6 +776,8 @@ def esegui(regioni, log=print, nome="albi"):
     try:
         with open("output/comuni.json", encoding="utf-8") as f:
             comuni = [c for c in json.load(f) if c.get("regione") in regioni and c.get("stato") == 200]
+        presenti = {c["comune"] for c in comuni}
+        comuni += [dict(c) for c in COMUNI_EXTRA if c["regione"] in regioni and c["comune"] not in presenti]
     except Exception as e:  # noqa: BLE001
         progresso.segna(f"Albi: censimento non disponibile ({e})", forza=True)
         return [], {}
