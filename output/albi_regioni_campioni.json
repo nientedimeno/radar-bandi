@@ -1,26 +1,5 @@
 [
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -43,26 +22,25 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
   "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
  },
  {
   "comune": "Abbateggio",
@@ -111,6 +89,45 @@
    "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
    "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
+  "comune": "L'Aquila",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.laquila.it/",
+  "albo": "https://www.comune.laquila.it/",
+  "testo": "Comune dell'Aquila -->",
+  "link": [],
+  "script": [
+   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
+   "runtime.d31ea3ee209b9a50.js",
+   "polyfills.f68e44403f6a084b.js",
+   "scripts.3cb064e8fd4b2716.js",
+   "main.924192d7ca39c39b.js"
   ],
   "iframe": []
  },
@@ -367,23 +384,6 @@
    "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
    "/Scripts/main-all.js?v-1.0.61",
    "/Scripts/bootstrap-italia.bundle.min.js?v-2.6.1"
-  ],
-  "iframe": []
- },
- {
-  "comune": "L'Aquila",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.laquila.it/",
-  "albo": "https://www.comune.laquila.it/",
-  "testo": "Comune dell'Aquila -->",
-  "link": [],
-  "script": [
-   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
-   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
-   "runtime.d31ea3ee209b9a50.js",
-   "polyfills.f68e44403f6a084b.js",
-   "scripts.3cb064e8fd4b2716.js",
-   "main.924192d7ca39c39b.js"
   ],
   "iframe": []
  },
@@ -1236,6 +1236,62 @@
   "iframe": []
  },
  {
+  "comune": "Cappelle sul Tavo",
+  "dominio": "halleyweb.com",
+  "pagina": "https://halleyweb.com/c068006/mc/mc_p_ricerca.php",
+  "albo": "https://halleyweb.com/c068006/mc/mc_p_ricerca.php",
+  "testo": "",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Caramanico Terme",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00228670683",
+  "albo": "https://albo.tinnvision.cloud/?ente=00228670683",
+  "testo": "COMUNE DI CARAMANICO TERME Albo pretorio web 100% Complete albo pretorio COMUNE DI CARAMANICO TERME Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/980 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 628 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA RIECO SPA PER SERVIZIO IGIENE URBANA 628 286 0 28/12/2026 - 12/01/2027 2026/979 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 627 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA ENERGY SOLUTION SRL PER FORNITURA ENERGIA ELETTRICA PER IMMOBILI COMUNALI VARI ED IMPIANTO DI PUBBLICA ILLUMINAZIONE 627 285 0 28/12/2026 - 12/01/2027 2026/978 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 626 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA WIND TRE SPA PER SERVIZIO DI TELEFONIA FISSA IMMOBILI COMUNALI 626 284 0 28/12/2026 - 12/01/2027 2026/977 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 625 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA OREM SPA PER MANUTENZIONE PIATTAFORMA ELEVATRICE COMUNALE 625 283 0 28/12/2026 - 12/01/2027 2026/976 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 624 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA PLENITUDE ENERGY SERVICES SPA PER IMPIANTI FOTOVOLTAICI 624 282 0 28/12/2026 - 12/01/2027 2026/975 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 623 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA WIND TRE SPA PER SERVIZIO DI TELEFONIA FISSA IMMOBILI COMUNALI 623 281 0 28/12/2026 - 12/01/2027 2026/974 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 622 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA G.M. SERVIZI PICCOLA SOC. COOP. ARL PER PULIZIE UFFICI E STABILI COMUNALI. PERIODO SETTEMBRE - OTTOBRE 2026 622 280 0 28/12/2026 - 12/01/2027 2026/973 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 621 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA SANELLI GIUSTINO PER FORNITURA MATERIALE VARIO 621 279 0 28/12/2026 - 12/01/2027 2026/972 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 620 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA CIP ENERGIA SRL PER FORNITURA ENERGIA ELETTRICA PER IMMOBILI COMUNALI VARI ED IMPIANTO DI PUBBLICA ILLUMINAZIONE 620 27",
+  "link": [
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=00228670683",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00228670683",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00228670683",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00228670683",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -2033,15 +2089,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
@@ -2118,28 +2174,6 @@
    "https://roccadipapa.halleyegov.it/linkfooter.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2400,6 +2434,28 @@
    "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
   ],
   "iframe": []
+ },
+ {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Santeramo in Colle",

@@ -34182,5 +34182,47 @@
 "punteggio": 65,
 "opportunita": false,
 "motivo": "Delibera di finanziamento di eventi natalizi di una rassegna, senza invito a operatori."
+},
+"albo-8f6ea00a26102083": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Gara mista: evento natalizio con grafica e comunicazione; impegno di spesa già determinato"
+},
+"albo-dd190f8327b52172": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Singolo spettacolo comico affidato a una ditta; affidamento già determinato"
+},
+"albo-da7ec032464d432b": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Servizio di primo soccorso con affidamento diretto alla Croce Rossa, fuori profilo"
+},
+"albo-bec9afc29dd80b16": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Fornitura di generatore di corrente, bene non riconducibile all'organizzazione di eventi"
+},
+"albo-80a12a5fed76e297": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 8,
+"opportunita": false,
+"motivo": "Ordinanza di revoca della viabilità, atto amministrativo senza affidamento di servizi"
+},
+"albo-428e39da873eab32": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Patrocinio morale con delibera di giunta, nessun affidamento di servizi"
 }
 }
