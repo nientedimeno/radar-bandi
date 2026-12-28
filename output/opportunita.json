@@ -1,38 +1,5 @@
 [
  {
-  "id": "albo-276b0ce9547f687e",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Avviso 04-07-2025 Progetto \"La Congiura dei Baroni e altre storie\" - FSC 2021/2027 - DGR n. 229 del 29/04/2025 Programma di percorsi turistici di tipo culturale, naturalistico ed enogastronomico per la promozione turistica",
-  "descrizione": "",
-  "ente": "Comune di Lustra",
-  "pubblicato": "2025-07-04",
-  "scadenza": "2025-04-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Lustra"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.comune.lustra.sa.it/novita/avvisi/novita_20.html",
-  "link_anac": null,
-  "albo": "https://www.comune.lustra.sa.it/EG0/EGSCHTST6.HBL?en=eg564&MESSA=PUBBLICA",
-  "regione": "Campania",
-  "segnali": [
-   "promozione turistica"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "ai": {
-   "pertinente": true,
-   "categoria": "mista",
-   "punteggio": 45,
-   "opportunita": true,
-   "motivo": "Avviso di promozione turistica culturale, possibile misto; datato 2025, verificare scadenza."
-  }
- },
- {
   "id": "albo-7baf177bb321aaa2",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -58,6 +25,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "festival_spettacolo",
@@ -91,6 +59,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "scenografie_tecnica",
@@ -125,6 +94,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",
@@ -158,6 +128,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "eventi_istituzionali",
@@ -192,6 +163,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "spettacolo",
@@ -226,6 +198,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "spettacolo",
@@ -259,6 +232,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "mista",
@@ -292,6 +266,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",
@@ -375,6 +350,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "spettacolo",
@@ -408,6 +384,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "mista",
@@ -545,6 +522,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "festival_spettacolo",
@@ -578,6 +556,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "festival_spettacolo",
@@ -611,6 +590,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "eventi_istituzionali",
@@ -645,6 +625,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",
@@ -681,6 +662,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
+  "visto": "2026-12-28",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",

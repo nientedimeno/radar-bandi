@@ -1,15 +1,5 @@
 [
  {
-  "comune": "Apice",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Amalfi",
   "dominio": "soluzionipa.it",
   "pagina": "https://cittaamalfi.soluzionipa.it/",
@@ -30,6 +20,26 @@
   "iframe": []
  },
  {
+  "comune": "Apice",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.apice.bn.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://www.comune.apice.bn.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Albanella",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Arienzo",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
@@ -45,16 +55,6 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Albanella",
-  "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.albanella.sa.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://servizi.comune.albanella.sa.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -268,6 +268,16 @@
   "iframe": []
  },
  {
+  "comune": "Auletta",
+  "dominio": "asmenet.it",
+  "pagina": "http://alboauletta.asmenet.it/",
+  "albo": "http://alboauletta.asmenet.it/",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Bonito",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
@@ -387,6 +397,52 @@
    "main-Z2WCO3JT.js",
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Capri",
+  "dominio": "notizie del sito",
+  "pagina": "https://cittadicapri.it/",
+  "albo": "https://cittadicapri.it/",
+  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
+  "link": [
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://cittadicapri.it/?page_id=2",
+    "Sample Page"
+   ],
+   [
+    "https://cittadicapri.it/?p=1",
+    "Hello world!"
+   ],
+   [
+    "https://cittadicapri.it/?cat=1",
+    "Uncategorized"
+   ],
+   [
+    "https://cittadicapri.it",
+    "cittal"
+   ],
+   [
+    "https://www.instagram.com/",
+    "Instagram"
+   ],
+   [
+    "https://www.facebook.com/",
+    "Facebook"
+   ],
+   [
+    "https://x.com/",
+    "X"
+   ]
+  ],
+  "script": [
+   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
+   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
   ],
   "iframe": []
  },
@@ -722,158 +778,6 @@
   "iframe": []
  },
  {
-  "comune": "Capri",
-  "dominio": "notizie del sito",
-  "pagina": "https://cittadicapri.it/",
-  "albo": "https://cittadicapri.it/",
-  "testo": "cittal cittal Sample Page Hello world! Settembre 16, 2025 Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! cittal Instagram Facebook X",
-  "link": [
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://cittadicapri.it/?page_id=2",
-    "Sample Page"
-   ],
-   [
-    "https://cittadicapri.it/?p=1",
-    "Hello world!"
-   ],
-   [
-    "https://cittadicapri.it/?cat=1",
-    "Uncategorized"
-   ],
-   [
-    "https://cittadicapri.it",
-    "cittal"
-   ],
-   [
-    "https://www.instagram.com/",
-    "Instagram"
-   ],
-   [
-    "https://www.facebook.com/",
-    "Facebook"
-   ],
-   [
-    "https://x.com/",
-    "X"
-   ]
-  ],
-  "script": [
-   "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
-   "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Cassano Irpino",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
-  "albo": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
-  "testo": "Comune di Cassano Irpino X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Cassano Irpino Menu Menu di navigazione Homepage Accesso agli atti Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Delibere Determine Ordinanze Intranet Accesso agli atti Delibere Determine Ordinanze Amministrazione trasparente Amministrazione trasparente Attraverso l'area \"Il comune informa\" si puo accedere a tutti quei servizi e a tutte quelle informazioni che riguardano l'Amministrazione Comunale ed il territorio. Informazioni immediate, aggiornate e di facile lettura. Lo scopo di quest'area e di rendere il sito Internet del Comune lo specchio di una Amministrazione trasparente al servizio del cittadino, lo strumento di un dialogo tra il Comune e la citta immediato ed aperto al confronto. Conoscere il Comune, chi lo amministra, chi ci lavora, conoscere i regolamenti che vigono su di un territorio, Bandi, Gare d'appalto, lavori pubblici, commissione edilizia e tutto quello che serve al professionista e all'impresa per essere sempre aggiornato sulle iniziative e sulle proposte del Comune. Sono solo alcune delle tante \"informazioni\" che si potranno acquisire per avere un quadro dettagliato, aggiornato e trasparente della realta comunale. Comune di Cassano Irpino Contatti Indirizzo via Croce n° 12, 83040 Cassanoo Irpino (AV) ITALY Telefono e posta Tel. 082766146 email: protocollo@comunecassanoirpino.it PEC: protocollo.cassanoirpino@cert.irpinianet.eu Altri dati Codice Fiscale: 00215570649 Codice difatturazione: UFH0RT Codice IBAN: IT97X0706675900000000424437 Codice Catastale: B997 Codice Istat: 064021 © 2026 Halley Informatica. Tutti i diritti riservati. Halley EG 041444. Note legali - Privacy torna all'inizio del contenuto",
-  "link": [
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
-    "PRIVACY"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/cookie",
-    "INFORMATIVA COOKIE"
-   ],
-   [
-    "https://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/",
-    ""
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Comune di Cassano Irpino"
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Homepage"
-   ],
-   [
-    "javascript:void(0)",
-    "Accesso agli atti"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://halleyweb.com/c064021/hh/login.php",
-    "Intranet"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/trasparenza/index/index",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    ""
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Comune di Cassano Irpino"
-   ],
-   [
-    "http://www.w3.org/WAI/WCAG1AA-Conformance",
-    ""
-   ],
-   [
-    "http://jigsaw.w3.org/css-validator/",
-    ""
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/note-legali",
-    "Note legali"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
-    "Privacy"
-   ]
-  ],
-  "script": [
-   "/km/design-web-toolkit/build/vendor/modernizr.js",
-   "/km/design-web-toolkit/build/vendor/jquery.min.js",
-   "/c064021/km/scripts.js?041444&tm=1731971341",
-   "/c064021/km/bootstrap/js/bootstrap.min.js",
-   "/c064021/km/bootstrap/bootstrap.halley.js",
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
-   "/c064021/editor/CKeditor/ckeditor.js",
-   "/km/design-web-toolkit/build/vendor/respond.min.js",
-   "/km/design-web-toolkit/build/vendor/rem.min.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castelnuovo Cilento",
   "dominio": "notizie del sito",
   "pagina": "https://castelnuovocilento.eu/",
@@ -1053,6 +957,122 @@
   "iframe": []
  },
  {
+  "comune": "Cassano Irpino",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "albo": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "testo": "Comune di Cassano Irpino X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Cassano Irpino Menu Menu di navigazione Homepage Accesso agli atti Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Delibere Determine Ordinanze Intranet Accesso agli atti Delibere Determine Ordinanze Amministrazione trasparente Amministrazione trasparente Attraverso l'area \"Il comune informa\" si puo accedere a tutti quei servizi e a tutte quelle informazioni che riguardano l'Amministrazione Comunale ed il territorio. Informazioni immediate, aggiornate e di facile lettura. Lo scopo di quest'area e di rendere il sito Internet del Comune lo specchio di una Amministrazione trasparente al servizio del cittadino, lo strumento di un dialogo tra il Comune e la citta immediato ed aperto al confronto. Conoscere il Comune, chi lo amministra, chi ci lavora, conoscere i regolamenti che vigono su di un territorio, Bandi, Gare d'appalto, lavori pubblici, commissione edilizia e tutto quello che serve al professionista e all'impresa per essere sempre aggiornato sulle iniziative e sulle proposte del Comune. Sono solo alcune delle tante \"informazioni\" che si potranno acquisire per avere un quadro dettagliato, aggiornato e trasparente della realta comunale. Comune di Cassano Irpino Contatti Indirizzo via Croce n° 12, 83040 Cassanoo Irpino (AV) ITALY Telefono e posta Tel. 082766146 email: protocollo@comunecassanoirpino.it PEC: protocollo.cassanoirpino@cert.irpinianet.eu Altri dati Codice Fiscale: 00215570649 Codice difatturazione: UFH0RT Codice IBAN: IT97X0706675900000000424437 Codice Catastale: B997 Codice Istat: 064021 © 2026 Halley Informatica. Tutti i diritti riservati. Halley EG 041444. Note legali - Privacy torna all'inizio del contenuto",
+  "link": [
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "https://www.regione.campania.it",
+    "Regione Campania"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Accesso agli atti"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://halleyweb.com/c064021/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "http://www.w3.org/WAI/WCAG1AA-Conformance",
+    ""
+   ],
+   [
+    "http://jigsaw.w3.org/css-validator/",
+    ""
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/note-legali",
+    "Note legali"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "Privacy"
+   ]
+  ],
+  "script": [
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/c064021/km/scripts.js?041444&tm=1731971341",
+   "/c064021/km/bootstrap/js/bootstrap.min.js",
+   "/c064021/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/c064021/editor/CKeditor/ckeditor.js",
+   "/km/design-web-toolkit/build/vendor/respond.min.js",
+   "/km/design-web-toolkit/build/vendor/rem.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Alfano",
+  "dominio": "asmenet.it",
+  "pagina": "http://alboalfano.asmenet.it/",
+  "albo": "http://alboalfano.asmenet.it",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Castel Volturno",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.castelvolturno.ce.it/sito/albo-pretorio",
@@ -1068,6 +1088,26 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Casalbuono",
+  "dominio": "asmenet.it",
+  "pagina": "http://albocasalbuono.asmenet.it/",
+  "albo": "http://albocasalbuono.asmenet.it/",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Caggiano",
+  "dominio": "asmenet.it",
+  "pagina": "http://albocaggiano.asmenet.it/",
+  "albo": "http://albocaggiano.asmenet.it/",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1131,6 +1171,16 @@
   ]
  },
  {
+  "comune": "Montemiletto",
+  "dominio": "halleyegov.it",
+  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Monteforte Irpino",
   "dominio": "halleyweb.it",
   "pagina": "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1170,27 +1220,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -1343,16 +1393,6 @@
   "iframe": []
  },
  {
-  "comune": "Montemiletto",
-  "dominio": "halleyegov.it",
-  "pagina": "https://montemiletto.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://montemiletto.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Orria",
   "dominio": "halleyweb.it",
   "pagina": "https://orria.halleyweb.it/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1455,185 +1495,6 @@
   "albo": "https://quindici.halleyegov.it/redirect.html?F=MC09",
   "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
   "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Auletta",
-  "dominio": "asmenet.it",
-  "pagina": "http://alboauletta.asmenet.it/",
-  "albo": "http://alboauletta.asmenet.it/",
-  "testo": "504 Gateway Time-out The server didn't respond in time.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Conca della Campania",
-  "dominio": "asmenet.it",
-  "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
-  "albo": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
-  "testo": "Albo pretorio on-line Conca Della Campania @ lbo p retorio o n- l ine Conca Della Campania(CE) LunedÃ¬ 28 Dicembre 2026 Home >> Cerca in archivio Cerca in archivio Seleziona i criteri di ricerca : Tipo Tutti Autorizzazioni Avvisi vari Bandi di gara - Esiti gare e appalti Concorsi - Sel. borse di studio Decreti Deliberazioni Consiglio Comunale Deliberazioni GiuntaÂ Comunale Determine Dirigenziali Ordinanze Permessi di costruzione Atti e Servizi Demografici Registro Parola da cercare Pubblicazione dal al",
-  "link": [
-   [
-    "http://alboconcadellacampania.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://alboconcadellacampania.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://alboconcadellacampania.asmenet.it/index.php",
-    "Home"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Laurito",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolaurito.asmenet.it/",
-  "albo": "http://albolaurito.asmenet.it",
-  "testo": "503 Service Unavailable No server is available to handle this request.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Lauro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolauro.asmenet.it/",
-  "albo": "http://albolauro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) LunedÃ¬ 28 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolauro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.lauro.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=4",
-    "Concorsi - borse di studio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=17",
-    "Anagrafe [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=21",
-    "Atti Commissario Straordinario di Liquidazione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "IIS 10.0 Detailed Error - 403.501 - Forbidden HTTP Error 403.501 - Forbidden You do not have permission to view this directory or page. Most likely causes: This is a generic 403 error and means the authenticated user is not authorized to view the page. Things you can try: Create a tracing rule to track failed requests for this HTTP status code. For more information about creating a tracing rule for failed requests, click here . Detailed Error Information: Module IIS Web Core Notification Unknown Handler PageHandlerFactory-Integrated-4.0 Error Code 0x00000000 Requested URL https://trasparenzapa.it:443/ente/albopretorio.aspx?comune=C929&tipoid=-1 Physical Path D:\\home\\trasparenzapa.it\\httpdocs\\ente\\albopretorio.aspx Logon Method Not yet determined Logon User Not yet determined More Information: This generic 403 error means that the authenticated user is not authorized to use the requested resource. A substatus code in the IIS log files should indicate the reason for the 403 error. If a substatus code does not exist, use the steps above to gather more information about the source of the error. View more information »",
-  "link": [
-   [
-    "http://go.microsoft.com/fwlink/?LinkID=66439",
-    "here"
-   ],
-   [
-    "https://go.microsoft.com/fwlink/?LinkID=62293&amp;IIS70Error=403,501,0x00000000,20348",
-    "View more information »"
-   ]
-  ],
   "script": [],
   "iframe": []
  }

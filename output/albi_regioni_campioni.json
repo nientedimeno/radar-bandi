@@ -471,24 +471,6 @@
   "iframe": []
  },
  {
-  "comune": "Barletta",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.barletta.bt.it/sito/albo-pretorio",
-  "albo": "https://www.comune.barletta.bt.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Atella",
   "dominio": "soluzionipa.it",
   "pagina": "https://atella.soluzionipa.it/openweb/albo/albo_pretorio.php",
@@ -525,8 +507,26 @@
    "/openweb/react_components/jquery.ui.datepicker-it-min.js",
    "/openweb/js/FixTypeDate.js",
    "/openweb/js/bootbox.min.js",
-   "/openweb/js/portal-php.js?v=28.12.26.02.pm",
-   "js/albo_pretorio.js?v=28.12.26.02.pm"
+   "/openweb/js/portal-php.js?v=28.12.26.03.pm",
+   "js/albo_pretorio.js?v=28.12.26.03.pm"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Barletta",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.barletta.bt.it/sito/albo-pretorio",
+  "albo": "https://www.comune.barletta.bt.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -951,6 +951,16 @@
   "iframe": []
  },
  {
+  "comune": "Anagni",
+  "dominio": "halleyegov.it",
+  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
+  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
+  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Brittoli",
   "dominio": "halleyegov.it",
   "pagina": "https://brittoli.halleyegov.it/EG0/EGHOMEPAGE.HBL",
@@ -997,13 +1007,21 @@
   "iframe": []
  },
  {
-  "comune": "Anagni",
-  "dominio": "halleyegov.it",
-  "pagina": "https://anagni.halleyegov.it/EG0/EGHOMEPAGE.HBL",
-  "albo": "https://anagni.halleyegov.it/redirect.html?F=MC09",
-  "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
+  "comune": "Baragiano",
+  "dominio": "outlook.com",
+  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
+  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
+  "testo": "Portale istituzionale -->",
   "link": [],
-  "script": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
   "iframe": []
  },
  {
@@ -1137,135 +1155,11 @@
   "iframe": []
  },
  {
-  "comune": "Baragiano",
-  "dominio": "outlook.com",
-  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
-  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Baranello",
   "dominio": "halleyegov.it",
   "pagina": "https://baranello.halleyegov.it/EG0/EGHOMEPAGE.HBL",
   "albo": "https://baranello.halleyegov.it/redirect.html?F=MC09",
   "testo": "Il processo è stato terminato Chiudere la scheda del browser (Ctrl + w o tramite mouse sulla x della scheda)",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Cagnano Varano",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "Pubblicazioni Online Pubblicazioni Online Opzioni Aggiungi questa applicazione a qualunque sito web. Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutil",
-  "link": [
-   [
-    "javascript:;",
-    "Opzioni"
-   ],
-   [
-    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
-    "manuale utente"
-   ],
-   [
-    "http://get.adobe.com/it/reader/",
-    ""
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    ""
-   ],
-   [
-    "mailto:posta@parsec326.it",
-    "Parsec 3.26"
-   ],
-   [
-    "javascript:;",
-    ""
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Arnesano",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "Pubblicazioni Online Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionalizzazione dell'uso dello spettro radio al fine di",
-  "link": [
-   [
-    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
-    "manuale utente"
-   ],
-   [
-    "http://get.adobe.com/it/reader/",
-    ""
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    ""
-   ],
-   [
-    "mailto:posta@parsec326.it",
-    "Parsec 3.26"
-   ],
-   [
-    "javascript:;",
-    ""
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=&p_p_col_count=0&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Casalvecchio di Puglia",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/casalvecchiodipuglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/casalvecchiodipuglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Carapelle",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/carapelle/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/carapelle/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "",
   "link": [],
   "script": [],
   "iframe": []
@@ -1365,6 +1259,68 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/c066030/editor/CKeditor/ckeditor.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Caraffa di Catanzaro",
+  "dominio": "halleysud.it",
+  "pagina": "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/",
+  "albo": "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/",
+  "testo": "Comune di Caraffa di Catanzaro – Albo Pretorio Online Comune di Caraffa di Catanzaro Albo Pretorio Online Cerca nel sito Menu Menu di navigazione Bacheca Albo Decreti Determine Delibere di Giunta Amministrazione Trasparente --> torna all'inizio del contenuto Comune di Caraffa di Catanzaro Recapiti Comune di Caraffa di Catanzaro Via S.Peta snc 88050 Caraffa di Catanzaro (Cz) Cookie Policy Servizio realizzato da PalItalsoft I cookie permettono il funzionamento di alcuni servizi di questo sito. Utilizzando questi servizi, accetti l'utilizzo dei cookie da parte nostra. Per saperne di più Close",
+  "link": [
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/",
+    ""
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/",
+    "Comune di Caraffa di Catanzaro Albo Pretorio Online"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=35624",
+    "Bacheca Albo"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=823",
+    "Decreti"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=35529",
+    "Determine"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=35564",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=753",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=427",
+    "Cookie Policy"
+   ],
+   [
+    "http://www.palitalsoft.it",
+    "PalItalsoft"
+   ],
+   [
+    "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/?page_id=427",
+    "Per saperne di più"
+   ]
+  ],
+  "script": [
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/pronamic-cookies/assets/pronamic-cookie-law.js?ver=7.2",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/theme-my-login/modules/themed-profiles/themed-profiles.js?ver=7.2",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/jquery-ui/1.12.1/jquery-ui.min.js",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/jquery-ui/1.12.1/i18n/jquery.ui.datepicker-it.js",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/jquery.tablesorter.min.js",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
+   "https://trasparenza-palifm.nuvolapalitalsoft.it/caraffa/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
   ],
   "iframe": []
  },
@@ -1982,15 +1938,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271344"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
   ],
   "iframe": []
  },
@@ -2069,6 +2025,80 @@
   "iframe": []
  },
  {
+  "comune": "Parghelia",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - Comune di Parghelia Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI Comune di Parghelia Parghelia Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... Comune di Parghelia Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti Comune di Parghelia Piazza Europa 89861 PARGHELIA (VV) CF: 00324940790 P.IVA: 00324940790 Telefono: 0963/600338 FAX: 0963/601941 PEC: protocollo.parghelia@asmepec.it Powered by APKAPPA s.r.l. Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "link": [
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
+    "Comune di Parghelia Parghelia"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
+    "Cittadini"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx",
+    "Tutti i servizi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
+    "Servizi online"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
+   ],
+   [
+    "mailto:protocollo.parghelia@asmepec.it",
+    "PEC: protocollo.parghelia@asmepec.it"
+   ],
+   [
+    "http://www.apsystems.it",
+    "Powered by APKAPPA s.r.l."
+   ]
+  ],
+  "script": [
+   "/cmsparghelia/script/common.js",
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Pietraferrazzana",
   "dominio": "apkappa.it",
   "pagina": "https://albo.apkappa.it/pietraferrazzana/albo/index.php",
@@ -2125,16 +2155,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "San Pietro in Guarano",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
-  "albo": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
-  "testo": "404 Not Found Not Found The requested URL was not found on this server.",
-  "link": [],
-  "script": [],
-  "iframe": []
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2397,76 +2417,72 @@
   "iframe": []
  },
  {
-  "comune": "Parghelia",
+  "comune": "Roccasecca",
   "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - Comune di Parghelia Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI Comune di Parghelia Parghelia Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... Comune di Parghelia Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti Comune di Parghelia Piazza Europa 89861 PARGHELIA (VV) CF: 00324940790 P.IVA: 00324940790 Telefono: 0963/600338 FAX: 0963/601941 PEC: protocollo.parghelia@asmepec.it Powered by APKAPPA s.r.l. Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
+  "testo": "Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "San Pietro in Guarano",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
+  "albo": "https://hosting.soluzionipa.it/spietroguarano/albo/albo_pretorio.php",
+  "testo": "404 Not Found Not Found The requested URL was not found on this server.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Spoltore",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00128340684",
+  "albo": "https://albo.tinnvision.cloud/?ente=00128340684",
+  "testo": "CITTÀ DI SPOLTORE Albo pretorio web 100% Complete albo pretorio CITTÀ DI SPOLTORE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4035 SETTORE IV - LAVORI PUBBLICI E MANUTENZIONE DETERMINAZIONE DIRIGENZIALE NR. 3022 DEL 28/12/2026 Modifica contrattuale mediante aumento delle prestazioni entro il quinto d'obbligo nell'ambito del contratto relativo alla fornitura con posa in opera per l'ampliamento del sistema di videosorveglianza. CIG: BDD92FCB3E 3022 298 0 28/12/2026 - 12/01/2027 2026/4034 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3004 DEL 28/12/2026 Liquidazione della spesa relativa alla fornitura ditta VERUX SECURITY SRL per l’importo complessivo di € 263,35 Iva esclusa CIG BE08539608 3004 152 0 28/12/2026 - 12/01/2027 2026/4033 SETTORE VI - PATRIMONIO E PROVVEDITORATO DETERMINAZIONE DIRIGENZIALE NR. 3014 DEL 28/12/2026 “Liquidazione Autostrade per l’Italia S.P.A. /Telepass S.P.A., per pedaggi autostradali e canone Telepass periodo NOVEMBRE 2026” 3014 554 0 28/12/2026 - 12/01/2027 2026/4032 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3005 DEL 28/12/2026 Liquidazione della spesa relativa alla fornitura di servizi ditta MAFI SRL, per l’importo complessivo di € 1.217,62 Iva esclusa CIG BE41C1497D 3005 153 0 28/12/2026 - 12/01/2027 2026/4031 SETTORE VI - PATRIMONIO E PROVVEDITORATO DETERMINAZIONE DIRIGENZIALE NR. 3019 DEL 28/12/2026 Affidamento e impegno di spesa per il servizio di assistenza tecnica e manutenzione del software Cimitero Web anno 2027” – CIG: BE7CB20395 3019 552 0 28/12/2026 - 12/01/2027 2026/4030 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3008 DEL 28/12/2026 Liquidazione della spesa relativa alla fornitura di n. 22 prontuari delle violazioni alla circolazione stradale e app per l’importo complessivo di € 854,10 CIG BD2F629CB5 3008 154 0 28/12/2026 - 12/01/2027 2026/4029 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3007 DEL 28/12/2026 Determina di assunzione di impegno di spesa per il rimborso delle somme indebitamente versate per sanzioni al C.d.S. per l’importo complessivo di € 173,00 3007 155 0 28/12/2026 - 12/01/2027 2026/4028 SETTORE V - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3009 DEL 28/12/2026 Determina di assunzione impegno di spesa per il pagamento delle spese di notifica atti giudizi",
   "link": [
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
+    "https://www.comune.spoltore.pe.it/",
+    ""
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
-    "Comune di Parghelia Parghelia"
+    "https://albo.tinnvision.cloud/archivio?ente=00128340684",
+    "Ricerca avanzata"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listautenti.aspx?U=1",
-    "Cittadini"
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00128340684",
+    ".csv"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/elencoservizi.aspx",
-    "Tutti i servizi"
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00128340684",
+    ".xml"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/",
-    "Servizi online"
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00128340684",
+    "Per stampa"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ],
-   [
-    "mailto:protocollo.parghelia@asmepec.it",
-    "PEC: protocollo.parghelia@asmepec.it"
-   ],
-   [
-    "http://www.apsystems.it",
-    "Powered by APKAPPA s.r.l."
+    "http://www.tinn.it",
+    ""
    ]
   ],
   "script": [
-   "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
@@ -2532,16 +2548,6 @@
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
    "/urbi/progs/urp/stjsfuncbt2.js?20261228"
   ],
-  "iframe": []
- },
- {
-  "comune": "Roccasecca",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccasecca/portale/albopretorio/albopretorioconsultazione.aspx?P=8600",
-  "testo": "Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable.",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
