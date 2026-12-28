@@ -1,26 +1,5 @@
 [
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -43,26 +22,25 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
   "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
  },
  {
   "comune": "Abbateggio",
@@ -115,71 +93,26 @@
   "iframe": []
  },
  {
-  "comune": "Alanno",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=80013770682",
-  "albo": "https://albo.tinnvision.cloud/?ente=80013770682",
-  "testo": "COMUNE DI ALANNO Albo pretorio web 100% Complete albo pretorio COMUNE DI ALANNO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1401 SEGRETARIO COMUNALE DELIBERAZIONE DI GIUNTA NR. 151 DEL 04/12/2026 Approvazione accordo per l'utilizzo di graduatoria di pubblico concorso - istruttori di vigilanza – area degli istruttori - tra il comune di Loreto Aprutino e il comune di Alanno 0 151 0 28/12/2026 - 12/01/2027 2026/1400 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 158 DEL 18/12/2026 Trasferimento del Centro Diurno ad altra sede. Provvedimenti. 0 158 0 28/12/2026 - 12/01/2027 2026/1399 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 159 DEL 21/12/2026 Prelevamento dal fondo di riserva (artt. 166 e 176, D.Lgs. 18 agosto 2000, n. 267) 0 159 0 28/12/2026 - 12/01/2027 2026/1398 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 157 DEL 18/12/2026 Concessione gratuita della sala “Alda Merini” in favore l’Associazione Cinofila Alanno per tombolata 0 157 0 28/12/2026 - 12/01/2027 2026/1397 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 156 DEL 18/12/2026 Alienazione di aree comunali in Via Sant’Antonio, foglio 7, particella 289. Parere favorevole al frazionamento proposto e all’esecuzione di lavori a scomputo del prezzo di cessione. 0 156 0 28/12/2026 - 12/01/2027 2026/1396 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 155 DEL 18/12/2026 Concessione del patrocinio comunale all’ASD Atletica Val Pescara per svolgimento dell’evento “4° edizione Gara di Babbo Natale” 0 155 0 28/12/2026 - 12/01/2027 2026/1395 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 152 DEL 14/12/2026 Organizzazione eventi natalizi in favore di minori e cittadinanza. Ulteriori provvedimenti 0 152 0 28/12/2026 - 12/01/2027 2026/1394 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 154 DEL 14/12/2026 Conferma erogazione “bonus merito” agli studenti neo iscritti al primo anno dell’ITA di Alanno A.S. 2026/2027 0 154 0 28/12/2026 - 12/01/2027 2026/1393 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 153 DEL 14/12/2026 Atto di indirizzo per la realizzazione di un calendario per l'anno 2027 0 153 0 28/12/2026 - 12/01/2027 2026/1392 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 150 DEL 30/11/2026 Avviso pubblico “Crescere nei piccoli Comuni”– Approvazione del progetto d",
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
   "link": [
    [
-    "https://www.comune.alanno.pe.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=80013770682",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80013770682",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80013770682",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=80013770682",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "L'Aquila",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.laquila.it/",
-  "albo": "https://www.comune.laquila.it/",
-  "testo": "Comune dell'Aquila -->",
-  "link": [],
-  "script": [
-   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
-   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
-   "runtime.d31ea3ee209b9a50.js",
-   "polyfills.f68e44403f6a084b.js",
-   "scripts.3cb064e8fd4b2716.js",
-   "main.924192d7ca39c39b.js"
-  ],
-  "iframe": []
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Acquaro",
@@ -597,6 +530,16 @@
   "iframe": []
  },
  {
+  "comune": "Bari",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://albo.comune.bari.it/",
+  "albo": "https://albo.comune.bari.it/",
+  "testo": "Redirecting...",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Belmonte Calabro",
   "dominio": "asmenet.it",
   "pagina": "http://albobelmontecalabro.asmenet.it/",
@@ -821,6 +764,24 @@
   "iframe": []
  },
  {
+  "comune": "Brienza",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.brienza.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Belsito",
   "dominio": "asmenet.it",
   "pagina": "http://albobelsito.asmenet.it/",
@@ -931,20 +892,76 @@
   "iframe": []
  },
  {
-  "comune": "Brienza",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.brienza.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
+  "comune": "Acquafondata",
+  "dominio": "gazzettaamministrativa.it",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+  "testo": "Albo Pretorio Comune di Acquafondata - Gazzetta Amministrativa Albo Pretorio Comune di Acquafondata / Home / Albo Pretorio / Acquafondata Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Varie Albo Pretorio Comune di Acquafondata --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
+  "link": [
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
+    "Home"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/",
+    "Acquafondata"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/atti/",
+    "Atti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/bandi/",
+    "Bandi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/concorsi/",
+    "Concorsi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/delibere/",
+    "Delibere"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/determinazioni/",
+    "Determinazioni"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/ordinanze/",
+    "Ordinanze"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/pubblicazioni_matrimoniali/",
+    "Pubblicazioni Matrimoniali"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_acquafondata/varie/",
+    "Varie"
+   ],
+   [
+    "javascript:void(0);",
+    "Ricerca Avanzata"
+   ]
+  ],
   "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
+   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
  },
@@ -1133,6 +1150,19 @@
   "iframe": []
  },
  {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -1231,6 +1261,88 @@
    "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
    "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Chieti",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
+  "testo": "Albo Pretorio Comune di Chieti - Gazzetta Amministrativa Albo Pretorio Comune di Chieti / Home / Albo Pretorio / Chieti Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Regolamenti Trasparenza Valutazione e Merito Varie Albo Pretorio Comune di Chieti --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
+  "link": [
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
+    "Home"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
+    "Chieti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/atti/",
+    "Atti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/bandi/",
+    "Bandi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/concorsi/",
+    "Concorsi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/delibere/",
+    "Delibere"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/determinazioni/",
+    "Determinazioni"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/ordinanze/",
+    "Ordinanze"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/pubblicazioni_matrimoniali/",
+    "Pubblicazioni Matrimoniali"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/regolamenti/",
+    "Regolamenti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/trasparenza_valutazione_e_merito/",
+    "Trasparenza Valutazione e Merito"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
+    "Varie"
+   ],
+   [
+    "javascript:void(0);",
+    "Ricerca Avanzata"
+   ]
+  ],
+  "script": [
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
+   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
  },
@@ -1653,15 +1765,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271344",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271344"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
   ],
   "iframe": []
  },
@@ -1795,52 +1907,160 @@
   "iframe": []
  },
  {
-  "comune": "Massafra",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "albo": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "testo": "CITTA' DI MASSAFRA Albo pretorio web 100% Complete albo pretorio CITTA' DI MASSAFRA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4657 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3422 DEL 28/12/2026 Impegno di spesa a favore di Serini Vito ai fini dell’acquisizione al patrimonio comunale dei terreni censiti al catasto al foglio di mappa 76, particelle 212, 213, 272, 273, 215 e 274, giusta deliberazione di C.C. n. 197 del 22/12/2026. 3422 506 0 28/12/2026 - 12/01/2027 2026/4656 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3421 DEL 28/12/2026 Impegno di spesa per custodia giudiziaria veicoli - Appia Eco srl 3421 301 0 28/12/2026 - 12/01/2027 2026/4655 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3420 DEL 28/12/2026 Liquidazione fattura N°1026272809 - Poste Italiane spa 3420 302 0 28/12/2026 - 12/01/2027 2026/4654 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3419 DEL 28/12/2026 Impegno e liquidazione vari creditori per rimborsi sanzioni amministrative non dovuti 3419 300 0 28/12/2026 - 12/01/2027 2026/4653 AMBITO TERRITORIALE N.2 DETERMINAZIONE DIRIGENZIALE NR. 3418 DEL 28/12/2026 Accertamento e Impegno di spesa per il sostegno economico degli utenti frequentanti i centri diurni disabili (ex art 3 del Reg. Reg. 5/2019) destinatari di prestazioni aggiuntive OSS _ Seconda tranche anno 2026 3418 824 0 28/12/2026 - 12/01/2027 2026/4652 RIPARTIZIONE PRIMA DETERMINAZIONE DIRIGENZIALE NR. 3417 DEL 28/12/2026 “Natale 2026”. Liquidazione contributo economico concesso in favore di “Associazione Agorà APS Massafra” per la realizzazione dell’evento “MASSAFRA RACCONTA IL NATALE: due serate di tradizione, cultura e comunità”. 3417 404 0 28/12/2026 - 12/01/2027 2026/4651 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3416 DEL 28/12/2026 Rimborso spese al comune di Taranto per intervento emergenziale e indifferibile nei confronti di persona indigente residente nel comune di Massafra (ex art 6 comma 4 della legge 328/00) 3416 404 0 28/12/2026 - 12/01/2027 2026/4650 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3415 DEL 28/12/2026 Impegno di spesa rette in favore di minori in comunità e centri diurni 3415 405 0 28/12/2026 - 12/01/2027 2026/4649 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3414 DEL 28/12/2026 Integrazio",
+  "comune": "Montelapiano",
+  "dominio": "gazzettaamministrativa.it",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/",
+  "testo": "Gestione Albo Pretorio - Gazzetta Amministrativa Fondatore Enrico Michetti --> Home Albo Pretorio e Amministrazione Trasparente Modulo di Autorizzazione / Home / Il Tuo Albo Pretorio Archivio Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Regolamenti Varie Area Riservata Per visualizzare questa pagina devi essere registrato, o abilitato alla visualizzazione del contenuto. Se sei già registrato entra con la tua login e la tua password per accedere al contenuto Grazie, G.A. --> Registrati Gratuitamente Inserisci i dati per accedere: Username Password Recupero Password Dimenticata Modifica Password Tutti i contenuti presenti su questo sito sono tutelati dalla legge sul diritto d'autore Copyright © 2012 Gazzetta Amministrativa - Tutti i diritti riservati - Informativa Privacy - Note Legali - Disclaimer Privacy : i dati personali sono riutilizzabili in termini compatibili con gli scopi per i quali sono raccolti e nel rispetto delle norme sulla protezione dei dati personali. La Gazzetta Amministrativa s.r.l. P.Iva: 09983301004 Questo sito utilizza i cookie per assicurarti la migliore esperienza di navigazione. Per saperne di più accedi alla Informativa sulla Privacy . Procedendo nella navigazione, acconsenti all'uso dei cookie. PERMESSI: -",
   "link": [
    [
-    "http://www.comunedimassafra.it/",
+    "http://www.gazzettaamministrativa.it",
     ""
    ],
    [
-    "https://albo.tinnvision.cloud/archivio?ente=80009410731",
-    "Ricerca avanzata"
+    "https://www.facebook.com/michettienrico/",
+    "Fondatore Enrico Michetti -->"
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80009410731",
-    ".csv"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/fondazione_gari.html",
+    "Home"
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80009410731",
-    ".xml"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/servizi_di_trasparenza/",
+    "Albo Pretorio e Amministrazione Trasparente"
    ],
    [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/moduloautorizzazione.html",
+    "Modulo di Autorizzazione"
    ],
    [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=80009410731",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
+    "http://www.gazzettaamministrativa.it/servizi/7",
     ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/18",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/6",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/1",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/16",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/4",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/5",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/13",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/9",
+    ""
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/servizi/12",
+    ""
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
+    "Home"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/",
+    "Il Tuo Albo Pretorio"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/archivio/",
+    "Archivio"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/atti/",
+    "Atti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/bandi/",
+    "Bandi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/concorsi/",
+    "Concorsi"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/delibere/",
+    "Delibere"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/determinazioni/",
+    "Determinazioni"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/ordinanze/",
+    "Ordinanze"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/pubblicazioni_matrimoniali/",
+    "Pubblicazioni Matrimoniali"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/regolamenti/",
+    "Regolamenti"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/albo_pretorio/varie/",
+    "Varie"
+   ],
+   [
+    "http://www.gazzettaamministrativa.it/opencms/opencms/_la_pa/index.html",
+    ""
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_abbonamenti/registrati.html",
+    "Registrati Gratuitamente"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_abbonamenti/_password_recovery.html",
+    "Recupero Password Dimenticata"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/_area_utenti/profilo_utente/modifica_password.html",
+    "Modifica Password"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "Informativa Privacy - Note Legali - Disclaimer"
+   ],
+   [
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "Informativa sulla Privacy"
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
+   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
  },
@@ -1906,15 +2126,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -1980,15 +2200,84 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Faeto",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio",
+  "albo": "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio",
+  "testo": "ALBO PRETORIO - Liferay Salta al contenuto Faeto ALBO PRETORIO Entra Navigazione home ALBO PRETORIO Dichiarazione di Accessibilità Breadcrumb Liferay Faeto ALBO PRETORIO Pubblicazioni Online Opzioni Aggiungi questa applicazione a qualunque sito web. Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, ",
+  "link": [
+   [
+    "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_auth=a8DxkJ93&amp;p_p_auth=zaoNCD49&amp;p_p_id=49&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_49_struts_action=%2Fmy_sites%2Fview&amp;_49_groupId=40801&amp;_49_privateLayout=false",
+    ""
+   ],
+   [
+    "https://trasparenza.parsec326.it/it/c/portal/login?p_l_id=41021",
+    "Entra"
+   ],
+   [
+    "https://trasparenza.parsec326.it/it;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
+    "Liferay"
+   ],
+   [
+    "https://trasparenza.parsec326.it/it/web/faeto;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
+    "Faeto"
+   ],
+   [
+    "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
+    "ALBO PRETORIO"
+   ],
+   [
+    "javascript:;",
+    "Opzioni"
+   ],
+   [
+    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
+    "manuale utente"
+   ],
+   [
+    "http://get.adobe.com/it/reader/",
+    ""
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    ""
+   ],
+   [
+    "mailto:posta@parsec326.it",
+    "Parsec 3.26"
+   ],
+   [
+    "javascript:;",
+    ""
+   ],
+   [
+    "http://www.liferay.com",
+    "Liferay"
+   ]
+  ],
+  "script": [
+   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
  },
@@ -2025,6 +2314,268 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Rieti",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://comune.rieti.it/albo-pretorio/",
+  "albo": "https://comune.rieti.it/albo-pretorio/",
+  "testo": "Albo pretorio – Comune di Rieti Vai ai contenuti Vai al footer Regione Lazio Lingua attiva: ITA --> ITA selezionata ENG Accedi all'area personale Città di Rieti Centro d'Italia Seguici su: Facebook Instagram Telegram YouTube Twitter Cerca Nascondi la navigazione Città di Rieti Amministrazione Novità Servizi Vivere il Comune Cultura Turismo Imprese Tutti gli argomenti... Seguici su: Facebook Instagram Telegram YouTube Twitter Cerca Con Etichetta Cerca Home / Albo pretorio Albo pretorio L'Albo Pretorio del comune è lo spazio dedicato alla pubblicazione ufficiale di atti e documenti amministrativi, garantendo trasparenza e accesso pubblico alle decisioni e comunicazioni dell'ente locale. Si comunica che le pubblicazioni dell’ ALBO PRETORIO fino a dicembre 2022 sono consultabili al seguente sito: https://rieti-albo.palgpi.it/AlboRieti/home.html Le pubblicazioni dell’ ALBO PRETORIO URBI sono consultabili al seguente sito: https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611 Pagina aggiornata il 19/12/2024 Città di Rieti Amministrazione Organi di governo Aree amministrative Uffici Enti e fondazioni Personale amministrativo Documenti e Dati Categorie di Servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novità Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Città di Rieti Piazza V. Emanuele II, n.1 - 02100 Rieti Codice fiscale / P. IVA:00100700574 Ufficio Relazioni con il Pubblico PEC: protocollo@pec.comune.rieti.it Centralino unico: +39.0746.2871 Leggi le FAQ Prenotazione appuntamento Segnalazione disservizio Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilità Whistleblowing Seguici su Facebook Instagram Telegram YouTube Twitter Powered by We-COM srl Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l’utilizzo dei cookie. Preferenze cookies Accetto i cookies",
+  "link": [
+   [
+    "https://regione.lazio.it",
+    "Regione Lazio"
+   ],
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/ur1UR101.sto?DB_NAME=wt00036611&StwEvent=103&Stepper_StepAttivo=2&catnome=Portale%252BIstituzionale&caturl=https://www.comune.rieti.it&servnome=Area%252Bpersonale&servurl=",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://comune.rieti.it",
+    "Città di Rieti Centro d'Italia"
+   ],
+   [
+    "https://www.facebook.com/ComuneRieti/?locale=it_IT",
+    "Facebook"
+   ],
+   [
+    "https://instagram.com/comune_rieti?igshid=ZDdkNTZiNTM=",
+    "Instagram"
+   ],
+   [
+    "https://t.me/comunerieti",
+    "Telegram"
+   ],
+   [
+    "https://youtube.com/@comunicazionecomunedirieti4347?si=dTpjXw-dQfrXPl8Q",
+    "YouTube"
+   ],
+   [
+    "https://x.com/comune_rieti?s=11&t=pbMIwRzC35TLNw5Roq5bsQ",
+    "Twitter"
+   ],
+   [
+    "https://comune.rieti.it",
+    "Città di Rieti"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/",
+    "Amministrazione"
+   ],
+   [
+    "https://comune.rieti.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://comune.rieti.it/servizi/",
+    "Servizi"
+   ],
+   [
+    "https://comune.rieti.it/vivere-il-comune/",
+    "Vivere il Comune"
+   ],
+   [
+    "https://comune.rieti.it/argomento/patrimonio-culturale/",
+    "Cultura"
+   ],
+   [
+    "https://comune.rieti.it/argomento/turismo/",
+    "Turismo"
+   ],
+   [
+    "https://comune.rieti.it/argomento/imprese/",
+    "Imprese"
+   ],
+   [
+    "https://comune.rieti.it/argomenti/",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://www.facebook.com/ComuneRieti/?locale=it_IT",
+    "Facebook"
+   ],
+   [
+    "https://instagram.com/comune_rieti?igshid=ZDdkNTZiNTM=",
+    "Instagram"
+   ],
+   [
+    "https://t.me/comunerieti",
+    "Telegram"
+   ],
+   [
+    "https://youtube.com/@comunicazionecomunedirieti4347?si=dTpjXw-dQfrXPl8Q",
+    "YouTube"
+   ],
+   [
+    "https://x.com/comune_rieti?s=11&t=pbMIwRzC35TLNw5Roq5bsQ",
+    "Twitter"
+   ],
+   [
+    "https://comune.rieti.it/",
+    "Home"
+   ],
+   [
+    "https://rieti-albo.palgpi.it/AlboRieti/home.html",
+    "https://rieti-albo.palgpi.it/AlboRieti/home.html"
+   ],
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611",
+    "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt"
+   ],
+   [
+    "https://comune.rieti.it",
+    "Città di Rieti"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/organi-di-governo/",
+    "Organi di governo"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/aree-amministrative/",
+    "Aree amministrative"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/uffici/",
+    "Uffici"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/enti-e-fondazioni/",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/aree-amministrative/personale-amministrativo/",
+    "Personale amministrativo"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/documenti-e-dati/",
+    "Documenti e Dati"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/agricoltura-e-pesca/",
+    "Agricoltura e pesca"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/ambiente/",
+    "Ambiente"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/anagrafe-e-stato-civile/",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/appalti-pubblici/",
+    "Appalti pubblici"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/autorizzazioni/",
+    "Autorizzazioni"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/catasto-e-urbanistica/",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/cultura-e-tempo-libero/",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/educazione-e-formazione/",
+    "Educazione e formazione"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/giustizia-e-sicurezza-pubblica/",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/imprese-e-commercio/",
+    "Imprese e commercio"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/mobilita-e-trasporti/",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/salute-benessere-e-assistenza/",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
+    "Tributi, finanze e contravvenzioni"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/turismo/",
+    "Turismo"
+   ],
+   [
+    "https://comune.rieti.it/servizi-categoria/vita-lavorativa/",
+    "Vita lavorativa"
+   ],
+   [
+    "https://comune.rieti.it/novita",
+    "Notizie"
+   ],
+   [
+    "https://comune.rieti.it/novita/?tipo=comunicati",
+    "Comunicati"
+   ],
+   [
+    "https://comune.rieti.it/novita/?tipo=avvisi",
+    "Avvisi"
+   ],
+   [
+    "https://comune.rieti.it/vivere-il-comune/luoghi/",
+    "Luoghi"
+   ],
+   [
+    "https://comune.rieti.it/vivere-il-comune/eventi/",
+    "Eventi"
+   ],
+   [
+    "https://comune.rieti.it/amministrazione/unita_organizzativa/urp/",
+    "Ufficio Relazioni con il Pubblico"
+   ],
+   [
+    "mailto:protocollo@pec.comune.rieti.it",
+    "protocollo@pec.comune.rieti.it"
+   ],
+   [
+    "https://comune.rieti.it/domande-frequenti/",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=wt00036611&IdProfiloBloccato=",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "https://comune.rieti.it/segnalazione-disservizio/",
+    "Segnalazione disservizio"
+   ],
+   [
+    "https://comune.rieti.it/richiesta-assistenza/",
+    "Richiesta assistenza"
+   ],
+   [
+    "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00036611",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://comune.rieti.it/informativa-privacy/",
+    "Informativa privacy"
+   ]
+  ],
+  "script": [
+   "https://comune.rieti.it/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.6.1",
+   "https://comune.rieti.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://comune.rieti.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/modernizr.custom.js?ver=7.2",
+   "https://comune.rieti.it/wp-content/plugins/rewrite-image-url/public/js/rewrite-image-url-public.js?ver=1.0.0",
+   "https://comune.rieti.it/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+   "https://comune.rieti.it/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/rating.js",
+   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/load_more.js",
+   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
   ],
   "iframe": []
  },
@@ -2091,260 +2642,66 @@
  {
   "comune": "San Donato Val di Comino",
   "dominio": "gazzettaamministrativa.it",
-  "pagina": "https://www.comune.sandonatovaldicomino.fr.it/it/page/97700",
-  "albo": "https://www.comune.sandonatovaldicomino.fr.it/it/page/97700",
-  "testo": "Albo Pretorio - Comune di San Donato Val di Comino Salta al contenuto principale Regione Lazio Accedi all'area personale Comune di San Donato Val di Comino Seguici su Cerca Comune di San Donato Val di Comino Amministrazione Novità Servizi Vivere il Comune PNRR Tutti gli argomenti Accedi all'area personale Seguici su Home > Albo Pretorio Albo Pretorio Ultimo aggiornamento : 6 maggio 2024, 12:59 Argomenti : Comunicazione istituzionale L'Albo pretorio ha l'obbligo di rendere pubblico tutto quello che la pubblica amministrazione decide, contribuendo a renderne “trasparente” l'azione. In molti casi un atto della pubblica amministrazione non ha efficacia, cioe non ha validita legale, se non e pubblico o affisso in un luogo pubblico (appunto, l'albo pretorio). Da gennaio 2011 l'albo pretorio e diventato “virtuale”. Tutti i documenti e gli atti che devono essere divulgati/diffusi sono resi pubblici tramite Internet mentre sui tabelloni esterni verranno esposti solo manifesti di avvenimenti culturali, sportivi, di pubblicita, ecc. Albo pretorio Albo pretorio storico Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune +39 0776 508701 Prenota un appuntamento Problemi in città Segnala disservizio Comune di San Donato Val di Comino Seguici su Facebook Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Cultura e tempo libero Vita lavorativa Imprese e Commercio Catasto e urbanistica Mobilita e trasporti Educazione e formazione Giustizia e sicurezza pubblica Tributi,finanze e contravvenzioni Ambiente Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luogh",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/",
+  "testo": "Albo Pretorio Unione Dei Comuni Valle Di Comino - Gazzetta Amministrativa Albo Pretorio Unione Dei Comuni Valle Di Comino / Home / Albo Pretorio / Unione Dei Comuni Valle Di Comino Atti Avvisi Bandi Delibere Determinazioni Pubblicazioni Matrimoniali Regolamenti Albo Pretorio Unione Dei Comuni Valle Di Comino --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
   "link": [
    [
-    "https://www.regione.lazio.it/",
-    "Regione Lazio"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/private",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/",
-    "Comune di San Donato Val di Comino"
-   ],
-   [
-    "https://www.facebook.com/sandonatovc1?ref=embed_page",
-    ""
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/news",
-    "Novità"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/progetti-pnrr-417972",
-    "PNRR"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/topics",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/private",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.facebook.com/sandonatovc1?ref=embed_page",
-    ""
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
     "Home"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/topics/13",
-    "Comunicazione istituzionale"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
+    "Albo Pretorio"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/servizionline.aspx",
-    "Albo pretorio"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/",
+    "Unione Dei Comuni Valle Di Comino"
    ],
    [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/portale/albopretorio/archivioalbopretorio.aspx?P=500",
-    "Albo pretorio storico"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/atti/",
+    "Atti"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/faq",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/help",
-    "Richiedi Assistenza"
-   ],
-   [
-    "tel:+39 0776 508701",
-    "Chiama il comune +39 0776 508701"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/book",
-    "Prenota un appuntamento"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/new-issue",
-    "Segnala disservizio"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/",
-    "Comune di San Donato Val di Comino"
-   ],
-   [
-    "https://www.facebook.com/sandonatovc1?ref=embed_page",
-    "Facebook"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/organi-di-governo-194",
-    "Organi di Governo"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/aree-amministrative-189",
-    "Aree Amministrative"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/uffici-214",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/enti-e-fondazioni-190",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/politici-190",
-    "Politici"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/personale-amministrativo-190",
-    "Personale Amministrativo"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/menu/180860",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/anagrafe-e-stato-civile-193?fromService=1",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/cultura-e-tempo-libero-189?fromService=1",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/vita-lavorativa-185?fromService=1",
-    "Vita lavorativa"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/imprese-e-commercio-186?fromService=1",
-    "Imprese e Commercio"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/catasto-e-urbanistica-187?fromService=1",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/mobilita-e-trasporti-189?fromService=1",
-    "Mobilita e trasporti"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/educazione-e-formazione-187?fromService=1",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/giustizia-e-sicurezza-pubblica-186?fromService=1",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/tributi-finanze-e-contravvenzioni-182?fromService=1",
-    "Tributi,finanze e contravvenzioni"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/ambiente-208?fromService=1",
-    "Ambiente"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/salute-benessere-e-assistenza-179?fromService=1",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/page/autorizzazioni-179?fromService=1",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/news?type=1",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/news?type=2",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/news?type=3",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/avvisi/",
     "Avvisi"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/point-of-interests",
-    "Luoghi"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/bandi/",
+    "Bandi"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/events",
-    "Eventi"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/delibere/",
+    "Delibere"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/book",
-    "Prenotazione appuntamento"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/determinazioni/",
+    "Determinazioni"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/new-issue",
-    "Segnalazione disservizio"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/pubblicazioni_matrimoniali/",
+    "Pubblicazioni Matrimoniali"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/faq",
-    "Leggi le FAQ"
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/regolamenti/",
+    "Regolamenti"
    ],
    [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/help",
-    "Richiesta assistenza"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/portale/trasparenza/trasparenzaamministrativa.aspx",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/privacy",
-    "Informativa privacy"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/legal_notices",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/c2fc83e0-cfd0-11ee-83b5-39bc0e9c1d5f",
-    "Dichiarazione di accessibilita"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/feeds",
-    "RSS"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/privacy",
-    "Privacy"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/cookie",
-    "Cookie"
-   ],
-   [
-    "https://www.comune.sandonatovaldicomino.fr.it/it/sitemap",
-    "Mappa del sito"
-   ],
-   [
-    "http://www.municipiumapp.it",
-    "Municipium"
+    "javascript:void(0);",
+    "Ricerca Avanzata"
    ]
   ],
   "script": [
-   "//cdn.cookie-script.com/s/12953287bb5074d69842d6982a989688.js",
-   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
-   "/js/all-agid-home.js?id=94c8f09930846f70794d",
-   "/js/agid.js?id=e7e674689ba494b93976",
-   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
-   "/js/jquery-validation/dist/jquery.validate.min.js",
-   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
-   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
+   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
+   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
  },
@@ -2568,6 +2925,19 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Roma",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://www.comune.roma.it/gedalbonet/",
+  "albo": "https://www.comune.roma.it/gedalbonet/",
+  "testo": "Comune di Roma - Albo Pretorio On-Line You need to enable JavaScript to run this app. Please Wait. Loading...",
+  "link": [],
+  "script": [
+   "/gedalbonet/static/js/3.09022fdc.chunk.js",
+   "/gedalbonet/static/js/main.d23ed329.chunk.js"
   ],
   "iframe": []
  }

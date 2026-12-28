@@ -1562,6 +1562,24 @@
   "iframe": []
  },
  {
+  "comune": "Buonabitacolo",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Conca della Campania",
   "dominio": "asmenet.it",
   "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
@@ -1588,24 +1606,6 @@
    "js/jquery.metadata.js",
    "js/date.js",
    "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Buonabitacolo",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -2025,27 +2025,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -2290,6 +2290,236 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/editor/CKeditor/ckeditor.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Comiziano",
+  "dominio": "trasparenzapa.it",
+  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
+  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
+  "link": [
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "AlboPretorio OnLine"
+   ],
+   [
+    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
+    "AREA RISERVATA"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "TUTTE LE CATEGORIE"
+   ],
+   [
+    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
+    "Avvisi alla cittadinanza"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
+    "Avvisi di altri Enti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
+    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
+    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
+    "Avvisi revisioni elettorali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
+    "Bandi di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
+    "Concessioni edilizie"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
+    "Concorsi pubblici"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
+    "Convocazioni Consiglio Comunale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
+    "Decreti"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
+    "Delibere Commissario Straordinario"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
+    "Determine"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
+    "Esiti di gara"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
+    "Incarichi professionali"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
+    "Ordinanze"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
+    "Permessi di costruire"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
+    "Selezione personale"
+   ],
+   [
+    "https://trasparenzapa.it/ente/storico.aspx",
+    "STORICO ALBO PRETORIO"
+   ],
+   [
+    "javascript:history.back()",
+    "< INDIETRO"
+   ],
+   [
+    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://www.trasparenzapa.it",
+    "trasparenzaPA.it"
+   ],
+   [
+    "http://www.asfweb.it",
+    "A Software Factory Srl"
+   ],
+   [
+    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
+    "ALBO PRETORIO ON-LINE"
+   ],
+   [
+    "http://www.comune.comiziano.na.it/",
+    "Comune di Comiziano"
+   ]
+  ],
+  "script": [
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
   ],
   "iframe": []
  }

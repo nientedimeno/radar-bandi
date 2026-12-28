@@ -1,16 +1,16 @@
 {
- "comuni": 1492,
- "albi_letti_bene": 1273,
- "albi_con_poche_righe": 43,
- "albi_vuoti_o_errore": 176,
- "righe_del_settore": 4733,
+ "comuni": 1495,
+ "albi_letti_bene": 1254,
+ "albi_con_poche_righe": 46,
+ "albi_vuoti_o_errore": 195,
+ "righe_del_settore": 4769,
  "per_dominio": {
   "sito del comune": {
-   "comuni": 594,
-   "letti": 470
+   "comuni": 591,
+   "letti": 467
   },
   "notizie del sito": {
-   "comuni": 257,
+   "comuni": 256,
    "letti": 215
   },
   "trasparenza-valutazione-merito.it": {
@@ -31,7 +31,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 45
+   "letti": 47
   },
   "asmenet.it": {
    "comuni": 49,
@@ -51,7 +51,7 @@
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 24
+   "letti": 3
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -74,8 +74,12 @@
    "letti": 11
   },
   "gazzettaamministrativa.it": {
-   "comuni": 11,
+   "comuni": 10,
    "letti": 7
+  },
+  "indirizzo manuale": {
+   "comuni": 8,
+   "letti": 3
   },
   "asmecal.it": {
    "comuni": 8,
@@ -130,5 +134,5 @@
    "letti": 0
   }
  },
- "secondi": 295
+ "secondi": 443
 }
