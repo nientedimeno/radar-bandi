@@ -1,17 +1,17 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1215,
- "albi_con_poche_righe": 49,
- "albi_vuoti_o_errore": 228,
- "righe_del_settore": 4020,
+ "albi_letti_bene": 1275,
+ "albi_con_poche_righe": 44,
+ "albi_vuoti_o_errore": 173,
+ "righe_del_settore": 4728,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 455
+   "letti": 470
   },
   "notizie del sito": {
    "comuni": 257,
-   "letti": 214
+   "letti": 215
   },
   "trasparenza-valutazione-merito.it": {
    "comuni": 106,
@@ -19,11 +19,11 @@
   },
   "hypersicapp.net": {
    "comuni": 85,
-   "letti": 79
+   "letti": 81
   },
   "halleyweb.com": {
    "comuni": 52,
-   "letti": 48
+   "letti": 50
   },
   "urbi.it": {
    "comuni": 52,
@@ -31,7 +31,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 46
+   "letti": 47
   },
   "asmenet.it": {
    "comuni": 49,
@@ -39,11 +39,11 @@
   },
   "soluzionipa.it": {
    "comuni": 46,
-   "letti": 44
+   "letti": 46
   },
   "halleyegov.it": {
    "comuni": 32,
-   "letti": 2
+   "letti": 30
   },
   "publisys (/sito)": {
    "comuni": 25,
@@ -51,7 +51,7 @@
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 15
+   "letti": 24
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -101,13 +101,13 @@
    "comuni": 2,
    "letti": 2
   },
-  "archive.org": {
-   "comuni": 1,
-   "letti": 1
-  },
   "outlook.com": {
    "comuni": 1,
    "letti": 0
+  },
+  "archive.org": {
+   "comuni": 1,
+   "letti": 1
   },
   "net4market.com": {
    "comuni": 1,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 374
+ "secondi": 304
 }

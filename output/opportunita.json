@@ -1,5 +1,33 @@
 [
  {
+  "id": "albo-428e39da873eab32",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 2018 Patrocinio morale del Comune di San Marzano sul Sarno all'iniziativa \"Insieme e Natale - Una piazza, una magia, una tavola in armonia\" promossa dalla Parrocchia San Biagio Vescovo e Martire - 28 dicembre 2026, Piazza Umberto I Mittente: COMUNE DI SAN MARZANO SUL SARNO Tipo: DELIBERA DI GIUNTA COMUNALE Atto n. 215 del 15-12-2026",
+  "descrizione": "",
+  "ente": "Comune di San Marzano sul Sarno",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-28",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Marzano sul Sarno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://comune.sanmarzanosulsarno.sa.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-28",
+  "ai": null
+ },
+ {
   "id": "albo-7baf177bb321aaa2",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -669,6 +697,74 @@
    "punteggio": 40,
    "opportunita": true,
    "motivo": "Ricerca sponsor per attrazioni e luminarie in cambio di visibilita, avviso aperto."
+  }
+ },
+ {
+  "id": "albo-b0dde1efe57088a8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 2320 AVVISO PUBBLICO DELLA DIREZIONE GENERALE PER LE POLITICHE CULTURALI E IL TURISMO, DECRETO DIRIGENZIALE N. 255 DEL 28/05/2026 AVENTE AD OGGETTO \"DELIBERA CIPESS N. 70/2024. ACCORDO PER LA COESIONE. FONDO DI ROTAZIONE EX LEGE N. 183/1987. DGR N. 641/2025 \"PIANO STRATEGICO CULTURA E TURISMO\". DGR N. 191/2026. LE STAGIONI DELLA CAMPANIA DA GIUGNO 2026 A MAGGIO 2027. PROGRAMMA DI PERCORSI TURISTICI DI TIPO CULTURALE, NATURALISTICO ED ENOGASTRONOMICO PER LA PROMOZIONE TURISTICA - PROGETTO \"MONTI ALBURNI, VESOLE E RUPI DEL CALORE. AFFIDAMENTO SERVIZI ARTISTICI E TECNICI PER QUAT",
+  "descrizione": "",
+  "ente": "Comune di Roccadaspide",
+  "pubblicato": "2026-05-28",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Roccadaspide"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.roccadaspide.sa.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.roccadaspide.sa.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "promozione turistica"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-28",
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 70,
+   "opportunita": true,
+   "motivo": "Avviso pubblico per servizi artistici e tecnici nell'ambito di percorsi turistici e culturali."
+  }
+ },
+ {
+  "id": "albo-61ea2449f6076ed0",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 211 POSTA CERTIFICATA: Festival del Matese. POC Campania 2014/2020 – Linea strategica 2.4. Richiesta di pubblicazione Avviso pubblico di manifestazione di interesse. Mittente: Comune di Gallo Matese Tipo: AVVISI VARI Atto n. del 10-06-2019 Registro generale n. 0",
+  "descrizione": "",
+  "ente": "Comune di Liberi",
+  "pubblicato": "2019-06-10",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Liberi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.liberi.ce.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.liberi.ce.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-28",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 75,
+   "opportunita": true,
+   "motivo": "Avviso di manifestazione di interesse per la realizzazione di un festival."
   }
  }
 ]
