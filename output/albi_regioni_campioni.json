@@ -43,28 +43,6 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -113,6 +91,28 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Acquaro",
@@ -388,238 +388,85 @@
   "iframe": []
  },
  {
-  "comune": "Amato",
+  "comune": "Fiuggi",
   "dominio": "sito del comune",
-  "pagina": "https://www.comune.amato.cz.it/it/page/138334",
-  "albo": "https://www.comune.amato.cz.it/it/page/138334",
-  "testo": "Albo Pretorio - Comune di Amato Salta al contenuto principale Regione Calabria Accedi all'area personale Comune di Amato Seguici su Cerca Comune di Amato Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Albo Pretorio Albo Pretorio Albo pretorio Ultimo aggiornamento : 10 ottobre 2024, 16:03 LINK ALBO PRETORIO SINO AL 09/10/2024 LINK ALBO PRETORIO DAL 10/10/2024 Vedi azioni Invia Stampa Ascolta Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune 0961 993045 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amato Seguici su Facebook Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Imprese e Commercio Catasto e urbanistica Mobilita e trasporti Educazione e formazione Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amato Via G. Marconi 14 - 88040 - Amato Codice Fiscale: 00297380792 Partita IVA: 00297380792 PEC: [email protetta] Centralino Unico: 0961 068085 EMAIL: [email protetta] Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Albo Pretorio Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amato • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Servizi Eventi Punti di interesse Eventi della vita Pagine Rifiuti FAQ Argomenti cerca nel sito",
+  "pagina": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
+  "albo": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
+  "testo": "Albo Pretorio | Comune di Fiuggi Caricamento... Regione Lazio Lingua attiva: ITA ITA Accedi all'area personale Impostazioni Gestione Menu Utente Area Personale Cambio Email Cambio Password Logout Comune di Fiuggi Seguici su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere il Comune Prenotazioni Comunicazione istituzionale Imposte Tutti gli argomenti... <input type=\"hidden\" name=\"__VIEWSTATE29\" id=\"__VIEWSTA",
   "link": [
    [
-    "https://www.regione.calabria.it/website/",
-    "Regione Calabria"
+    "http://www.regione.lazio.it",
+    "Regione Lazio"
    ],
    [
-    "https://www.comune.amato.cz.it/it/private",
+    "https://servizi.comune.fiuggi.fr.it/Account/Profile",
     "Accedi all'area personale"
    ],
    [
-    "https://www.comune.amato.cz.it/",
-    "Comune di Amato"
+    "https://servizi.comune.fiuggi.fr.it/Account/Profile.aspx",
+    "Area Personale"
    ],
    [
-    "https://www.facebook.com/comunediamato/",
+    "https://servizi.comune.fiuggi.fr.it/Content/ChangeEmail.aspx",
+    "Cambio Email"
+   ],
+   [
+    "https://servizi.comune.fiuggi.fr.it/Content/ChangePassword.aspx",
+    "Cambio Password"
+   ],
+   [
+    "https://www.comune.fiuggi.fr.it/home",
+    "Comune di Fiuggi"
+   ],
+   [
+    "https://www.facebook.com/comunedifiuggi",
     ""
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/amministrazione",
+    "https://www.youtube.com/channel/UCf-zVAbF99cGthjR5-9I_hQ",
+    ""
+   ],
+   [
+    "https://twitter.com/CFiuggi",
+    ""
+   ],
+   [
+    "https://comune.fiuggi.fr.it/amministrazione",
     "Amministrazione"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/news",
+    "https://comune.fiuggi.fr.it/novita",
     "Novità"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/servizi",
+    "https://comune.fiuggi.fr.it/servizi",
     "Servizi"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/vivere-il-comune",
+    "https://comune.fiuggi.fr.it/vivere-il-comune",
     "Vivere il Comune"
    ],
    [
-    "https://www.comune.amato.cz.it/it/topics",
-    "Tutti gli argomenti"
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2545032",
+    "Prenotazioni"
    ],
    [
-    "https://www.comune.amato.cz.it/it/private",
-    "Accedi all'area personale"
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458451",
+    "Comunicazione istituzionale"
    ],
    [
-    "https://www.facebook.com/comunediamato/",
-    ""
+    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458465",
+    "Imposte"
    ],
    [
-    "https://www.comune.amato.cz.it/it",
-    "Home"
-   ],
-   [
-    "http://alboamato.asmenet.it/",
-    "LINK ALBO PRETORIO SINO AL 09/10/2024"
-   ],
-   [
-    "https://amato.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "LINK ALBO PRETORIO DAL 10/10/2024"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/faq",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/help",
-    "Richiedi Assistenza"
-   ],
-   [
-    "tel:0961 993045",
-    "Chiama il comune 0961 993045"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/book",
-    "Prenota un appuntamento"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/new-issue",
-    "Segnala disservizio"
-   ],
-   [
-    "https://www.comune.amato.cz.it/",
-    "Comune di Amato"
-   ],
-   [
-    "https://www.facebook.com/comunediamato/",
-    "Facebook"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/organi-di-governo-298",
-    "Organi di Governo"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/aree-amministrative-296",
-    "Aree Amministrative"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/uffici-327",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/enti-e-fondazioni-299",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/politici-301",
-    "Politici"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/personale-amministrativo-301",
-    "Personale Amministrativo"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/menu/191911",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/anagrafe-e-stato-civile-303?fromService=1",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/imprese-e-commercio-295?fromService=1",
-    "Imprese e Commercio"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/catasto-e-urbanistica-293?fromService=1",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/mobilita-e-trasporti-297?fromService=1",
-    "Mobilita e trasporti"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/educazione-e-formazione-295?fromService=1",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/salute-benessere-e-assistenza-289?fromService=1",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/page/autorizzazioni-289?fromService=1",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/news?type=1",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/news?type=2",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/news?type=3",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/point-of-interests",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/events",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/book",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/new-issue",
-    "Segnalazione disservizio"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/faq",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/help",
-    "Richiesta assistenza"
-   ],
-   [
-    "http://trasparenzaamato.asmenet.it/",
-    "Amministrazione trasparente"
-   ],
-   [
-    "http://alboamato.asmenet.it/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/privacy",
-    "Informativa privacy"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/legal_notices",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/3df5f770-9fde-11ee-86a5-0daa745a18b2",
-    "Dichiarazione di accessibilita"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/feeds",
-    "RSS"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/privacy",
-    "Privacy"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/cookie",
-    "Cookie"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/sitemap",
-    "Mappa del sito"
-   ],
-   [
-    "http://www.municipiumapp.it",
-    "Municipium"
+    "https://comune.fiuggi.fr.it/argomenti",
+    "Tutti gli argomenti..."
    ]
   ],
   "script": [
-   "//cdn.cookie-script.com/s/cea0f9d15f511c4d24e39037bec4bff3.js",
-   "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
-   "/js/all-agid-home.js?id=94c8f09930846f70794d",
-   "/js/agid.js?id=e7e674689ba494b93976",
-   "/js/all-agid.js?id=71be2fa325ba77fbc8f3",
-   "/js/jquery-validation/dist/jquery.validate.min.js",
-   "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
-   "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
+   "/Scripts/jquery-3.6.0.min.js",
+   "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
+   "/Scripts/main-all.js?v-1.0.61"
   ],
   "iframe": []
  },
@@ -655,19 +502,6 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Bagnara Calabra",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/bagnara/sol/pubblicazioni_albo",
@@ -683,6 +517,19 @@
    "./assets/popper.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Basciano",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
   ],
   "iframe": []
  },
@@ -1088,6 +935,24 @@
   "iframe": []
  },
  {
+  "comune": "Baragiano",
+  "dominio": "outlook.com",
+  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
+  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Caloveto",
   "dominio": "asmenet.it",
   "pagina": "http://albocaloveto.asmenet.it/",
@@ -1218,24 +1083,6 @@
   "iframe": []
  },
  {
-  "comune": "Baragiano",
-  "dominio": "outlook.com",
-  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
-  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -1338,6 +1185,24 @@
   "iframe": []
  },
  {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castelmauro",
   "dominio": "hseweb.it",
   "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
@@ -1358,24 +1223,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Coreno Ausonio",
@@ -1898,56 +1745,6 @@
   "iframe": []
  },
  {
-  "comune": "Massafra",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "albo": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "testo": "CITTA' DI MASSAFRA Albo pretorio web 100% Complete albo pretorio CITTA' DI MASSAFRA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4657 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3422 DEL 28/12/2026 Impegno di spesa a favore di Serini Vito ai fini dell’acquisizione al patrimonio comunale dei terreni censiti al catasto al foglio di mappa 76, particelle 212, 213, 272, 273, 215 e 274, giusta deliberazione di C.C. n. 197 del 22/12/2026. 3422 506 0 28/12/2026 - 12/01/2027 2026/4656 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3421 DEL 28/12/2026 Impegno di spesa per custodia giudiziaria veicoli - Appia Eco srl 3421 301 0 28/12/2026 - 12/01/2027 2026/4655 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3420 DEL 28/12/2026 Liquidazione fattura N°1026272809 - Poste Italiane spa 3420 302 0 28/12/2026 - 12/01/2027 2026/4654 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3419 DEL 28/12/2026 Impegno e liquidazione vari creditori per rimborsi sanzioni amministrative non dovuti 3419 300 0 28/12/2026 - 12/01/2027 2026/4653 AMBITO TERRITORIALE N.2 DETERMINAZIONE DIRIGENZIALE NR. 3418 DEL 28/12/2026 Accertamento e Impegno di spesa per il sostegno economico degli utenti frequentanti i centri diurni disabili (ex art 3 del Reg. Reg. 5/2019) destinatari di prestazioni aggiuntive OSS _ Seconda tranche anno 2026 3418 824 0 28/12/2026 - 12/01/2027 2026/4652 RIPARTIZIONE PRIMA DETERMINAZIONE DIRIGENZIALE NR. 3417 DEL 28/12/2026 “Natale 2026”. Liquidazione contributo economico concesso in favore di “Associazione Agorà APS Massafra” per la realizzazione dell’evento “MASSAFRA RACCONTA IL NATALE: due serate di tradizione, cultura e comunità”. 3417 404 0 28/12/2026 - 12/01/2027 2026/4651 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3416 DEL 28/12/2026 Rimborso spese al comune di Taranto per intervento emergenziale e indifferibile nei confronti di persona indigente residente nel comune di Massafra (ex art 6 comma 4 della legge 328/00) 3416 404 0 28/12/2026 - 12/01/2027 2026/4650 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3415 DEL 28/12/2026 Impegno di spesa rette in favore di minori in comunità e centri diurni 3415 405 0 28/12/2026 - 12/01/2027 2026/4649 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3414 DEL 28/12/2026 Integrazio",
-  "link": [
-   [
-    "http://www.comunedimassafra.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=80009410731",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80009410731",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80009410731",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=80009410731",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Monte San Giovanni in Sabina",
   "dominio": "hypersicapp.net",
   "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontesgsabina/servizionline.aspx",
@@ -2132,6 +1929,56 @@
   "iframe": []
  },
  {
+  "comune": "Praia a Mare",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00392090783",
+  "albo": "https://albo.tinnvision.cloud/?ente=00392090783",
+  "testo": "COMUNE DI PRAIA A MARE Albo pretorio web 100% Complete albo pretorio COMUNE DI PRAIA A MARE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/3623 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2310 DEL 28/12/2026 DETERMINA AFFIDAMENTO DIRETTO PER FORNITURA ACCESSORI UFFICIO DI POLIZIA LOCALE IN FAVORE DELLA DITTA “IDEABANDIERE S.N.C. DI MARINO F. E COIRO F.” 2310 206 0 28/12/2026 - 12/01/2027 2026/3622 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2309 DEL 28/12/2026 LAVORI DI ADEGUAMENTO E MESSA IN SICUREZZA DI VARI TRATTI DELLA VIABILITA’ DEL COMUNE DI PRAIA A MARE - CIG: BE7DF00A53 – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E 2309 430 0 28/12/2026 - 12/01/2027 2026/3621 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2305 DEL 28/12/2026 AFFIDAMENTO AI SENSI DELL’ART. 50 DEL D.LGS. 36/2023 PER LA REALIZZAZIONE DI IMPIANTO DI PUBBLICA ILLUMINAZIONE TRA VIA S. ANDREA E VIA DELLA CANALETTA - CIG: BE7B35946E 2305 428 0 28/12/2026 - 12/01/2027 2026/3620 Protezione Civile Regione Calabria AVVISO DI ALLERTA METEO AVVISO DI ALLERTA METEO - FASE PREVISIONALE 0 0 43170 28/12/2026 - 02/01/2027 2026/3619 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2307 DEL 28/12/2026 AFFIDAMENTO AI SENSI DELL’ART. 50 DEL D.LGS. 36/2023 PER LA RIPARAZIONE DEL FABBRICATO DI PROPRIETA’ COMUNALE DI VIA DELLA REPUBBLICA - CIG: BE7DD4E42F 2307 429 0 28/12/2026 - 12/01/2027 2026/3618 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2308 DEL 28/12/2026 AFFIDAMENTO DEL SERVIZIO SAAS, COMPRENSIVO DI MANUTENZIONE, AGGIORNAMENTO E HELP DESK– CIG BE714841EA. 2308 284 0 28/12/2026 - 12/01/2027 2026/3617 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2306 DEL 28/12/2026 VERSAMENTO I.V.A. COMMERCIALE MESE DI DICEMBRE 2026 2306 289 0 28/12/2026 - 12/01/2027 2026/3616 SEGRETARIO COMUNALE - SEGRETARIO COMUNALE DELIBERAZIONE DI CONSIGLIO NR. 40 DEL 23/12/2026 VARIAZIONE DELLA DESTINAZIONE D'USO DELL'EDIFICIO COMUNALE DI VIA PADULA - RICONVERSIONE IN \" PALAZZO DEGLI UFFICI DELLE FORZE DI POLIZIA \" - ATTO DI INDIRIZZ",
+  "link": [
+   [
+    "http://praiaamare.asmenet.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=00392090783",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00392090783",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00392090783",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00392090783",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Rocca di Papa",
   "dominio": "halleyegov.it",
   "pagina": "https://roccadipapa.halleyegov.it/amministrazione/documenti_e_dati/documenti_e_dati.html",
@@ -2168,6 +2015,28 @@
    "https://roccadipapa.halleyegov.it/linkfooter.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2428,28 +2297,6 @@
    "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Santeramo in Colle",
