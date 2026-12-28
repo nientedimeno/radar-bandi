@@ -1,13 +1,13 @@
 {
  "comuni": 1495,
- "albi_letti_bene": 1254,
- "albi_con_poche_righe": 46,
- "albi_vuoti_o_errore": 195,
- "righe_del_settore": 4769,
+ "albi_letti_bene": 1257,
+ "albi_con_poche_righe": 47,
+ "albi_vuoti_o_errore": 191,
+ "righe_del_settore": 4794,
  "per_dominio": {
   "sito del comune": {
    "comuni": 591,
-   "letti": 467
+   "letti": 466
   },
   "notizie del sito": {
    "comuni": 256,
@@ -51,7 +51,7 @@
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 3
+   "letti": 5
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -77,10 +77,6 @@
    "comuni": 10,
    "letti": 7
   },
-  "indirizzo manuale": {
-   "comuni": 8,
-   "letti": 3
-  },
   "asmecal.it": {
    "comuni": 8,
    "letti": 7
@@ -93,6 +89,10 @@
    "comuni": 6,
    "letti": 1
   },
+  "indirizzo manuale": {
+   "comuni": 6,
+   "letti": 4
+  },
   "golemnet.it": {
    "comuni": 3,
    "letti": 0
@@ -104,6 +104,10 @@
   "basilicata.it": {
    "comuni": 2,
    "letti": 2
+  },
+  "indirizzo manuale (piu pagine)": {
+   "comuni": 2,
+   "letti": 1
   },
   "archive.org": {
    "comuni": 1,
@@ -134,5 +138,5 @@
    "letti": 0
   }
  },
- "secondi": 443
+ "secondi": 408
 }

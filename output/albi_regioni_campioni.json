@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -22,25 +43,26 @@
   ]
  },
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
   ],
-  "iframe": []
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Abbateggio",
@@ -91,28 +113,6 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
- },
- {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Acquaro",
@@ -764,24 +764,6 @@
   "iframe": []
  },
  {
-  "comune": "Brienza",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.brienza.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Belsito",
   "dominio": "asmenet.it",
   "pagina": "http://albobelsito.asmenet.it/",
@@ -962,6 +944,24 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Brienza",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.brienza.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -1266,10 +1266,10 @@
  },
  {
   "comune": "Chieti",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
-  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
-  "testo": "Albo Pretorio Comune di Chieti - Gazzetta Amministrativa Albo Pretorio Comune di Chieti / Home / Albo Pretorio / Chieti Atti Avvisi Bandi Concorsi Delibere Determinazioni Ordinanze Pubblicazioni Matrimoniali Regolamenti Trasparenza Valutazione e Merito Varie Albo Pretorio Comune di Chieti --> CERCA Ricerca Avanzata Cerca Per Data dal Fino al",
+  "dominio": "indirizzo manuale (piu pagine)",
+  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
+  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/avvisi/",
+  "testo": "Varie Comune di Chieti - Gazzetta Amministrativa Varie Comune di Chieti / Home / Albo Pretorio / Chieti / Varie Varie Comune di Chieti --> 0 Pratiche Pubblicate",
   "link": [
    [
     "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
@@ -1284,52 +1284,8 @@
     "Chieti"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/atti/",
-    "Atti"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/avvisi/",
-    "Avvisi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/bandi/",
-    "Bandi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/concorsi/",
-    "Concorsi"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/delibere/",
-    "Delibere"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/determinazioni/",
-    "Determinazioni"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/ordinanze/",
-    "Ordinanze"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/pubblicazioni_matrimoniali/",
-    "Pubblicazioni Matrimoniali"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/regolamenti/",
-    "Regolamenti"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/trasparenza_valutazione_e_merito/",
-    "Trasparenza Valutazione e Merito"
-   ],
-   [
     "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
     "Varie"
-   ],
-   [
-    "javascript:void(0);",
-    "Ricerca Avanzata"
    ]
   ],
   "script": [
@@ -1343,24 +1299,6 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -1385,6 +1323,24 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Coreno Ausonio",
@@ -1765,15 +1721,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271344"
   ],
   "iframe": []
  },
@@ -2126,15 +2082,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
   ],
   "iframe": []
  },
@@ -2213,75 +2169,6 @@
   "iframe": []
  },
  {
-  "comune": "Faeto",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio",
-  "albo": "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio",
-  "testo": "ALBO PRETORIO - Liferay Salta al contenuto Faeto ALBO PRETORIO Entra Navigazione home ALBO PRETORIO Dichiarazione di Accessibilità Breadcrumb Liferay Faeto ALBO PRETORIO Pubblicazioni Online Opzioni Aggiungi questa applicazione a qualunque sito web. Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, ",
-  "link": [
-   [
-    "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_auth=a8DxkJ93&amp;p_p_auth=zaoNCD49&amp;p_p_id=49&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;_49_struts_action=%2Fmy_sites%2Fview&amp;_49_groupId=40801&amp;_49_privateLayout=false",
-    ""
-   ],
-   [
-    "https://trasparenza.parsec326.it/it/c/portal/login?p_l_id=41021",
-    "Entra"
-   ],
-   [
-    "https://trasparenza.parsec326.it/it;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
-    "Liferay"
-   ],
-   [
-    "https://trasparenza.parsec326.it/it/web/faeto;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
-    "Faeto"
-   ],
-   [
-    "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6",
-    "ALBO PRETORIO"
-   ],
-   [
-    "javascript:;",
-    "Opzioni"
-   ],
-   [
-    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
-    "manuale utente"
-   ],
-   [
-    "http://get.adobe.com/it/reader/",
-    ""
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    ""
-   ],
-   [
-    "mailto:posta@parsec326.it",
-    "Parsec 3.26"
-   ],
-   [
-    "javascript:;",
-    ""
-   ],
-   [
-    "http://www.liferay.com",
-    "Liferay"
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/it/web/faeto/albo-pretorio;jsessionid=4D19910DC9ACA1DAB776FFB6F12083E6?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
-  ],
-  "iframe": []
- },
- {
   "comune": "Pietraferrazzana",
   "dominio": "apkappa.it",
   "pagina": "https://albo.apkappa.it/pietraferrazzana/albo/index.php",
@@ -2314,268 +2201,6 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Rieti",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://comune.rieti.it/albo-pretorio/",
-  "albo": "https://comune.rieti.it/albo-pretorio/",
-  "testo": "Albo pretorio – Comune di Rieti Vai ai contenuti Vai al footer Regione Lazio Lingua attiva: ITA --> ITA selezionata ENG Accedi all'area personale Città di Rieti Centro d'Italia Seguici su: Facebook Instagram Telegram YouTube Twitter Cerca Nascondi la navigazione Città di Rieti Amministrazione Novità Servizi Vivere il Comune Cultura Turismo Imprese Tutti gli argomenti... Seguici su: Facebook Instagram Telegram YouTube Twitter Cerca Con Etichetta Cerca Home / Albo pretorio Albo pretorio L'Albo Pretorio del comune è lo spazio dedicato alla pubblicazione ufficiale di atti e documenti amministrativi, garantendo trasparenza e accesso pubblico alle decisioni e comunicazioni dell'ente locale. Si comunica che le pubblicazioni dell’ ALBO PRETORIO fino a dicembre 2022 sono consultabili al seguente sito: https://rieti-albo.palgpi.it/AlboRieti/home.html Le pubblicazioni dell’ ALBO PRETORIO URBI sono consultabili al seguente sito: https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611 Pagina aggiornata il 19/12/2024 Città di Rieti Amministrazione Organi di governo Aree amministrative Uffici Enti e fondazioni Personale amministrativo Documenti e Dati Categorie di Servizio Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa Novità Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Città di Rieti Piazza V. Emanuele II, n.1 - 02100 Rieti Codice fiscale / P. IVA:00100700574 Ufficio Relazioni con il Pubblico PEC: protocollo@pec.comune.rieti.it Centralino unico: +39.0746.2871 Leggi le FAQ Prenotazione appuntamento Segnalazione disservizio Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilità Whistleblowing Seguici su Facebook Instagram Telegram YouTube Twitter Powered by We-COM srl Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l’utilizzo dei cookie. Preferenze cookies Accetto i cookies",
-  "link": [
-   [
-    "https://regione.lazio.it",
-    "Regione Lazio"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR101.sto?DB_NAME=wt00036611&StwEvent=103&Stepper_StepAttivo=2&catnome=Portale%252BIstituzionale&caturl=https://www.comune.rieti.it&servnome=Area%252Bpersonale&servurl=",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://comune.rieti.it",
-    "Città di Rieti Centro d'Italia"
-   ],
-   [
-    "https://www.facebook.com/ComuneRieti/?locale=it_IT",
-    "Facebook"
-   ],
-   [
-    "https://instagram.com/comune_rieti?igshid=ZDdkNTZiNTM=",
-    "Instagram"
-   ],
-   [
-    "https://t.me/comunerieti",
-    "Telegram"
-   ],
-   [
-    "https://youtube.com/@comunicazionecomunedirieti4347?si=dTpjXw-dQfrXPl8Q",
-    "YouTube"
-   ],
-   [
-    "https://x.com/comune_rieti?s=11&t=pbMIwRzC35TLNw5Roq5bsQ",
-    "Twitter"
-   ],
-   [
-    "https://comune.rieti.it",
-    "Città di Rieti"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.rieti.it/novita/",
-    "Novità"
-   ],
-   [
-    "https://comune.rieti.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://comune.rieti.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "https://comune.rieti.it/argomento/patrimonio-culturale/",
-    "Cultura"
-   ],
-   [
-    "https://comune.rieti.it/argomento/turismo/",
-    "Turismo"
-   ],
-   [
-    "https://comune.rieti.it/argomento/imprese/",
-    "Imprese"
-   ],
-   [
-    "https://comune.rieti.it/argomenti/",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.facebook.com/ComuneRieti/?locale=it_IT",
-    "Facebook"
-   ],
-   [
-    "https://instagram.com/comune_rieti?igshid=ZDdkNTZiNTM=",
-    "Instagram"
-   ],
-   [
-    "https://t.me/comunerieti",
-    "Telegram"
-   ],
-   [
-    "https://youtube.com/@comunicazionecomunedirieti4347?si=dTpjXw-dQfrXPl8Q",
-    "YouTube"
-   ],
-   [
-    "https://x.com/comune_rieti?s=11&t=pbMIwRzC35TLNw5Roq5bsQ",
-    "Twitter"
-   ],
-   [
-    "https://comune.rieti.it/",
-    "Home"
-   ],
-   [
-    "https://rieti-albo.palgpi.it/AlboRieti/home.html",
-    "https://rieti-albo.palgpi.it/AlboRieti/home.html"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611",
-    "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt"
-   ],
-   [
-    "https://comune.rieti.it",
-    "Città di Rieti"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/organi-di-governo/",
-    "Organi di governo"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/aree-amministrative/",
-    "Aree amministrative"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/uffici/",
-    "Uffici"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/enti-e-fondazioni/",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/aree-amministrative/personale-amministrativo/",
-    "Personale amministrativo"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/documenti-e-dati/",
-    "Documenti e Dati"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/agricoltura-e-pesca/",
-    "Agricoltura e pesca"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/ambiente/",
-    "Ambiente"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/anagrafe-e-stato-civile/",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/appalti-pubblici/",
-    "Appalti pubblici"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/autorizzazioni/",
-    "Autorizzazioni"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/catasto-e-urbanistica/",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/cultura-e-tempo-libero/",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/educazione-e-formazione/",
-    "Educazione e formazione"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/giustizia-e-sicurezza-pubblica/",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/imprese-e-commercio/",
-    "Imprese e commercio"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/mobilita-e-trasporti/",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/salute-benessere-e-assistenza/",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/turismo/",
-    "Turismo"
-   ],
-   [
-    "https://comune.rieti.it/servizi-categoria/vita-lavorativa/",
-    "Vita lavorativa"
-   ],
-   [
-    "https://comune.rieti.it/novita",
-    "Notizie"
-   ],
-   [
-    "https://comune.rieti.it/novita/?tipo=comunicati",
-    "Comunicati"
-   ],
-   [
-    "https://comune.rieti.it/novita/?tipo=avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://comune.rieti.it/vivere-il-comune/luoghi/",
-    "Luoghi"
-   ],
-   [
-    "https://comune.rieti.it/vivere-il-comune/eventi/",
-    "Eventi"
-   ],
-   [
-    "https://comune.rieti.it/amministrazione/unita_organizzativa/urp/",
-    "Ufficio Relazioni con il Pubblico"
-   ],
-   [
-    "mailto:protocollo@pec.comune.rieti.it",
-    "protocollo@pec.comune.rieti.it"
-   ],
-   [
-    "https://comune.rieti.it/domande-frequenti/",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR069.sto?DB_NAME=wt00036611&IdProfiloBloccato=",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://comune.rieti.it/segnalazione-disservizio/",
-    "Segnalazione disservizio"
-   ],
-   [
-    "https://comune.rieti.it/richiesta-assistenza/",
-    "Richiesta assistenza"
-   ],
-   [
-    "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00036611",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://comune.rieti.it/informativa-privacy/",
-    "Informativa privacy"
-   ]
-  ],
-  "script": [
-   "https://comune.rieti.it/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.6.1",
-   "https://comune.rieti.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
-   "https://comune.rieti.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
-   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/modernizr.custom.js?ver=7.2",
-   "https://comune.rieti.it/wp-content/plugins/rewrite-image-url/public/js/rewrite-image-url-public.js?ver=1.0.0",
-   "https://comune.rieti.it/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
-   "https://comune.rieti.it/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
-   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/rating.js",
-   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/load_more.js",
-   "https://comune.rieti.it/wp-content/themes/design-comuni-wordpress-theme-figlio/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
   ],
   "iframe": []
  },
@@ -2616,28 +2241,6 @@
    "https://roccadipapa.halleyegov.it/linkfooter.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2704,6 +2307,28 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Santeramo in Colle",
@@ -2925,19 +2550,6 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Roma",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://www.comune.roma.it/gedalbonet/",
-  "albo": "https://www.comune.roma.it/gedalbonet/",
-  "testo": "Comune di Roma - Albo Pretorio On-Line You need to enable JavaScript to run this app. Please Wait. Loading...",
-  "link": [],
-  "script": [
-   "/gedalbonet/static/js/3.09022fdc.chunk.js",
-   "/gedalbonet/static/js/main.d23ed329.chunk.js"
   ],
   "iframe": []
  }
