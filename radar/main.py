@@ -115,6 +115,26 @@ def main():
         riep_albi = {"errore": str(e)[:300]}
         print("Albi errore:", e)
 
+    # Storico degli atti d'albo: molti albi mostrano solo le ultime pagine, ma il radar gira ogni giorno.
+    # Tengo gli atti visti nei giorni scorsi finche' sono ancora in pubblicazione (o per 21 giorni se senza data).
+    try:
+        from datetime import date as _d, timedelta as _td
+        oggi = _d.today().isoformat()
+        limite = (_d.today() - _td(days=21)).isoformat()
+        try:
+            storico = json.load(open("output/albi_storico.json", encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            storico = {}
+        for r in albo_rec:
+            storico[r["id"]] = {**r, "visto": oggi}
+        storico = {k: v for k, v in storico.items()
+                   if (v.get("scadenza") and v["scadenza"] >= oggi) or (not v.get("scadenza") and v.get("visto", "") >= limite)}
+        with open("output/albi_storico.json", "w", encoding="utf-8") as f:
+            json.dump(storico, f, ensure_ascii=False)
+        albo_rec = list(storico.values())
+    except Exception as e:  # noqa: BLE001
+        print("Storico albi errore:", e)
+
     # --- Solo copertura (senza AI) per le regioni in config/albo_copertura.txt: misura quali albi si leggono
     if os.path.exists("config/albo_copertura.txt"):
         regioni_cop = {x.strip() for x in open("config/albo_copertura.txt", encoding="utf-8")

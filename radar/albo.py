@@ -122,9 +122,15 @@ def _testo(html):
 
 def _righe(html, base):
     out = []
-    for _, blocco in BLOCCHI.findall(html):
-        if "<tr" in blocco.lower() or "<li" in blocco.lower():
+    for tag, blocco in BLOCCHI.findall(html):
+        low = blocco.lower()
+        if "<tr" in low:
             continue  # contenitore: le righe interne vengono lette a parte
+        if "<li" in low:
+            if tag.lower() != "tr":
+                continue
+            # riga di tabella con l'elenco degli allegati dentro: tolgo gli allegati e tengo la riga
+            blocco = re.sub(r"<ul\b.*?</ul>", " ", blocco, flags=re.S | re.I)
         testo = _testo(blocco)
         if not (25 <= len(testo) <= 1500):
             continue
@@ -610,7 +616,7 @@ def record(esito, r):
         "descrizione": "",
         "ente": "Comune di " + esito["comune"],
         "pubblicato": iso(date[0]) if date else None,
-        "scadenza": iso(date[-1]) if len(date) > 1 else None,
+        "scadenza": max(iso(d) for d in date) if len(date) > 1 else None,
         "importo": None, "cig": [], "cpv": [], "luoghi": [esito["comune"]], "lotti": [],
         "link_documenti": (r.get("link") or [esito.get("pagina") or esito["albo"]])[0],
         "link_anac": None,
