@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -22,25 +43,26 @@
   ]
  },
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
   ],
-  "iframe": []
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Abbateggio",
@@ -89,45 +111,6 @@
    "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
    "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
-  "comune": "L'Aquila",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.laquila.it/",
-  "albo": "https://www.comune.laquila.it/",
-  "testo": "Comune dell'Aquila -->",
-  "link": [],
-  "script": [
-   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
-   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
-   "runtime.d31ea3ee209b9a50.js",
-   "polyfills.f68e44403f6a084b.js",
-   "scripts.3cb064e8fd4b2716.js",
-   "main.924192d7ca39c39b.js"
   ],
   "iframe": []
  },
@@ -388,6 +371,23 @@
   "iframe": []
  },
  {
+  "comune": "L'Aquila",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.laquila.it/",
+  "albo": "https://www.comune.laquila.it/",
+  "testo": "Comune dell'Aquila -->",
+  "link": [],
+  "script": [
+   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
+   "runtime.d31ea3ee209b9a50.js",
+   "polyfills.f68e44403f6a084b.js",
+   "scripts.3cb064e8fd4b2716.js",
+   "main.924192d7ca39c39b.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Amato",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.amato.cz.it/it/page/138334",
@@ -642,11 +642,11 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
+  "comune": "Barrea",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.barrea.aq.it/",
+  "albo": "https://www.comune.barrea.aq.it/",
+  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -655,11 +655,11 @@
   "iframe": []
  },
  {
-  "comune": "Barrea",
+  "comune": "Basciano",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.barrea.aq.it/",
-  "albo": "https://www.comune.barrea.aq.it/",
-  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -1088,24 +1088,6 @@
   "iframe": []
  },
  {
-  "comune": "Baragiano",
-  "dominio": "outlook.com",
-  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
-  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Caloveto",
   "dominio": "asmenet.it",
   "pagina": "http://albocaloveto.asmenet.it/",
@@ -1236,58 +1218,20 @@
   "iframe": []
  },
  {
-  "comune": "Cappelle sul Tavo",
-  "dominio": "halleyweb.com",
-  "pagina": "https://halleyweb.com/c068006/mc/mc_p_ricerca.php",
-  "albo": "https://halleyweb.com/c068006/mc/mc_p_ricerca.php",
-  "testo": "",
+  "comune": "Baragiano",
+  "dominio": "outlook.com",
+  "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
+  "albo": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsiopi.publisys.it%2Fsito-baragiano%2Falbo-pretorio&data=05%7C02%7CMariarosaria.Acunzo%40italiaonline.it%7C1aa6fb9b18cd45ef990f08dedc104e7d%7C7c33d8123a3c441ea0c583f5b3d08412%7C0%7C0%7C639190159762986354%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C4u5%2BXZJb%2B8iOxSNTKL7cS0npHEMfba37WNfc71a9zE%3D&reserved=0",
+  "testo": "Portale istituzionale -->",
   "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Caramanico Terme",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00228670683",
-  "albo": "https://albo.tinnvision.cloud/?ente=00228670683",
-  "testo": "COMUNE DI CARAMANICO TERME Albo pretorio web 100% Complete albo pretorio COMUNE DI CARAMANICO TERME Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/980 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 628 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA RIECO SPA PER SERVIZIO IGIENE URBANA 628 286 0 28/12/2026 - 12/01/2027 2026/979 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 627 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA ENERGY SOLUTION SRL PER FORNITURA ENERGIA ELETTRICA PER IMMOBILI COMUNALI VARI ED IMPIANTO DI PUBBLICA ILLUMINAZIONE 627 285 0 28/12/2026 - 12/01/2027 2026/978 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 626 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA WIND TRE SPA PER SERVIZIO DI TELEFONIA FISSA IMMOBILI COMUNALI 626 284 0 28/12/2026 - 12/01/2027 2026/977 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 625 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA OREM SPA PER MANUTENZIONE PIATTAFORMA ELEVATRICE COMUNALE 625 283 0 28/12/2026 - 12/01/2027 2026/976 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 624 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA PLENITUDE ENERGY SERVICES SPA PER IMPIANTI FOTOVOLTAICI 624 282 0 28/12/2026 - 12/01/2027 2026/975 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 623 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA WIND TRE SPA PER SERVIZIO DI TELEFONIA FISSA IMMOBILI COMUNALI 623 281 0 28/12/2026 - 12/01/2027 2026/974 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 622 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA G.M. SERVIZI PICCOLA SOC. COOP. ARL PER PULIZIE UFFICI E STABILI COMUNALI. PERIODO SETTEMBRE - OTTOBRE 2026 622 280 0 28/12/2026 - 12/01/2027 2026/973 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 621 DEL 28/12/2026 LIQUIDAZIONE FATTURA DITTA SANELLI GIUSTINO PER FORNITURA MATERIALE VARIO 621 279 0 28/12/2026 - 12/01/2027 2026/972 SETTORE IV - SERVIZI SUL TERRITORIO E TECNOLOGICI DETERMINAZIONE DIRIGENZIALE NR. 620 DEL 28/12/2026 LIQUIDAZIONE FATTURE DITTA CIP ENERGIA SRL PER FORNITURA ENERGIA ELETTRICA PER IMMOBILI COMUNALI VARI ED IMPIANTO DI PUBBLICA ILLUMINAZIONE 620 27",
-  "link": [
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00228670683",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00228670683",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00228670683",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00228670683",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -1394,24 +1338,6 @@
   "iframe": []
  },
  {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castelmauro",
   "dominio": "hseweb.it",
   "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
@@ -1432,6 +1358,24 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Coreno Ausonio",
@@ -1812,15 +1756,15 @@
   ],
   "script": [
    "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271344",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271344"
   ],
   "iframe": []
  },
@@ -1954,6 +1898,56 @@
   "iframe": []
  },
  {
+  "comune": "Massafra",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=80009410731",
+  "albo": "https://albo.tinnvision.cloud/?ente=80009410731",
+  "testo": "CITTA' DI MASSAFRA Albo pretorio web 100% Complete albo pretorio CITTA' DI MASSAFRA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4657 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3422 DEL 28/12/2026 Impegno di spesa a favore di Serini Vito ai fini dell’acquisizione al patrimonio comunale dei terreni censiti al catasto al foglio di mappa 76, particelle 212, 213, 272, 273, 215 e 274, giusta deliberazione di C.C. n. 197 del 22/12/2026. 3422 506 0 28/12/2026 - 12/01/2027 2026/4656 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3421 DEL 28/12/2026 Impegno di spesa per custodia giudiziaria veicoli - Appia Eco srl 3421 301 0 28/12/2026 - 12/01/2027 2026/4655 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3420 DEL 28/12/2026 Liquidazione fattura N°1026272809 - Poste Italiane spa 3420 302 0 28/12/2026 - 12/01/2027 2026/4654 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3419 DEL 28/12/2026 Impegno e liquidazione vari creditori per rimborsi sanzioni amministrative non dovuti 3419 300 0 28/12/2026 - 12/01/2027 2026/4653 AMBITO TERRITORIALE N.2 DETERMINAZIONE DIRIGENZIALE NR. 3418 DEL 28/12/2026 Accertamento e Impegno di spesa per il sostegno economico degli utenti frequentanti i centri diurni disabili (ex art 3 del Reg. Reg. 5/2019) destinatari di prestazioni aggiuntive OSS _ Seconda tranche anno 2026 3418 824 0 28/12/2026 - 12/01/2027 2026/4652 RIPARTIZIONE PRIMA DETERMINAZIONE DIRIGENZIALE NR. 3417 DEL 28/12/2026 “Natale 2026”. Liquidazione contributo economico concesso in favore di “Associazione Agorà APS Massafra” per la realizzazione dell’evento “MASSAFRA RACCONTA IL NATALE: due serate di tradizione, cultura e comunità”. 3417 404 0 28/12/2026 - 12/01/2027 2026/4651 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3416 DEL 28/12/2026 Rimborso spese al comune di Taranto per intervento emergenziale e indifferibile nei confronti di persona indigente residente nel comune di Massafra (ex art 6 comma 4 della legge 328/00) 3416 404 0 28/12/2026 - 12/01/2027 2026/4650 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3415 DEL 28/12/2026 Impegno di spesa rette in favore di minori in comunità e centri diurni 3415 405 0 28/12/2026 - 12/01/2027 2026/4649 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3414 DEL 28/12/2026 Integrazio",
+  "link": [
+   [
+    "http://www.comunedimassafra.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=80009410731",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80009410731",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80009410731",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=80009410731",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Monte San Giovanni in Sabina",
   "dominio": "hypersicapp.net",
   "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontesgsabina/servizionline.aspx",
@@ -2015,15 +2009,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
