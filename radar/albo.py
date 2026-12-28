@@ -38,8 +38,10 @@ ALBO_MANUALI = {
     "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
     "Reggio Calabria": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
     "Bari": "https://albobari.egov.ba.it/AlboPretorio/",
-    "Rieti": "https://rieti-albo.palgpi.it/AlboRieti/atto/incorso.html",
-    "Chieti": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
+    "Rieti": ["https://rieti-albo.palgpi.it/AlboRieti/atto/incorso.html",
+              "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611"],
+    "Chieti": [f"https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/{x}/"
+               for x in ("avvisi", "bandi", "determinazioni", "atti", "varie")],
     "Catanzaro": "https://albo.comunecatanzaro.it/albopa/alboonline/avvioalbo.jsf",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
@@ -451,9 +453,10 @@ def _alboonline(S, url):
     base = url if url.endswith("/") else url.rsplit("/", 1)[0] + "/"
     disp = base + "dispatcher/alboPretorioServlet/invoke"
     filtro = '<?xml version="1.0" encoding="UTF-8" ?><filtriAlboPretorio></filtriAlboPretorio>'
-    r = S.post(disp, data={"dataInputXml": filtro, "nameService": "search"}, timeout=(8, 45),
+    r = S.post(disp, data=("dataInputXml=" + filtro + "&nameService=search").encode("utf-8"), timeout=(8, 45),
                headers={"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
-                        "Accept": "application/json"})
+                        "Accept": "application/json, text/plain, */*",
+                        "Content-Type": "application/x-www-form-urlencoded"})
     dati = r.json()
     el = dati.get("data") if isinstance(dati, dict) else dati
     el = el if isinstance(el, list) else ([el] if el else [])
@@ -481,6 +484,38 @@ def _alboonline(S, url):
         if testo:
             righe.append({"testo": _testo(testo)[:1500], "date": date, "link": [base + "#/albo/atto/" + str(x.get("idUd", ""))]})
     return r.status_code, base, righe
+
+
+# --- Roma Capitale (gedalbonet): API JSON "ricercapubblicazioni"
+def _roma(S, url):
+    o = urlparse(url)
+    api = f"{o.scheme}://{o.netloc}/gedalbonet/restgwb/api/gwalbopretorioonline/gestionericercapubblicazioneao/ricercapubblicazioni"
+    righe, stato = [], None
+    for pag in range(0, 6):
+        corpo = {"input": {"codUte": "1", "tipMit": "A", "stsPbl": "4", "codApl": "GSTALB"},
+                 "pageable": {"page": pag, "size": 100, "eseguiCount": True}}
+        r = S.post(api, json=corpo, timeout=(8, 45), headers={"Accept": "application/json"})
+        stato = r.status_code
+        j = r.json()
+        lista = (((j.get("payload") or {}).get("listaDettaglio") or {}).get("content")) or []
+        for x in lista:
+            if not isinstance(x, dict):
+                continue
+            testi = [str(v) for k, v in x.items() if isinstance(v, str) and re.search(r"ogg|des|tip|mit", k, re.I) and len(v) > 3]
+            date = []
+            for k, v in x.items():
+                if isinstance(v, str) and re.search(r"^dt|data|dat", k, re.I):
+                    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
+                    date += [f"{m.group(3)}/{m.group(2)}/{m.group(1)}"] if m else _date(v)
+            if testi:
+                righe.append({"testo": _testo(" | ".join(dict.fromkeys(testi)))[:1500], "date": date[:3],
+                              "link": [f"{o.scheme}://{o.netloc}/gedalbonet/"]})
+        pg = ((j.get("payload") or {}).get("listaDettaglio") or {}).get("pageable") or {}
+        if str(pg.get("hasNext")) not in ("1", "true", "True") or not lista:
+            break
+    if not righe:
+        _CAMPIONI_API[url] = r.text[:1500]
+    return stato, url, righe
 
 
 # --- PAL GPI (es. Rieti): ricerca POST degli atti in corso
@@ -565,6 +600,8 @@ def _leggi_albo(S, url):
         return _alboonline(S, url)
     if "palgpi.it" in url:
         return _palgpi(S, url)
+    if "/gedalbonet" in url:
+        return _roma(S, url)
     stato, finale, html = _get(S, url)
     if "++api++" in html[:300000]:
         ris = _plone(S, finale)
@@ -688,6 +725,27 @@ def leggi_comune(c):
     if ALBO_MANUALI.get(c["comune"]) == "NOTIZIE" and c.get("url_finale"):
         tentativi = _pagine_notizie(S, c["url_finale"])
         esito["dominio"] = "notizie del sito (manuale)"
+    elif isinstance(ALBO_MANUALI.get(c["comune"]), list):
+        # piu pagine da leggere tutte (es. sezioni dell'albo): unisco le righe
+        esito["dominio"] = "indirizzo manuale (piu pagine)"
+        tutte, ultima = [], None
+        for u in ALBO_MANUALI[c["comune"]]:
+            for h in TLS_VECCHIO:
+                if urlparse(u).netloc == h:
+                    S.mount(f"https://{h}", _TLSVecchio())
+            if urlparse(u).netloc in CERTIFICATO_NON_VALIDO:
+                S.verify = False
+            try:
+                st, pg, rr = _leggi_albo(S, u)
+                tutte += rr
+                ultima = (st, pg)
+            except Exception as e:  # noqa: BLE001
+                esito["errore"] = e.__class__.__name__
+        if ultima:
+            esito["albo"] = ALBO_MANUALI[c["comune"]][0]
+            return _chiudi_esito(esito, c, ultima[0], ultima[1], tutte, S)
+        esito["stato"] = "errore " + esito.get("errore", "")
+        return esito
     elif c["comune"] in ALBO_MANUALI:
         tentativi = [ALBO_MANUALI[c["comune"]]] + tentativi[:2]
         esito["dominio"] = "indirizzo manuale"
@@ -726,6 +784,10 @@ def leggi_comune(c):
     if pagina is None:
         esito["stato"] = "errore " + esito.get("errore", "")
         return esito
+    return _chiudi_esito(esito, c, stato, pagina, righe, S)
+
+
+def _chiudi_esito(esito, c, stato, pagina, righe, S):
     esito.update(stato=stato, pagina=pagina, righe=len(righe), righe_con_data=len(_con_date(righe)))
     if esito["righe_con_data"] < 3:
         try:
