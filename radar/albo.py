@@ -57,6 +57,8 @@ SETTORE = [re.compile(p) for p in [
 # Al massimo 2 richieste contemporanee per fornitore (Halley, Urbi...): il primo giro a 32 thread
 # ha fatto scattare i blocchi dei server condivisi.
 _SEMAFORI = {}
+# fornitori con server robusti e molte pagine per Comune: qualche richiesta in parallelo in piu
+LIMITI = {"trasparenza-valutazione-merito.it": 6, "parsec326.it": 4}
 _LOCK = threading.Lock()
 
 
@@ -70,7 +72,7 @@ def _get(S, url):
     url = _html.unescape(url)
     chiave = _host(url)
     with _LOCK:
-        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(LIMITI.get(chiave, 2)))
     for tentativo in range(2):
         with sem:
             try:
@@ -92,6 +94,8 @@ def _get(S, url):
 def _ritocca(url):
     """Corregge gli indirizzi noti che portano a una pagina ponte."""
     url = _html.unescape(url)
+    if "parsec326.it/en/" in url:  # versione italiana: date nel formato gg/mm/aaaa
+        url = url.replace("parsec326.it/en/", "parsec326.it/it/")
     return url
 
 
@@ -215,7 +219,7 @@ URBI_DATE = re.compile(r"in pubblicazione dal (\d\d)-(\d\d)-(\d{4}) al (\d\d)-(\
 def _post(S, url, dati, timeout=(8, 30)):
     chiave = _host(url)
     with _LOCK:
-        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(LIMITI.get(chiave, 2)))
     with sem:
         r = S.post(url, files={k: (None, v) for k, v in dati.items()}, timeout=timeout)
         time.sleep(0.3)
@@ -276,7 +280,7 @@ def _publisys(S, url):
         {"otherCriterias": [], "filterKey": "cntAnnoNumeroPap", "operation": "nn"}]}
     chiave = _host(kapi)
     with _LOCK:
-        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(LIMITI.get(chiave, 2)))
     intest = {"Accept": "application/json", "Referer": origine + "/sito/albo-pretorio"}
     with sem:
         r = S.post(kapi + "pap/filter?page=0&size=300", json=corpo, timeout=(8, 30), headers=intest)
@@ -350,7 +354,7 @@ def _halley_egov(S, url):
     dest = f"{p.scheme}://{p.netloc}/EG0/EGHOMEPAGE.HBL"
     chiave = _host(dest)
     with _LOCK:
-        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(2))
+        sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(LIMITI.get(chiave, 2)))
     with sem:
         r = S.post(dest, data={"F": funz, "ss": "1", "freeze": "1"}, timeout=(8, 30))
     righe = _righe(r.text, r.url)
@@ -400,13 +404,24 @@ def _jcity(S, finale, html):
     u = urljoin(finale, _html.unescape(m.group(1)))
     stato, f2, h2 = _get(S, u)
     righe = _righe(h2, f2)
-    # pagine successive dell'elenco, se ci sono
-    for href in list(dict.fromkeys(re.findall(r'href="([^"]*(?:cur|delta|page)=\d+[^"]*)"', h2)))[:4]:
+    # pagine successive: il portale tiene il segno nella sessione e risponde al link "NEXT"
+    tot = re.search(r"trovati\s+\d+\s+risultati\s+in\s+(\d+)\s+pagine", _testo(h2))
+    pagine = min(int(tot.group(1)), 10) if tot else 10
+    visti = {r["testo"] for r in righe}
+    hcur = h2
+    for _ in range(pagine - 1):
+        nxt = re.search(r'href="([^"]*paginationAction=NEXT[^"]*)"', _html.unescape(hcur))
+        if not nxt:
+            break
         try:
-            _, f3, h3 = _get(S, urljoin(f2, _html.unescape(href)))
-            righe += _righe(h3, f3)
+            _, f3, hcur = _get(S, urljoin(f2, nxt.group(1)))
         except Exception:  # noqa: BLE001
             break
+        nuove = [r for r in _righe(hcur, f3) if r["testo"] not in visti]
+        if not nuove:
+            break
+        righe += nuove
+        visti.update(r["testo"] for r in nuove)
     return stato, f2, righe
 
 
