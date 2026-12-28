@@ -1,5 +1,5 @@
 Periodo: 2026-11-28 -> 2026-12-28
-Sonda: 7 indirizzi salvati
+Sonda: 6 indirizzi salvati
 Comuni ISTAT caricati: 7890
 Censimento Comuni: aggiornato, salto
 ANAC: atti unici raccolti in Italia: 5596
@@ -9,45 +9,44 @@ ANAC: atti unici raccolti in Italia: 5596
   MEPA pagina 4: 50 RdO
   MEPA pagina 5: 50 RdO
   MEPA pagina 6: 50 RdO
-MEPA RdO aperte lette: 301 (totale dichiarato: 301)
-15:27:20 UTC  albi: 534 Comuni da leggere (Campania)
-15:27:34 UTC  albi: 100/534 letti
-15:27:51 UTC  albi: 200/534 letti
-15:28:06 UTC  albi: 300/534 letti
-15:28:26 UTC  albi: 400/534 letti
-15:28:44 UTC  albi: 500/534 letti
-15:31:24 UTC  albi: finito, 436/534 letti bene, 1687 righe del settore
-15:31:24 UTC  albi_regioni: 1492 Comuni da leggere (Abruzzo, Basilicata, Calabria, Lazio, Molise, Puglia)
-15:31:42 UTC  albi_regioni: 100/1492 letti
-15:31:56 UTC  albi_regioni: 200/1492 letti
-15:32:12 UTC  albi_regioni: 300/1492 letti
-15:32:29 UTC  albi_regioni: 400/1492 letti
-15:32:47 UTC  albi_regioni: 500/1492 letti
-15:33:04 UTC  albi_regioni: 600/1492 letti
-15:33:23 UTC  albi_regioni: 700/1492 letti
-15:33:46 UTC  albi_regioni: 800/1492 letti
-15:34:18 UTC  albi_regioni: 900/1492 letti
-15:34:49 UTC  albi_regioni: 1000/1492 letti
-15:35:11 UTC  albi_regioni: 1100/1492 letti
-15:35:33 UTC  albi_regioni: 1200/1492 letti
-15:35:55 UTC  albi_regioni: 1300/1492 letti
-15:36:15 UTC  albi_regioni: 1400/1492 letti
-15:37:10 UTC  albi_regioni: finito, 1272/1492 letti bene, 4739 righe del settore
+MEPA RdO aperte lette: 302 (totale dichiarato: 302)
+15:40:24 UTC  albi: 534 Comuni da leggere (Campania)
+15:40:39 UTC  albi: 100/534 letti
+15:40:55 UTC  albi: 200/534 letti
+15:41:11 UTC  albi: 300/534 letti
+15:41:33 UTC  albi: 400/534 letti
+15:41:50 UTC  albi: 500/534 letti
+15:44:46 UTC  albi: finito, 436/534 letti bene, 1687 righe del settore
+15:44:46 UTC  albi_regioni: 1492 Comuni da leggere (Abruzzo, Basilicata, Calabria, Lazio, Molise, Puglia)
+15:45:02 UTC  albi_regioni: 100/1492 letti
+15:45:17 UTC  albi_regioni: 200/1492 letti
+15:45:33 UTC  albi_regioni: 300/1492 letti
+15:45:58 UTC  albi_regioni: 400/1492 letti
+15:46:15 UTC  albi_regioni: 500/1492 letti
+15:46:32 UTC  albi_regioni: 600/1492 letti
+15:46:50 UTC  albi_regioni: 700/1492 letti
+15:47:11 UTC  albi_regioni: 800/1492 letti
+15:47:30 UTC  albi_regioni: 900/1492 letti
+15:47:49 UTC  albi_regioni: 1000/1492 letti
+15:48:08 UTC  albi_regioni: 1100/1492 letti
+15:48:28 UTC  albi_regioni: 1200/1492 letti
+15:48:48 UTC  albi_regioni: 1300/1492 letti
+15:49:07 UTC  albi_regioni: 1400/1492 letti
+15:49:42 UTC  albi_regioni: finito, 1273/1492 letti bene, 4733 righe del settore
 MEPA candidati dopo pre-filtro: 10
-Nelle 7 regioni (ANAC + MEPA): 3955, candidati dopo pre-filtro: 3507
-  AI: 3506 gia in cache, 1 da valutare
-  AI blocco 1/1 fatto (2s)
+Nelle 7 regioni (ANAC + MEPA): 3956, candidati dopo pre-filtro: 3507
+  AI: 3507 gia in cache, 0 da valutare
 {
-  "eseguito": "2026-12-28T15:37:12.823584+00:00",
+  "eseguito": "2026-12-28T15:49:42.573653+00:00",
   "periodo": [
     "2026-11-28",
     "2026-12-28"
   ],
   "atti_anac_italia": 5596,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 301,
-  "mepa_rdo_regioni_o_nd": 248,
-  "nelle_7_regioni": 3955,
+  "mepa_rdo_aperte_italia": 302,
+  "mepa_rdo_regioni_o_nd": 249,
+  "nelle_7_regioni": 3956,
   "candidati_prefiltro": 3507,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
@@ -90,13 +89,13 @@ Nelle 7 regioni (ANAC + MEPA): 3955, candidati dopo pre-filtro: 3507
         "comuni": 13,
         "letti": 13
       },
-      "asmenet.it": {
-        "comuni": 10,
-        "letti": 6
-      },
       "hypersicapp.net": {
         "comuni": 10,
         "letti": 10
+      },
+      "asmenet.it": {
+        "comuni": 10,
+        "letti": 6
       },
       "indirizzo manuale": {
         "comuni": 9,
@@ -138,11 +137,11 @@ Nelle 7 regioni (ANAC + MEPA): 3955, candidati dopo pre-filtro: 3507
         "comuni": 1,
         "letti": 1
       },
-      "datamanagementitalia.it": {
+      "netminds.it": {
         "comuni": 1,
         "letti": 1
       },
-      "netminds.it": {
+      "datamanagementitalia.it": {
         "comuni": 1,
         "letti": 1
       },
@@ -163,7 +162,7 @@ Nelle 7 regioni (ANAC + MEPA): 3955, candidati dopo pre-filtro: 3507
         "letti": 0
       }
     },
-    "secondi": 244
+    "secondi": 262
   },
   "opportunita_aperte": 20,
   "opportunita_per_fonte": {
@@ -191,5 +190,5 @@ Nelle 7 regioni (ANAC + MEPA): 3955, candidati dopo pre-filtro: 3507
     "Puglia": 185
   },
   "ricerche_troncate": [],
-  "secondi": 718
+  "secondi": 676
 }

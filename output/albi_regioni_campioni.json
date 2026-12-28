@@ -43,6 +43,28 @@
   ]
  },
  {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -93,26 +115,71 @@
   "iframe": []
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "comune": "Alanno",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=80013770682",
+  "albo": "https://albo.tinnvision.cloud/?ente=80013770682",
+  "testo": "COMUNE DI ALANNO Albo pretorio web 100% Complete albo pretorio COMUNE DI ALANNO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1401 SEGRETARIO COMUNALE DELIBERAZIONE DI GIUNTA NR. 151 DEL 04/12/2026 Approvazione accordo per l'utilizzo di graduatoria di pubblico concorso - istruttori di vigilanza – area degli istruttori - tra il comune di Loreto Aprutino e il comune di Alanno 0 151 0 28/12/2026 - 12/01/2027 2026/1400 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 158 DEL 18/12/2026 Trasferimento del Centro Diurno ad altra sede. Provvedimenti. 0 158 0 28/12/2026 - 12/01/2027 2026/1399 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 159 DEL 21/12/2026 Prelevamento dal fondo di riserva (artt. 166 e 176, D.Lgs. 18 agosto 2000, n. 267) 0 159 0 28/12/2026 - 12/01/2027 2026/1398 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 157 DEL 18/12/2026 Concessione gratuita della sala “Alda Merini” in favore l’Associazione Cinofila Alanno per tombolata 0 157 0 28/12/2026 - 12/01/2027 2026/1397 AREA CONTABILE - AMMINISTRATIVA DELIBERAZIONE DI GIUNTA NR. 156 DEL 18/12/2026 Alienazione di aree comunali in Via Sant’Antonio, foglio 7, particella 289. Parere favorevole al frazionamento proposto e all’esecuzione di lavori a scomputo del prezzo di cessione. 0 156 0 28/12/2026 - 12/01/2027 2026/1396 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 155 DEL 18/12/2026 Concessione del patrocinio comunale all’ASD Atletica Val Pescara per svolgimento dell’evento “4° edizione Gara di Babbo Natale” 0 155 0 28/12/2026 - 12/01/2027 2026/1395 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 152 DEL 14/12/2026 Organizzazione eventi natalizi in favore di minori e cittadinanza. Ulteriori provvedimenti 0 152 0 28/12/2026 - 12/01/2027 2026/1394 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 154 DEL 14/12/2026 Conferma erogazione “bonus merito” agli studenti neo iscritti al primo anno dell’ITA di Alanno A.S. 2026/2027 0 154 0 28/12/2026 - 12/01/2027 2026/1393 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 153 DEL 14/12/2026 Atto di indirizzo per la realizzazione di un calendario per l'anno 2027 0 153 0 28/12/2026 - 12/01/2027 2026/1392 AREA AFFARI GENERALI DELIBERAZIONE DI GIUNTA NR. 150 DEL 30/11/2026 Avviso pubblico “Crescere nei piccoli Comuni”– Approvazione del progetto d",
   "link": [
    [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
+    "https://www.comune.alanno.pe.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=80013770682",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80013770682",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80013770682",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=80013770682",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
    ]
   ],
   "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
+ },
+ {
+  "comune": "L'Aquila",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.laquila.it/",
+  "albo": "https://www.comune.laquila.it/",
+  "testo": "Comune dell'Aquila -->",
+  "link": [],
+  "script": [
+   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
+   "runtime.d31ea3ee209b9a50.js",
+   "polyfills.f68e44403f6a084b.js",
+   "scripts.3cb064e8fd4b2716.js",
+   "main.924192d7ca39c39b.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Acquaro",
@@ -371,23 +438,6 @@
   "iframe": []
  },
  {
-  "comune": "L'Aquila",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.laquila.it/",
-  "albo": "https://www.comune.laquila.it/",
-  "testo": "Comune dell'Aquila -->",
-  "link": [],
-  "script": [
-   "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
-   "https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/fancybox/fancybox.umd.js",
-   "runtime.d31ea3ee209b9a50.js",
-   "polyfills.f68e44403f6a084b.js",
-   "scripts.3cb064e8fd4b2716.js",
-   "main.924192d7ca39c39b.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Fiuggi",
   "dominio": "sito del comune",
   "pagina": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
@@ -489,6 +539,19 @@
   "iframe": []
  },
  {
+  "comune": "Basciano",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Barrea",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.barrea.aq.it/",
@@ -517,19 +580,6 @@
    "./assets/popper.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Basciano",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
   ],
   "iframe": []
  },
@@ -1745,6 +1795,56 @@
   "iframe": []
  },
  {
+  "comune": "Massafra",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=80009410731",
+  "albo": "https://albo.tinnvision.cloud/?ente=80009410731",
+  "testo": "CITTA' DI MASSAFRA Albo pretorio web 100% Complete albo pretorio CITTA' DI MASSAFRA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4657 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3422 DEL 28/12/2026 Impegno di spesa a favore di Serini Vito ai fini dell’acquisizione al patrimonio comunale dei terreni censiti al catasto al foglio di mappa 76, particelle 212, 213, 272, 273, 215 e 274, giusta deliberazione di C.C. n. 197 del 22/12/2026. 3422 506 0 28/12/2026 - 12/01/2027 2026/4656 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3421 DEL 28/12/2026 Impegno di spesa per custodia giudiziaria veicoli - Appia Eco srl 3421 301 0 28/12/2026 - 12/01/2027 2026/4655 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3420 DEL 28/12/2026 Liquidazione fattura N°1026272809 - Poste Italiane spa 3420 302 0 28/12/2026 - 12/01/2027 2026/4654 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3419 DEL 28/12/2026 Impegno e liquidazione vari creditori per rimborsi sanzioni amministrative non dovuti 3419 300 0 28/12/2026 - 12/01/2027 2026/4653 AMBITO TERRITORIALE N.2 DETERMINAZIONE DIRIGENZIALE NR. 3418 DEL 28/12/2026 Accertamento e Impegno di spesa per il sostegno economico degli utenti frequentanti i centri diurni disabili (ex art 3 del Reg. Reg. 5/2019) destinatari di prestazioni aggiuntive OSS _ Seconda tranche anno 2026 3418 824 0 28/12/2026 - 12/01/2027 2026/4652 RIPARTIZIONE PRIMA DETERMINAZIONE DIRIGENZIALE NR. 3417 DEL 28/12/2026 “Natale 2026”. Liquidazione contributo economico concesso in favore di “Associazione Agorà APS Massafra” per la realizzazione dell’evento “MASSAFRA RACCONTA IL NATALE: due serate di tradizione, cultura e comunità”. 3417 404 0 28/12/2026 - 12/01/2027 2026/4651 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3416 DEL 28/12/2026 Rimborso spese al comune di Taranto per intervento emergenziale e indifferibile nei confronti di persona indigente residente nel comune di Massafra (ex art 6 comma 4 della legge 328/00) 3416 404 0 28/12/2026 - 12/01/2027 2026/4650 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3415 DEL 28/12/2026 Impegno di spesa rette in favore di minori in comunità e centri diurni 3415 405 0 28/12/2026 - 12/01/2027 2026/4649 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3414 DEL 28/12/2026 Integrazio",
+  "link": [
+   [
+    "http://www.comunedimassafra.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=80009410731",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80009410731",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80009410731",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=80009410731",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Monte San Giovanni in Sabina",
   "dominio": "hypersicapp.net",
   "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmontesgsabina/servizionline.aspx",
@@ -1806,15 +1906,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
   ],
   "iframe": []
  },
@@ -1925,56 +2025,6 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Praia a Mare",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "albo": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "testo": "COMUNE DI PRAIA A MARE Albo pretorio web 100% Complete albo pretorio COMUNE DI PRAIA A MARE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/3623 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2310 DEL 28/12/2026 DETERMINA AFFIDAMENTO DIRETTO PER FORNITURA ACCESSORI UFFICIO DI POLIZIA LOCALE IN FAVORE DELLA DITTA “IDEABANDIERE S.N.C. DI MARINO F. E COIRO F.” 2310 206 0 28/12/2026 - 12/01/2027 2026/3622 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2309 DEL 28/12/2026 LAVORI DI ADEGUAMENTO E MESSA IN SICUREZZA DI VARI TRATTI DELLA VIABILITA’ DEL COMUNE DI PRAIA A MARE - CIG: BE7DF00A53 – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E 2309 430 0 28/12/2026 - 12/01/2027 2026/3621 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2305 DEL 28/12/2026 AFFIDAMENTO AI SENSI DELL’ART. 50 DEL D.LGS. 36/2023 PER LA REALIZZAZIONE DI IMPIANTO DI PUBBLICA ILLUMINAZIONE TRA VIA S. ANDREA E VIA DELLA CANALETTA - CIG: BE7B35946E 2305 428 0 28/12/2026 - 12/01/2027 2026/3620 Protezione Civile Regione Calabria AVVISO DI ALLERTA METEO AVVISO DI ALLERTA METEO - FASE PREVISIONALE 0 0 43170 28/12/2026 - 02/01/2027 2026/3619 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2307 DEL 28/12/2026 AFFIDAMENTO AI SENSI DELL’ART. 50 DEL D.LGS. 36/2023 PER LA RIPARAZIONE DEL FABBRICATO DI PROPRIETA’ COMUNALE DI VIA DELLA REPUBBLICA - CIG: BE7DD4E42F 2307 429 0 28/12/2026 - 12/01/2027 2026/3618 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2308 DEL 28/12/2026 AFFIDAMENTO DEL SERVIZIO SAAS, COMPRENSIVO DI MANUTENZIONE, AGGIORNAMENTO E HELP DESK– CIG BE714841EA. 2308 284 0 28/12/2026 - 12/01/2027 2026/3617 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2306 DEL 28/12/2026 VERSAMENTO I.V.A. COMMERCIALE MESE DI DICEMBRE 2026 2306 289 0 28/12/2026 - 12/01/2027 2026/3616 SEGRETARIO COMUNALE - SEGRETARIO COMUNALE DELIBERAZIONE DI CONSIGLIO NR. 40 DEL 23/12/2026 VARIAZIONE DELLA DESTINAZIONE D'USO DELL'EDIFICIO COMUNALE DI VIA PADULA - RICONVERSIONE IN \" PALAZZO DEGLI UFFICI DELLE FORZE DI POLIZIA \" - ATTO DI INDIRIZZ",
-  "link": [
-   [
-    "http://praiaamare.asmenet.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00392090783",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00392090783",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00392090783",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00392090783",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
