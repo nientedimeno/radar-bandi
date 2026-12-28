@@ -67,6 +67,106 @@
   }
  },
  {
+  "id": "albo-5496c5daba62f870",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/4594 DETERMINAZIONI / DETERMINAZIONE APPROVAZIONE AVVISO ESPLORATIVO PER MANIFESTAZIONI DI INTERESSE PER L’AFFIDAMENTO, A SEGUITO DI TRATTATIVA DIRETTA AI SENSI DELL’ART. 50, CO. 1, LETT. B) DEL D.LGS. 36/2023, DEL SERVIZIO DI SERVICE AUDIO/VIDEO/LUCI PER IL “VEGLIONE IN PIAZZA 2026/2027”. 15/12/2026 30/12/2026 3",
+  "descrizione": "",
+  "ente": "Comune di Ischia",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Ischia"
+  ],
+  "lotti": [],
+  "link_documenti": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4554443?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/4187",
+  "regione": "Campania",
+  "segnali": [
+   "service audio"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 90,
+   "opportunita": true,
+   "motivo": "Avviso esplorativo per service audio, video e luci del Veglione in piazza."
+  }
+ },
+ {
+  "id": "albo-e9f2d4163225f2bd",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/3333 ATTI AMMINISTRATIVI / DETERMINAZIONE DETERMINA A CONTRARRE PER L’AFFIDAMENTO DEL SERVIZIO DI ANIMAZIONE PER IL PERIODO NATALIZIO 2026-2027 CIG: BE31AF5AA1. TRATTATIVA RDO MEPA N. 7001930 # 15/12/2026 30/12/2026 2",
+  "descrizione": "",
+  "ente": "Comune di Pontecagnano Faiano",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pontecagnano Faiano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://pontecagnanofaiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10717246?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://pontecagnanofaiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/1234310",
+  "regione": "Campania",
+  "segnali": [
+   "animazion",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 90,
+   "opportunita": true,
+   "motivo": "Servizio di animazione natalizia affidato tramite RDO MEPA ancora aperta"
+  }
+ },
+ {
+  "id": "albo-aa7e9fb0c429a91e",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/2618 DETERMINAZIONI / DETERMINAZIONE APPROVAZIONE AVVISO DI SELEZIONE PER L'AFFIDAMENTO DELL’ORGANIZZAZIONE E GESTIONE DELLA 49^ SAGRA DELLA PORCHETTA. 15/12/2026 30/12/2026 5",
+  "descrizione": "",
+  "ente": "Comune di Sant'Antonio Abate",
+  "pubblicato": "2026-12-15",
+  "scadenza": "2026-12-30",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant'Antonio Abate"
+  ],
+  "lotti": [],
+  "link_documenti": "https://santantonioabate.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4554990?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://santantonioabate.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/11408",
+  "regione": "Campania",
+  "segnali": [
+   "\\bsagra"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 75,
+   "opportunita": true,
+   "motivo": "Avviso di selezione per organizzazione e gestione di una sagra, attivita di evento"
+  }
+ },
+ {
   "id": "albo-d57ea707e4e0d1dc",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -281,6 +381,143 @@
    "punteggio": 80,
    "opportunita": true,
    "motivo": "Avviso di manifestazione d'interesse per proposte artistiche di un concerto pop."
+  }
+ },
+ {
+  "id": "albo-06851a8170222c23",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/2718 DETERMINAZIONI / DETERMINAZIONE AVVISO DI SELEZIONE PER L'AFFIDAMENTO DELL’ORGANIZZAZIONE E GESTIONE DELLA 49^ SAGRA DELLA PORCHETTA. NOMINA COMMISSIONE PER LA VALUTAZIONE DELLE PROPOSTE PROGETTUALI 28/12/2026 12/01/2027 3",
+  "descrizione": "",
+  "ente": "Comune di Sant'Antonio Abate",
+  "pubblicato": "2026-12-28",
+  "scadenza": "2027-01-12",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sant'Antonio Abate"
+  ],
+  "lotti": [],
+  "link_documenti": "https://santantonioabate.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4579983?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://santantonioabate.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/11408",
+  "regione": "Campania",
+  "segnali": [
+   "\\bsagra"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 55,
+   "opportunita": true,
+   "motivo": "Avviso per organizzazione sagra, possibile componente gastronomica da verificare."
+  }
+ },
+ {
+  "id": "anac-4b2fbeca-6d67-42bc-80a1-08f0d9a24d7b",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P1_16",
+  "titolo": "Procedura aperta per l'affidamento del servizio di noleggio, trasporto, installazione, allestimento, assistenza, manutenzione, smontaggio e ripristino di un palco temporaneo coperto, due tribune e strutture accessorie presso la cavea dell'Auditorium Parco della Musica Ennio Morricone - Roma Summer Fest 2027-2029",
+  "descrizione": "Procedura aperta per l'affidamento del servizio di noleggio, trasporto, installazione, allestimento, assistenza, manutenzione, smontaggio e ripristino di un palco temporaneo coperto, due tribune e strutture accessorie presso la cavea dell'Auditorium Parco della Musica Ennio Morricone - Roma Summer Fest 2027-2029",
+  "ente": "FONDAZIONE MUSICA PER ROMA",
+  "pubblicato": "2026-12-28T07:00:00.680+00:00",
+  "scadenza": "2027-01-29T11:00:00.000+00:00",
+  "importo": 1578000.0,
+  "cig": [
+   "BE74FEC7F2"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE74FEC7F2",
+    "descrizione": "Procedura aperta per l'affidamento del servizio di noleggio, trasporto, installazione, allestimento, assistenza, manutenzione, smontaggio e ripristino di un palco temporaneo coperto, due tribune e strutture accessorie presso la cavea dell'Auditorium Parco della Musica Ennio Morricone - Roma Summer Fest 2027-2029",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 1578000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": "2027-01-29+01:00",
+    "link": "https://auditorium-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G02335",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://auditorium-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G02335",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/4b2fbeca-6d67-42bc-80a1-08f0d9a24d7b",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "allestiment",
+   "installazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 80,
+   "opportunita": true,
+   "motivo": "Noleggio e allestimento palco e tribune per festival estivo, gara aperta."
+  }
+ },
+ {
+  "id": "anac-98d364f3-7dee-4016-a2cf-d9f377100409",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "BANDI",
+  "codice_scheda": "P1_16",
+  "titolo": "SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA",
+  "descrizione": "GARA A PROCEDURA APERTA PER SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA",
+  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
+  "pubblicato": "2026-12-28T07:00:00.666+00:00",
+  "scadenza": "2027-02-01T03:00:00.000+00:00",
+  "importo": 2213819.28,
+  "cig": [
+   "BE751729C8"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE751729C8",
+    "descrizione": "GARA A PROCEDURA APERTA PER SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 2213819.28,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": "2027-02-01+09:00",
+    "link": "https://ice.traspare.com/announcements?status=2",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://ice.traspare.com/announcements?status=2",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/98d364f3-7dee-4016-a2cf-d9f377100409",
+  "regione": "Lazio",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 85,
+   "opportunita": true,
+   "motivo": "Operation ed event management per partecipazione italiana a Expo, gara aperta."
   }
  },
  {

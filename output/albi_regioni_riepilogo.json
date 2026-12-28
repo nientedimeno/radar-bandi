@@ -1,17 +1,17 @@
 {
  "comuni": 1492,
- "albi_letti_bene": 1181,
- "albi_con_poche_righe": 52,
- "albi_vuoti_o_errore": 259,
- "righe_del_settore": 3567,
+ "albi_letti_bene": 1190,
+ "albi_con_poche_righe": 50,
+ "albi_vuoti_o_errore": 252,
+ "righe_del_settore": 3963,
  "per_dominio": {
   "sito del comune": {
    "comuni": 594,
-   "letti": 452
+   "letti": 449
   },
   "notizie del sito": {
    "comuni": 257,
-   "letti": 214
+   "letti": 213
   },
   "trasparenza-valutazione-merito.it": {
    "comuni": 106,
@@ -19,7 +19,7 @@
   },
   "hypersicapp.net": {
    "comuni": 85,
-   "letti": 80
+   "letti": 79
   },
   "halleyweb.com": {
    "comuni": 52,
@@ -35,7 +35,7 @@
   },
   "asmenet.it": {
    "comuni": 49,
-   "letti": 17
+   "letti": 31
   },
   "soluzionipa.it": {
    "comuni": 46,
@@ -130,5 +130,5 @@
    "letti": 0
   }
  },
- "secondi": 394
+ "secondi": 364
 }
