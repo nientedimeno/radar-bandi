@@ -452,7 +452,12 @@ def _albopa(S, url):
 def _alboonline(S, url):
     base = url if url.endswith("/") else url.rsplit("/", 1)[0] + "/"
     disp = base + "dispatcher/alboPretorioServlet/invoke"
-    filtro = '<?xml version="1.0" encoding="UTF-8" ?><filtriAlboPretorio></filtriAlboPretorio>'
+    campi = [("FULL_TEXT", ""), ("TIPO_DOC", ""), ("ID_RICHIEDENTE", ""), ("NUMERO", ""), ("OGGETTO", ""),
+             ("DATA_DA", ""), ("DATA_A", ""), ("INIZIO_PUBBL_DA", ""), ("INIZIO_PUBBL_A", ""),
+             ("FINE_PUBBL_DA", ""), ("FINE_PUBBL_A", ""), ("NASCONDI_ANNULLATE", "VALIDA")]
+    filtro = ('<?xml version="1.0" encoding="UTF-8" ?><filtriAlboPretorio>'
+              + "".join(f"<filtroAlbo><name>{n}</name><value>{v}</value></filtroAlbo>" for n, v in campi)
+              + "</filtriAlboPretorio>")
     r = S.post(disp, data=("dataInputXml=" + filtro + "&nameService=search").encode("utf-8"), timeout=(8, 45),
                headers={"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
                         "Accept": "application/json, text/plain, */*",
