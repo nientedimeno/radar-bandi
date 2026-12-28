@@ -458,10 +458,23 @@ def _alboonline(S, url):
     filtro = ('<?xml version="1.0" encoding="UTF-8" ?><filtriAlboPretorio>'
               + "".join(f"<filtroAlbo><name>{n}</name><value>{v}</value></filtroAlbo>" for n, v in campi)
               + "</filtriAlboPretorio>")
+    # come il browser: prima la pagina (sessione e cookie XSRF), poi i tipi di documento, poi la ricerca
+    try:
+        S.get(base, timeout=(8, 30))
+        S.get(base + "assets/config.json", timeout=(8, 30))
+    except Exception:  # noqa: BLE001
+        pass
+    xsrf = S.cookies.get("XSRF-TOKEN")
+    extra = {"X-XSRF-TOKEN": xsrf} if xsrf else {}
+    intest = {"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
+              "Accept": "application/json, text/plain, */*", "Content-Type": "application/x-www-form-urlencoded",
+              "Referer": base, **extra}
+    try:
+        S.post(disp, data=b"nameService=getTipologieDocTree", headers=intest, timeout=(8, 30))
+    except Exception:  # noqa: BLE001
+        pass
     r = S.post(disp, data=("dataInputXml=" + filtro + "&nameService=search").encode("utf-8"), timeout=(8, 45),
-               headers={"isMultiEnte": "false", "codEnte": "", "isStorico": "false", "isStoricoAut": "false",
-                        "Accept": "application/json, text/plain, */*",
-                        "Content-Type": "application/x-www-form-urlencoded"})
+               headers=intest)
     try:
         dati = r.json()
     except ValueError:
