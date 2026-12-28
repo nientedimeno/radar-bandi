@@ -30,7 +30,7 @@ ALBO_MANUALI = {
     "Agropoli": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
     "Torre Annunziata": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
     "Mercato San Severino": "NOTIZIE",
-    "Frattamaggiore": "NOTIZIE",
+    "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
     "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
     "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
 }
@@ -355,28 +355,47 @@ def _isweb(S, finale, html):
 
 # --- Halley e-gov (*.halleyegov.it e portali EG0): il ponte redirect.html fa una POST
 def _halley_egov(S, url):
+    """Halley e-gov: la pagina apre una sessione (meta ja/jb) e poi carica l'albo con richieste POST di testo."""
     p = urlparse(url)
+    origine = f"{p.scheme}://{p.netloc}"
     funz = (parse_qs(p.query).get("F") or ["MC09"])[0]
-    dest = f"{p.scheme}://{p.netloc}/EG0/EGHOMEPAGE.HBL"
-    chiave = _host(dest)
+    chiave = _host(origine)
     with _LOCK:
         sem = _SEMAFORI.setdefault(chiave, threading.Semaphore(LIMITI.get(chiave, 2)))
     with sem:
-        r = S.post(dest, data={"F": funz, "ss": "1", "freeze": "1"}, timeout=(8, 30))
-    righe = _righe(r.text, r.url)
-    if len(_con_date(righe)) < 3:  # pagina d'ingresso: seguo i link verso l'elenco
-        for href, t in ANCORE.findall(r.text)[:200]:
-            if SEGUI.search(_testo(t)) or SEGUI.search(href):
-                try:
-                    _, f2, h2 = _get(S, urljoin(r.url, _html.unescape(href)))
-                except Exception:  # noqa: BLE001
-                    continue
-                r2 = _righe(h2, f2)
-                if len(_con_date(r2)) > len(_con_date(righe)):
-                    righe = r2
-                if len(_con_date(righe)) >= 3:
-                    break
-    return r.status_code, r.url, righe
+        r = S.post(origine + "/EG0/EGHOMEPAGE.HBL", data={"F": funz, "ss": "1", "freeze": "1"}, timeout=(8, 30))
+    ja = re.search(r'<meta name="ja" content="([^"]*)"', r.text)
+    jb = re.search(r'<meta name="jb" content="([^"]*)"', r.text)
+    if not jb or not jb.group(1):
+        return r.status_code, r.url, _righe(r.text, r.url)
+    dest = origine + "/" + jb.group(1).lstrip("/")
+    ente = ja.group(1) if ja else ""
+
+    def J(a):
+        corpo = a + (f"&en={ente}" if ente else "")
+        with sem:
+            rr = S.post(dest, data=corpo.encode("utf-8"), timeout=(8, 30),
+                        headers={"Content-Type": "text/plain;charset=UTF-8; boundary=AZazAZ"})
+            time.sleep(0.3)
+        return rr.text
+
+    J("&F=MC09")
+    h = J("&F=MC01")
+    righe = _righe(h, dest)
+    visti = {x["testo"] for x in righe}
+    tot = re.search(r'id="totalePagine"[^>]*>\s*(\d+)', h)
+    for pag in range(2, min(int(tot.group(1)) if tot else 8, 10) + 1):
+        try:
+            nuove = [x for x in _righe(J(f"&F=PMC02&1={pag}"), dest) if x["testo"] not in visti]
+        except Exception:  # noqa: BLE001
+            break
+        if not nuove:
+            break
+        righe += nuove
+        visti.update(x["testo"] for x in nuove)
+    for x in righe:
+        x["link"] = x.get("link") or [url]
+    return r.status_code, url, righe
 
 
 # --- Plone / io-Comune (siti con ++api++): elenco via API REST
