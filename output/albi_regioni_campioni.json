@@ -43,6 +43,28 @@
   ]
  },
  {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -91,28 +113,6 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
- },
- {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Acquaro",
@@ -815,19 +815,6 @@
   "iframe": []
  },
  {
-  "comune": "Castel Castagna",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.castelcastagna.te.it/",
-  "albo": "https://www.comune.castelcastagna.te.it/",
-  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -840,6 +827,19 @@
   "iframe": [
    "javascript:''"
   ]
+ },
+ {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Castelbottaccio",
@@ -1559,11 +1559,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -1643,15 +1643,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -1717,15 +1717,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
   ],
   "iframe": []
  },
@@ -1764,28 +1764,6 @@
    "//cookieinfoscript.com/js/cookieinfo.min.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -1852,6 +1830,28 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Sezze",

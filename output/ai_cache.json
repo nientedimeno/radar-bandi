@@ -36527,5 +36527,40 @@
 "punteggio": 10,
 "opportunita": false,
 "motivo": "Sola installazione di luminarie natalizie senza eventi o spettacoli nello stesso affidamento."
+},
+"albo-5f3651f3bbe7c9d1": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Noleggio impianto audio luci e service per eventi comunali, attività core del profilo"
+},
+"albo-03449d5bef36b4ce": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 72,
+"opportunita": false,
+"motivo": "Gestione social e comunicazione per eventi natalizi: gara mista con componente eventi"
+},
+"albo-63415989826da8af": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Contributo ad APS per interventi musicali nei festeggiamenti; concessione già deliberata"
+},
+"albo-b746f5f6e0d3d219": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Ordinanza di divieto di fuochi d'artificio, non un affidamento di servizi"
+},
+"albo-88936e20e646c0d3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": true,
+"motivo": "Solo progettazione grafica e loghi; gli eventi sono destinatari, non oggetto dell'affidamento"
 }
 }

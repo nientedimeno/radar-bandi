@@ -1,13 +1,13 @@
 {
  "comuni": 1497,
- "albi_letti_bene": 1324,
- "albi_con_poche_righe": 42,
- "albi_vuoti_o_errore": 131,
- "righe_del_settore": 5987,
+ "albi_letti_bene": 1299,
+ "albi_con_poche_righe": 45,
+ "albi_vuoti_o_errore": 153,
+ "righe_del_settore": 5962,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
-   "letti": 487
+   "letti": 483
   },
   "halleyegov (sito del comune)": {
    "comuni": 208,
@@ -27,7 +27,7 @@
   },
   "urbi.it": {
    "comuni": 52,
-   "letti": 49
+   "letti": 50
   },
   "asmenet.it": {
    "comuni": 49,
@@ -55,11 +55,11 @@
   },
   "indirizzo manuale": {
    "comuni": 24,
-   "letti": 23
+   "letti": 22
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 24
+   "letti": 3
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 332
+ "secondi": 453
 }
