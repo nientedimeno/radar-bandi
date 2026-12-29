@@ -1,13 +1,13 @@
 {
  "comuni": 1495,
- "albi_letti_bene": 1243,
- "albi_con_poche_righe": 44,
- "albi_vuoti_o_errore": 208,
- "righe_del_settore": 4796,
+ "albi_letti_bene": 1255,
+ "albi_con_poche_righe": 47,
+ "albi_vuoti_o_errore": 193,
+ "righe_del_settore": 4934,
  "per_dominio": {
   "sito del comune": {
    "comuni": 591,
-   "letti": 434
+   "letti": 465
   },
   "notizie del sito": {
    "comuni": 256,
@@ -27,7 +27,7 @@
   },
   "urbi.it": {
    "comuni": 52,
-   "letti": 49
+   "letti": 50
   },
   "asmenet.it": {
    "comuni": 49,
@@ -35,7 +35,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 46
+   "letti": 45
   },
   "soluzionipa.it": {
    "comuni": 46,
@@ -51,7 +51,7 @@
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 24
+   "letti": 4
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -109,6 +109,10 @@
    "comuni": 2,
    "letti": 1
   },
+  "archive.org": {
+   "comuni": 1,
+   "letti": 1
+  },
   "outlook.com": {
    "comuni": 1,
    "letti": 0
@@ -132,11 +136,7 @@
   "nessuno": {
    "comuni": 1,
    "letti": 0
-  },
-  "archive.org": {
-   "comuni": 1,
-   "letti": 0
   }
  },
- "secondi": 503
+ "secondi": 435
 }

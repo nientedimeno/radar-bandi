@@ -1,25 +1,24 @@
 [
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
   "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
   ],
-  "iframe": [
-   "about:blank"
-  ]
+  "iframe": []
  },
  {
   "comune": "Accumoli",
@@ -42,27 +41,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Abbateggio",
@@ -115,87 +93,26 @@
   "iframe": []
  },
  {
-  "comune": "Fiuggi",
+  "comune": "Acerenza",
   "dominio": "sito del comune",
-  "pagina": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
-  "albo": "https://servizi.comune.fiuggi.fr.it/ServiziOnLine/AlboPretorio/AlboPretorio",
-  "testo": "Albo Pretorio | Comune di Fiuggi Caricamento... Regione Lazio Lingua attiva: ITA ITA Accedi all'area personale Impostazioni Gestione Menu Utente Area Personale Cambio Email Cambio Password Logout Comune di Fiuggi Seguici su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere il Comune Prenotazioni Comunicazione istituzionale Imposte Tutti gli argomenti... <input type=\"hidden\" name=\"__VIEWSTATE29\" id=\"__VIEWSTA",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
   "link": [
    [
-    "http://www.regione.lazio.it",
-    "Regione Lazio"
-   ],
-   [
-    "https://servizi.comune.fiuggi.fr.it/Account/Profile",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://servizi.comune.fiuggi.fr.it/Account/Profile.aspx",
-    "Area Personale"
-   ],
-   [
-    "https://servizi.comune.fiuggi.fr.it/Content/ChangeEmail.aspx",
-    "Cambio Email"
-   ],
-   [
-    "https://servizi.comune.fiuggi.fr.it/Content/ChangePassword.aspx",
-    "Cambio Password"
-   ],
-   [
-    "https://www.comune.fiuggi.fr.it/home",
-    "Comune di Fiuggi"
-   ],
-   [
-    "https://www.facebook.com/comunedifiuggi",
-    ""
-   ],
-   [
-    "https://www.youtube.com/channel/UCf-zVAbF99cGthjR5-9I_hQ",
-    ""
-   ],
-   [
-    "https://twitter.com/CFiuggi",
-    ""
-   ],
-   [
-    "https://comune.fiuggi.fr.it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/novita",
-    "Novità"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2545032",
-    "Prenotazioni"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458451",
-    "Comunicazione istituzionale"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/argomenti/argomento-dettaglio/2458465",
-    "Imposte"
-   ],
-   [
-    "https://comune.fiuggi.fr.it/argomenti",
-    "Tutti gli argomenti..."
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
    ]
   ],
   "script": [
-   "/Scripts/jquery-3.6.0.min.js",
-   "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
-   "/Scripts/main-all.js?v-1.0.61"
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
   ],
-  "iframe": []
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Amato",
@@ -434,6 +351,262 @@
   "iframe": []
  },
  {
+  "comune": "Acquaro",
+  "dominio": "sito del comune",
+  "pagina": "https://servizi.comune.acquaro.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=10",
+  "albo": "https://servizi.comune.acquaro.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=10",
+  "testo": "Albo Pretorio | Acquaro Caricamento... Regione Calabria Lingua attiva: ITA ITA Accedi all'area personale Impostazioni Gestione Menu Utente Area Personale Cambio Email Cambio Password Logout Acquaro Seguici su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere il Comune Accesso all'informazione Tutti gli argomenti... Accedi all'area personale Cerca Cerca nel sito Cerca Ovunque Documenti Amministrazione Trasparente Richieste Albo Pretorio Atti Decisionali FORSE STAVI CERCANDO Albo Pretorio Richiedere permesso di occupazione suolo pubblico Anagrafe nazionale della popolazione residente - ANPR Richiedere iscrizione al trasporto scolastico Richiedere permesso per parcheggio invalidi (valido 5 anni) Home / Servizi / Anagrafe e stato civile / Albo Pretorio Albo Pretorio Servizio attivo L'Albo pretorio e' il luogo dove vengono esposti tutti gli atti emanati dal Comune. Vengono altresi esposti gli atti destinati ai cittadini che, per assenza o irreperibilita', non sono stati loro consegnati. Accedi al servizio Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Stampa Accedi INDICE DELLA PAGINA A chi è rivolto Descrizione Come fare Cosa serve Cosa si ottiene Tempi e scadenze Costi Accedi al servizio Condizioni di servizio Contatti Unità organizzativa responsabile A chi è rivolto A tutti i cittadini, professionisti ed imprese. Descrizione A far data dal 1° gennaio 2010 (termine prorogato al 1° gennaio 2011 n.d.r.) gli obblighi di pubblicazione di atti e provvedimenti amministrativi aventi effetto di pubblicità legale si intendono assolti con la pubblicazione nei propri siti informatici da parte delle amministrazioni e degli enti pubblici obbligati.” Il legislatore aggiunge, comma 2, che “Dalla stessa data del 1º gennaio 2010 (termine prorogato al 1° gennaio 2011 n.d.r.), al fine di promuovere il progressivo superamento della pubblicazione in forma cartacea, le amministrazioni e gli enti pubblici tenuti a pubblicare sulla stampa quotidiana atti e provvedimenti concernenti procedure ad evidenza pubblica o i propri bilanci, oltre all’adempimento di tale obbligo con le stesse modalità previste dalla legislazione vigente alla data di entrata in vigore della presente legge, ivi compreso il richiamo all’indirizzo elettronico, provvedono altresì alla pubblicazione nei siti informatici, secondo modalità stabilite con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro per la pubblica amministrazione e l’innovazione di co",
+  "link": [
+   [
+    "https://servizi.comune.acquaro.vv.it/Account/Profile",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Account/Profile.aspx",
+    "Area Personale"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Content/ChangeEmail.aspx",
+    "Cambio Email"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Content/ChangePassword.aspx",
+    "Cambio Password"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/",
+    "Acquaro"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione.html",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/novita.html",
+    "Novità"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/vivere.html",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/info/argomenti/001.html",
+    "Accesso all'informazione"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/info/argomenti.html",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Account/Profile",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnline/Istanze/landingIstanza?Id=10",
+    "Albo Pretorio"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnline/Istanze/landingIstanza?Id=2",
+    "Richiedere permesso di occupazione suolo pubblico"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnline/Istanze/landingIstanza?Id=18",
+    "Anagrafe nazionale della popolazione residente - ANPR"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnline/Istanze/landingIstanza?Id=1",
+    "Richiedere iscrizione al trasporto scolastico"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnline/Istanze/landingIstanza?Id=3",
+    "Richiedere permesso per parcheggio invalidi (valido 5 anni)"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/",
+    "Home"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/106",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://portale3.halleysud.it/acquaro/mc/mc_p_ricerca.php",
+    "Accedi al servizio"
+   ],
+   [
+    "https://portale3.halleysud.it/acquaro/mc/mc_p_ricerca.php",
+    "Accedi"
+   ],
+   [
+    "http://www.agid.gov.it/agenda-digitale/infrastrutture-architetture/firme-elettroniche/software-verifica",
+    "Software gratuito di verifica della firma digitale"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Viewer/FileDownload.aspx?Id=10&amp;tipo=31",
+    "Termini e condizioni di servizio"
+   ],
+   [
+    "tel:0963353071",
+    "0963353071"
+   ],
+   [
+    "mailto:comunediacquaro@tiscali.it",
+    "comunediacquaro@tiscali.it"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it//home/info/argomenti/Trasparenza%20amministrativa.html",
+    "Trasparenza amministrativa"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/Pages/Faq.aspx",
+    "Leggi le domande frequenti"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnLine/Assistenza/Assistenza",
+    "Richiedi assistenza"
+   ],
+   [
+    "tel:0963 353071",
+    "Chiama il numero 0963 353071"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnLine/Appuntamenti/Appuntamento",
+    "Prenota appuntamento"
+   ],
+   [
+    "https://servizi.comune.acquaro.vv.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione",
+    "Segnala disservizio"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/",
+    "Acquaro"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/organi_politici.html",
+    "Organi di governo"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/aree_amministrative.html",
+    "Aree amministrative"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/uffici.html",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/politici.html",
+    "Politici"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/personale.html",
+    "Personale Amministrativo"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/amministrazione/documenti.html",
+    "Documenti e Dati"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/105",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/103",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/104",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/106",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/113",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/108",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/111",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/109",
+    "Tributi, finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/114",
+    "Appalti pubblici"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/102",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/servizi.html?categoria=/Servizi/112",
+    "Imprese e commercio"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/novita.html?categoria=/TipiNotizia/001",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/novita.html?categoria=/TipiNotizia/002",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/novita.html?categoria=/TipiNotizia/003",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/vivere/luoghi.html",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/vivere/eventi.html",
+    "Eventi"
+   ],
+   [
+    "tel:0963353071",
+    "0963 - 353071"
+   ],
+   [
+    "fax:0963354240",
+    "0963 - 354240"
+   ],
+   [
+    "mailto:comunediacquaro@tiscali.it",
+    "comunediacquaro@tiscali.it"
+   ],
+   [
+    "mailto:sindacodiacquaro@asmepec.it",
+    "sindacodiacquaro@asmepec.it"
+   ],
+   [
+    "https://www.comune.acquaro.vv.it/home/FAQ.html",
+    "Leggi le domande frequenti"
+   ]
+  ],
+  "script": [
+   "/Scripts/jquery-3.6.0.min.js",
+   "/Scripts/csp-javascript-href-handler.js?v-1.0.1",
+   "/Scripts/main-all.js?v-1.0.61",
+   "/Scripts/bootstrap-italia.bundle.min.js?v-2.6.1"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Barletta",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.barletta.bt.it/sito/albo-pretorio",
@@ -452,11 +625,11 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
+  "comune": "Barrea",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.barrea.aq.it/",
+  "albo": "https://www.comune.barrea.aq.it/",
+  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -465,11 +638,11 @@
   "iframe": []
  },
  {
-  "comune": "Barrea",
+  "comune": "Basciano",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.barrea.aq.it/",
-  "albo": "https://www.comune.barrea.aq.it/",
-  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -632,10 +805,78 @@
   "iframe": []
  },
  {
+  "comune": "Bussi sul Tirino",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00231710682",
+  "albo": "https://albo.tinnvision.cloud/?ente=00231710682",
+  "testo": "COMUNE DI BUSSI SUL TIRINO Albo pretorio web 100% Complete albo pretorio COMUNE DI BUSSI SUL TIRINO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1326 SETTORE TECNICO - UFFICIO TECNICO DECRETO DECRETO SINDACALE N 5 POST-SISMA DEL 28/12/2026 0 0 0 28/12/2026 - 27/01/2027 2026/1325 SEGRETERIA GENERALE - UFFICIO SEGRETERIA GENERALE DETERMINAZIONE DIRIGENZIALE NR. 1067 DEL 24/12/2026 PROCEDURA SELETTIVA DI TIPO VALUTATIVO, RISERVATA AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO, PER LA PROGRESSIONE TRA LE AREE IN DEROGA DALL’AREA DEGLI ISTRUTTORI ALL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – N. 1 POSTO. 1067 67 0 24/12/2026 - 08/01/2027 2026/1324 SEGRETERIA GENERALE AVVISO CONSULTAZIONE PUBBLICA AI FINI DELLA PREDISPOSIZIONE DELLA SOTTOSEZIONE 2.3 «RISCHI CORRUTTIVI E TRASPARENZA» DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2027-2029 0 0 0 24/12/2026 - 03/01/2027 2026/1323 SEGRETERIA GENERALE - UFFICIO SEGRETERIA GENERALE DECRETO DECRETO N 8 DEL 23/12/2026 - ATTRIBUZIONE INCARICHI DI DIREZIONE DEGLI UFFICI E DEI SERVIZI AI RESPONSABILI 0 0 0 23/12/2026 - 22/01/2027 2026/1322 SEGRETERIA GENERALE - UFFICIO SEGRETERIA GENERALE DECRETO DECRETO N 7 DEL 23/12/2026 NOMINA DI ASSESSORE SIG.RA AMMAZZALORSO VANESSA SONIA 0 0 0 23/12/2026 - 22/01/2027 2026/1321 SEGRETERIA GENERALE - UFFICIO SEGRETERIA GENERALE DECRETO DECRETO N 6 DEL 23/12/2026 - REVOCA NOMINA ASSESSORE E NOMINA INCARICO PRESIDENTE DEL CONSIGLIO 0 0 0 23/12/2026 - 22/01/2027 2026/1319 UNITA' ORG. AUT. POLIZIA MUNICIPALE - UFFICIO UNITA' ORG. AUT. POLIZIA MUNICIPALE ORDINANZA ORD. N 52 DEL 23/12/2026 - MODIFICA TEMPORANEA DELLA VIABILITA' PER IL GIORNO 28/12/2026 EVENTO PRESEPE VIVENTE 0 0 0 23/12/2026 - 22/01/2027 2026/1317 SETTORE AMMINISTRATIVO AFFARI GENERALI - UFFICIO PUBBLICAZIONI AVVISO IN BUSTA CHIUSA DI DEPOSITO PRESSO LA CASA COMUNALE AVVISO DI DEPOSITO 0 0 0 21/12/2026 - 29/12/2026 2026/1315 UNITA' ORG. AUT. POLIZIA MUNICIPALE - UFFICIO UNITA' ORG. AUT. POLIZIA MUNICIPALE ORDINANZA ORD N 51 DEL 21/12/2026- MODIFICHE ALLA CIRCOLAZIONE STRADALE IN VIA PROGRESSO E PIAZZA TIRINO IN MOCCASIONE DELL'EVENTO \"CHRISTMAS VILLAGE\" PER IL GIORNO 23 DICEMBRE 2026 0 0 0 21/12/2026 - 20/01/2027 2026/1314 UNITA' ORG. AUT. POLIZIA MUNICIPALE - UFFICIO UNITA' ORG. AUT. POLIZIA MUNICIPALE ORDINANZA ORD. N 50 ",
+  "link": [
+   [
+    "https://www.comune.bussisultirino.pe.it/it",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=00231710682",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00231710682",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00231710682",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00231710682",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Calvello",
   "dominio": "publisys.it",
   "pagina": "https://servizicalvello.publisys.it/sito/albo-pretorio",
   "albo": "https://servizicalvello.publisys.it/sito/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Campobasso",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.campobasso.it/sito/albo-pretorio",
+  "albo": "https://www.comune.campobasso.it/sito/",
   "testo": "Portale istituzionale -->",
   "link": [],
   "script": [
@@ -660,24 +901,6 @@
   "iframe": []
  },
  {
-  "comune": "Campobasso",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.campobasso.it/sito/albo-pretorio",
-  "albo": "https://www.comune.campobasso.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Baragiano",
   "dominio": "outlook.com",
   "pagina": "https://siopi.publisys.it/sito-baragiano/albo-pretorio",
@@ -696,19 +919,6 @@
   "iframe": []
  },
  {
-  "comune": "Castel Castagna",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.castelcastagna.te.it/",
-  "albo": "https://www.comune.castelcastagna.te.it/",
-  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -721,6 +931,19 @@
   "iframe": [
    "javascript:''"
   ]
+ },
+ {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Castelbottaccio",
@@ -811,46 +1034,6 @@
   "iframe": []
  },
  {
-  "comune": "Castelmauro",
-  "dominio": "hseweb.it",
-  "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
-  "albo": "http://egov.hseweb.it/cmauro/mc/mc_p_ricerca.php?",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Castelmauro Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://egov.hseweb.it/cmauro/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://egov.hseweb.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://egov.hseweb.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Chieti",
   "dominio": "indirizzo manuale (piu pagine)",
   "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
@@ -887,6 +1070,46 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Castelmauro",
+  "dominio": "hseweb.it",
+  "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
+  "albo": "http://egov.hseweb.it/cmauro/mc/mc_p_ricerca.php?",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Castelmauro Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://egov.hseweb.it/cmauro/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://egov.hseweb.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://egov.hseweb.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Coreno Ausonio",
@@ -1567,26 +1790,26 @@
   "iframe": []
  },
  {
-  "comune": "Mottola",
+  "comune": "Montorio Al Vomano",
   "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00243880739",
-  "albo": "https://albo.tinnvision.cloud/?ente=00243880739",
-  "testo": "COMUNE DI MOTTOLA Albo pretorio web 100% Complete albo pretorio COMUNE DI MOTTOLA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/2625 SETTORE 3 - SERVIZI FINANZIARI DETERMINAZIONE DIRIGENZIALE NR. 2110 DEL 28/12/2026 LIQUIDAZIONE SPESE DI ECONOMATO DAL 30-10-2026 AL 28-12-2026 2110 94 0 28/12/2026 - 12/01/2027 2026/2624 SETTORE 3 - SERVIZI FINANZIARI DETERMINAZIONE DIRIGENZIALE NR. 2109 DEL 28/12/2026 INTEGRAZIONE IMPEGNO ASSUNTO CON DETERMINA N.3 DEL 16.01.2026 PER ASSEGNAZIONE FONDI ECONOMATO AREA FINANZIARIA 2026 2109 93 0 28/12/2026 - 12/01/2027 2026/2623 SETTORE 5 - GESTIONE DEL TERRITORIO - URBANISTICA RENDE NOTO RILASCIO PERMESSO DI COSTRUIRE IN SANATORIA N.17 DEL 28/12/2026 0 0 0 28/12/2026 - 29/12/2026 2026/2622 SETTORE GESTIONE DEL PERSONALE DETERMINAZIONE DIRIGENZIALE NR. 2107 DEL 23/12/2026 DISCIPLINA DELLE RISORSE DECENTRATE PER IL PERSONALE DEL COMPARTO” - COSTITUZIONE FONDO ANNO 2026 2107 73 0 24/12/2026 - 08/01/2027 2026/2621 SETTORE GESTIONE DEL PERSONALE DETERMINAZIONE DIRIGENZIALE NR. 2108 DEL 23/12/2026 PIAO 2026/2028 - Scorrimento di propria graduatoria per assunzione di n. 1 operatore esperto amministrativo a tempo pieno e determinato 2108 72 0 24/12/2026 - 08/01/2027 2026/2620 SETTORE 3 - SERVIZI FINANZIARI DETERMINAZIONE DIRIGENZIALE NR. 2100 DEL 23/12/2026 Affidamento triennio 2027-2029 in favore della SVIC s.r.l. per il servizio “Svic PA SUITE\" Settore Tributi (CIG: BE68F1EC6E ) e della Florens Software s.r.l. per il servizio di bonifica dati, avviamento e formazione (CIG: BE69928545) 2100 92 0 24/12/2026 - 08/01/2027 2026/2619 SETTORE GESTIONE DEL PERSONALE DETERMINAZIONE DIRIGENZIALE NR. 2096 DEL 23/12/2026 SALARIO ACCESSORIO NOVEMBRE 2026 2096 71 0 24/12/2026 - 08/01/2027 2026/2618 SERVIZI ALLA PERSONA E SERVIZI SOCIALI DELIBERAZIONE DI GIUNTA NR. 219 DEL 23/12/2026 Avviso Pubblico Regione Puglia – ARTI \"GO! – Generazione in Orbita\" . Adesione in qualità di Partner al progetto denominato \"Viaggio Fuoriscena\" proposto dal gruppo informale \"Scappati di casa\" Approvazione schema accordo di partenariato 0 219 0 23/12/2026 - 07/01/2027 2026/2617 SETTORE 3 - SERVIZI FINANZIARI DELIBERAZIONE DI GIUNTA NR. 218 DEL 23/12/2026 QUANTIFICAZIONE DELLE SOMME IMPIGNORABILI PER IL PRIMO SEMESTRE DELL’ANNO 2027 (ART. 159, COMMA 3, D.LGS. 18 AGOSTO 2000, N. 267). ",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00580460673",
+  "albo": "https://albo.tinnvision.cloud/?ente=00580460673",
+  "testo": "COMUNE DI MONTORIO AL VOMANO Albo pretorio web 100% Complete albo pretorio COMUNE DI MONTORIO AL VOMANO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1742 AREA IV - POLITICHE SOCIALI, CASA, CULTURA E SPORT ORDINANZA NR. 197 DEL 28/12/2026 Utilizzo campo di calcio G. Pigliacelli per partita di campionato di Eccellenza tra Montorio 88 e Celano Calcio 0 197 0 28/12/2026 - 27/01/2027 2026/1741 AMMINISTRATIVA CONVOCAZIONE CONVOCAZIONE CONSIGLIO COMUNALE DEL 29/12/2026 - INTEGRAZIONE O.D.G. 0 0 0 28/12/2026 - 12/01/2027 2026/1740 AREA IV - POLITICHE SOCIALI, CASA, CULTURA E SPORT ORDINANZA NR. 196 DEL 24/12/2026 Utilizzo campo di calcio G. Pigliacelli per Triangolare amichevole tra Montorio 88, Pontevomano Calcio e Atletico San Nicolò 0 196 0 24/12/2026 - 23/01/2027 2026/1739 AREA V - POLIZIA LOCALE ORDINANZA NR. 195 DEL 24/12/2026 ORDINANZA IN MATERIA DI CIRCOLAZIONE STRADALE – MODIFICHE ALLA VIABILITA’ NELLE VIE DEL CENTRO STORICO NELL’AMBITO DELLA MANIFESTAZIONE PRESEPE VIVENTE ITINERANTE DEL 01 GENNAIO 2027 “GRAN SASSO LIVE WINTER EDITION 2026/2027” 0 195 0 24/12/2026 - 01/01/2027 2026/1738 AREA II - FINANZIARIA E PERSONALE DELIBERAZIONE DI GIUNTA NR. 149 DEL 11/12/2026 INDIVIDUAZIONE DEGLI ENTI E DELLE SOCIETÀ PARTECIPATE COSTITUENTI IL GRUPPO AMMINISTRAZIONE PUBBLICA (GAP) E IL PERIMETRO DI CONSOLIDAMENTO AI FINI DEL BILANCIO CONSOLIDATO PER L'ESERCIZIO 2026 0 149 0 24/12/2026 - 08/01/2027 2026/1737 AREA IV - POLITICHE SOCIALI, CASA, CULTURA E SPORT DELIBERAZIONE DI GIUNTA NR. 153 DEL 11/12/2026 Atto d'indirizzo per la valorizzazione ai fini sociali dell'immobile comunale denominato \"Ex scuola di Leognano\" mediante concessione in uso. Approvazione dell'Avviso pubblico e del modello di domanda e indirizzi agli uffici competenti 0 153 0 24/12/2026 - 08/01/2027 2026/1736 AREA IV - POLITICHE SOCIALI, CASA, CULTURA E SPORT DELIBERAZIONE DI GIUNTA NR. 152 DEL 11/12/2026 Gran Sasso Live Winter Edition 2026/2027. Integrazione del programma delle manifestazioni natalizie approvato con deliberazione della Giunta Comunale n. 148 del 30/11/2026. Concessione patrocinio gratuito 0 152 0 24/12/2026 - 08/01/2027 2026/1735 AREA III - TERRITORIO, INFRASTRUTTURE, RICOSTRUZIONE E PROTEZIONE CIVILE DELIBERAZIONE DI GIUNTA NR. 151 DEL 11/12/2026 Intervento di mitigazione del rischio idrogeologic",
   "link": [
    [
-    "https://www.comune.mottola.ta.it/",
+    "https://www.comune.montorio.te.it/",
     ""
    ],
    [
-    "https://albo.tinnvision.cloud/archivio?ente=00243880739",
+    "https://albo.tinnvision.cloud/archivio?ente=00580460673",
     "Ricerca avanzata"
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00243880739",
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00580460673",
     ".csv"
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00243880739",
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00580460673",
     ".xml"
    ],
    [
@@ -1594,7 +1817,7 @@
     ".json"
    ],
    [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00243880739",
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00580460673",
     "Per stampa"
    ],
    [
@@ -1678,15 +1901,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -1752,39 +1975,16 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
-  "iframe": []
- },
- {
-  "comune": "Amendolara",
-  "dominio": "archive.org",
-  "pagina": "https://web.archive.org/web/20180307130143/http://albopretorioamendolara.it/",
-  "albo": "https://web.archive.org/web/20180307130143/http://albopretorioamendolara.it/",
-  "testo": "Internet Archive: Temporarily Offline Temporarily Offline Internet Archive services are temporarily offline. Please check our official accounts, including Twitter/X , Bluesky or Mastodon for the latest information. We apologize for the inconvenience.",
-  "link": [
-   [
-    "https://twitter.com/internetarchive/",
-    "Twitter/X"
-   ],
-   [
-    "https://bsky.app/profile/did:plc:73dpznbu4wqwtcyurwbiulov",
-    "Bluesky"
-   ],
-   [
-    "https://mastodon.archive.org/deck/@internetarchive",
-    "Mastodon"
-   ]
-  ],
-  "script": [],
   "iframe": []
  },
  {
@@ -1862,6 +2062,28 @@
   "iframe": []
  },
  {
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "San Donato Val di Comino",
   "dominio": "gazzettaamministrativa.it",
   "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_lazio/_comuni/_unione_dei_comuni_valle_di_comino/",
@@ -1928,33 +2150,11 @@
   "iframe": []
  },
  {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Santeramo in Colle",
   "dominio": "hypersicapp.net",
   "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
   "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "testo": "Documenti all'albo - Comune di Santeramo in Colle Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Sito istituzionale Avatar utente ACCEDI Comune di Santeramo in Colle Santeramo in Colle Seguici su Vai alla pagina Facebook dell'ente Vai alla pagina YouTube dell'ente Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Altri Enti Sito istituzionale Tutti i servizi Home / Servizi online / Cittadini / Albo pretorio / Documenti all'albo Elenco documenti all'albo pretorio CssClass=\"float-start\" svg -> nulla svg class -> icon-xl CASO 2: linkbutton cssclass -> CssClass=\"float-start\" svg -> style=\"margin-bottom:-8px\" svg class -> icon-lg CASO 3: linkbutton cssclass -> CssClass=\"float-end\" svg -> nulla svg class -> icon-xl CASO 4: linkbutton cssclass -> nulla svg -> style=\"margin-bottom:8px\" svg class -> icon-lg CASO 5: linkbutton cssclass -> nulla svg -> nulla svg class -> icon-lg CASO 6 (attuale): linkbutton cssclass -> nulla svg -> style=\"margin-bottom:30px\" svg class -> icon-md --> Numero registro Categoria ALBO BENEFICIARI PROVVIDENZE E CONTRIBUTI COMUNALI ASTE AUTORIZZAZIONI E CONCESSIONI AVVISI AVVISI PER AFFIDAMENTO INCARICHI ESTERNI BANDI DI GARA CARTELLE ESATTORIALI CONCORSI CONVOCAZIONI DATI ABUSI EDILIZI DECRETI SINDACALI DELIBERE DELIBERE DI CONSIGLIO DELIBERE DI GIUNTA DEPOSITO NOTIFICHE DETERMINE MANIFESTI NOTIFICA ORDINANZE PERMESSI E AUTORIZZAZIONE DI COSTRUZIONE PROVVEDIMENTI AZIENDE SPECIALI,ISTITUZIONI,FONDAZIONI COM.LI PROVVEDIMENTI COMUNALI RAPPORTI CON I CITTADINI PUBBLICAZIONI DI MATRIMONIO STATUTO E REGOLAMENTI COMUNALI VARIAZIONI ANAGRAFICHE Ente/ufficio 101 - UFFICIO SEGRETERIA 700 - AREA SOCIALE E CULTURALE 903 - UFFICIO ELETTORALE A100 - AREA POLIZIA MUNICIPALE AGENZIA DEL DEMANIO - DIREZIONE REGIONALE PUGLIA E BASILICATA AGENZIA DELLE ENTRATE - DIREZIONE PROVINCIALE DI BARI AGENZIA ENTRATE ORDINE DEGLI INGEGNERI DELLA PROVINCIA DI BARI SERVIZIO CICLO DEI RIFIUTI SERVIZIO EDILIZIA PRIVATA (SUE) E CONTROLLI SO.G.E.T. S.P.A. - SOCIETÀ DI GESTIONE ENTRATE E TRIBUTI UFFICIO RANDAGISMO Oggetto Modalità di ricerca per oggetto Tutte le parole Frase esatta Almeno una parola Da data </",
+  "testo": "Documenti all'albo - Comune di Santeramo in Colle Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Sito istituzionale Avatar utente ACCEDI Comune di Santeramo in Colle Santeramo in Colle Seguici su Vai alla pagina Facebook dell'ente Vai alla pagina YouTube dell'ente Cerca Apri la modale di ricerca",
   "link": [
    [
     "https://www.comune.santeramo.ba.it",
@@ -1975,42 +2175,28 @@
    [
     "https://www.youtube.com/channel/UCupPGm3xqjZD2LANekV1KeQ/featured",
     "Vai alla pagina YouTube dell'ente"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/listautenti.aspx?U=3",
-    "Altri Enti"
-   ],
-   [
-    "https://www.comune.santeramo.ba.it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://www.comune.santeramo.ba.it",
-    "Home"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/listaservizi.aspx?U=1&amp;S=200",
-    "Albo pretorio"
    ]
   ],
   "script": [
    "/cmssanteramo/script/common.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Trivigno",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-trivigno/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-trivigno/albo-pretorio",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -2057,24 +2243,6 @@
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/locales/it.js?2.3.8",
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
    "/urbi/progs/urp/stjsfuncbt2.js?20261229"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Viggiano",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-viggiano/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-viggiano/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -2169,6 +2337,47 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "San Pietro In Lama",
+  "dominio": "parsec326.it",
+  "pagina": "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "Pubblicazioni Online Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionalizzazione dell'uso dello spettro radio al fine di",
+  "link": [
+   [
+    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
+    "manuale utente"
+   ],
+   [
+    "http://get.adobe.com/it/reader/",
+    ""
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    ""
+   ],
+   [
+    "mailto:posta@parsec326.it",
+    "Parsec 3.26"
+   ],
+   [
+    "javascript:;",
+    ""
+   ]
+  ],
+  "script": [
+   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/san-pietro-in-lama/albo-pretorio;jsessionid=7367BECBC11C6DA804351D4C14F6530F?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
  }

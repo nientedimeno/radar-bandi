@@ -1,5 +1,78 @@
 [
   {
+    "idBando": "a69eb9855a92362f",
+    "titoloBando": "AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO COMUNALE “PALESTRA GINNASTICA G. MERCURIALE”",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "268400",
+    "stazioneAppaltante": null,
+    "enteCommittente": "COMUNE DI FORLI'",
+    "descrizioneEnte": "COMUNE DI FORLI'",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1802257200000,
+    "categoria": [
+      "Editoria, Eventi e Comunicazione"
+    ],
+    "numeroRdo": "7064219",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Editoria, Eventi e Comunicazione",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/editoriaEtc_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "f56090841be7f53c",
+    "titoloBando": "Fornitura attrezzature informatiche Ufficio Tecnico - 3 lotti",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "45019,6",
+    "stazioneAppaltante": null,
+    "enteCommittente": "AZIENDA OSPEDALIERA DI RILIEVO NAZIONALE E DI ALTA SPECIALIZZAZIONE - GARIBALDI CATANIA",
+    "descrizioneEnte": "AZIENDA OSPEDALIERA DI RILIEVO NAZIONALE E DI ALTA SPECIALIZZAZIONE - GARIBALDI CATANIA",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1799492400000,
+    "categoria": [],
+    "numeroRdo": "7048863",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "ff4ec68508a04716",
+    "titoloBando": "Procedura aperta per l'affidamento in concessione del servizio di accertamento per omesso o parziale versamento e di riscossione coattiva delle entrate tributarie, extratributarie e patrimoniali del Comune di Mileto - durata 36 mesi",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "76169",
+    "stazioneAppaltante": null,
+    "enteCommittente": "COMUNE DI MILETO",
+    "descrizioneEnte": "COMUNE DI MILETO",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1801220400000,
+    "categoria": [
+      "Servizi per il Funzionamento delle P.A."
+    ],
+    "numeroRdo": "7029123",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "3911a3fe39f5190e",
     "titoloBando": "AVVISO ESPLORATIVO DI INDAGINE DI MERCATO FORNITURA DI MATERIALE DI CONSUMO “KIT ATTACCO/STACCO FISTOLA ARTEROVENOSA” DA DESTINARE ALLA S.C. NEFROLOGIA E DIALISI DELL’AZIENDA USL DELLA VALLE D’AOSTA.",
     "descrizioneBando": "",
@@ -43,63 +116,6 @@
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
       }
     ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "bb76d65f00706cbc",
-    "titoloBando": "D.S. 63 - acquisto materiale di consumo",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "2500",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL SALERNO",
-    "descrizioneEnte": "ASL SALERNO",
-    "dataPubblicazione": 1798412400000,
-    "dataScadenzaBando": 1799147700000,
-    "categoria": [],
-    "numeroRdo": "7064265",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "eca4224704e995f5",
-    "titoloBando": "DSS 66 ACQUISTO DISPOSITIVI MEDICALI PER LARINGECTOMIA",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "4000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL SALERNO",
-    "descrizioneEnte": "ASL SALERNO",
-    "dataPubblicazione": 1798412400000,
-    "dataScadenzaBando": 1799049600000,
-    "categoria": [],
-    "numeroRdo": "7063911",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "c40f1cc3a9683130",
-    "titoloBando": "DSS 66 ACQUISTO MEPILEX",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "16500",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL SALERNO",
-    "descrizioneEnte": "ASL SALERNO",
-    "dataPubblicazione": 1798412400000,
-    "dataScadenzaBando": 1799049600000,
-    "categoria": [],
-    "numeroRdo": "7064106",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]
