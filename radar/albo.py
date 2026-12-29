@@ -38,7 +38,10 @@ ALBO_MANUALI = {
     # punto 3: Comuni sopra 15.000 abitanti
     "Modugno": "https://servizi.comune.modugno.ba.it/openweb/albo/albo_pretorio.php",
     "Cerveteri": "https://servizionline.comune.cerveteri.rm.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00035231&w3cbt=S",
-    "Cassino": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
+    "Cassino": ["https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
+                "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-albo-pretorio"],
+    "Rocca di Papa": "https://roccadipapa.halleyegov.it/redirect.html?F=MC09",
+    "Terlizzi": "https://www.comune.terlizzi.ba.it/redirect.html?F=MC09",
     "Santeramo in Colle": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
     "Sezze": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php",
     "Silvi": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
@@ -108,7 +111,7 @@ def _get(S, url):
     for tentativo in range(2):
         with sem:
             try:
-                ris = _scarica(S, url)
+                ris = _scarica(S, url, max_byte=3_000_000, tempo=45)
                 time.sleep(0.3)
                 return ris
             except requests.Timeout:

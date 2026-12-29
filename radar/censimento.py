@@ -130,14 +130,16 @@ def comuni_ipa(S, mappa, regioni):
     return out
 
 
-def _scarica(S, url):
+def _scarica(S, url, max_byte=None, tempo=None):
     """GET con limite di tempo totale e di dimensione."""
+    max_byte = max_byte or MAX_BYTE
+    tempo = tempo or TEMPO_SITO
     t0 = time.time()
     r = S.get(url, timeout=(8, 12), allow_redirects=True, stream=True)
     dati = b""
     for pezzo in r.iter_content(32768):
         dati += pezzo
-        if len(dati) > MAX_BYTE or time.time() - t0 > TEMPO_SITO:
+        if len(dati) > max_byte or time.time() - t0 > tempo:
             break
     r.close()
     cod = r.encoding or "utf-8"
