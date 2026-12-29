@@ -27,6 +27,33 @@
     "categoriaPortale": []
   },
   {
+    "idBando": "c6f42c94130a2029",
+    "titoloBando": "AFFIDAMENTO IN CONCESSIONE PER IL SERVIZIO DI LAVANDERIA A SECCO E SELF-SERVICE IN FAVORE DEL PERSONALE MILITARE E CIVILE.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "128750",
+    "stazioneAppaltante": null,
+    "enteCommittente": "MINISTERO DELLA DIFESA",
+    "descrizioneEnte": "MINISTERO DELLA DIFESA",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1801436340000,
+    "categoria": [
+      "Gestione degli Immobili"
+    ],
+    "numeroRdo": "6922860",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Gestione degli Immobili",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/gestioneImmobili_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "028e5ebcb32fd8f0",
     "titoloBando": "Concessione fornitura colazioni, merende e pranzi del lunedì Liceo Tecnologico Franchetti Salviani",
     "descrizioneBando": "",
@@ -97,33 +124,6 @@
     "riassuntoBando": "Beni",
     "statoBando": null,
     "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "ff4ec68508a04716",
-    "titoloBando": "Procedura aperta per l'affidamento in concessione del servizio di accertamento per omesso o parziale versamento e di riscossione coattiva delle entrate tributarie, extratributarie e patrimoniali del Comune di Mileto - durata 36 mesi",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "76169",
-    "stazioneAppaltante": null,
-    "enteCommittente": "COMUNE DI MILETO",
-    "descrizioneEnte": "COMUNE DI MILETO",
-    "dataPubblicazione": 1798498800000,
-    "dataScadenzaBando": 1801220400000,
-    "categoria": [
-      "Servizi per il Funzionamento delle P.A."
-    ],
-    "numeroRdo": "7029123",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Servizi per il Funzionamento delle P.A.",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
-      }
-    ],
     "categoriaPortale": []
   }
 ]

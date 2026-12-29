@@ -1,5 +1,27 @@
 [
  {
+  "comune": "Accumoli",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Accettura",
   "dominio": "publisys.it",
   "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
@@ -91,28 +113,6 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
- },
- {
-  "comune": "Accumoli",
-  "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Acquaro",
@@ -651,19 +651,6 @@
   "iframe": []
  },
  {
-  "comune": "Bellante",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.bellante.te.it/",
-  "albo": "https://www.comune.bellante.te.it/",
-  "testo": "Comune di Bellante You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Bagnara Calabra",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/bagnara/sol/pubblicazioni_albo",
@@ -679,6 +666,19 @@
    "./assets/popper.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Bellante",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.bellante.te.it/",
+  "albo": "https://www.comune.bellante.te.it/",
+  "testo": "Comune di Bellante You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
   ],
   "iframe": []
  },
@@ -896,6 +896,261 @@
   ]
  },
  {
+  "comune": "Cassino",
+  "dominio": "indirizzo manuale (piu pagine)",
+  "pagina": "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-albo-pretorio",
+  "albo": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
+  "testo": "Documenti albo pretorio - Comune di Cassino Questo sito utilizza soltanto cookie tecnici per offrirti una migliore esperienza di navigazione. chiudi Leggi la Cookies policy Vai ai contenuti Vai alla navigazione principale Vai al footer Regione Lazio (Apre il link in una nuova scheda) - Provincia di Frosinone (Apre il link in una nuova scheda) Visit Cassino Lingua attiva: ITA ENG FRA DEU Accedi all'area personale Comune di Cassino Seguici su Facebook (Apre il link in una nuova scheda) Instagram (Apre il link in una nuova scheda) RSS Feeds cerca Comune di Cassino Amministrazione Novità Servizi Vivere il Comune Argomenti: Patrimonio culturale Accesso all'informazione Trasparenza amministrativa Tutti gli argomenti... Seguici su Facebook (Apre il link in una nuova scheda) Instagram (Apre il link in una nuova scheda) RSS Feeds Visit Cassino Home / Amministrazione / Documenti e dati / Documenti albo pretorio Documenti albo pretorio Atti amministrativi per i quali è previsto l'obbligo di pubblicità legale ai sensi della legge 69/2009 Esplora Documenti albo pretorio Albo pretorio Bandi e avvisi di gara Procedure senza bando Bandi di concorso Altri atti Valuta la pagina Quanto sono chiare le informazioni su questa pagina? Salta la valutazione della pagina Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indirizzo Indietro Avanti Vai al sito Next Generation EU Comune di Cassino Amministrazione Organi di governo Aree amministrative Uffici Politici Personale amministrativo Documenti e dati Elezioni Categorie di servizio Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Novità Avvisi Bollettino di allerta meteoidrologica Vivere i",
+  "link": [
+   [
+    "https://www.comune.cassino.fr.it/it-it/privacy",
+    "Leggi la Cookies policy"
+   ],
+   [
+    "http://www.regione.lazio.it",
+    "Regione Lazio (Apre il link in una nuova scheda)"
+   ],
+   [
+    "https://www.provincia.fr.it/",
+    "Provincia di Frosinone (Apre il link in una nuova scheda)"
+   ],
+   [
+    "https://visitcassino.com",
+    "Visit Cassino"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/en-us/amministrazione/documenti-albo-pretorio",
+    "ENG"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/fr-fr/amministrazione/documenti-albo-pretorio",
+    "FRA"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/de-de/amministrazione/documenti-albo-pretorio",
+    "DEU"
+   ],
+   [
+    "https://servizi.comune.cassino.fr.it/urbi/progs/urp/crsurlog.sto?DB_NAME=n1201257&amp;w3cbt=S&amp;Login_Service=https%253A%252F%252Fservizi.comune.cassino.fr.it%252Furbi%252Fprogs%252Furp%252Fur1UR101.sto%253FDB_NAME%253Dn1201257%2526StwEvent%253D103%2526w3cbt%253DS%2526Stepper_StepAttivo%253D2&amp;catnome=Portale%2520Istituzionale&amp;caturl=https://www.comune.cassino.fr.it/it-it/home&amp;servnome=Area%2520personale&amp;servurl=",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Comune di Cassino"
+   ],
+   [
+    "https://www.facebook.com/CassinoComunica/",
+    "Facebook (Apre il link in una nuova scheda)"
+   ],
+   [
+    "http://www.instagram.com/cassinocomunica/",
+    "Instagram (Apre il link in una nuova scheda)"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/feed-rss",
+    "RSS Feeds"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/ricerca",
+    ""
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Comune di Cassino"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/novita",
+    "Novità"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune",
+    "Vivere il Comune"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/argomenti/patrimonio-culturale",
+    "Patrimonio culturale"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/argomenti/accesso-all-informazione",
+    "Accesso all'informazione"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/argomenti/trasparenza-amministrativa",
+    "Trasparenza amministrativa"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/argomenti",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://www.facebook.com/CassinoComunica/",
+    "Facebook (Apre il link in una nuova scheda)"
+   ],
+   [
+    "http://www.instagram.com/cassinocomunica/",
+    "Instagram (Apre il link in una nuova scheda)"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/feed-rss",
+    "RSS Feeds"
+   ],
+   [
+    "https://visitcassino.com",
+    "Visit Cassino"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Home"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-46873",
+    "Albo pretorio"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/bandi-di-gara",
+    "Bandi e avvisi di gara"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/procedure-senza-bando",
+    "Procedure senza bando"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/bandi-di-concorso",
+    "Bandi di concorso"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/altri-atti",
+    "Altri atti"
+   ],
+   [
+    "https://next-generation-eu.europa.eu/index_it",
+    "Vai al sito Next Generation EU"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Comune di Cassino"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/organi-di-governo",
+    "Organi di governo"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/aree",
+    "Aree amministrative"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/uffici",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/politici",
+    "Politici"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/personale-amministrativo",
+    "Personale amministrativo"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/amministrazione/elezioni-referendum",
+    "Elezioni"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/ambiente",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/anagrafe-e-stato-civile",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/appalti-pubblici",
+    "Appalti pubblici"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/autorizzazioni",
+    "Autorizzazioni"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/catasto-e-urbanistica",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/cultura-e-tempo-libero",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/educazione-e-formazione",
+    "Educazione e formazione"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/giustizia-e-sicurezza-pubblica",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/imprese-e-commercio",
+    "Imprese e commercio"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/mobilita-e-trasporti",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/salute-benessere-e-assistenza",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/servizi/tributi-finanze-e-contravvenzioni",
+    "Tributi, finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/novita/avvisi",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/novita/allerta-meteo",
+    "Bollettino di allerta meteoidrologica"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/oggi",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/vivere-luoghi",
+    "Luoghi"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/vivere-territorio",
+    "Territorio"
+   ]
+  ],
+  "script": [
+   "/it-it/bootstrap-italia/js/bootstrap-italia.bundle.min.js?639262986186413010",
+   "/it-it/bundles/js?v=wOYOu8CGHWUAFgBXfBBj0hDWhQqR-t_A3cbeneA-AWg1",
+   "/it-it/js/ep-cookiebar.min.js?639105036249158810"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castelbottaccio",
   "dominio": "urbi.it",
   "pagina": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n202176&w3cbt=S",
@@ -931,121 +1186,6 @@
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
    "/urbi/progs/urp/stjsfuncbt2.js?20261229"
   ],
-  "iframe": []
- },
- {
-  "comune": "Cassino",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
-  "albo": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
-  "testo": "Albo Pretorio CARICAMENTO IN CORSO Funzionamento garantito solamente con javascript abilitati © 2026 - PA Digitale SpA - Cookie Policy Cookie Policy Chiudi Nessun dato personale degli utenti viene di proposito acquisito dal sito. L'uso di c.d. cookies di sessione (che non vengono memorizzati in modo persistente sul computer dell'utente e svaniscono con la chiusura del browser) e strettamente limitato alla trasmissione di identificativi di sessione (costituiti da numeri casuali generati dal server) necessari per consentire l'esplorazione sicura ed efficiente del sito. I c.d. cookies di sessione utilizzati in questo sito evitano il ricorso ad altre tecniche informatiche potenzialmente pregiudizievoli per la riservatezza della navigazione degli utenti e non consentono l'acquisizione di dati personali identificativi dell'utente. Comune di Cassino Servizi on Line .: Sei in Home » Servizi On Line » Pagamenti On Line :. Pagamenti On Line Funzionamento garantito solamente con javascript abilitati Avvisi Attesi Funzionamento garantito solamente con javascript abilitati Avvisi Spontanei Funzionamento garantito solamente con javascript abilitati Avvisi Spontanei (senza accreditamento) Funzionamento garantito solamente con javascript abilitati Servizio di Pagamento PagoPA Funzionamento garantito solamente con javascript abilitati Servizio di Pagamento Spontaneo PagoPA Funzionamento garantito solamente con javascript abilitati SUE On Line Funzionamento garantito solamente con javascript abilitati Avvia procedimento SUE Funzionamento garantito solamente con javascript abilitati Consulta lo stato dei tuoi procedimenti SUE Funzionamento garantito solamente con javascript abilitati SERVIZI SCOLASTICI Funzionamento garantito solamente con javascript abilitati Consulta le tue posizioni Funzionamento garantito solamente con javascript abilitati Disdetta Pasti Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione alla Mensa Scolastica Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione al Trasporto Scolastico Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione ai servizi di infanzia Funzionamento garantito solamente con javascript abilitati Iscrizione ai servizi a domanda Funzionamento garantito solamente con javascript abilitati Istanze On Line Funzionamento garantito solamente con javascript abilitati Avvio Procedimento Funzionamento garantito solamente con javascript abilitati Portale dei P",
-  "link": [
-   [
-    "javascript:onTabClick(",
-    "\"; tabtxt +=\" \"; } if(ns4) { var doc=this.doc.layers[\"tabDiv"
-   ],
-   [
-    "javascript:ShowInfoBox(",
-    "Cookie Policy"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Home"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Servizi On Line"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=1",
-    "Pagamenti On Line"
-   ],
-   [
-    "https://spid.gov.it",
-    ""
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=1",
-    "Pagamenti On Line"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Avvisi Attesi"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Avvisi Spontanei"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Avvisi Spontanei (senza accreditamento)"
-   ],
-   [
-    "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1UR200.sto?DB_NAME=n1201257",
-    "Servizio di Pagamento PagoPA"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Servizio di Pagamento Spontaneo PagoPA"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=2",
-    "SUE On Line"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Avvia procedimento SUE"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Consulta lo stato dei tuoi procedimenti SUE"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=3",
-    "SERVIZI SCOLASTICI"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Consulta le tue posizioni"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Disdetta Pasti"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Richiedere iscrizione alla Mensa Scolastica"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Richiedere iscrizione al Trasporto Scolastico"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Richiedere iscrizione ai servizi di infanzia"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Iscrizione ai servizi a domanda"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=4",
-    "Istanze On Line"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Avvio Procedimento"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Portale dei Procedimenti"
-   ],
-   [
-    "javascript:UrlNuovaScheda(",
-    "Consultazione Procedimenti"
-   ]
-  ],
-  "script": [],
   "iframe": []
  },
  {
@@ -1502,72 +1642,6 @@
   ]
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1697,52 +1771,68 @@
   "iframe": []
  },
  {
-  "comune": "Massafra",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "albo": "https://albo.tinnvision.cloud/?ente=80009410731",
-  "testo": "CITTA' DI MASSAFRA Albo pretorio web 100% Complete albo pretorio CITTA' DI MASSAFRA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/4664 RIPARTIZIONE TERZA DETERMINAZIONE DIRIGENZIALE NR. 3429 DEL 29/12/2026 Determina a contrarre ai sensi dell'art 50 comma 1 lett. b del D.Lgs 36/2023 per fornitura postazioni informatiche _ CIG BE78CDC17B 3429 407 0 29/12/2026 - 13/01/2027 2026/4663 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3427 DEL 29/12/2026 Approvazione Stato Finale e Certificato di regolare esecuzione dei “Lavori di manutenzione straordinaria del manto stradale in corso Roma” (CIG: BD69D42777). Liquidazione ditta affidataria 3427 507 0 29/12/2026 - 13/01/2027 2026/4662 RIPARTIZIONE QUINTA DETERMINAZIONE DIRIGENZIALE NR. 3426 DEL 29/12/2026 Interventi di manutenzione straordinaria dell’immobile comunale sito in Contrada Cernera” CUP C22F25000290004 C.I.G. BCD465056C - Approvazione perizia suppletiva e di variante ai sensi dell'art. 120 del D. Lgs 36/2023. 3426 152 0 29/12/2026 - 13/01/2027 2026/4661 RIPARTIZIONE SECONDA DETERMINAZIONE DIRIGENZIALE NR. 3425 DEL 29/12/2026 Costituzione definitiva del fondo per la retribuzione di posizione e di risultato dei dirigenti. Anno 2026 3425 440 0 29/12/2026 - 13/01/2027 2026/4660 RIPARTIZIONE SECONDA DETERMINAZIONE DIRIGENZIALE NR. 3424 DEL 29/12/2026 Costituzione definitiva del Fondo Risorse Decentrate (FRD) del personale non dirigente per l’anno 2026 3424 442 0 29/12/2026 - 13/01/2027 2026/4659 SEGRETARIO GENERALE AVVISO GENERICO ADOZIONE PIAO 2027-2029 SEZIONE RISCHI CORRUTTIVI E TRASPARENZA 0 0 0 29/12/2026 - 15/01/2027 2026/4658 RIPARTIZIONE SECONDA DETERMINAZIONE DIRIGENZIALE NR. 3423 DEL 29/12/2026 Liquidazione fattura ditta Pago Pa 3423 439 0 29/12/2026 - 13/01/2027 2026/4657 RIPARTIZIONE QUARTA DETERMINAZIONE DIRIGENZIALE NR. 3422 DEL 28/12/2026 Impegno di spesa a favore di Serini Vito ai fini dell’acquisizione al patrimonio comunale dei terreni censiti al catasto al foglio di mappa 76, particelle 212, 213, 272, 273, 215 e 274, giusta deliberazione di C.C. n. 197 del 22/12/2026. 3422 506 0 28/12/2026 - 12/01/2027 2026/4656 RIPARTIZIONE POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 3421 DEL 28/12/2026 Impegno di spesa per custodia giudiziaria veicoli - Appia Eco srl 3421 301 0 28/12/2026 - 12/01/2027 2026/4655 RIPA",
+  "comune": "Marcetelli",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
   "link": [
    [
-    "http://www.comunedimassafra.it/",
-    ""
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
    ],
    [
-    "https://albo.tinnvision.cloud/archivio?ente=80009410731",
-    "Ricerca avanzata"
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80009410731",
-    ".csv"
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+    "Cittadini"
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80009410731",
-    ".xml"
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
+    "Tutti i servizi"
    ],
    [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "Servizi online"
    ],
    [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=80009410731",
-    "Per stampa"
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
    ],
    [
-    "http://www.tinn.it",
-    ""
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "/cmsmarcetelli/script/common.js",
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
   ],
   "iframe": []
  },
@@ -2040,15 +2130,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
@@ -2085,44 +2175,6 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Rocca di Papa",
-  "dominio": "halleyegov.it",
-  "pagina": "https://roccadipapa.halleyegov.it/amministrazione/documenti_e_dati/documenti_e_dati.html",
-  "albo": "https://roccadipapa.halleyegov.it/amministrazione/documenti_e_dati/documenti_e_dati.html",
-  "testo": "Comune di Rocca di Papa - Documenti e dati Vai ai contenuti Vai al footer Home / Amministrazione / Documenti e Dati Documenti e Dati Tutta la documentazione prodotta e pubblicata dall'ente come atti, accordi, statistiche, progetti e modulistica. Esplora per categoria Albo pretorio Amministrazione trasparente Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiutera a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficolta? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 140 caratteri Avanti",
-  "link": [
-   [
-    "https://roccadipapa.halleyegov.it/amministrazione/documenti_e_dati/&num;main-container",
-    "Vai ai contenuti"
-   ],
-   [
-    "https://roccadipapa.halleyegov.it/amministrazione/documenti_e_dati/&num;footer",
-    "Vai al footer"
-   ],
-   [
-    "https://roccadipapa.halleyegov.it/homepage.html",
-    "Home"
-   ],
-   [
-    "https://roccadipapa.halleyegov.it/EG0/EGSCHTST27.HBL?en=e1211&MESSA=PUBBLICA",
-    "Amministrazione"
-   ],
-   [
-    "https://roccadipapa.halleyegov.it/amministrazione/trasparenza/trasparenza.html",
-    "Amministrazione trasparente"
-   ]
-  ],
-  "script": [
-   "https://roccadipapa.halleyegov.it/header.html",
-   "https://roccadipapa.halleyegov.it/contatta_inclusione.html",
-   "https://roccadipapa.halleyegov.it/schiocciola.js",
-   "https://roccadipapa.halleyegov.it/footer.html",
-   "https://roccadipapa.halleyegov.it/Footer_js.js",
-   "https://roccadipapa.halleyegov.it/linkfooter.js"
   ],
   "iframe": []
  },
@@ -2215,59 +2267,26 @@
   "iframe": []
  },
  {
-  "comune": "Santeramo in Colle",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-  "testo": "Documenti all'albo - Comune di Santeramo in Colle Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Sito istituzionale Avatar utente ACCEDI Comune di Santeramo in Colle Santeramo in Colle Seguici su Vai alla pagina Facebook dell'ente Vai alla pagina YouTube dell'ente Cerca Apri la modale di ricerca",
-  "link": [
-   [
-    "https://www.comune.santeramo.ba.it",
-    "Sito istituzionale"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/",
-    "Comune di Santeramo in Colle Santeramo in Colle"
-   ],
-   [
-    "https://www.facebook.com/ComunediSanteramoinColle/",
-    "Vai alla pagina Facebook dell'ente"
-   ],
-   [
-    "https://www.youtube.com/channel/UCupPGm3xqjZD2LANekV1KeQ/featured",
-    "Vai alla pagina YouTube dell'ente"
-   ]
-  ],
-  "script": [
-   "/cmssanteramo/script/common.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Tollo",
+  "comune": "Scafa",
   "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00145440699",
-  "albo": "https://albo.tinnvision.cloud/?ente=00145440699",
-  "testo": "COMUNE DI TOLLO Albo pretorio web 100% Complete albo pretorio COMUNE DI TOLLO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/942 AREA VIGILI URBANI DETERMINAZIONE DIRIGENZIALE NR. 635 DEL 29/12/2026 RINNOVO ABBONAMENTO ANNO 2027 ANCI DIGITALE 635 24 0 29/12/2026 - 12/01/2027 2026/941 AREA DI RAGIONERIA DETERMINAZIONE DIRIGENZIALE NR. 630 DEL 28/12/2026 VERSAMENTO ONERI PREVIDENZIALI E ASSISTENZIALI EX ART. 86, COMMA 2, DEL D.LGS. N. 267/2000 (TUEL) IN FAVORE DEL SINDACO PRO-TEMPORE SIG. ANGELO RADICA – ACCOGLIMENTO PARZIALE ISTANZA DEL 28/04/2026 CON APPLICAZIONE DELLA PRESCRIZIONE QUINQUENNALE 630 255 0 29/12/2026 - 12/01/2027 2026/940 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 636 DEL 29/12/2026 ACQUISTO MANIFESTI DI NATALE - RILEGATURA LISTE ELETTORALI E CANCELLERIA IMPEGNO DI SPESA . DITTA PUNTO GRAFICA CIG: BE80DD5FF4 636 205 0 29/12/2026 - 12/01/2027 2026/939 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 632 DEL 28/12/2026 LIQUIDAZIONE MENSA INFANZIA - DITTA SH GESTIONE 632 204 0 29/12/2026 - 12/01/2027 2026/938 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 634 DEL 29/12/2026 LIQUIDAZIONE FATTURA DITTA HALLEY INFORMATICA - ADDESTRAMENTO PERSONALE CIG: B922A4DOAA 634 199 0 29/12/2026 - 12/01/2027 2026/937 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 631 DEL 28/12/2026 LIQUIDAZIONE FATTURA MESE DI NOVEMBRE DEL SERVIZIO DI TRASPORTO SCOLASTICO DITTA FRATARCANGELI VINCENZINA &C.SAS 631 196 0 29/12/2026 - 12/01/2027 2026/936 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 633 DEL 03/12/2026 ELEZIONI SUPPLETIVE CAMERA DEI DEPUTATI NEL COLLEGIO UNINOMINALE 01 - CHIETI DELLA XVII CIRCOSCRIZIONALE ABRUZZO - DEI GIORNI 15 E 16 NOVEMBRE 2026 - LIQUIDAZIONE COMPENSO PER LAVORO STRAORDINARIO AL PERSONALE DIPENDENTE 633 192 0 29/12/2026 - 12/01/2027 2026/935 AREA TECNICA DETERMINAZIONE DIRIGENZIALE NR. 628 DEL 28/12/2026 LAVORI DI MANUTENZIONE PER IL RIFACIMENTO DEL MANTO STRADALE E MESSA IN SICUREZZA DELLA VIABILITà PUBBLICA IN VIA GARIBALDI DI TOLLO. CIG: BE4F68A118: AFFIDAMENTO LAVORI ED IMPEGNO SPESA 628 161 0 28/12/2026 - 11/01/2027 2026/934 AREA TECNICA DETERMINAZIONE DIRIGENZIALE NR. 627 DEL 28/12/2026 LIQUIDAZIONE P.M. S",
+  "pagina": "https://albo.tinnvision.cloud/?ente=81000070680",
+  "albo": "https://albo.tinnvision.cloud/?ente=81000070680",
+  "testo": "COMUNE DI SCAFA Albo pretorio web 100% Complete albo pretorio COMUNE DI SCAFA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1323 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 892 DEL 28/12/2026 IMPEGNO QUOTA DI RIPARTIZIONE SPESE DI FUNZIONAMENTO AUTORITA’ PER LA GESTIONE INTEGRATA DEI RIFIUTI AGIR - ANNO 2026. 892 334 0 28/12/2026 - 12/01/2027 2026/1322 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 894 DEL 28/12/2026 INTERVENTO DI DEMOLIZIONE E RICOSTRUZIONE DELLA SCUOLA DELL’INFANZIA CONTRADA DECONTRA DI SCAFA.. INCARICO DI COLLAUDO STATICO CONFERITO ALL’ING. TULLIO SANTRONI. INTEGRAZIONE IMPEGNO. 894 341 0 28/12/2026 - 12/01/2027 2026/1321 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 889 DEL 28/12/2026 FORNITURA DI GAS PER STABILI COMUNALI. INTEGRAZIONE IMPEGNO DI SPESA ALLA DITTA CIP ENERGIA SRL. 889 332 0 28/12/2026 - 12/01/2027 2026/1320 SINDACO ORDINANZA NR. 24 DEL 28/12/2026 Divieto di accensione botti di fine anno 0 24 0 28/12/2026 - 12/01/2027 2026/1319 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 97 DEL 15/12/2026 Approvazione Calendario “Natale a Scafa\" edizione 2026 0 97 0 28/12/2026 - 12/01/2027 2026/1318 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 105 DEL 23/12/2026 Contrattazione integrativa anno 2026. Autorizzazione all’inserimento delle risorse variabili discrezionali nel Fondo risorse decentrate, incremento dello stanziamento per le Elevate Qualificazioni e indirizzi alla delegazione trattante di parte pubblica 0 105 0 28/12/2026 - 12/01/2027 2026/1317 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 104 DEL 21/12/2026 SERVIZIO DI TESORERIA COMUNALE – ATTO DI INDIRIZZO PER LA PROROGA TECNICA DAL 01/01/2027 AL 30/06/2027 0 104 0 28/12/2026 - 12/01/2027 2026/1316 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 86 DEL 27/11/2026 CONCESSIONE DI UN CONTRIBUTO ECONOMICO STRAORDINARIO ALL’ASSOCIAZIONE BANCO ALIMENTARE DELL’ ABRUZZO ODV ETS- ANNO 2026 0 86 0 28/12/2026 - 12/01/2027 2026/1315 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 85 DEL 27/11/2026 Concessione gratuito patrocinio alla Ditta Mesciu –per periodo natalizio e per evento del 31 dicembre 2026 0 85 0 28/12/2026 - 12/01/2027 2026/1314 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 84 DEL 27/11/2026 CONCESSIONE PATROCINIO MANIFESTAZIONE “LA CASA DI BAB",
   "link": [
    [
-    "https://www.comune.tollo.ch.it/",
+    "https://www.comune.scafa.pe.it/",
     ""
    ],
    [
-    "https://albo.tinnvision.cloud/archivio?ente=00145440699",
+    "https://albo.tinnvision.cloud/archivio?ente=81000070680",
     "Ricerca avanzata"
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00145440699",
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=81000070680",
     ".csv"
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00145440699",
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=81000070680",
     ".xml"
    ],
    [
@@ -2275,7 +2294,7 @@
     ".json"
    ],
    [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00145440699",
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=81000070680",
     "Per stampa"
    ],
    [

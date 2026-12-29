@@ -1,23 +1,5 @@
 [
  {
-  "comune": "Arienzo",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
-  "albo": "https://www.comune.arienzo.ce.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Amalfi",
   "dominio": "soluzionipa.it",
   "pagina": "https://cittaamalfi.soluzionipa.it/",
@@ -34,6 +16,24 @@
    "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
    "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
    "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Arienzo",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
+  "albo": "https://www.comune.arienzo.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
  },
@@ -349,6 +349,252 @@
    "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces&amp;v=5.0",
    "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Arpaise",
+  "dominio": "sito del comune",
+  "pagina": "https://comune.arpaise.bn.it/albo-pretorio/",
+  "albo": "https://comune.arpaise.bn.it/albo-pretorio/",
+  "testo": "Albo Pretorio – Comune di Arpaise Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Comune di Arpaise Provincia di Benevento Cerca Nascondi la navigazione Comune di Arpaise Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Cerca Con Etichetta Cerca Accedi ai servizi Da qui puoi accedere ai diversi servizi dell'Ente che richiedono una autenticazione personale. ACCEDI Personale dell'Ente Entra nel sito del Comune con le tue credenziali per gestire i contenuti e altre funzionalità. ACCEDI Home / Albo Pretorio Albo Pretorio Sezione destinata alla pubblicazione degli atti e provvedimenti amministrativi, al fine di garantirne la trasparenza e assicurarne gli effetti legali, in conformità alla normativa vigente Condividi Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Mostra i filtri di ricerca Nascondi i filtri di ricerca Login Archivio Storico Tipo Pubblicazione Tutte le pubblicazioni Oggetto Numero Atto Data Atto Dalla Data Pubblicazione Alla Data Pubblicazione Reset Filtri Condividi risultati ricerca: Copia Link Caricamento in corso... × Caricamento dettagli... Quanto sono chiare le informazioni su questa pagina? Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Aggiungi altri dettagli 2/2 Dettaglio Il campo \"Dettaglio\" è obbligatorio. Inserire massimo 200 caratteri Confermo l'invio del feedback in forma anonima Devi confermare l'invio del feedback per procedere. Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Problemi in città Segnala disservizio Comune di Arpaise Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di Governo Personale amministrativo Politici Uffici Novità Avvisi Comunicati Notizie Categorie di servizio Anagrafe e stato civile Autorizzazioni Catasto e urbanistica Salute, benessere e assistenza Tributi, finanze e contravvenzioni Viv",
+  "link": [
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A432",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://comune.arpaise.bn.it/albo-pretorio/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://comune.arpaise.bn.it",
+    "Comune di Arpaise Provincia di Benevento"
+   ],
+   [
+    "https://comune.arpaise.bn.it",
+    "Comune di Arpaise"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/",
+    "Amministrazione"
+   ],
+   [
+    "https://comune.arpaise.bn.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi/",
+    "Servizi"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/",
+    "Vivere il Comune"
+   ],
+   [
+    "https://comune.arpaise.bn.it/argomenti/",
+    "Tutti gli argomenti"
+   ],
+   [
+    "https://comune.arpaise.bn.it/cittadino-attivo?path=area-personale",
+    "ACCEDI"
+   ],
+   [
+    "https://hub.smartpa.cloud/",
+    "ACCEDI"
+   ],
+   [
+    "https://comune.arpaise.bn.it/",
+    "Home"
+   ],
+   [
+    "https://www.facebook.com/sharer/sharer.php?u=https://comune.arpaise.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://twitter.com/intent/tweet?text=https://comune.arpaise.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/shareArticle?url=https://comune.arpaise.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://api.whatsapp.com/send?text=https://comune.arpaise.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "mailto:?subject=Albo Pretorio&body=https://comune.arpaise.bn.it/albo-pretorio/",
+    "Invia Argomenti Trasparenza amministrativa"
+   ],
+   [
+    "javascript:void(0)",
+    "Dettaglio"
+   ],
+   [
+    "https://comune.arpaise.bn.it/albo-pretorio/${a.url}",
+    "${a.nomeFile}"
+   ],
+   [
+    "https://comune.arpaise.bn.it/domande-frequenti/",
+    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
+   ],
+   [
+    "https://comune.arpaise.bn.it",
+    "Comune di Arpaise"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/aree-amministrative/",
+    "Aree amministrative"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/documenti-e-dati/",
+    "Documenti e dati"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/enti-e-fondazioni/",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/organi-di-governo/",
+    "Organi di Governo"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/personale-amministrativo/",
+    "Personale amministrativo"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/politici/",
+    "Politici"
+   ],
+   [
+    "https://comune.arpaise.bn.it/amministrazione/uffici/",
+    "Uffici"
+   ],
+   [
+    "https://comune.arpaise.bn.it/tipi_notizia/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://comune.arpaise.bn.it/tipi_notizia/comunicati/",
+    "Comunicati"
+   ],
+   [
+    "https://comune.arpaise.bn.it/tipi_notizia/notizie/",
+    "Notizie"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi-categoria/anagrafe-e-stato-civile/",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi-categoria/autorizzazioni/",
+    "Autorizzazioni"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi-categoria/catasto-e-urbanistica/",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi-categoria/salute-benessere-e-assistenza/",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://comune.arpaise.bn.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
+    "Tributi, finanze e contravvenzioni"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/luoghi/",
+    "Luoghi"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/eventi/",
+    "Eventi"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/dati-generali/",
+    "Dati Generali"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/cenni-storici/",
+    "Info e Cenni Storici"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/live-webcam/",
+    "Live Webcam Arpaise"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/servizi-cimiteriali/",
+    "Servizi Cimiteriali"
+   ],
+   [
+    "https://comune.arpaise.bn.it/vivere-il-comune/stradario-comunale/",
+    "Stradario Comunale"
+   ],
+   [
+    "mailto:comunearpaise@asmepec.it",
+    "comunearpaise@asmepec.it"
+   ],
+   [
+    "https://comune.arpaise.bn.it/domande-frequenti/",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://comune.arpaise.bn.it/prenotazioni/",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A432",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://comune.arpaise.bn.it/albo-pretorio/",
+    "Albo pretorio"
+   ],
+   [
+    "https://comune.arpaise.bn.it/privacy-policy/",
+    "Informativa privacy"
+   ],
+   [
+    "https://comune.arpaise.bn.it/note-legali/",
+    "Note legali"
+   ],
+   [
+    "https://form.agid.gov.it/view/9c566650-92d6-11f0-9331-73175dcc165e",
+    "Dichiarazione di accessibilità"
+   ],
+   [
+    "https://comune.arpaise.bn.it/piano-di-miglioramento-del-sito/",
+    "Piano di miglioramento del sito"
+   ],
+   [
+    "https://comune.arpaise.bn.it/privacy-policy/",
+    "Media policy"
+   ],
+   [
+    "https://comune.arpaise.bn.it/mappa-sito/",
+    "Mappa del sito"
+   ],
+   [
+    "https://www.asfweb.it/",
+    "Powered by A Software Factory"
+   ]
+  ],
+  "script": [
+   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
+   "https://comune.arpaise.bn.it/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "https://comune.arpaise.bn.it/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "https://comune.arpaise.bn.it/wp-content/plugins/smartpa-active-citizen/public/js/smartpa-active-citizen-public.js?ver=2.0.8",
+   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
+   "https://comune.arpaise.bn.it/wp-content/themes/design-comuni-italia/assets/js/modernizr.custom.js?ver=7.2",
+   "https://comune.arpaise.bn.it/wp-content/themes/design-comuni-italia/assets/js/utils.js?ver=7.2",
+   "https://comune.arpaise.bn.it/wp-content/themes/design-comuni-italia/assets/js/rating.js",
+   "https://comune.arpaise.bn.it/wp-content/themes/design-comuni-italia/assets/js/load_more.js",
+   "https://comune.arpaise.bn.it/wp-content/themes/design-comuni-italia/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
   ],
   "iframe": []
  },
@@ -1009,260 +1255,6 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/editor/CKeditor/ckeditor.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Amorosi",
-  "dominio": "sito del comune",
-  "pagina": "https://comune.amorosi.bn.it/albo-pretorio/",
-  "albo": "https://comune.amorosi.bn.it/albo-pretorio/",
-  "testo": "Albo Pretorio – Comune di Amorosi Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Comune di Amorosi Provincia di Benevento Seguici su: Facebook Cerca Nascondi la navigazione Comune di Amorosi Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Seguici su: Facebook Cerca Con Etichetta Cerca Accedi ai servizi Da qui puoi accedere ai diversi servizi dell'Ente che richiedono una autenticazione personale. ACCEDI Personale dell'Ente Entra nel sito del Comune con le tue credenziali per gestire i contenuti e altre funzionalità. ACCEDI Home / Albo Pretorio Albo Pretorio Sezione destinata alla pubblicazione degli atti e provvedimenti amministrativi, al fine di garantirne la trasparenza e assicurarne gli effetti legali, in conformità alla normativa vigente Condividi Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Mostra i filtri di ricerca Nascondi i filtri di ricerca Login Archivio Storico Tipo Pubblicazione Tutte le pubblicazioni Oggetto Numero Atto Data Atto Dalla Data Pubblicazione Alla Data Pubblicazione Reset Filtri Condividi risultati ricerca: Copia Link Caricamento in corso... × Caricamento dettagli... Quanto sono chiare le informazioni su questa pagina? Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Aggiungi altri dettagli 2/2 Dettaglio Il campo \"Dettaglio\" è obbligatorio. Inserire massimo 200 caratteri Confermo l'invio del feedback in forma anonima Devi confermare l'invio del feedback per procedere. Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Problemi in città Segnala disservizio Comune di Amorosi Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di Governo Personale amministrativo Politici Uffici Novità Avvisi Comunicati Notizie Categorie di servizio Anagrafe e stato civile Autorizzazioni Catasto e urbanistica Educazione e formazione Mob",
-  "link": [
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A265",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.amorosi.bn.it/albo-pretorio/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://comune.amorosi.bn.it",
-    "Comune di Amorosi Provincia di Benevento"
-   ],
-   [
-    "https://www.facebook.com/comuneamorosi/",
-    "Facebook"
-   ],
-   [
-    "https://comune.amorosi.bn.it",
-    "Comune di Amorosi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.amorosi.bn.it/novita/",
-    "Novità"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "https://comune.amorosi.bn.it/argomenti/",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://www.facebook.com/comuneamorosi/",
-    "Facebook"
-   ],
-   [
-    "https://comune.amorosi.bn.it/cittadino-attivo?path=area-personale",
-    "ACCEDI"
-   ],
-   [
-    "https://hub.smartpa.cloud/",
-    "ACCEDI"
-   ],
-   [
-    "https://comune.amorosi.bn.it/",
-    "Home"
-   ],
-   [
-    "https://www.facebook.com/sharer/sharer.php?u=https://comune.amorosi.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://twitter.com/intent/tweet?text=https://comune.amorosi.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://www.linkedin.com/shareArticle?url=https://comune.amorosi.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://api.whatsapp.com/send?text=https://comune.amorosi.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "mailto:?subject=Albo Pretorio&body=https://comune.amorosi.bn.it/albo-pretorio/",
-    "Invia Argomenti Trasparenza amministrativa"
-   ],
-   [
-    "javascript:void(0)",
-    "Dettaglio"
-   ],
-   [
-    "https://comune.amorosi.bn.it/albo-pretorio/${a.url}",
-    "${a.nomeFile}"
-   ],
-   [
-    "https://comune.amorosi.bn.it/domande-frequenti/",
-    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
-   ],
-   [
-    "https://comune.amorosi.bn.it",
-    "Comune di Amorosi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/aree-amministrative/",
-    "Aree amministrative"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/documenti-e-dati/",
-    "Documenti e dati"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/enti-e-fondazioni/",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/organi-di-governo/",
-    "Organi di Governo"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/personale-amministrativo/",
-    "Personale amministrativo"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/politici/",
-    "Politici"
-   ],
-   [
-    "https://comune.amorosi.bn.it/amministrazione/uffici/",
-    "Uffici"
-   ],
-   [
-    "https://comune.amorosi.bn.it/tipi_notizia/avvisi/",
-    "Avvisi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/tipi_notizia/comunicati/",
-    "Comunicati"
-   ],
-   [
-    "https://comune.amorosi.bn.it/tipi_notizia/notizie/",
-    "Notizie"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/anagrafe-e-stato-civile/",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/autorizzazioni/",
-    "Autorizzazioni"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/catasto-e-urbanistica/",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/educazione-e-formazione/",
-    "Educazione e formazione"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/mobilita-e-trasporti/",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://comune.amorosi.bn.it/servizi-categoria/salute-benessere-e-assistenza/",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/luoghi/",
-    "Luoghi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/eventi/",
-    "Eventi"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/dati-generali/",
-    "Dati Generali"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/cenni-storici/",
-    "Cenni Storici"
-   ],
-   [
-    "https://comune.amorosi.bn.it/vivere-il-comune/sindaci-di-amorosi/",
-    "Sindaci di Amorosi"
-   ],
-   [
-    "mailto:protocollo@pec.comune.amorosi.bn.it",
-    "protocollo@pec.comune.amorosi.bn.it"
-   ],
-   [
-    "https://comune.amorosi.bn.it/domande-frequenti/",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://comune.amorosi.bn.it/prenotazioni/",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A265",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.amorosi.bn.it/albo-pretorio/",
-    "Albo pretorio"
-   ],
-   [
-    "https://comune.amorosi.bn.it/privacy-policy/",
-    "Informativa privacy"
-   ],
-   [
-    "https://comune.amorosi.bn.it/note-legali/",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/b70b8a80-9465-11f0-901b-45790f0588e8",
-    "Dichiarazione di accessibilità"
-   ],
-   [
-    "https://comune.amorosi.bn.it/piano-di-miglioramento-del-sito/",
-    "Piano di miglioramento del sito"
-   ],
-   [
-    "https://www.facebook.com/comuneamorosi/",
-    "Facebook"
-   ],
-   [
-    "https://comune.amorosi.bn.it/privacy-policy/",
-    "Media policy"
-   ],
-   [
-    "https://comune.amorosi.bn.it/mappa-sito/",
-    "Mappa del sito"
-   ],
-   [
-    "https://www.asfweb.it/",
-    "Powered by A Software Factory"
-   ]
-  ],
-  "script": [
-   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
-   "https://comune.amorosi.bn.it/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
-   "https://comune.amorosi.bn.it/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
-   "https://comune.amorosi.bn.it/wp-content/plugins/smartpa-active-citizen/public/js/smartpa-active-citizen-public.js?ver=2.0.8",
-   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
-   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/modernizr.custom.js?ver=7.2",
-   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/utils.js?ver=7.2",
-   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/rating.js",
-   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/load_more.js",
-   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
   ],
   "iframe": []
  },
