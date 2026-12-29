@@ -689,12 +689,45 @@ def _jcity(S, finale, html):
     return stato, f2, righe
 
 
+ESTERNO_ALBO = re.compile(r"urbi|soluzionipa|halley|albo|pretorio|jcity|trasparenza-valutazione|parsec|"
+                          r"hypersic|tinnvision|asmenet|akropolis|traspare|egov|openweb", re.I)
+
+
+def _publisys_esterni(S, url):
+    """Siti Publisys il cui albo interno e' vuoto: l'albo vero e' linkato nella testata o nel piede (config JSON)."""
+    p = urlparse(url)
+    origine = f"{p.scheme}://{p.netloc}"
+    trovati = []
+    for parte in ("header", "footer"):
+        try:
+            _, _, testo = _get(S, f"{origine}/kapi/api/sito/config/{parte}")
+        except Exception:  # noqa: BLE001
+            continue
+        testo = testo.replace("\\/", "/").replace('\\"', '"')
+        for m in re.finditer(r'https?://[^"\\\s<>]+', testo):
+            u = m.group(0)
+            intorno = testo[max(0, m.start() - 300):m.end() + 100]
+            if urlparse(u).netloc == p.netloc or not ESTERNO_ALBO.search(u):
+                continue
+            if re.search(r"albo", intorno, re.I) and not re.search(r"trasparen|fornitor|whistle", u, re.I):
+                trovati.append(u)
+    return list(dict.fromkeys(trovati))[:4]
+
+
 def _leggi_albo(S, url):
     if "urbi.it" in urlparse(url).netloc.lower() or "/urbi/progs/urp/" in url:
         return _urbi(S, url)
     if urlparse(url).path.rstrip("/").endswith("/sito"):
         stato, pagina, righe, campione = _publisys(S, url)
         _CAMPIONI_API[url] = campione
+        if len(_con_date(righe)) < 3:
+            for u in _publisys_esterni(S, url):
+                try:
+                    st2, pg2, rr2 = _leggi_albo(S, u)
+                except Exception:  # noqa: BLE001
+                    continue
+                if len(_con_date(rr2)) > len(_con_date(righe)):
+                    stato, pagina, righe = st2, pg2, rr2
         return stato, pagina, righe
     if "redirect.html?F=" in url:
         return _halley_egov(S, url)
@@ -899,6 +932,8 @@ def leggi_comune(c):
 
 def _chiudi_esito(esito, c, stato, pagina, righe, S):
     esito.update(stato=stato, pagina=pagina, righe=len(righe), righe_con_data=len(_con_date(righe)))
+    if "redirect.html?F=" in (pagina or "") and str(esito.get("dominio", "")).startswith("notizie"):
+        esito["dominio"] = "halleyegov (sito del comune)"  # e' l'albo vero, aperto col ponte Halley
     if esito["righe_con_data"] < 3:
         try:
             _, _, html = _get(S, pagina)
