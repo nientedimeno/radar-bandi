@@ -970,44 +970,6 @@
   "iframe": []
  },
  {
-  "comune": "Chieti",
-  "dominio": "indirizzo manuale (piu pagine)",
-  "pagina": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
-  "albo": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/avvisi/",
-  "testo": "Varie Comune di Chieti - Gazzetta Amministrativa Varie Comune di Chieti / Home / Albo Pretorio / Chieti / Varie Varie Comune di Chieti --> 0 Pratiche Pubblicate",
-  "link": [
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/",
-    "Home"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/",
-    "Chieti"
-   ],
-   [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/varie/",
-    "Varie"
-   ]
-  ],
-  "script": [
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-1.9.1.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.validate.min.1.9.1.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.bgiframe.1.9.1.js",
-   "/opencms/opencms/system/modules/it.acubelab.base/resources/_js/_jquery/jquery-ui-1.10.2.custom.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jstree.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.marquee.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jquery.jqplot.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
-   "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Coreno Ausonio",
   "dominio": "halleyegov.it",
   "pagina": "http://halleyegov.it/c060030/mc/mc_gridev_messi.php?x=0&servizio=&bck=",
@@ -1747,15 +1709,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -1821,15 +1783,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
   ],
   "iframe": []
  },
@@ -1866,6 +1828,56 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Praia a Mare",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00392090783",
+  "albo": "https://albo.tinnvision.cloud/?ente=00392090783",
+  "testo": "COMUNE DI PRAIA A MARE Albo pretorio web 100% Complete albo pretorio COMUNE DI PRAIA A MARE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/3643 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2321 DEL 29/12/2026 ADESIONE ALLA CONVENZIONE CONSIP “TM2900” PER UN PERIODO DI 24 MESI E PROROGABILE FINO AD ULTERIORI 6 (SEI) MESI DA PARTE DI CONSIP, PER LA FORNITURA DEI SERVIZI DI TELEFONIA E DATI PER LE PUBBLICHE AMMINISTRAZIONI. CODICE CIG DERIVATO: BE696377DF 2321 200 0 29/12/2026 - 13/01/2027 2026/3642 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2319 DEL 29/12/2026 LAVORI DI RIQUALIFICAZIONE DELL’AREA SPORTIVA E SKATEPARK DI VIA V. PADULA – LUNGOMARE SIRIMARCO DEL COMUNE DI PRAIA A MARE - CIG: BE8572931D – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E. 2319 432 0 29/12/2026 - 13/01/2027 2026/3641 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2315 DEL 29/12/2026 ADEGUAMENTO FUNZIONALE DELLA VIABILITA’ PEDONALE DI VIA ROMA NEI TRATTI RICOMPRESI TRA VIA MAZZINI E P.ZZA STURZO E TRA VIA GARIBALDI E VIA MARZABOTTO DEL COMUNE DI PRAIA A MARE - CIG: BE80ED0F16 – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E. 2315 431 0 29/12/2026 - 13/01/2027 2026/3640 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2318 DEL 29/12/2026 VERSAMENTO IVA ISTITUZIONALE MESE DI DICEMBRE 2026 2318 290 0 29/12/2026 - 13/01/2027 2026/3639 Protezione Civile Regione Calabria AVVISO DI ALLERTA METEO AVVISO DI ALLERTA METEO - FASE PREVISIONALE 0 0 43283 29/12/2026 - 03/01/2027 2026/3638 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2317 DEL 29/12/2026 DETERMINA AFFIDAMENTO DIRETTO SUL MEPA PER LA FORNITURA DELL’ABBONAMENTO AI SERVIZI TELEMATICI DI BASE E DELL’ABBONAMENTO AL SERVIZIO DI COLLEGAMENTO ALLA BANCA DATI ACI PRA PER L’ANNO 2027, IN FAVORE DI ANCI DIGITALE S.P.A. 2317 198 0 29/12/2026 - 13/01/2027 2026/3637 AREA AMMINISTRAZIONE GENERALE - MESSO COMUNALE DETERMINAZIONE DIRIGENZIALE NR. 2316 DEL 29/12/2026 EVENTI NATALE 2026 – AVVISO PUBBLICO REGIONALE “AGORA’ CALABRIA” 2026 – DITTA THINKING S.R.L. CON SEDE IN ROMA (RM). LIQUIDAZIONE. CIG. N. BE1D79926C 2316 347 0 29/12/2026 - 13/01/20",
+  "link": [
+   [
+    "http://praiaamare.asmenet.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=00392090783",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00392090783",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00392090783",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00392090783",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
@@ -2280,24 +2292,6 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Gallipoli",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/gallipoli/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/gallipoli/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "Stato Non Trovato La risorsa richiesta non è stata trovata. https://trasparenza.parsec326.it/it/widget/web/gallipoli/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet « Indietro",
-  "link": [
-   [
-    "javascript:history.go(-1);",
-    "« Indietro"
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
-   "https://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
  }
