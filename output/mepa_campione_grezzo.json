@@ -1,5 +1,32 @@
 [
   {
+    "idBando": "cef30131b1a69f62",
+    "titoloBando": "AFFIDAMENTO DEL SERVIZIO DI TESORERIA COMUNALE PER ANNI TRE.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "36000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "COMUNE DI MILETO",
+    "descrizioneEnte": "COMUNE DI MILETO",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1801306800000,
+    "categoria": [
+      "Servizi per il Funzionamento delle P.A."
+    ],
+    "numeroRdo": "7068377",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Servizi per il Funzionamento delle P.A.",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "a69eb9855a92362f",
     "titoloBando": "AFFIDAMENTO DELLA GESTIONE DELL’IMPIANTO SPORTIVO COMUNALE “PALESTRA GINNASTICA G. MERCURIALE”",
     "descrizioneBando": "",
@@ -97,25 +124,6 @@
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
       }
     ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "715fc38b793f4ad4",
-    "titoloBando": "DS 67 ACQUISTO  FREESTYLE LIBRE 3 PLUS",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "26000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ASL SALERNO",
-    "descrizioneEnte": "ASL SALERNO",
-    "dataPubblicazione": 1798498800000,
-    "dataScadenzaBando": 1799138640000,
-    "categoria": [],
-    "numeroRdo": "7067909",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
     "categoriaPortale": []
   }
 ]

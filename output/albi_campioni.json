@@ -20,6 +20,24 @@
   "iframe": []
  },
  {
+  "comune": "Arienzo",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
+  "albo": "https://www.comune.arienzo.ce.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Acerno",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.acerno.sa.it/albo-pretorio/",
@@ -212,24 +230,6 @@
   ]
  },
  {
-  "comune": "Arienzo",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
-  "albo": "https://www.comune.arienzo.ce.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Bonito",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
@@ -271,332 +271,6 @@
   ],
   "iframe": [
    "about:blank"
-  ]
- },
- {
-  "comune": "Capodrise",
-  "dominio": "235.138:90",
-  "pagina": "http://93.64.235.138:90/JSFService/faces/alboPretorio.xhtml",
-  "albo": "http://93.64.235.138:90/JSFService/faces/alboPretorio.xhtml",
-  "testo": "var _gaq = _gaq || []; _gaq.push(['_setAccount', 'UA-4958437-7']); _gaq.push(['_trackPageview']); (function() { var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true; ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s); })(); Albo Pretorio On-Line I cookie ci aiutano ad erogare servizi di qualità. Utilizzando i nostri servizi, l'utente accetta le nostre modalità d'uso dei cookie. Ulteriori informazioni OK Cookies Chiudi A seguito della Direttiva UE sulle comunicazioni elettroniche e del Provvedimento 229 dell’8 maggio 2014 emesso dal Garante per la Protezione dei Dati Personali, l’utilizzo dei cookie per raccogliere i tuoi dati è ammesso solo con il consenso. A tal fine, ti forniamo le seguenti informazioni circa l’utilizzo dei cookie sui propri siti web. Cosa sono i cookie e perché vengono utilizzati Un cookie è una breve stringa di testo che viene inviata al tuo browser ed, eventualmente, salvata sul tuo computer o mobile device, ogni volta che visiti un sito web. Utilizziamo i cookie per diverse finalità: ad esempio allo scopo di offrirti un’esperienza digitale rapida e sicura, per permettere di mantenere attiva la connessione all’area protetta durante la navigazione attraverso le pagine del sito, per memorizzare, sempre in modalità sicura, i tuoi User ID e Password; per identificare le pagine del sito che hai visitato evitando che vengano riproposte. I cookie memorizzati sul tuo computer, non possono essere utilizzati per richiamare nessun dato dal tuo hard disk, trasmettere virus informatici o identificare ed utilizzare il tuo indirizzo E-mail. Ogni cookie è unico in relazione al browser e dispositivo da te utilizzati per accedere al sito Benetton. Alcune delle funzioni espletate dai cookie possono essere demandate anche ad altre tecnologie, con il termine ‘cookie’ all’interno di questo documento, si vuol far riferimento ai cookie e a tutte le tecnologie similari. Tipologia di cookie utilizzati Cookie Necessari Questi cookie sono essenziali per navigare su questo sito; consentono funzioni quali l’autentificazione, la validazione, la gestione di una sessione di navigazione e la prevenzione delle frodi. Cookie Funzionali Questi cookie forniscono funzionalità aggiuntive e ci consentono di tenere traccia delle tue scelte, quali la selezione della lingua o la dimensione del cara",
-  "link": [
-   [
-    "http://www.comune.capodrise.caserta.it/portale/",
-    ""
-   ],
-   [
-    "http://www.comune.capodrise.caserta.it/portale/",
-    "Portale Istituzionale"
-   ],
-   [
-    "http://www.alphasoft.it",
-    ""
-   ]
-  ],
-  "script": [
-   "/JSFService/faces/javax.faces.resource/jquery/jquery.js?ln=primefaces",
-   "/JSFService/faces/javax.faces.resource/primefaces.js?ln=primefaces",
-   "/JSFService/faces/javax.faces.resource/jquery/jquery-plugins.js?ln=primefaces",
-   "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces",
-   "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces",
-   "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Carbonara di Nola",
-  "dominio": "151.91:90",
-  "pagina": "http://151.69.151.91:90/JSFService/",
-  "albo": "http://151.69.151.91:90/JSFService/",
-  "testo": "var _gaq = _gaq || []; _gaq.push(['_setAccount', 'UA-4958437-7']); _gaq.push(['_trackPageview']); (function() { var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true; ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s); })(); Benvenuto nel Portale Servizi - Comune di Carbonara di Nola (na) I cookie ci aiutano ad erogare servizi di qualità. Utilizzando i nostri servizi, l'utente accetta le nostre modalità d'uso dei cookie. Ulteriori informazioni OK Cookies Chiudi A seguito della Direttiva UE sulle comunicazioni elettroniche e del Provvedimento 229 dell’8 maggio 2014 emesso dal Garante per la Protezione dei Dati Personali, l’utilizzo dei cookie per raccogliere i tuoi dati è ammesso solo con il consenso. A tal fine, ti forniamo le seguenti informazioni circa l’utilizzo dei cookie sui propri siti web. Cosa sono i cookie e perché vengono utilizzati Un cookie è una breve stringa di testo che viene inviata al tuo browser ed, eventualmente, salvata sul tuo computer o mobile device, ogni volta che visiti un sito web. Utilizziamo i cookie per diverse finalità: ad esempio allo scopo di offrirti un’esperienza digitale rapida e sicura, per permettere di mantenere attiva la connessione all’area protetta durante la navigazione attraverso le pagine del sito, per memorizzare, sempre in modalità sicura, i tuoi User ID e Password; per identificare le pagine del sito che hai visitato evitando che vengano riproposte. I cookie memorizzati sul tuo computer, non possono essere utilizzati per richiamare nessun dato dal tuo hard disk, trasmettere virus informatici o identificare ed utilizzare il tuo indirizzo E-mail. Ogni cookie è unico in relazione al browser e dispositivo da te utilizzati per accedere al sito Benetton. Alcune delle funzioni espletate dai cookie possono essere demandate anche ad altre tecnologie, con il termine ‘cookie’ all’interno di questo documento, si vuol far riferimento ai cookie e a tutte le tecnologie similari. Tipologia di cookie utilizzati Cookie Necessari Questi cookie sono essenziali per navigare su questo sito; consentono funzioni quali l’autentificazione, la validazione, la gestione di una sessione di navigazione e la prevenzione delle frodi. Cookie Funzionali Questi cookie forniscono funzionalità aggiuntive e ci consentono di tenere traccia delle tue scelte, quali la sele",
-  "link": [
-   [
-    "http://www.comune.carbonaradinola.na.it/",
-    ""
-   ],
-   [
-    "http://www.comune.carbonaradinola.na.it/",
-    "Portale Istituzionale"
-   ],
-   [
-    "http://www.alphasoft.it",
-    ""
-   ]
-  ],
-  "script": [
-   "/JSFService/faces/javax.faces.resource/jquery/jquery.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/jquery/jquery-plugins.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/primefaces.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/scrollpanel/scrollpanel.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces&amp;v=5.0",
-   "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Cannalonga",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.cannalonga.sa.it/page/22-2026-di-nardo-maria-carmela",
-  "albo": "https://www.comune.cannalonga.sa.it/page/22-2026-di-nardo-maria-carmela",
-  "testo": "--> 22_2026_DI_NARDO_MARIA_CARMELA | Comune di Cannalonga 22-2026-di-nardo-maria-carmela --> Caricamento… \"WEMAPP\" Regione Campania ASL Salerno Per accedere utilizza questo bottone seleziona la modalità SPID o CNS . Dopo potrai o presentare istanze o Avere info sulle procedure o pagare con PagoPA o comunicare con il comune \"> Accedi all'area personale Caricamento… Caricamento… Comune di Cannalonga Comune di Cannalonga Seguici su Seguici su twitter Premi qui per aprire twitter Seguici su Twitter Seguici su facebook Premi qui per aprire facebook Seguici su Facebook Seguici su instagram Premi qui per aprire instagram Seguici su Instagram Seguici su youtube Premi qui per aprire youtube Seguici su YouTube Contattaci su telgram Premi qui per aprire telegram Seguici su Telegram Contattaci su whatsapp Premi qui per aprire whatsapp Contattaci su WhatsApp Contattaci su Wemapp social Cerca con IA Ricerca nel sito Premi qui per Aprire la pagina di ricerca Comune di Cannalonga Regione Campania ASL Salerno Seguici su Seguici su twitter Premi qui per aprire twitter Seguici su Twitter Seguici su facebook Premi qui per aprire facebook Seguici su Facebook Seguici su Instagram Seguici su youtube Premi qui per aprire youtube Seguici su YouTube Seguici su whatsapp Premi qui per aprire whatsapp Seguici su Telegram Seguici su wemapp Premi qui per aprire wemapp Contattaci su WhatApp Amministrazione Novità Servizi Vivere Cannalonga Amministrazione Vai a Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di governo Personale amministrativo Politici Uffici Novità Vai a Novità Comunicati Avvisi Notizie Novità Vai a Vivere Cannalonga Tutti gli eventi Tutti i luoghi Tutti gli argomenti... Amministrazione Vai a Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di governo Personale amministrativo Politici Uffici Novità Vai a Novità Comunicati Avvisi Notizie Servizi Vivere Cannalonga Vai a Vivere Cannalonga Tutti gli eventi Tutti i luoghi Conosci la Città Tutti gli argomenti Visualizza oggetti nascosti Vai a Conosci la Città Informazioni Utili Prodotti Tipici \" /> Storia Uffici non comunali Alberghi e ristoro Galleria fotografica Caciocavallo \"Silano\" D.O.P. Olio Extravergine di Oliva \"Cilento\" D.O.P. Vini Locali Tutti gli argomenti... Home / Novità / Avvisi / Affrancazioni / 22_2026_DI_NARDO_MARIA_CARMELA 22_2026_DI_NARDO_MARIA_CARMELA Dettagli della notizia E’ possibile presentare osservazioni/annotazioni o altro nei 30 giorni di af",
-  "link": [
-   [
-    "https://wemapp.eu",
-    "\"WEMAPP\""
-   ],
-   [
-    "http://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.aslsalerno.it/",
-    "ASL Salerno"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
-    ""
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
-    "Comune di Cannalonga"
-   ],
-   [
-    "https://social.wemapp.eu/m/WemappSocial",
-    "Contattaci su Wemapp social"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
-    ""
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
-    "Comune di Cannalonga"
-   ],
-   [
-    "http://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.aslsalerno.it/",
-    "ASL Salerno"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/hidden",
-    "Seguici su wemapp Premi qui per aprire wemapp Contattaci su "
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/Default.aspx",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/amministrazione",
-    "Vai a Amministrazione"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Aree-amministrative",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Documenti-e-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Enti-e-fondazioni",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Organi-di-governo",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Personale-amministrativo",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
-    "Vai a Novità"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=comunicati",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=notizie",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/VivereIlComune",
-    "Vai a Vivere Cannalonga"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/allevents",
-    "Tutti gli eventi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/luoghiAll",
-    "Tutti i luoghi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/topics",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/amministrazione",
-    "Vai a Amministrazione"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Aree-amministrative",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Documenti-e-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Enti-e-fondazioni",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Organi-di-governo",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Personale-amministrativo",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageobject/Uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
-    "Novità"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
-    "Vai a Novità"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=comunicati",
-    "Comunicati"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=notizie",
-    "Notizie"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/Default.aspx",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/VivereIlComune",
-    "Vivere Cannalonga"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/VivereIlComune",
-    "Vai a Vivere Cannalonga"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/allevents",
-    "Tutti gli eventi"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/luoghiAll",
-    "Tutti i luoghi"
-   ],
-   [
-    "javascript:;",
-    "Conosci la Città"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/topics",
-    "Tutti gli argomenti"
-   ],
-   [
-    "javascript:;",
-    "Visualizza oggetti nascosti"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/conosci-la-citt-",
-    "Vai a Conosci la Città"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/informazioni-utili",
-    "Informazioni Utili"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/prodotti-tipici",
-    "Prodotti Tipici"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/storia",
-    "Storia"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/uffici-non-comunali",
-    "Uffici non comunali"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/alberghi-e-ristoro",
-    "Alberghi e ristoro"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/galleria-fotografica",
-    "Galleria fotografica"
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/caciocavallo-silano-d-o-p-",
-    "Caciocavallo \"Silano\" D.O.P."
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/page/olio-extravergine-di-oliva-cilento-d-o-p-",
-    "Olio Extravergine di Oliva \"Cilento\" D.O.P."
-   ],
-   [
-    "https://www.comune.cannalonga.sa.it/pageicardext/vini-locali",
-    "Vini Locali"
-   ]
-  ],
-  "script": [
-   "/static/js/jquery-3.6.1.min.js",
-   "/static/js/auth-guard.js?v=20261001",
-   "/static/js/sessione-inattivita.js?v=20261011b",
-   "/static/js/cagliari.min.js",
-   "/static/js/spf-toast.js",
-   "/bootstrap-italia/js/bootstrap-italia.bundle.min.js",
-   "/static/js/customSite.js",
-   "/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZJmg6OZcTgBlPoNSl5_7ojdwWue7KOtC1i5lYT1ZTcWD3SvNjw2&amp;t=639320137590353778",
-   "/ScriptResource.axd?d=zifi6swQi-rU_ME4qnggRZuihXSXOF-sLRHUQCmSlkPqjmlQJs_0tzqhE3aX03J-qp4snOTWICAveJ2gRvxo8JssQxrdngZoEs-Q6ACv17G7GbCJFhpzo9XbjpjvjVxc4XrVDVmCZhvVQBvFtXt88VgMcok1&amp;t=1aa034c7",
-   "/ScriptResource.axd?d=Z8LS8wTq-6TrDHdCwviRUb6nMi4Phr4_1Z2m8jow31KQwOubCTJ9IXr-VP34PnzK4-U2F3uducyjXYmUPSwVevM9WDEWwOFrdt5bM-TTfZAKcnZJhd-jLahQ3P3LsftG__yl3Co6KxfmhjRngEzy2MCF6Kc1&amp;t=1aa034c7"
-  ],
-  "iframe": [
-   "' + urlVideo + '",
-   "' + linkVideo + '?showinfo=0&amp;enablejsapi=1&amp;wmode=transparent&amp;autoplay=1"
   ]
  },
  {
@@ -846,20 +520,317 @@
   "iframe": []
  },
  {
-  "comune": "Cardito",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.cardito.na.it/sito/albo-pretorio",
-  "albo": "https://www.comune.cardito.na.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
+  "comune": "Capodrise",
+  "dominio": "235.138:90",
+  "pagina": "http://93.64.235.138:90/JSFService/faces/alboPretorio.xhtml",
+  "albo": "http://93.64.235.138:90/JSFService/faces/alboPretorio.xhtml",
+  "testo": "var _gaq = _gaq || []; _gaq.push(['_setAccount', 'UA-4958437-7']); _gaq.push(['_trackPageview']); (function() { var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true; ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s); })(); Albo Pretorio On-Line I cookie ci aiutano ad erogare servizi di qualità. Utilizzando i nostri servizi, l'utente accetta le nostre modalità d'uso dei cookie. Ulteriori informazioni OK Cookies Chiudi A seguito della Direttiva UE sulle comunicazioni elettroniche e del Provvedimento 229 dell’8 maggio 2014 emesso dal Garante per la Protezione dei Dati Personali, l’utilizzo dei cookie per raccogliere i tuoi dati è ammesso solo con il consenso. A tal fine, ti forniamo le seguenti informazioni circa l’utilizzo dei cookie sui propri siti web. Cosa sono i cookie e perché vengono utilizzati Un cookie è una breve stringa di testo che viene inviata al tuo browser ed, eventualmente, salvata sul tuo computer o mobile device, ogni volta che visiti un sito web. Utilizziamo i cookie per diverse finalità: ad esempio allo scopo di offrirti un’esperienza digitale rapida e sicura, per permettere di mantenere attiva la connessione all’area protetta durante la navigazione attraverso le pagine del sito, per memorizzare, sempre in modalità sicura, i tuoi User ID e Password; per identificare le pagine del sito che hai visitato evitando che vengano riproposte. I cookie memorizzati sul tuo computer, non possono essere utilizzati per richiamare nessun dato dal tuo hard disk, trasmettere virus informatici o identificare ed utilizzare il tuo indirizzo E-mail. Ogni cookie è unico in relazione al browser e dispositivo da te utilizzati per accedere al sito Benetton. Alcune delle funzioni espletate dai cookie possono essere demandate anche ad altre tecnologie, con il termine ‘cookie’ all’interno di questo documento, si vuol far riferimento ai cookie e a tutte le tecnologie similari. Tipologia di cookie utilizzati Cookie Necessari Questi cookie sono essenziali per navigare su questo sito; consentono funzioni quali l’autentificazione, la validazione, la gestione di una sessione di navigazione e la prevenzione delle frodi. Cookie Funzionali Questi cookie forniscono funzionalità aggiuntive e ci consentono di tenere traccia delle tue scelte, quali la selezione della lingua o la dimensione del cara",
+  "link": [
+   [
+    "http://www.comune.capodrise.caserta.it/portale/",
+    ""
+   ],
+   [
+    "http://www.comune.capodrise.caserta.it/portale/",
+    "Portale Istituzionale"
+   ],
+   [
+    "http://www.alphasoft.it",
+    ""
+   ]
+  ],
   "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
+   "/JSFService/faces/javax.faces.resource/jquery/jquery.js?ln=primefaces",
+   "/JSFService/faces/javax.faces.resource/primefaces.js?ln=primefaces",
+   "/JSFService/faces/javax.faces.resource/jquery/jquery-plugins.js?ln=primefaces",
+   "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces",
+   "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces",
+   "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Carbonara di Nola",
+  "dominio": "151.91:90",
+  "pagina": "http://151.69.151.91:90/JSFService/",
+  "albo": "http://151.69.151.91:90/JSFService/",
+  "testo": "var _gaq = _gaq || []; _gaq.push(['_setAccount', 'UA-4958437-7']); _gaq.push(['_trackPageview']); (function() { var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true; ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js'; var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s); })(); Benvenuto nel Portale Servizi - Comune di Carbonara di Nola (na) I cookie ci aiutano ad erogare servizi di qualità. Utilizzando i nostri servizi, l'utente accetta le nostre modalità d'uso dei cookie. Ulteriori informazioni OK Cookies Chiudi A seguito della Direttiva UE sulle comunicazioni elettroniche e del Provvedimento 229 dell’8 maggio 2014 emesso dal Garante per la Protezione dei Dati Personali, l’utilizzo dei cookie per raccogliere i tuoi dati è ammesso solo con il consenso. A tal fine, ti forniamo le seguenti informazioni circa l’utilizzo dei cookie sui propri siti web. Cosa sono i cookie e perché vengono utilizzati Un cookie è una breve stringa di testo che viene inviata al tuo browser ed, eventualmente, salvata sul tuo computer o mobile device, ogni volta che visiti un sito web. Utilizziamo i cookie per diverse finalità: ad esempio allo scopo di offrirti un’esperienza digitale rapida e sicura, per permettere di mantenere attiva la connessione all’area protetta durante la navigazione attraverso le pagine del sito, per memorizzare, sempre in modalità sicura, i tuoi User ID e Password; per identificare le pagine del sito che hai visitato evitando che vengano riproposte. I cookie memorizzati sul tuo computer, non possono essere utilizzati per richiamare nessun dato dal tuo hard disk, trasmettere virus informatici o identificare ed utilizzare il tuo indirizzo E-mail. Ogni cookie è unico in relazione al browser e dispositivo da te utilizzati per accedere al sito Benetton. Alcune delle funzioni espletate dai cookie possono essere demandate anche ad altre tecnologie, con il termine ‘cookie’ all’interno di questo documento, si vuol far riferimento ai cookie e a tutte le tecnologie similari. Tipologia di cookie utilizzati Cookie Necessari Questi cookie sono essenziali per navigare su questo sito; consentono funzioni quali l’autentificazione, la validazione, la gestione di una sessione di navigazione e la prevenzione delle frodi. Cookie Funzionali Questi cookie forniscono funzionalità aggiuntive e ci consentono di tenere traccia delle tue scelte, quali la sele",
+  "link": [
+   [
+    "http://www.comune.carbonaradinola.na.it/",
+    ""
+   ],
+   [
+    "http://www.comune.carbonaradinola.na.it/",
+    "Portale Istituzionale"
+   ],
+   [
+    "http://www.alphasoft.it",
+    ""
+   ]
+  ],
+  "script": [
+   "/JSFService/faces/javax.faces.resource/jquery/jquery.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/jquery/jquery-plugins.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/primefaces.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/scrollpanel/scrollpanel.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/layout/layout.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/idlemonitor/idlemonitor.js?ln=primefaces&amp;v=5.0",
+   "/JSFService/faces/javax.faces.resource/jsf.js?ln=javax.faces"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Amorosi",
+  "dominio": "sito del comune",
+  "pagina": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "albo": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "testo": "Albo Pretorio – Comune di Amorosi Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Comune di Amorosi Provincia di Benevento Seguici su: Facebook Cerca Nascondi la navigazione Comune di Amorosi Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Seguici su: Facebook Cerca Con Etichetta Cerca Accedi ai servizi Da qui puoi accedere ai diversi servizi dell'Ente che richiedono una autenticazione personale. ACCEDI Personale dell'Ente Entra nel sito del Comune con le tue credenziali per gestire i contenuti e altre funzionalità. ACCEDI Home / Albo Pretorio Albo Pretorio Sezione destinata alla pubblicazione degli atti e provvedimenti amministrativi, al fine di garantirne la trasparenza e assicurarne gli effetti legali, in conformità alla normativa vigente Condividi Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Mostra i filtri di ricerca Nascondi i filtri di ricerca Login Archivio Storico Tipo Pubblicazione Tutte le pubblicazioni Oggetto Numero Atto Data Atto Dalla Data Pubblicazione Alla Data Pubblicazione Reset Filtri Condividi risultati ricerca: Copia Link Caricamento in corso... × Caricamento dettagli... Quanto sono chiare le informazioni su questa pagina? Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Aggiungi altri dettagli 2/2 Dettaglio Il campo \"Dettaglio\" è obbligatorio. Inserire massimo 200 caratteri Confermo l'invio del feedback in forma anonima Devi confermare l'invio del feedback per procedere. Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Problemi in città Segnala disservizio Comune di Amorosi Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di Governo Personale amministrativo Politici Uffici Novità Avvisi Comunicati Notizie Categorie di servizio Anagrafe e stato civile Autorizzazioni Catasto e urbanistica Educazione e formazione Mob",
+  "link": [
+   [
+    "https://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A265",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://comune.amorosi.bn.it/albo-pretorio/",
+    "Albo Pretorio"
+   ],
+   [
+    "https://comune.amorosi.bn.it",
+    "Comune di Amorosi Provincia di Benevento"
+   ],
+   [
+    "https://www.facebook.com/comuneamorosi/",
+    "Facebook"
+   ],
+   [
+    "https://comune.amorosi.bn.it",
+    "Comune di Amorosi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/",
+    "Amministrazione"
+   ],
+   [
+    "https://comune.amorosi.bn.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi/",
+    "Servizi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/",
+    "Vivere il Comune"
+   ],
+   [
+    "https://comune.amorosi.bn.it/argomenti/",
+    "Tutti gli argomenti"
+   ],
+   [
+    "https://www.facebook.com/comuneamorosi/",
+    "Facebook"
+   ],
+   [
+    "https://comune.amorosi.bn.it/cittadino-attivo?path=area-personale",
+    "ACCEDI"
+   ],
+   [
+    "https://hub.smartpa.cloud/",
+    "ACCEDI"
+   ],
+   [
+    "https://comune.amorosi.bn.it/",
+    "Home"
+   ],
+   [
+    "https://www.facebook.com/sharer/sharer.php?u=https://comune.amorosi.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://twitter.com/intent/tweet?text=https://comune.amorosi.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/shareArticle?url=https://comune.amorosi.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "https://api.whatsapp.com/send?text=https://comune.amorosi.bn.it/albo-pretorio/",
+    ""
+   ],
+   [
+    "mailto:?subject=Albo Pretorio&body=https://comune.amorosi.bn.it/albo-pretorio/",
+    "Invia Argomenti Trasparenza amministrativa"
+   ],
+   [
+    "javascript:void(0)",
+    "Dettaglio"
+   ],
+   [
+    "https://comune.amorosi.bn.it/albo-pretorio/${a.url}",
+    "${a.nomeFile}"
+   ],
+   [
+    "https://comune.amorosi.bn.it/domande-frequenti/",
+    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
+   ],
+   [
+    "https://comune.amorosi.bn.it",
+    "Comune di Amorosi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/aree-amministrative/",
+    "Aree amministrative"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/documenti-e-dati/",
+    "Documenti e dati"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/enti-e-fondazioni/",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/organi-di-governo/",
+    "Organi di Governo"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/personale-amministrativo/",
+    "Personale amministrativo"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/politici/",
+    "Politici"
+   ],
+   [
+    "https://comune.amorosi.bn.it/amministrazione/uffici/",
+    "Uffici"
+   ],
+   [
+    "https://comune.amorosi.bn.it/tipi_notizia/avvisi/",
+    "Avvisi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/tipi_notizia/comunicati/",
+    "Comunicati"
+   ],
+   [
+    "https://comune.amorosi.bn.it/tipi_notizia/notizie/",
+    "Notizie"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/anagrafe-e-stato-civile/",
+    "Anagrafe e stato civile"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/autorizzazioni/",
+    "Autorizzazioni"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/catasto-e-urbanistica/",
+    "Catasto e urbanistica"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/educazione-e-formazione/",
+    "Educazione e formazione"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/mobilita-e-trasporti/",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://comune.amorosi.bn.it/servizi-categoria/salute-benessere-e-assistenza/",
+    "Salute, benessere e assistenza"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/luoghi/",
+    "Luoghi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/eventi/",
+    "Eventi"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/dati-generali/",
+    "Dati Generali"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/cenni-storici/",
+    "Cenni Storici"
+   ],
+   [
+    "https://comune.amorosi.bn.it/vivere-il-comune/sindaci-di-amorosi/",
+    "Sindaci di Amorosi"
+   ],
+   [
+    "mailto:protocollo@pec.comune.amorosi.bn.it",
+    "protocollo@pec.comune.amorosi.bn.it"
+   ],
+   [
+    "https://comune.amorosi.bn.it/domande-frequenti/",
+    "Leggi le FAQ"
+   ],
+   [
+    "https://comune.amorosi.bn.it/prenotazioni/",
+    "Prenotazione appuntamento"
+   ],
+   [
+    "http://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=A265",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://comune.amorosi.bn.it/albo-pretorio/",
+    "Albo pretorio"
+   ],
+   [
+    "https://comune.amorosi.bn.it/privacy-policy/",
+    "Informativa privacy"
+   ],
+   [
+    "https://comune.amorosi.bn.it/note-legali/",
+    "Note legali"
+   ],
+   [
+    "https://form.agid.gov.it/view/b70b8a80-9465-11f0-901b-45790f0588e8",
+    "Dichiarazione di accessibilità"
+   ],
+   [
+    "https://comune.amorosi.bn.it/piano-di-miglioramento-del-sito/",
+    "Piano di miglioramento del sito"
+   ],
+   [
+    "https://www.facebook.com/comuneamorosi/",
+    "Facebook"
+   ],
+   [
+    "https://comune.amorosi.bn.it/privacy-policy/",
+    "Media policy"
+   ],
+   [
+    "https://comune.amorosi.bn.it/mappa-sito/",
+    "Mappa del sito"
+   ],
+   [
+    "https://www.asfweb.it/",
+    "Powered by A Software Factory"
+   ]
+  ],
+  "script": [
+   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
+   "https://comune.amorosi.bn.it/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "https://comune.amorosi.bn.it/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "https://comune.amorosi.bn.it/wp-content/plugins/smartpa-active-citizen/public/js/smartpa-active-citizen-public.js?ver=2.0.8",
+   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
+   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/modernizr.custom.js?ver=7.2",
+   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/utils.js?ver=7.2",
+   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/rating.js",
+   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/load_more.js",
+   "https://comune.amorosi.bn.it/wp-content/themes/design-comuni-italia/assets/js/bootstrap-italia.bundle.min.js?ver=7.2"
   ],
   "iframe": []
  },
@@ -906,6 +877,86 @@
   "script": [
    "https://cittadicapri.it/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7",
    "https://cittadicapri.it/wp-content/themes/extendable/assets/js/navigation-customization.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Casalduni",
+  "dominio": "halleyweb.it",
+  "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+  "albo": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+  "testo": "Comune di Casalduni X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Casalduni Menu Menu di navigazione Homepage Atti pubblicati Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Pubblicazioni di matrimonio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Atti pubblicati Albo pretorio Albo pretorio Cerca Errore 5052 Per la visualizzazione dei dati e' necessario effettuare un caricamento completo dei Messi Comunali. File: mc_p_ricerca.php",
+  "link": [
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "http://www.regione.campania.it",
+    "Regione Campania"
+   ],
+   [
+    "https://casalduni.halleyweb.it/c062015/",
+    ""
+   ],
+   [
+    "https://www.comune.casalduni.bn.it",
+    "Comune di Casalduni"
+   ],
+   [
+    "https://www.comune.casalduni.bn.it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Atti pubblicati"
+   ],
+   [
+    "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
+    "Albo pretorio"
+   ],
+   [
+    "https://casalduni.halleyweb.it/mc/mc_matri_p_ricerca.php",
+    "Pubblicazioni di matrimonio"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://casalduni.halleyweb.it/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://www.halleyweb.com/c062015/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://casalduni.halleyweb.it/hh/index.php",
+    "Home"
+   ]
+  ],
+  "script": [
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/km/scripts.js?041444&tm=1731971341",
+   "/km/bootstrap/js/bootstrap.min.js",
+   "/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/editor/CKeditor/ckeditor.js"
   ],
   "iframe": []
  },
@@ -1161,192 +1212,6 @@
   "iframe": []
  },
  {
-  "comune": "Casalduni",
-  "dominio": "halleyweb.it",
-  "pagina": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-  "albo": "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-  "testo": "Comune di Casalduni X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Casalduni Menu Menu di navigazione Homepage Atti pubblicati Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Albo pretorio Pubblicazioni di matrimonio Delibere Determine Ordinanze Amministrazione trasparente In questa sezione sono pubblicati, raggruppati secondo le indicazioni di legge, documenti, informazioni e dati concernenti l'organizzazione dell' amministrazione, le attivita' e le sue modalita' di realizzazione. Amministrazione trasparente Intranet Home Atti pubblicati Albo pretorio Albo pretorio Cerca Errore 5052 Per la visualizzazione dei dati e' necessario effettuare un caricamento completo dei Messi Comunali. File: mc_p_ricerca.php",
-  "link": [
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/privacy",
-    "PRIVACY"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/privacy/index/cookie",
-    "INFORMATIVA COOKIE"
-   ],
-   [
-    "http://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://casalduni.halleyweb.it/c062015/",
-    ""
-   ],
-   [
-    "https://www.comune.casalduni.bn.it",
-    "Comune di Casalduni"
-   ],
-   [
-    "https://www.comune.casalduni.bn.it",
-    "Homepage"
-   ],
-   [
-    "javascript:void(0)",
-    "Atti pubblicati"
-   ],
-   [
-    "https://casalduni.halleyweb.it/mc/mc_p_ricerca.php",
-    "Albo pretorio"
-   ],
-   [
-    "https://casalduni.halleyweb.it/mc/mc_matri_p_ricerca.php",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://casalduni.halleyweb.it/zf/index.php/trasparenza/index/index",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.halleyweb.com/c062015/hh/login.php",
-    "Intranet"
-   ],
-   [
-    "https://casalduni.halleyweb.it/hh/index.php",
-    "Home"
-   ]
-  ],
-  "script": [
-   "/km/design-web-toolkit/build/vendor/modernizr.js",
-   "/km/design-web-toolkit/build/vendor/jquery.min.js",
-   "/km/scripts.js?041444&tm=1731971341",
-   "/km/bootstrap/js/bootstrap.min.js",
-   "/km/bootstrap/bootstrap.halley.js",
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
-   "/editor/CKeditor/ckeditor.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Cassano Irpino",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
-  "albo": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
-  "testo": "Comune di Cassano Irpino X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Cassano Irpino Menu Menu di navigazione Homepage Accesso agli atti Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Delibere Determine Ordinanze Intranet Accesso agli atti Delibere Determine Ordinanze Amministrazione trasparente Amministrazione trasparente Attraverso l'area \"Il comune informa\" si puo accedere a tutti quei servizi e a tutte quelle informazioni che riguardano l'Amministrazione Comunale ed il territorio. Informazioni immediate, aggiornate e di facile lettura. Lo scopo di quest'area e di rendere il sito Internet del Comune lo specchio di una Amministrazione trasparente al servizio del cittadino, lo strumento di un dialogo tra il Comune e la citta immediato ed aperto al confronto. Conoscere il Comune, chi lo amministra, chi ci lavora, conoscere i regolamenti che vigono su di un territorio, Bandi, Gare d'appalto, lavori pubblici, commissione edilizia e tutto quello che serve al professionista e all'impresa per essere sempre aggiornato sulle iniziative e sulle proposte del Comune. Sono solo alcune delle tante \"informazioni\" che si potranno acquisire per avere un quadro dettagliato, aggiornato e trasparente della realta comunale. Comune di Cassano Irpino Contatti Indirizzo via Croce n° 12, 83040 Cassanoo Irpino (AV) ITALY Telefono e posta Tel. 082766146 email: protocollo@comunecassanoirpino.it PEC: protocollo.cassanoirpino@cert.irpinianet.eu Altri dati Codice Fiscale: 00215570649 Codice difatturazione: UFH0RT Codice IBAN: IT97X0706675900000000424437 Codice Catastale: B997 Codice Istat: 064021 © 2026 Halley Informatica. Tutti i diritti riservati. Halley EG 041444. Note legali - Privacy torna all'inizio del contenuto",
-  "link": [
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
-    "PRIVACY"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/cookie",
-    "INFORMATIVA COOKIE"
-   ],
-   [
-    "https://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/",
-    ""
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Comune di Cassano Irpino"
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Homepage"
-   ],
-   [
-    "javascript:void(0)",
-    "Accesso agli atti"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://halleyweb.com/c064021/hh/login.php",
-    "Intranet"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/delibere",
-    "Delibere"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/determine",
-    "Determine"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/ordinanze",
-    "Ordinanze"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/trasparenza/index/index",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    ""
-   ],
-   [
-    "https://comune.cassanoirpino.av.it",
-    "Comune di Cassano Irpino"
-   ],
-   [
-    "http://www.w3.org/WAI/WCAG1AA-Conformance",
-    ""
-   ],
-   [
-    "http://jigsaw.w3.org/css-validator/",
-    ""
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/note-legali",
-    "Note legali"
-   ],
-   [
-    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
-    "Privacy"
-   ]
-  ],
-  "script": [
-   "/km/design-web-toolkit/build/vendor/modernizr.js",
-   "/km/design-web-toolkit/build/vendor/jquery.min.js",
-   "/c064021/km/scripts.js?041444&tm=1731971341",
-   "/c064021/km/bootstrap/js/bootstrap.min.js",
-   "/c064021/km/bootstrap/bootstrap.halley.js",
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
-   "/c064021/editor/CKeditor/ckeditor.js",
-   "/km/design-web-toolkit/build/vendor/respond.min.js",
-   "/km/design-web-toolkit/build/vendor/rem.min.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castelnuovo Cilento",
   "dominio": "notizie del sito",
   "pagina": "https://castelnuovocilento.eu/",
@@ -1526,6 +1391,112 @@
   "iframe": []
  },
  {
+  "comune": "Cassano Irpino",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "albo": "https://www.comunecassanoirpino.it/c064021/po/il-comune-informa.php?x=",
+  "testo": "Comune di Cassano Irpino X --> Questo sito utilizza cookie tecnici. Rifiutando verranno utilizzati i soli cookie tecnici , necessari al funzionamento del sito.--> Per maggiori informazioni consulta la PRIVACY . OK Rifiuta --> INFORMATIVA COOKIE Vai al Contenuto Vai alla navigazione del sito Stai visualizzando il sito in modalita anteprima Regione Campania Comune di Cassano Irpino Menu Menu di navigazione Homepage Accesso agli atti Accesso agli atti Il servizio consente la consultazione degli atti amministrativi in corso di pubblicazione all'Albo Pretorio on-line, nonchè degli atti la cui pubblicazione è scaduta. Delibere Determine Ordinanze Intranet Accesso agli atti Delibere Determine Ordinanze Amministrazione trasparente Amministrazione trasparente Attraverso l'area \"Il comune informa\" si puo accedere a tutti quei servizi e a tutte quelle informazioni che riguardano l'Amministrazione Comunale ed il territorio. Informazioni immediate, aggiornate e di facile lettura. Lo scopo di quest'area e di rendere il sito Internet del Comune lo specchio di una Amministrazione trasparente al servizio del cittadino, lo strumento di un dialogo tra il Comune e la citta immediato ed aperto al confronto. Conoscere il Comune, chi lo amministra, chi ci lavora, conoscere i regolamenti che vigono su di un territorio, Bandi, Gare d'appalto, lavori pubblici, commissione edilizia e tutto quello che serve al professionista e all'impresa per essere sempre aggiornato sulle iniziative e sulle proposte del Comune. Sono solo alcune delle tante \"informazioni\" che si potranno acquisire per avere un quadro dettagliato, aggiornato e trasparente della realta comunale. Comune di Cassano Irpino Contatti Indirizzo via Croce n° 12, 83040 Cassanoo Irpino (AV) ITALY Telefono e posta Tel. 082766146 email: protocollo@comunecassanoirpino.it PEC: protocollo.cassanoirpino@cert.irpinianet.eu Altri dati Codice Fiscale: 00215570649 Codice difatturazione: UFH0RT Codice IBAN: IT97X0706675900000000424437 Codice Catastale: B997 Codice Istat: 064021 © 2026 Halley Informatica. Tutti i diritti riservati. Halley EG 041444. Note legali - Privacy torna all'inizio del contenuto",
+  "link": [
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "PRIVACY"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/cookie",
+    "INFORMATIVA COOKIE"
+   ],
+   [
+    "https://www.regione.campania.it",
+    "Regione Campania"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Homepage"
+   ],
+   [
+    "javascript:void(0)",
+    "Accesso agli atti"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://halleyweb.com/c064021/hh/login.php",
+    "Intranet"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/delibere",
+    "Delibere"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/atti-amministrativi/ordinanze",
+    "Ordinanze"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/trasparenza/index/index",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    ""
+   ],
+   [
+    "https://comune.cassanoirpino.av.it",
+    "Comune di Cassano Irpino"
+   ],
+   [
+    "http://www.w3.org/WAI/WCAG1AA-Conformance",
+    ""
+   ],
+   [
+    "http://jigsaw.w3.org/css-validator/",
+    ""
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/note-legali",
+    "Note legali"
+   ],
+   [
+    "https://www.comunecassanoirpino.it/c064021/zf/index.php/privacy/index/privacy",
+    "Privacy"
+   ]
+  ],
+  "script": [
+   "/km/design-web-toolkit/build/vendor/modernizr.js",
+   "/km/design-web-toolkit/build/vendor/jquery.min.js",
+   "/c064021/km/scripts.js?041444&tm=1731971341",
+   "/c064021/km/bootstrap/js/bootstrap.min.js",
+   "/c064021/km/bootstrap/bootstrap.halley.js",
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
+   "/c064021/editor/CKeditor/ckeditor.js",
+   "/km/design-web-toolkit/build/vendor/respond.min.js",
+   "/km/design-web-toolkit/build/vendor/rem.min.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Buonabitacolo",
   "dominio": "publisys.it",
   "pagina": "https://siopi.publisys.it/sito-buonabitacolo/albo-pretorio",
@@ -1569,16 +1540,6 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Lauro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albolauro.asmenet.it/",
-  "albo": "http://albolauro.asmenet.it/",
-  "testo": "503 Service Unavailable No server is available to handle this request.",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -1713,6 +1674,16 @@
    "js/date.js",
    "js/fdue01.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Lauro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albolauro.asmenet.it/",
+  "albo": "http://albolauro.asmenet.it/",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -2078,6 +2049,24 @@
   "iframe": []
  },
  {
+  "comune": "Montefredane",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.montefredane.av.it/sito/albo-pretorio",
+  "albo": "https://www.comune.montefredane.av.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Orria",
   "dominio": "halleyweb.it",
   "pagina": "https://orria.halleyweb.it/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -2170,492 +2159,6 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/editor/CKeditor/ckeditor.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "San Nicola La Strada",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://www.comune.sannicolalastrada.ce.it/it/sezione/page/albo-pretorio",
-  "albo": "https://www.comune.sannicolalastrada.ce.it/it/sezione/page/albo-pretorio",
-  "testo": "Albo pretorio | Comune di San Nicola la Strada Vai ai contenuti Vai al menu principale Vai al piè di pagina Regione Campania Altri link Regione Campania Accedi all'area personale Comune di San Nicola la Strada Sito Istituzionale Cerca Nascondi la navigazione Comune di San Nicola la Strada Sito Istituzionale Amministrazione Novità Servizi Vivere il Comune Sport Tassa sui servizi Turismo Tutti gli argomenti... Home / Informative / Albo pretorio Albo pretorio Consultazione degli atti amministrativi per i quali è previsto l'obbligo di pubblicità legale. Condividi Facebook X (Twitter) Whatsapp Telegram Linkedin Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Indice della pagina Torna indietro Indice della pagina Link utili Contenuto Link utili Albo pretorio dal 06/12/2024 https://sannicolalastrada.soluzionipa.it/openweb/albo/albo_pretorio.php Ultimo aggiornamento 23/04/2026, 17:00 Contatta l'Ente Leggi le domande frequenti Richiedi assistenza Centralino +39 0823 427200 Prenotazione appuntamento Problemi in città Segnala un disservizio hnp_name_GfB2opiXYigvHXGz hnp_valid_from Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Quali sono stati gli aspetti che hai preferito? Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indietro Avanti Grazie, il tuo parere ci aiuterà a migliorare il servizio! Comune di San Nicola la Strada Sito Istituzionale Amministrazione Organi di governo Aree amministrative Uffici Enti e fondazioni Politici Personale amministrativo Documenti e dati Categorie di servizio Anagrafe e stato civile Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Novità Avviso Comunicato Notizia Altre sezioni Canali tematici Cultura e turismo Ospitalità e ristora",
-  "link": [
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/login/cittadino",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it",
-    "Comune di San Nicola la Strada Sito Istituzionale"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/",
-    "Comune di San Nicola la Strada Sito Istituzionale"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/novita",
-    "Novità"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/vivere",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/argomenti/sport",
-    "Sport"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/argomenti/tassa-sui-servizi",
-    "Tassa sui servizi"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/argomenti/turismo",
-    "Turismo"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/argomenti",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/",
-    "Home"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/sezione/informative",
-    "Informative"
-   ],
-   [
-    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio",
-    "Facebook"
-   ],
-   [
-    "https://twitter.com/share?text=Albo+pretorio+-+Consultazione+degli+atti+amministrativi+per+i+quali+%C3%A8+previsto+l%27obbligo+di+pubblicit%C3%A0+legale.&url=https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio",
-    "X (Twitter)"
-   ],
-   [
-    "whatsapp://send?text=%2AAlbo+pretorio%2A+-+Consultazione+degli+atti+amministrativi+per+i+quali+%C3%A8+previsto+l%27obbligo+di+pubblicit%C3%A0+legale.+%7C+https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio",
-    "Whatsapp"
-   ],
-   [
-    "https://t.me/share/url?url=https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio&text=%2A%2AAlbo+pretorio%2A%2A+-+Consultazione+degli+atti+amministrativi+per+i+quali+%C3%A8+previsto+l%27obbligo+di+pubblicit%C3%A0+legale.",
-    "Telegram"
-   ],
-   [
-    "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio",
-    "Linkedin"
-   ],
-   [
-    "mailto:?subject=Albo+pretorio&amp;body=https%3A%2F%2Fwww.comune.sannicolalastrada.ce.it%2Fit%2Fsezione%2Fpage%2Falbo-pretorio",
-    "Invia"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/argomenti/trasparenza-amministrativa",
-    "Trasparenza amministrativa"
-   ],
-   [
-    "https://sannicolalastrada.soluzionipa.it/openweb/albo/albo_pretorio.php",
-    "Albo pretorio dal 06/12/2024 https://sannicolalastrada.soluz"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/faq",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/assistenza",
-    "Richiedi assistenza"
-   ],
-   [
-    "tel:+39 0823 427200",
-    "Centralino +39 0823 427200"
-   ],
-   [
-    "https://servizi.comune.sannicolalastrada.ce.it/openweb/appuntamenti/scegli.php?tipo=pubblico&amp;servizio=appuntamenti",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "mailto:protocollo@pec.comune.sannicolalastrada.ce.it",
-    "Segnala un disservizio"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/",
-    "Comune di San Nicola la Strada Sito Istituzionale"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/struttura/politica",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/struttura/amministrativa/aree",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/struttura/amministrativa/uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/struttura/altro",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/persone/politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/persone/amministrativi",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/amministrazione/documenti",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/anagrafe-e-stato-civile",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/autorizzazioni",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/catasto-e-urbanistica",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/cultura-e-tempo-libero",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/educazione-e-formazione",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/giustizia-e-sicurezza-pubblica",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/imprese-e-commercio",
-    "Imprese e commercio"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/mobilita-e-trasporti",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/servizi/salute-benessere-e-assistenza",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/novita/avvisi",
-    "Avviso"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/novita/comunicati",
-    "Comunicato"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/novita/notizie",
-    "Notizia"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/sezione/canali-tematici",
-    "Canali tematici"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/sezione/cultura-e-turismo",
-    "Cultura e turismo"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/sezione/ospitalita-e-ristorazione",
-    "Ospitalità e ristorazione"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/sezione/servizio-di-gestione-rifiuti/list/trasparenza-gestione-rifiuti-urbani-e-assimilati",
-    "Servizio di Gestione Rifiuti"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/links",
-    "Link utili"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/numeri",
-    "Numeri utili"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/vivere/luoghi",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/vivere/eventi",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.sannicolalastrada.ce.it/it/gallerie",
-    "Gallerie"
-   ],
-   [
-    "tel:+390823427200",
-    "+39 0823 427200"
-   ],
-   [
-    "mailto:protocollo@pec.comune.sannicolalastrada.ce.it",
-    "protocollo@pec.comune.sannicolalastrada.ce.it"
-   ],
-   [
-    "mailto:protocollo@pec.comune.sannicolalastrada.ce.it",
-    "protocollo@pec.comune.sannicolalastrada.ce.it"
-   ]
-  ],
-  "script": [
-   "https://www.comune.sannicolalastrada.ce.it/theme/agidv2/js/bootstrap-italia.bundle.min.js?v5202612111",
-   "https://www.comune.sannicolalastrada.ce.it/vendor/jquery/jquery.min.js",
-   "https://www.comune.sannicolalastrada.ce.it/theme/agidv2/js/scripts.js",
-   "https://www.comune.sannicolalastrada.ce.it/js/app.js?v5202612111"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
-  "link": [
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "AlboPretorio OnLine"
-   ],
-   [
-    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
-    "AREA RISERVATA"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "TUTTE LE CATEGORIE"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/storico.aspx",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "javascript:history.back()",
-    "< INDIETRO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.trasparenzapa.it",
-    "trasparenzaPA.it"
-   ],
-   [
-    "http://www.asfweb.it",
-    "A Software Factory Srl"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "ALBO PRETORIO ON-LINE"
-   ],
-   [
-    "http://www.comune.comiziano.na.it/",
-    "Comune di Comiziano"
-   ]
-  ],
-  "script": [
-   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
-   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
   ],
   "iframe": []
  }
