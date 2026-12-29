@@ -147,6 +147,17 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print("Copertura regioni errore:", e)
 
+    # --- Portali regionali (gare telematiche, bandi e avvisi di Regioni e agenzie): per ora solo lettura, senza AI
+    try:
+        tutte = {"Campania", "Puglia", "Lazio", "Basilicata", "Calabria", "Molise", "Abruzzo"}
+        reg_rec, riep_reg = albo.esegui(tutte, nome="enti_regionali", comuni=albo.enti_regionali(tutte))
+        with open("output/enti_regionali_riepilogo.json", "w", encoding="utf-8") as f:
+            json.dump(riep_reg, f, ensure_ascii=False, indent=1)
+        with open("output/enti_regionali_atti.json", "w", encoding="utf-8") as f:
+            json.dump(reg_rec, f, ensure_ascii=False, indent=1)
+    except Exception as e:  # noqa: BLE001
+        print("Portali regionali errore:", e)
+
     nelle_regioni = list(albo_rec)
     for rec in record:
         rec["regione"] = regione_di(rec, mappa)
