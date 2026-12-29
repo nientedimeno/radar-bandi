@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -20,27 +41,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Acerenza",
@@ -670,6 +670,16 @@
   "iframe": []
  },
  {
+  "comune": "Belmonte Calabro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albobelmontecalabro.asmenet.it/",
+  "albo": "http://albobelmontecalabro.asmenet.it/",
+  "testo": "403 Forbidden Forbidden You don't have permission to access / on this server.",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
   "comune": "Bellante",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.bellante.te.it/",
@@ -680,16 +690,6 @@
    "/env.js",
    "/static/js/main.d4248813.js"
   ],
-  "iframe": []
- },
- {
-  "comune": "Belmonte Calabro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albobelmontecalabro.asmenet.it/",
-  "albo": "http://albobelmontecalabro.asmenet.it/",
-  "testo": "403 Forbidden Forbidden You don't have permission to access / on this server.",
-  "link": [],
-  "script": [],
   "iframe": []
  },
  {
@@ -787,46 +787,10 @@
   "iframe": []
  },
  {
-  "comune": "Brienza",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.brienza.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.brienza.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Calvello",
   "dominio": "publisys.it",
   "pagina": "https://servizicalvello.publisys.it/sito/albo-pretorio",
   "albo": "https://servizicalvello.publisys.it/sito/albo-pretorio",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Campobasso",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.campobasso.it/sito/albo-pretorio",
-  "albo": "https://www.comune.campobasso.it/sito/",
   "testo": "Portale istituzionale -->",
   "link": [],
   "script": [
@@ -1742,35 +1706,6 @@
   "iframe": []
  },
  {
-  "comune": "Melicucca'",
-  "dominio": "golemnet.it",
-  "pagina": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
-  "albo": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
-  "testo": "You have to enable javascript in your browser to use this web site.",
-  "link": [],
-  "script": [
-   "./VAADIN/build/webcomponentsjs/webcomponents-loader.js",
-   "./VAADIN/build/vaadin-bundle-e2b401bc50ff2187ce2f.cache.js",
-   "./VAADIN/build/vaadin-bundle.es5-a76c3e1e6994f972a784.cache.js",
-   "./VAADIN/static/client/client-1919E78511954311921B3CF86F1D4585.cache.js",
-   "./assets/jquery.min.js",
-   "./assets/popper.min.js",
-   "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
-   "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Minervino Murge",
-  "dominio": null,
-  "pagina": "http://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200547&w3cbt=S",
-  "albo": "http://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200547",
-  "testo": "ERRORE: 02 - Configurazione non valida",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Marcetelli",
   "dominio": "hypersicapp.net",
   "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
@@ -1834,6 +1769,35 @@
    "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
    "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Melicucca'",
+  "dominio": "golemnet.it",
+  "pagina": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
+  "albo": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
+  "testo": "You have to enable javascript in your browser to use this web site.",
+  "link": [],
+  "script": [
+   "./VAADIN/build/webcomponentsjs/webcomponents-loader.js",
+   "./VAADIN/build/vaadin-bundle-e2b401bc50ff2187ce2f.cache.js",
+   "./VAADIN/build/vaadin-bundle.es5-a76c3e1e6994f972a784.cache.js",
+   "./VAADIN/static/client/client-1919E78511954311921B3CF86F1D4585.cache.js",
+   "./assets/jquery.min.js",
+   "./assets/popper.min.js",
+   "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
+   "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Minervino Murge",
+  "dominio": null,
+  "pagina": "http://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200547&w3cbt=S",
+  "albo": "http://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200547",
+  "testo": "ERRORE: 02 - Configurazione non valida",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1972,11 +1936,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -2056,15 +2020,56 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Lequile",
+  "dominio": "parsec326.it",
+  "pagina": "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "Pubblicazioni Online Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionalizzazione dell'uso dello spettro radio al fine di",
+  "link": [
+   [
+    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
+    "manuale utente"
+   ],
+   [
+    "http://get.adobe.com/it/reader/",
+    ""
+   ],
+   [
+    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
+    ""
+   ],
+   [
+    "mailto:posta@parsec326.it",
+    "Parsec 3.26"
+   ],
+   [
+    "javascript:;",
+    ""
+   ]
+  ],
+  "script": [
+   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
+   "http://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
   ],
   "iframe": []
  },
@@ -2130,15 +2135,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
   ],
   "iframe": []
  },
@@ -2177,28 +2182,6 @@
    "//cookieinfoscript.com/js/cookieinfo.min.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -2267,54 +2250,26 @@
   "iframe": []
  },
  {
-  "comune": "Scafa",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=81000070680",
-  "albo": "https://albo.tinnvision.cloud/?ente=81000070680",
-  "testo": "COMUNE DI SCAFA Albo pretorio web 100% Complete albo pretorio COMUNE DI SCAFA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1323 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 892 DEL 28/12/2026 IMPEGNO QUOTA DI RIPARTIZIONE SPESE DI FUNZIONAMENTO AUTORITA’ PER LA GESTIONE INTEGRATA DEI RIFIUTI AGIR - ANNO 2026. 892 334 0 28/12/2026 - 12/01/2027 2026/1322 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 894 DEL 28/12/2026 INTERVENTO DI DEMOLIZIONE E RICOSTRUZIONE DELLA SCUOLA DELL’INFANZIA CONTRADA DECONTRA DI SCAFA.. INCARICO DI COLLAUDO STATICO CONFERITO ALL’ING. TULLIO SANTRONI. INTEGRAZIONE IMPEGNO. 894 341 0 28/12/2026 - 12/01/2027 2026/1321 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 889 DEL 28/12/2026 FORNITURA DI GAS PER STABILI COMUNALI. INTEGRAZIONE IMPEGNO DI SPESA ALLA DITTA CIP ENERGIA SRL. 889 332 0 28/12/2026 - 12/01/2027 2026/1320 SINDACO ORDINANZA NR. 24 DEL 28/12/2026 Divieto di accensione botti di fine anno 0 24 0 28/12/2026 - 12/01/2027 2026/1319 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 97 DEL 15/12/2026 Approvazione Calendario “Natale a Scafa\" edizione 2026 0 97 0 28/12/2026 - 12/01/2027 2026/1318 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 105 DEL 23/12/2026 Contrattazione integrativa anno 2026. Autorizzazione all’inserimento delle risorse variabili discrezionali nel Fondo risorse decentrate, incremento dello stanziamento per le Elevate Qualificazioni e indirizzi alla delegazione trattante di parte pubblica 0 105 0 28/12/2026 - 12/01/2027 2026/1317 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 104 DEL 21/12/2026 SERVIZIO DI TESORERIA COMUNALE – ATTO DI INDIRIZZO PER LA PROROGA TECNICA DAL 01/01/2027 AL 30/06/2027 0 104 0 28/12/2026 - 12/01/2027 2026/1316 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 86 DEL 27/11/2026 CONCESSIONE DI UN CONTRIBUTO ECONOMICO STRAORDINARIO ALL’ASSOCIAZIONE BANCO ALIMENTARE DELL’ ABRUZZO ODV ETS- ANNO 2026 0 86 0 28/12/2026 - 12/01/2027 2026/1315 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 85 DEL 27/11/2026 Concessione gratuito patrocinio alla Ditta Mesciu –per periodo natalizio e per evento del 31 dicembre 2026 0 85 0 28/12/2026 - 12/01/2027 2026/1314 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 84 DEL 27/11/2026 CONCESSIONE PATROCINIO MANIFESTAZIONE “LA CASA DI BAB",
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
   "link": [
    [
-    "https://www.comune.scafa.pe.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=81000070680",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=81000070680",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=81000070680",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=81000070680",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
   ],
-  "iframe": []
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Trivigno",
