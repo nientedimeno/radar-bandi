@@ -29,7 +29,6 @@ ALBO_MANUALI = {
     "Pomigliano D'Arco": "https://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
     "Agropoli": "https://portale-agropoli.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
     "Torre Annunziata": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
-    "Mercato San Severino": "NOTIZIE",
     "Frattamaggiore": "https://frattamaggiore.halleyegov.it/redirect.html?F=MC09",
     "Cava De Tirreni": "https://www.comune.cavadetirreni.sa.it/novita/avvisi",
     "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
@@ -59,7 +58,9 @@ ALBO_MANUALI = {
     "San Giorgio a Cremano": "https://www.comune.sangiorgioacremano.na.it/sito/",
     "Cassano all'Ionio": "https://cassanoalloionio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
     "Capaccio Paestum": "https://portale-capaccio.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
-    "Gallipoli": "https://trasparenza.parsec326.it/it/widget/web/gallipoli/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+    "Gallipoli": "https://trasparenza.parsec326.it/it/gallipoli/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+    "Mercato San Severino": ["https://servizionline.hspromilaprod.hypersicapp.net/cmsmercatoseverino/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+                             "https://servizionline.hspromilaprod.hypersicapp.net/cmsmercatoseverino/portale/albopretorio/albopretorioconsultazione.aspx?P=600"],
     "San Nicola La Strada": "https://sannicolalastrada.soluzionipa.it/openweb/albo/albo_pretorio.php",
     "Mesagne": "https://www.comune.mesagne.br.it/albo-pretorio/",
     "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
@@ -68,7 +69,7 @@ ALBO_MANUALI = {
     "Rieti": ["https://rieti-albo.palgpi.it/AlboRieti/atto/incorso.html",
               "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00036611"],
     "Chieti": [f"https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/{x}/"
-               for x in ("avvisi", "bandi", "determinazioni", "atti", "varie")],
+               for x in ("avvisi", "bandi", "determinazioni", "delibere", "ordinanze", "atti", "varie")],
     "Catanzaro": "https://albo.comunecatanzaro.it/albopa/alboonline/avvioalbo.jsf",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
@@ -657,6 +658,21 @@ def _akropolis(S, finale, html):
     return stato, finale, righe
 
 
+# --- Gazzetta Amministrativa: schede <h4> titolo + div.alboItem con descrizione e date
+def _gazzetta(S, url):
+    stato, finale, html = _get(S, url)
+    righe = []
+    for pezzo in re.split(r"<h4\b", html)[1:]:
+        if "alboItem" not in pezzo[:1500]:
+            continue
+        pezzo = pezzo[:5000]
+        link = re.search(r'href="([^"]+)"', pezzo)
+        testo = _testo(pezzo)
+        righe.append({"testo": testo[:1500], "link": [urljoin(finale, link.group(1))] if link else [finale],
+                      "date": _date(testo)})
+    return stato, finale, righe
+
+
 # --- WordPress con albo Parsec via admin-ajax (es. Mesagne): azione load_pag_albopretorio_parsec
 def _wp_parsec(S, finale):
     o = urlparse(finale)
@@ -790,6 +806,10 @@ def _leggi_albo(S, url):
         return stato, pagina, righe
     if "redirect.html?F=" in url:
         return _halley_egov(S, url)
+    if "gazzettaamministrativa.it" in url:
+        ris = _gazzetta(S, url)
+        if ris[2]:
+            return ris
     if "/albopa/alboonline/" in url:
         return _albopa(S, url)
     if url.rstrip("/").endswith(("albopretorioreggiocalabria", "egov.ba.it/AlboPretorio")):
