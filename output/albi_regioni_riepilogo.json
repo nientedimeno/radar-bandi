@@ -1,13 +1,13 @@
 {
  "comuni": 1497,
- "albi_letti_bene": 1297,
- "albi_con_poche_righe": 44,
- "albi_vuoti_o_errore": 156,
- "righe_del_settore": 5944,
+ "albi_letti_bene": 1324,
+ "albi_con_poche_righe": 42,
+ "albi_vuoti_o_errore": 131,
+ "righe_del_settore": 6017,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
-   "letti": 484
+   "letti": 487
   },
   "halleyegov (sito del comune)": {
    "comuni": 208,
@@ -35,7 +35,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 47
+   "letti": 46
   },
   "soluzionipa.it": {
    "comuni": 46,
@@ -43,7 +43,7 @@
   },
   "notizie del sito": {
    "comuni": 43,
-   "letti": 7
+   "letti": 8
   },
   "halleyegov.it": {
    "comuni": 31,
@@ -55,11 +55,11 @@
   },
   "indirizzo manuale": {
    "comuni": 24,
-   "letti": 22
+   "letti": 23
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 1
+   "letti": 24
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 443
+ "secondi": 347
 }

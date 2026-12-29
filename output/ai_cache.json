@@ -36576,5 +36576,96 @@
 "punteggio": 25,
 "opportunita": false,
 "motivo": "Acquisto di licenza SIAE sui diritti musicali, non organizzazione evento; affidamento già concluso."
+},
+"albo-993f8f9d22e6d3d9": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Affidamento diretto di evento natalizio a operatore live gia individuato"
+},
+"albo-f17ca703c3e87593": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Affidamento diretto noleggio palco e transenne per evento di Capodanno"
+},
+"albo-6cef66e0c8265bee": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Sola installazione proiettori architettonici natalizi, senza eventi o spettacoli"
+},
+"albo-3482f099ccce2c50": {
+"pertinente": true,
+"categoria": "scenografie_tecnica",
+"punteggio": 85,
+"opportunita": false,
+"motivo": "Noleggio impianto audio luci per eventi natalizi, attivita core"
+},
+"albo-3d9e44af7b8fa2ed": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Ufficio stampa e comunicazione per eventi natalizi, gara mista"
+},
+"albo-94319e4ddb22e089": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Ordinanza di viabilita e sicurezza, nessun affidamento di servizi"
+},
+"albo-37a38b2cd41868ed": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Attribuzione codici e accertamento entrata, atto amministrativo senza affidamento"
+},
+"albo-c22ec5699e4b0f3c": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Presa d'atto istanze per assegnazione casette, avviso gia concluso"
+},
+"albo-6fae49334aac9a89": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Riqualificazione urbana, lavori pubblici non legati a eventi"
+},
+"albo-4cc083a5c8cb45a0": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": false,
+"motivo": "Approvazione SAL di lavori pubblici, non legati a eventi"
+},
+"albo-3ed25088f3ec081a": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Impegno di spesa per singolo spettacolo natalizio, informazione di mercato"
+},
+"albo-293086fe02f35752": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Impegno di spesa per parata natalizia di un singolo gruppo bandistico"
+},
+"albo-68bcf9daa8fa5c18": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Impegno di spesa per singola proposta artistica natalizia, esecuzione determina"
 }
 }

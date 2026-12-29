@@ -1,5 +1,26 @@
 [
  {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -20,27 +41,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Acerenza",
@@ -607,19 +607,6 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Barrea",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.barrea.aq.it/",
@@ -648,6 +635,19 @@
    "./assets/popper.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Basciano",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
   ],
   "iframe": []
  },
@@ -1559,11 +1559,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -1717,15 +1717,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
   ],
   "iframe": []
  },
@@ -1852,6 +1852,56 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Scafa",
+  "dominio": "tinnvision.cloud",
+  "pagina": "https://albo.tinnvision.cloud/?ente=81000070680",
+  "albo": "https://albo.tinnvision.cloud/?ente=81000070680",
+  "testo": "COMUNE DI SCAFA Albo pretorio web 100% Complete albo pretorio COMUNE DI SCAFA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1326 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 899 DEL 29/12/2026 SERVIZI DI PULIZIA LOCALI ADIBITI A SERVIZI COMUNALI PER LA DURATA DI UN ANNO. DECISIONE A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO 899 343 0 29/12/2026 - 13/01/2027 2026/1325 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 898 DEL 29/12/2026 FORNITURA DI ENERGIA ELETTRICA PER STABILI COMUNALI. INTEGRAZIONE IMPEGNO DI SPESA ALLA DITTA CIP ENERGIA SRL 898 342 0 29/12/2026 - 13/01/2027 2026/1324 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 897 DEL 29/12/2026 IMPEGNO A FAVORE DELL' ACA SPA IN HOUSE PROVIDING PER FORNITURA ACQUA ANNO 2026 897 340 0 29/12/2026 - 13/01/2027 2026/1323 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 892 DEL 28/12/2026 IMPEGNO QUOTA DI RIPARTIZIONE SPESE DI FUNZIONAMENTO AUTORITA’ PER LA GESTIONE INTEGRATA DEI RIFIUTI AGIR - ANNO 2026. 892 334 0 28/12/2026 - 12/01/2027 2026/1322 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 894 DEL 28/12/2026 INTERVENTO DI DEMOLIZIONE E RICOSTRUZIONE DELLA SCUOLA DELL’INFANZIA CONTRADA DECONTRA DI SCAFA.. INCARICO DI COLLAUDO STATICO CONFERITO ALL’ING. TULLIO SANTRONI. INTEGRAZIONE IMPEGNO. 894 341 0 28/12/2026 - 12/01/2027 2026/1321 SETTORE TECNICO DETERMINAZIONE DIRIGENZIALE NR. 889 DEL 28/12/2026 FORNITURA DI GAS PER STABILI COMUNALI. INTEGRAZIONE IMPEGNO DI SPESA ALLA DITTA CIP ENERGIA SRL. 889 332 0 28/12/2026 - 12/01/2027 2026/1320 SINDACO ORDINANZA NR. 24 DEL 28/12/2026 Divieto di accensione botti di fine anno 0 24 0 28/12/2026 - 12/01/2027 2026/1319 SETTORE AMMINISTRATIVO DELIBERAZIONE DI GIUNTA NR. 97 DEL 15/12/2026 Approvazione Calendario “Natale a Scafa\" edizione 2026 0 97 0 28/12/2026 - 12/01/2027 2026/1318 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 105 DEL 23/12/2026 Contrattazione integrativa anno 2026. Autorizzazione all’inserimento delle risorse variabili discrezionali nel Fondo risorse decentrate, incremento dello stanziamento per le Elevate Qualificazioni e indirizzi alla delegazione trattante di parte pubblica 0 105 0 28/12/2026 - 12/01/2027 2026/1317 SETTORE ECONOMICO FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 104 DEL 21/12/2026 SERVIZIO DI TESORERIA COMUNALE – ATTO DI INDIRIZZO PER L",
+  "link": [
+   [
+    "https://www.comune.scafa.pe.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=81000070680",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=81000070680",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=81000070680",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=81000070680",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
+  "script": [
+   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
+   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
+   "/commons/resources/bootstrap/js/jquery.js",
+   "/commons/resources/bootstrap/js/bootstrap.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
+   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
+   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
+   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
+   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Sezze",
