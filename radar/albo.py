@@ -35,6 +35,18 @@ ALBO_MANUALI = {
     "Caserta": "https://www.comune.caserta.it/pagina133704_avvisi.html",
     "Roma": "https://www.comune.roma.it/gedalbonet/",
     "Lecce": "https://lecce.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    # punto 3: Comuni sopra 15.000 abitanti
+    "Modugno": "https://servizi.comune.modugno.ba.it/openweb/albo/albo_pretorio.php",
+    "Cerveteri": "https://servizionline.comune.cerveteri.rm.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00035231&w3cbt=S",
+    "Cassino": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
+    "Santeramo in Colle": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+    "Sezze": "https://www.halleyweb.com/c059028/mc/mc_p_ricerca.php",
+    "Silvi": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "Pisticci": "https://servizi.comune.pisticci.mt.it/openweb/albo/albo_pretorio.php",
+    "Conversano": "https://servizi.comune.conversano.ba.it/sito/",
+    "Ostuni": "https://dgegovpa.it/ostuni/Albo/Albo",
+    "Capurso": "https://www.comune.capurso.bari.it/in-albo/",
+    "San Severo": "https://comunesansevero.traspare.com/albo",
     "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
     "Reggio Calabria": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
     "Bari": "https://albobari.egov.ba.it/AlboPretorio/",
@@ -555,6 +567,73 @@ def _palgpi(S, url):
     return r.status_code, r.url, _righe(r.text, r.url)
 
 
+# --- Traspare (*.traspare.com/albo): schede "PUBBLICAZIONE N." con periodo di pubblicazione
+def _traspare_righe(html, base):
+    out = []
+    for pezzo in re.split(r'class="panel-body"', html)[1:]:
+        if "PUBBLICAZIONE N." not in pezzo[:400]:
+            continue
+        pezzo = pezzo[:4000]
+        link = re.search(r'card__title">\s*<a href="([^"]+)"', pezzo)
+        testo = _testo(pezzo.split("LEGGI DI PI")[0])
+        per = re.search(r"dal\s+(\d{2}/\d{2}/\d{4})\s+al\s+(\d{2}/\d{2}/\d{4})", testo)
+        out.append({"testo": testo[:1500], "link": [urljoin(base, link.group(1))] if link else [base],
+                    "date": [per.group(1), per.group(2)] if per else _date(testo)})
+    return out
+
+
+def _traspare(S, url):
+    base = url.split("?")[0]
+    stato, finale, html = _get(S, base)
+    righe = _traspare_righe(html, finale)
+    for pag in range(2, 6):
+        try:
+            _, f2, h2 = _get(S, f"{base}?page={pag}")
+        except Exception:  # noqa: BLE001
+            break
+        nuove = _traspare_righe(h2, f2)
+        if not nuove:
+            break
+        righe += nuove
+    return stato, finale, righe
+
+
+# --- Akropolis (albopretorio.akropolis.cloud): API JSON per ente
+def _akropolis(S, finale, html):
+    m = re.search(r"akropolis\.cloud/albopretorio/api/pfo-pbl-attis-byCriteria/([A-Za-z0-9_-]+)/P", html)
+    if not m:
+        return None
+    api = f"https://albopretorio.akropolis.cloud/albopretorio/api/pfo-pbl-attis-byCriteria/{m.group(1)}/P"
+    righe, stato = [], None
+    for pag in range(0, 5):
+        r = S.get(api, params={"page": pag, "size": 50}, headers={"Accept": "application/json"}, timeout=(8, 30))
+        stato = r.status_code
+        try:
+            j = r.json()
+        except ValueError:
+            _CAMPIONI_API[finale] = r.text[:1500]
+            break
+        lista = j.get("content") if isinstance(j, dict) else j
+        if not lista:
+            if pag == 0:
+                _CAMPIONI_API[finale] = json.dumps(j, ensure_ascii=False)[:1500]
+            break
+        for x in lista:
+            if not isinstance(x, dict):
+                continue
+            testi = [str(v) for k, v in x.items() if isinstance(v, str) and re.search(r"ogg|desc|tipo|dl", k, re.I) and len(v) > 3]
+            date = []
+            for k, v in x.items():
+                if isinstance(v, str) and re.search(r"dt|data", k, re.I):
+                    mm = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
+                    date += [f"{mm.group(3)}/{mm.group(2)}/{mm.group(1)}"] if mm else _date(v)
+            if testi:
+                righe.append({"testo": _testo(" | ".join(dict.fromkeys(testi)))[:1500], "date": date[:3], "link": [finale]})
+        if len(lista) < 50:
+            break
+    return stato, finale, righe
+
+
 # --- Plone / io-Comune (siti con ++api++): elenco via API REST
 def _plone(S, url):
     p = urlparse(url)
@@ -624,7 +703,13 @@ def _leggi_albo(S, url):
         return _palgpi(S, url)
     if "/gedalbonet" in url:
         return _roma(S, url)
+    if ".traspare.com/albo" in url:
+        return _traspare(S, url)
     stato, finale, html = _get(S, url)
+    if "akropolis.cloud/albopretorio/api/pfo-pbl-attis-byCriteria" in html:
+        ris = _akropolis(S, finale, html)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
     if "++api++" in html[:300000]:
         ris = _plone(S, finale)
         if ris and len(_con_date(ris[2])) >= 3:
