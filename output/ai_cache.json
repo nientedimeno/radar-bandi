@@ -34273,5 +34273,82 @@
 "punteggio": 0,
 "opportunita": false,
 "motivo": "Lavori di manutenzione reti idriche e fognarie, non pertinenti al profilo"
+},
+"albo-ef104a34d6b601c3": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Concessione di patrocinio morale, senza affidamento di servizi di organizzazione evento."
+},
+"albo-55f002d84c04a73e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 15,
+"opportunita": false,
+"motivo": "Affidamento diretto a societa di diritti cinematografici, non organizzazione di eventi."
+},
+"albo-b21c18b7b7181bd5": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 35,
+"opportunita": false,
+"motivo": "Liquidazione legata a manifestazioni natalizie, esito concluso e non occasione attiva."
+},
+"albo-9c8c959de1aeb603": {
+"pertinente": true,
+"categoria": "mista",
+"punteggio": 70,
+"opportunita": false,
+"motivo": "Atto di indirizzo per luminarie insieme a evento di animazione natalizia; non invito."
+},
+"albo-093e285a2fc13b8e": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Affidamento diretto di sola installazione e noleggio luminarie, senza eventi."
+},
+"albo-c2448473d1dcf0ba": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Conferenza di servizi urbanistica tra enti pubblici, non legata a eventi."
+},
+"albo-2b478b0d1d5886ce": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Esito di avviso per eventi natalizi; proposta ammessa, occasione gia conclusa."
+},
+"albo-44c562dba740d9d5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Ordinanza di traffico per concerto, senza affidamento di servizi di organizzazione."
+},
+"albo-dc95d91177c90fa0": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 2,
+"opportunita": false,
+"motivo": "Ordinanza di circolazione stradale per mercato, non procurement di eventi."
+},
+"albo-a704d703e5290bc4": {
+"pertinente": true,
+"categoria": "eventi_istituzionali",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Liquidazione per cerimonia istituzionale; affidamento gia concluso."
+},
+"albo-86dc722579da403a": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Liquidazione per sola fornitura di fuochi pirotecnici, senza organizzazione evento."
 }
 }

@@ -1,5 +1,25 @@
 [
  {
+  "comune": "Amalfi",
+  "dominio": "soluzionipa.it",
+  "pagina": "https://cittaamalfi.soluzionipa.it/",
+  "albo": "https://cittaamalfi.soluzionipa.it/",
+  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
+  "link": [],
+  "script": [
+   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
+   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
+   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
+   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
+   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
+   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
+   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Arienzo",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.arienzo.ce.it/sito/albo-pretorio",
@@ -15,6 +35,16 @@
    "assets/custom-color-agent.js",
    "assets/accessibility-widget.bundle.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Amorosi",
+  "dominio": "sito del comune",
+  "pagina": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "albo": "https://comune.amorosi.bn.it/albo-pretorio/",
+  "testo": "404 Not Found Not Found The requested URL /albo-pretorio/ was not found on this server.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -228,24 +258,26 @@
   "iframe": []
  },
  {
-  "comune": "Amalfi",
-  "dominio": "soluzionipa.it",
-  "pagina": "https://cittaamalfi.soluzionipa.it/",
-  "albo": "https://cittaamalfi.soluzionipa.it/",
-  "testo": "Citta di Amalfi - Portale dei servizi --> --> Per la completa fruizione del sito si devono abilitare i JavaScript.",
-  "link": [],
-  "script": [
-   "https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js",
-   "/public/build/bundle.runtime.1d5884ba.js?31031b031a4e18d07eab",
-   "/public/build/bundle.deda-rkit.38e00f12.js?31031b031a4e18d07eab",
-   "/public/build/bundle.reactstrap.8ca5355d.js?31031b031a4e18d07eab",
-   "/public/build/bundle.babel.4274715a.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-select.6081e426.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react-dom.69935eca.js?31031b031a4e18d07eab",
-   "/public/build/bundle.react.3f48c139.js?31031b031a4e18d07eab",
-   "/public/build/bundle.main.a3fe7328.js?31031b031a4e18d07eab"
+  "comune": "Bonito",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
   ],
-  "iframe": []
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Calitri",
@@ -331,28 +363,6 @@
   "iframe": []
  },
  {
-  "comune": "Bonito",
-  "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "albo": "https://www.halleyweb.com/c064012/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc064012%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Bonito (AV) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "https://www.halleyweb.com/c064012/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Cardito",
   "dominio": "publisys (/sito)",
   "pagina": "https://www.comune.cardito.na.it/sito/albo-pretorio",
@@ -369,6 +379,271 @@
    "assets/accessibility-widget.bundle.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Cannalonga",
+  "dominio": "sito del comune",
+  "pagina": "https://www.comune.cannalonga.sa.it/page/22-2026-di-nardo-maria-carmela",
+  "albo": "https://www.comune.cannalonga.sa.it/page/22-2026-di-nardo-maria-carmela",
+  "testo": "--> 22_2026_DI_NARDO_MARIA_CARMELA | Comune di Cannalonga 22-2026-di-nardo-maria-carmela --> Caricamento… \"WEMAPP\" Regione Campania ASL Salerno Per accedere utilizza questo bottone seleziona la modalità SPID o CNS . Dopo potrai o presentare istanze o Avere info sulle procedure o pagare con PagoPA o comunicare con il comune \"> Accedi all'area personale Caricamento… Caricamento… Comune di Cannalonga Comune di Cannalonga Seguici su Seguici su twitter Premi qui per aprire twitter Seguici su Twitter Seguici su facebook Premi qui per aprire facebook Seguici su Facebook Seguici su instagram Premi qui per aprire instagram Seguici su Instagram Seguici su youtube Premi qui per aprire youtube Seguici su YouTube Contattaci su telgram Premi qui per aprire telegram Seguici su Telegram Contattaci su whatsapp Premi qui per aprire whatsapp Contattaci su WhatsApp Contattaci su Wemapp social Cerca con IA Ricerca nel sito Premi qui per Aprire la pagina di ricerca Comune di Cannalonga Regione Campania ASL Salerno Seguici su Seguici su twitter Premi qui per aprire twitter Seguici su Twitter Seguici su facebook Premi qui per aprire facebook Seguici su Facebook Seguici su Instagram Seguici su youtube Premi qui per aprire youtube Seguici su YouTube Seguici su whatsapp Premi qui per aprire whatsapp Seguici su Telegram Seguici su wemapp Premi qui per aprire wemapp Contattaci su WhatApp Amministrazione Novità Servizi Vivere Cannalonga Amministrazione Vai a Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di governo Personale amministrativo Politici Uffici Novità Vai a Novità Comunicati Avvisi Notizie Novità Vai a Vivere Cannalonga Tutti gli eventi Tutti i luoghi Tutti gli argomenti... Amministrazione Vai a Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di governo Personale amministrativo Politici Uffici Novità Vai a Novità Comunicati Avvisi Notizie Servizi Vivere Cannalonga Vai a Vivere Cannalonga Tutti gli eventi Tutti i luoghi Conosci la Città Tutti gli argomenti Visualizza oggetti nascosti Vai a Conosci la Città Informazioni Utili Prodotti Tipici \" /> Storia Uffici non comunali Alberghi e ristoro Galleria fotografica Caciocavallo \"Silano\" D.O.P. Olio Extravergine di Oliva \"Cilento\" D.O.P. Vini Locali Tutti gli argomenti... Home / Novità / Avvisi / Affrancazioni / 22_2026_DI_NARDO_MARIA_CARMELA 22_2026_DI_NARDO_MARIA_CARMELA Dettagli della notizia E’ possibile presentare osservazioni/annotazioni o altro nei 30 giorni di af",
+  "link": [
+   [
+    "https://wemapp.eu",
+    "\"WEMAPP\""
+   ],
+   [
+    "http://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://www.aslsalerno.it/",
+    "ASL Salerno"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
+    ""
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
+    "Comune di Cannalonga"
+   ],
+   [
+    "https://social.wemapp.eu/m/WemappSocial",
+    "Contattaci su Wemapp social"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
+    ""
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/HomePage.aspx",
+    "Comune di Cannalonga"
+   ],
+   [
+    "http://www.regione.campania.it/",
+    "Regione Campania"
+   ],
+   [
+    "https://www.aslsalerno.it/",
+    "ASL Salerno"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/hidden",
+    "Seguici su wemapp Premi qui per aprire wemapp Contattaci su "
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/Default.aspx",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/amministrazione",
+    "Vai a Amministrazione"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Aree-amministrative",
+    "Aree amministrative"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Documenti-e-dati",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Enti-e-fondazioni",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Organi-di-governo",
+    "Organi di governo"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Personale-amministrativo",
+    "Personale amministrativo"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Politici",
+    "Politici"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Uffici",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
+    "Vai a Novità"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=comunicati",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=avvisi",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=notizie",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/VivereIlComune",
+    "Vai a Vivere Cannalonga"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/allevents",
+    "Tutti gli eventi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/luoghiAll",
+    "Tutti i luoghi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/topics",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/amministrazione",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/amministrazione",
+    "Vai a Amministrazione"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Aree-amministrative",
+    "Aree amministrative"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Documenti-e-dati",
+    "Documenti e dati"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Enti-e-fondazioni",
+    "Enti e fondazioni"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Organi-di-governo",
+    "Organi di governo"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Personale-amministrativo",
+    "Personale amministrativo"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Politici",
+    "Politici"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageobject/Uffici",
+    "Uffici"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
+    "Novità"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità",
+    "Vai a Novità"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=comunicati",
+    "Comunicati"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=avvisi",
+    "Avvisi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/novità?tipo=notizie",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/Default.aspx",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/VivereIlComune",
+    "Vivere Cannalonga"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/VivereIlComune",
+    "Vai a Vivere Cannalonga"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/allevents",
+    "Tutti gli eventi"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/luoghiAll",
+    "Tutti i luoghi"
+   ],
+   [
+    "javascript:;",
+    "Conosci la Città"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/topics",
+    "Tutti gli argomenti"
+   ],
+   [
+    "javascript:;",
+    "Visualizza oggetti nascosti"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/conosci-la-citt-",
+    "Vai a Conosci la Città"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/informazioni-utili",
+    "Informazioni Utili"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/prodotti-tipici",
+    "Prodotti Tipici"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/storia",
+    "Storia"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/uffici-non-comunali",
+    "Uffici non comunali"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/alberghi-e-ristoro",
+    "Alberghi e ristoro"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/galleria-fotografica",
+    "Galleria fotografica"
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/caciocavallo-silano-d-o-p-",
+    "Caciocavallo \"Silano\" D.O.P."
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/page/olio-extravergine-di-oliva-cilento-d-o-p-",
+    "Olio Extravergine di Oliva \"Cilento\" D.O.P."
+   ],
+   [
+    "https://www.comune.cannalonga.sa.it/pageicardext/vini-locali",
+    "Vini Locali"
+   ]
+  ],
+  "script": [
+   "/static/js/jquery-3.6.1.min.js",
+   "/static/js/auth-guard.js?v=20261001",
+   "/static/js/sessione-inattivita.js?v=20261011b",
+   "/static/js/cagliari.min.js",
+   "/static/js/spf-toast.js",
+   "/bootstrap-italia/js/bootstrap-italia.bundle.min.js",
+   "/static/js/customSite.js",
+   "/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZJmg6OZcTgBlPoNSl5_7ojdwWue7KOtC1i5lYT1ZTcWD3SvNjw2&amp;t=639320137590353778",
+   "/ScriptResource.axd?d=zifi6swQi-rU_ME4qnggRZuihXSXOF-sLRHUQCmSlkPqjmlQJs_0tzqhE3aX03J-qp4snOTWICAveJ2gRvxo8JssQxrdngZoEs-Q6ACv17G7GbCJFhpzo9XbjpjvjVxc4XrVDVmCZhvVQBvFtXt88VgMcok1&amp;t=1aa034c7",
+   "/ScriptResource.axd?d=Z8LS8wTq-6TrDHdCwviRUb6nMi4Phr4_1Z2m8jow31KQwOubCTJ9IXr-VP34PnzK4-U2F3uducyjXYmUPSwVevM9WDEWwOFrdt5bM-TTfZAKcnZJhd-jLahQ3P3LsftG__yl3Co6KxfmhjRngEzy2MCF6Kc1&amp;t=1aa034c7"
+  ],
+  "iframe": [
+   "' + urlVideo + '",
+   "' + linkVideo + '?showinfo=0&amp;enablejsapi=1&amp;wmode=transparent&amp;autoplay=1"
+  ]
  },
  {
   "comune": "Capri",
@@ -501,7 +776,7 @@
   "dominio": "notizie del sito",
   "pagina": "https://www.municipiodicarinola.it/",
   "albo": "https://www.municipiodicarinola.it/",
-  "testo": "Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Vai al contenuto Casino Non AAMS Home › Casino Non AAMS Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Author: Lorenzo Trentarossi Consulente Normativo e Redattore Senior Aggiornamento al: 28 dicembre 2026 Questa guida confronta dieci operatori esteri rivolti anche al mercato italiano, valutati tra aprile e giugno 2026. L’obiettivo non è suggerire come superare il Registro Unico Autoesclusi. Serve invece a distinguere licenze, pagamenti, condizioni promozionali e rischi concreti. Questa pagina può contenere link di affiliazione. Grappoli di Sole può ricevere un compenso per le azioni effettuate tramite questi collegamenti. Consulta la pagina Trasparenza E Affiliazioni per conoscere i rapporti commerciali e il loro ruolo nella presentazione degli operatori. Contenuto riservato ai maggiorenni. Se hai un’autoesclusione attiva o difficoltà a controllare il gioco, consulta le informazioni sul gioco responsabile . Licenza Anjouan Spin Lander 250% fino a 2700 € + 500 giri gratuiti 2.700 € Bonus 500 Giri Gioca ora Licenza Curaçao Mino Casino 250% fino a 2.300 € + 400 Giri Gratis 2.300 € Bonus 400 Giri Gioca ora Licenza Curaçao Wild Tokyo 250% fino a 3000 € + 600 giri gratuiti 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao Need for Spin 250% fino a 2500 € + 500 giri gratuiti 2.500 € Bonus 500 Giri Gioca ora Licenza Curaçao Nitrobet 500% + 350 Giri Gratis - Pacchetto NITRO Power Pack 500% Pacchetto 350 Giri Gioca ora Licenza Curaçao Spinsup Casino €5000 + 300 GIRI GRATUITI 5.000 € Bonus 300 Giri Gioca ora Licenza Curaçao Betlabel Fino a €1,500 + 150 Free Spins 1.500 € Bonus 150 Giri Gioca ora Licenza Curaçao Winnita Bonus di benvenuto – 1500 € + 300 Giri Gratis 1.500 € Bonus 300 Giri Gioca ora Licenza Costa Rica Ragnaro 350% fino €2500 +250 Giri gratis 2.500 € Bonus 250 Giri Gioca ora Licenza Costa Rica Smash Casino Offerta di benvenuto per le slot: 600% fino a 10.000 € + 25% di cashback 10.000 € Bonus — Giri Gioca ora Licenza Curaçao VOX Bonus di benvenuto - 3000 EUR + 600 Giri 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao TuffPuff Pacchetto di Benvenuto 240% Fino a €2 500 + 300 Giri Gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao Winshark Welcome Pack 240% Fino a €2500 + 300 giri gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao StoneVegas 100% up to €500 + 200 FS + 1 Bonus Crab 500 € Bonus 200 Giri Gioca ora Licenza Curaçao Playbaze Fino a 2500 euro o 450 giri ",
+  "testo": "Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Vai al contenuto Casino Non AAMS Home › Casino Non AAMS Casino Non AAMS Senza Autoesclusione: I Siti Non AAMS Sicuri 2026 Author: Lorenzo Trentarossi Consulente Normativo e Redattore Senior Aggiornamento al: 29 dicembre 2026 Questa guida confronta dieci operatori esteri rivolti anche al mercato italiano, valutati tra aprile e giugno 2026. L’obiettivo non è suggerire come superare il Registro Unico Autoesclusi. Serve invece a distinguere licenze, pagamenti, condizioni promozionali e rischi concreti. Questa pagina può contenere link di affiliazione. Grappoli di Sole può ricevere un compenso per le azioni effettuate tramite questi collegamenti. Consulta la pagina Trasparenza E Affiliazioni per conoscere i rapporti commerciali e il loro ruolo nella presentazione degli operatori. Contenuto riservato ai maggiorenni. Se hai un’autoesclusione attiva o difficoltà a controllare il gioco, consulta le informazioni sul gioco responsabile . Licenza Anjouan Spin Lander 250% fino a 2700 € + 500 giri gratuiti 2.700 € Bonus 500 Giri Gioca ora Licenza Curaçao Mino Casino 250% fino a 2.300 € + 400 Giri Gratis 2.300 € Bonus 400 Giri Gioca ora Licenza Curaçao Wild Tokyo 250% fino a 3000 € + 600 giri gratuiti 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao Need for Spin 250% fino a 2500 € + 500 giri gratuiti 2.500 € Bonus 500 Giri Gioca ora Licenza Curaçao Nitrobet 500% + 350 Giri Gratis - Pacchetto NITRO Power Pack 500% Pacchetto 350 Giri Gioca ora Licenza Curaçao Spinsup Casino €5000 + 300 GIRI GRATUITI 5.000 € Bonus 300 Giri Gioca ora Licenza Curaçao Betlabel Fino a €1,500 + 150 Free Spins 1.500 € Bonus 150 Giri Gioca ora Licenza Curaçao Winnita Bonus di benvenuto – 1500 € + 300 Giri Gratis 1.500 € Bonus 300 Giri Gioca ora Licenza Costa Rica Ragnaro 350% fino €2500 +250 Giri gratis 2.500 € Bonus 250 Giri Gioca ora Licenza Costa Rica Smash Casino Offerta di benvenuto per le slot: 600% fino a 10.000 € + 25% di cashback 10.000 € Bonus — Giri Gioca ora Licenza Curaçao VOX Bonus di benvenuto - 3000 EUR + 600 Giri 3.000 € Bonus 600 Giri Gioca ora Licenza Curaçao TuffPuff Pacchetto di Benvenuto 240% Fino a €2 500 + 300 Giri Gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao Winshark Welcome Pack 240% Fino a €2500 + 300 giri gratis 2.500 € Bonus 300 Giri Gioca ora Licenza Curaçao StoneVegas 100% up to €500 + 200 FS + 1 Bonus Crab 500 € Bonus 200 Giri Gioca ora Licenza Curaçao Playbaze Fino a 2500 euro o 450 giri ",
   "link": [
    [
     "https://www.municipiodicarinola.it/",
@@ -854,156 +1129,6 @@
   "iframe": []
  },
  {
-  "comune": "Castellabate",
-  "dominio": "sito del comune",
-  "pagina": "https://www.comune.castellabate.sa.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=egt58&freeze=1&P=",
-  "albo": "https://www.comune.castellabate.sa.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=egt58&freeze=1&P=",
-  "testo": "Comune di Castellabate - Homepage Regione Campania Lingua attiva: ITA ITA Accedi all'area personale Comune di Castellabate Seguici su Twitter Facebook Youtube Cerca Comune di Castellabate Amministrazione Novità Servizi Vivere il comune Comunicazione istituzionale Assistenza sociale Elezioni Tutti gli argomenti Seguici su Twitter Facebook Youtube Vai ai contenuti Vai al footer Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Problemi in citta Segnala disservizio Questo sito utilizza cookie tecnici e di terze parti. Cliccando su \"Accetta\" l'utente acconsente alla memorizzazione dei cookies sul proprio dispositivo. Il loro utilizzo permette di fruire di tutte le funzionalita offerte dal sito. Cliccando su \"Rifiuta non necessari\" verranno memorizzati solamente i cookies di carattere tecnico, ovvero quei cookies strettamente necessari al funzionamento del sito. In ogni momento e possibile modificare la propria preferenza, accedento alla \"Informativa privacy\", nella quale sono presenti ulteriori informazioni a corredo del presente avviso. Informativa privacy Rifiuta non necessari Accetta Comune di Castellabate Contatti Comune di Castellabate Indirizzo: Piazza Lucia, 1, 84048 - Castellabate (SA) C.F.: 81000690651 P.IVA: 00730460656 PEC: comune.castellabate@pec.it Mail: info@comune.castellabate.sa.it Centralino unico: 0974962311 Mappa del sito Attuazione misure PNRR Leggi le FAQ Prenotazione appuntamento Segnalazione disservizio Richiesta d'assistenza Meccanismo di feedback Albo pretorio Pubblicazioni di matrimonio Pratiche edilizie - S.U.E.D. Amministrazione trasparente Ordinanze in vigore Informativa privacy Note legali Dichiarazione di accessibilita © 2025 Halley Informatica. Tutti i diritti riservati. Halley EG 063365",
-  "link": [
-   [
-    "https://www.regione.campania.it",
-    "Regione Campania"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/&num",
-    "ITA"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/homepage.html",
-    "Comune di Castellabate"
-   ],
-   [
-    "https://twitter.com/i/flow/login?redirect_after_login=%2Fcomcastellabate",
-    "Twitter"
-   ],
-   [
-    "https://www.facebook.com/Comune.Castellabate",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/user/comunecastellabate",
-    "Youtube"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/homepage.html",
-    "Comune di Castellabate"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/amministrazione/amministrazione.html",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST.HBL?en=egt58&MESSA=PUBBLICA",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST39.HBL?en=egt58&MESSA=PUBBLICA",
-    "Vivere il comune"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST45.HBL?ARG=32",
-    "Comunicazione istituzionale"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST45.HBL?ARG=10",
-    "Assistenza sociale"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST45.HBL?ARG=16",
-    "Elezioni"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST44.HBL?MESSA=PUBBLICA",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://twitter.com/i/flow/login?redirect_after_login=%2Fcomcastellabate",
-    "Twitter"
-   ],
-   [
-    "https://www.facebook.com/Comune.Castellabate",
-    "Facebook"
-   ],
-   [
-    "https://www.youtube.com/user/comunecastellabate",
-    "Youtube"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/&num;main-container",
-    "Vai ai contenuti"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/&num;footer",
-    "Vai al footer"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/domande_frequenti.html",
-    "Leggi le domande frequenti"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/informativa.html",
-    "Informativa privacy"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/homepage.html",
-    "Comune di Castellabate"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSMISTMSIT.HBL?en=egt58&FUNZ=1",
-    "Mappa del sito"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGMISURE.HBL?en=egt58&MESSA=LISTA",
-    "Attuazione misure PNRR"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/domande_frequenti.html",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/meccanismo_feedback.html",
-    "Meccanismo di feedback"
-   ],
-   [
-    "https://castellabate.halleyweb.it/c065031/zf/index.php/servizi-aggiuntivi/index/index/idtesto/24",
-    "Pratiche edilizie - S.U.E.D."
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/amministrazione/trasparenza/trasparenza.html",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/EG0/EGSCHTST17.HBL?en=egt58&MESSA=PUBBLICA&SRL=15&SESSIONE=",
-    "Ordinanze in vigore"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/informativa.html",
-    "Informativa privacy"
-   ],
-   [
-    "https://www.comune.castellabate.sa.it/note_legali.html",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/489697b0-b51a-11ee-a24b-f533df1f3e34",
-    "Dichiarazione di accessibilita"
-   ]
-  ],
-  "script": [
-   "/halley/fainanew2/js/hjs_HTML.js",
-   "https://www.comune.castellabate.sa.it/assets/bootstrap-italia/js/bootstrap-italia.bundle.min.js",
-   "https://www.comune.castellabate.sa.it/assets/js/SPID/jquery.min.js",
-   "https://www.comune.castellabate.sa.it/assets/js/SPID/spid-idps.js",
-   "https://www.comune.castellabate.sa.it/assets/js/SPID/spid-sp-access-button.min.js",
-   "https://www.comune.castellabate.sa.it/assets/js/hkallax.js",
-   "https://www.comune.castellabate.sa.it/linkfooter.js",
-   "https://www.comune.castellabate.sa.it/assets/js/menu_slim.js",
-   "https://www.comune.castellabate.sa.it/assets/js/sportello_IMU.js",
-   "https://www.comune.castellabate.sa.it/assets/js/pagamenti.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castelnuovo Cilento",
   "dominio": "notizie del sito",
   "pagina": "https://castelnuovocilento.eu/",
@@ -1201,265 +1326,13 @@
   "iframe": []
  },
  {
-  "comune": "Castelpoto",
-  "dominio": "sito del comune",
-  "pagina": "https://comune.castelpoto.bn.it/albo-pretorio/",
-  "albo": "https://comune.castelpoto.bn.it/albo-pretorio/",
-  "testo": "Albo Pretorio – Comune di Castelpoto Vai ai contenuti Vai al footer Regione Campania Amministrazione Trasparente Albo Pretorio Lingua attiva: ITA ITA selezionata ENG Accedi all'area personale Area utente: Area personale Profilo Esci Comune di Castelpoto Provincia di Benevento Seguici su: Facebook Cerca Nascondi la navigazione Comune di Castelpoto Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Seguici su: Facebook Cerca Con Etichetta Cerca Home / Albo Pretorio Albo Pretorio Sezione destinata alla pubblicazione degli atti e provvedimenti amministrativi, al fine di garantirne la trasparenza e assicurarne gli effetti legali, in conformità alla normativa vigente Condividi Vedi azioni Stampa Ascolta Invia Argomenti Trasparenza amministrativa Mostra i filtri di ricerca Nascondi i filtri di ricerca Login Archivio Storico Tipo Pubblicazione Tutte le pubblicazioni Oggetto Numero Atto Data Atto Dalla Data Pubblicazione Alla Data Pubblicazione Reset Filtri Condividi risultati ricerca: Copia Link Caricamento in corso... × Caricamento dettagli... Quanto sono chiare le informazioni su questa pagina? Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Aggiungi altri dettagli 2/2 Dettaglio Il campo \"Dettaglio\" è obbligatorio. Inserire massimo 200 caratteri Confermo l'invio del feedback in forma anonima Devi confermare l'invio del feedback per procedere. Indietro Avanti Contatta il comune Leggi le domande frequenti Richiedi assistenza Prenota appuntamento Problemi in città Segnala disservizio Comune di Castelpoto Amministrazione Aree amministrative Documenti e dati Enti e fondazioni Organi di Governo Personale amministrativo Politici Uffici Novità Avvisi Comunicati Notizie Categorie di servizio Anagrafe e stato civile Autorizzazioni Catasto e urbanistica Educazione e formazione Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Vivere il Comune Eventi Luoghi Dati Generali Cenni Storici Valorizziamo il Borg",
-  "link": [
-   [
-    "http://www.regione.campania.it/",
-    "Regione Campania"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione-trasparente/",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/albo-pretorio/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://comune.castelpoto.bn.it",
-    "Comune di Castelpoto Provincia di Benevento"
-   ],
-   [
-    "https://www.facebook.com/comunedicastelpoto/",
-    "Facebook"
-   ],
-   [
-    "https://comune.castelpoto.bn.it",
-    "Comune di Castelpoto"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/novita/",
-    "Novità"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/argomenti/",
-    "Tutti gli argomenti"
-   ],
-   [
-    "https://www.facebook.com/comunedicastelpoto/",
-    "Facebook"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/",
-    "Home"
-   ],
-   [
-    "https://www.facebook.com/sharer/sharer.php?u=https://comune.castelpoto.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://twitter.com/intent/tweet?text=https://comune.castelpoto.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://www.linkedin.com/shareArticle?url=https://comune.castelpoto.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "https://api.whatsapp.com/send?text=https://comune.castelpoto.bn.it/albo-pretorio/",
-    ""
-   ],
-   [
-    "mailto:?subject=Albo Pretorio&body=https://comune.castelpoto.bn.it/albo-pretorio/",
-    "Invia Argomenti Trasparenza amministrativa"
-   ],
-   [
-    "javascript:void(0)",
-    "Dettaglio"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/albo-pretorio/${a.url}",
-    "${a.nomeFile}"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/domande-frequenti/",
-    "Leggi le domande frequenti Richiedi assistenza Prenota appun"
-   ],
-   [
-    "https://comune.castelpoto.bn.it",
-    "Comune di Castelpoto"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/aree-amministrative/",
-    "Aree amministrative"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/documenti-e-dati/",
-    "Documenti e dati"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/enti-e-fondazioni/",
-    "Enti e fondazioni"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/organi-di-governo/",
-    "Organi di Governo"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/personale-amministrativo/",
-    "Personale amministrativo"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/politici/",
-    "Politici"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione/uffici/",
-    "Uffici"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/tipi_notizia/avvisi/",
-    "Avvisi"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/tipi_notizia/comunicati/",
-    "Comunicati"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/tipi_notizia/notizie/",
-    "Notizie"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/anagrafe-e-stato-civile/",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/autorizzazioni/",
-    "Autorizzazioni"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/catasto-e-urbanistica/",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/educazione-e-formazione/",
-    "Educazione e formazione"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/mobilita-e-trasporti/",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/salute-benessere-e-assistenza/",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/servizi-categoria/tributi-finanze-e-contravvenzioni/",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/eventi/",
-    "Eventi"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/luoghi/",
-    "Luoghi"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/dati-generali/",
-    "Dati Generali"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/cenni-storici/",
-    "Cenni Storici"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/valorizziamo-il-borgo/",
-    "Valorizziamo il Borgo"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/sindaci-di-castelpoto/",
-    "Sindaci di Castelpoto"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/vivere-il-comune/gastronomia/",
-    "Gastronomia"
-   ],
-   [
-    "mailto:castelpoto@pec.cstsannio.it",
-    "castelpoto@pec.cstsannio.it"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/domande-frequenti/",
-    "Leggi le FAQ"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/prenotazioni/",
-    "Prenotazione appuntamento"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/amministrazione-trasparente/",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/albo-pretorio/",
-    "Albo pretorio"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/privacy-policy/",
-    "Informativa privacy"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/note-legali/",
-    "Note legali"
-   ],
-   [
-    "https://form.agid.gov.it/view/bf936980-92cf-11f0-aac0-b5477dcd5b2c",
-    "Dichiarazione di accessibilità"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/piano-di-miglioramento-del-sito/",
-    "Piano di miglioramento del sito"
-   ],
-   [
-    "https://www.facebook.com/comunedicastelpoto/",
-    "Facebook"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/privacy-policy/",
-    "Media policy"
-   ],
-   [
-    "https://comune.castelpoto.bn.it/mappa-sito/",
-    "Mappa del sito"
-   ],
-   [
-    "https://www.asfweb.it/",
-    "Powered by A Software Factory"
-   ],
-   [
-    "https://hub.smartpa.cloud/",
-    "Accedi come operatore"
-   ]
-  ],
-  "script": [
-   "https://comune.castelpoto.bn.it/wp-content/plugins/asf-angular-loader/assets/js/bridge.js?ver=1.2.1",
-   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
-   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-wordpress-theme/assets/js/modernizr.custom.js?ver=7.2",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-italia-asf/assets/js/asf-user-menu-bridge.js?ver=2.0.6",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-wordpress-theme/assets/js/utils.js?ver=7.2",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-italia-asf/assets/js/rating.js?ver=2.0.6",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-wordpress-theme/assets/js/bootstrap-italia.bundle.min.js?ver=7.2",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-wordpress-theme/assets/js/comuni.js?ver=7.2",
-   "https://comune.castelpoto.bn.it/wp-content/themes/design-comuni-wordpress-theme/assets/js/components/jquery-easing/jquery.easing.js?ver=7.2"
-  ],
+  "comune": "Conca della Campania",
+  "dominio": "asmenet.it",
+  "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
+  "albo": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1481,41 +1354,11 @@
   "iframe": []
  },
  {
-  "comune": "Conca della Campania",
-  "dominio": "asmenet.it",
-  "pagina": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
-  "albo": "http://alboconcadellacampania.asmenet.it/cercaArchivio.php",
-  "testo": "Albo pretorio on-line Conca Della Campania @ lbo p retorio o n- l ine Conca Della Campania(CE) LunedÃ¬ 28 Dicembre 2026 Home >> Cerca in archivio Cerca in archivio Seleziona i criteri di ricerca : Tipo Tutti Autorizzazioni Avvisi vari Bandi di gara - Esiti gare e appalti Concorsi - Sel. borse di studio Decreti Deliberazioni Consiglio Comunale Deliberazioni GiuntaÂ Comunale Determine Dirigenziali Ordinanze Permessi di costruzione Atti e Servizi Demografici Registro Parola da cercare Pubblicazione dal al",
-  "link": [
-   [
-    "http://alboconcadellacampania.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://alboconcadellacampania.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://alboconcadellacampania.asmenet.it/index.php",
-    "Home"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Laurito",
   "dominio": "asmenet.it",
   "pagina": "http://albolaurito.asmenet.it/",
   "albo": "http://albolaurito.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Lunedì 28 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "testo": "Albo pretorio on-line Comune di Laurito @ lbo p retorio o n- l ine Comune di Laurito(SA) Martedì 29 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi deposito atti [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti del Sindaco [0] Delibere di consiglio [0] Ordinanze e Determine Dirigenziali Ufficio Tecnico [0] Manifesti [0] Ordinanze del Sindaco [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste, Verbali, Manifesti elettorali - Liste di Leva [0] Convocazioni [0] S.C.I.A ed altre autorizzazioni edilizie [0] Determine Dirigenziali Ragioneria - Demografica [0] Determine Dirigenziali Segreteria [0] Determine Dirigenziali Ufficio Vigilanza [0] Avvisi e varie dell'Ente [0] Determine Dirigenziali Ufficio Amministrazione Generale [0] Pubblicazioni per conto di altri Enti ed Uffici [0] Delibere di Giunta [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
   "link": [
    [
     "http://albolaurito.asmenet.it/index.php",
@@ -1649,109 +1492,9 @@
   "dominio": "asmenet.it",
   "pagina": "http://albolauro.asmenet.it/",
   "albo": "http://albolauro.asmenet.it/",
-  "testo": "Albo pretorio on-line Comune di Lauro @ lbo p retorio o n- l ine Comune di Lauro(av) LunedÃ¬ 28 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe [0] Liste elettorali [0] Convocazioni [0] Atti Commissario Straordinario di Liquidazione [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
-  "link": [
-   [
-    "http://albolauro.asmenet.it/index.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/rss.php",
-    ""
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php",
-    "Home"
-   ],
-   [
-    "http://www.comune.lauro.av.it/",
-    "Torna al portale"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=1",
-    "Autorizzazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=2",
-    "Avvisi vari [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=3",
-    "Bandi di gara - Esiti gare e appalti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=4",
-    "Concorsi - borse di studio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=5",
-    "Decreti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=9",
-    "Delibere di consiglio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=10",
-    "Delibere di giunta [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=11",
-    "Determine Dirigenziali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=12",
-    "Manifesti [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=13",
-    "Ordinanze [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=14",
-    "Permessi di costruzione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=15",
-    "Stato Civile - Pubb. di matrimonio [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=16",
-    "Stato Civile - Cambio di nome [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=17",
-    "Anagrafe [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=18",
-    "Liste elettorali [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=19",
-    "Convocazioni [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=21",
-    "Atti Commissario Straordinario di Liquidazione [0]"
-   ],
-   [
-    "http://albolauro.asmenet.it/index.php?sez=p",
-    "Tutti gli atti in pubblicazione [0]"
-   ],
-   [
-    "http://www.asmenetcampania.it",
-    "Asmenet Campania"
-   ]
-  ],
-  "script": [
-   "js/jquery.js",
-   "js/jquery-latest.pack.js",
-   "js/jquery.tablesorter.min.js",
-   "js/jquery.metadata.js",
-   "js/date.js",
-   "js/fdue01.js"
-  ],
+  "testo": "503 Service Unavailable No server is available to handle this request.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1759,7 +1502,7 @@
   "dominio": "asmenet.it",
   "pagina": "http://albomontaguto.asmenet.it/",
   "albo": "http://albomontaguto.asmenet.it",
-  "testo": "Albo pretorio on-line Comune di Montaguto @ lbo p retorio o n- l ine Comune di Montaguto(AV) Lunedì 28 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi pubblici - Bandi di gara - Esiti gare e appalti [0] Concorsi - Selezioni - Borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione - Rilevazioni Abusi [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Atti dell'Ufficio Elettorale [0] Convocazioni [0] Atti Amministrativi [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
+  "testo": "Albo pretorio on-line Comune di Montaguto @ lbo p retorio o n- l ine Comune di Montaguto(AV) Martedì 29 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi pubblici - Bandi di gara - Esiti gare e appalti [0] Concorsi - Selezioni - Borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione - Rilevazioni Abusi [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Atti dell'Ufficio Elettorale [0] Convocazioni [0] Atti Amministrativi [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Campania",
   "link": [
    [
     "http://albomontaguto.asmenet.it/index.php",
@@ -1926,27 +1669,27 @@
     "Il Comune informa"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_p_ricerca.php",
     "Albo pretorio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/mc/mc_matri_p_ricerca.php",
+    "https://monteforteirpino.halleyweb.it/mc/mc_matri_p_ricerca.php",
     "Pubblicazioni di matrimonio"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/delibere",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/delibere",
     "Delibere"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/determine",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/determine",
     "Determine"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/atti-amministrativi/ordinanze",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/atti-amministrativi/ordinanze",
     "Ordinanze"
    ],
    [
-    "https://monteforteirpino.halleyweb.it/c064054/zf/index.php/trasparenza/index/index",
+    "https://monteforteirpino.halleyweb.it/zf/index.php/trasparenza/index/index",
     "Amministrazione trasparente"
    ],
    [
@@ -2095,236 +1838,6 @@
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js",
    "/c064054/editor/CKeditor/ckeditor.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Comiziano",
-  "dominio": "trasparenzapa.it",
-  "pagina": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "albo": "https://trasparenzapa.it/ente/albopretorio.aspx?comune=C929&tipoid=-1",
-  "testo": "trasparenzapa.it - Comune di Comiziano AlboPretorio OnLine Comune di Comiziano PROVINCIA DI NAPOLI AREA RISERVATA ALBO PRETORIO CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale FILTRA PER CATEGORIA TUTTE LE CATEGORIE STORICO ALBO PRETORIO Avvisi alla cittadinanza Avvisi di altri Enti Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73) Avvisi pubblici (art. 60 DPR 29/9/73 n. 600) Avvisi revisioni elettorali Bandi di gara Concessioni edilizie Concorsi pubblici Convocazioni Consiglio Comunale Decreti Delibere Commissario Straordinario Delibere di Consiglio Delibere di Giunta Determine Esiti di gara Incarichi professionali Ordinanze Permessi di costruire Pubblicazioni di matrimonio Selezione personale STORICO ALBO PRETORIO Tutte le pubblicazioni in corso Amministrazione Trasparente > Albo Pretorio trasparenzaPA.it | © 2009 - A Software Factory Srl ALBO PRETORIO ON-LINE | Comune di Comiziano - P. IVA 84003470634",
-  "link": [
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "AlboPretorio OnLine"
-   ],
-   [
-    "https://www.trasparenzapa.it/admin/Login.aspx?comune=C929",
-    "AREA RISERVATA"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "TUTTE LE CATEGORIE"
-   ],
-   [
-    "https://www.trasparenzapa.it/ente/storico.aspx?tipoid=-1",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=256",
-    "Avvisi alla cittadinanza"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=486",
-    "Avvisi di altri Enti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=532",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=667",
-    "Avvisi pubblici (art. 140 C.P.C. 26 DPR 602/73)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=531",
-    "Avvisi pubblici (art. 60 DPR 29/9/73 n. 600)"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=533",
-    "Avvisi revisioni elettorali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=261",
-    "Bandi di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=264",
-    "Concessioni edilizie"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=265",
-    "Concorsi pubblici"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=267",
-    "Convocazioni Consiglio Comunale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=268",
-    "Decreti"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=1187",
-    "Delibere Commissario Straordinario"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=271",
-    "Delibere di Consiglio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=272",
-    "Delibere di Giunta"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=274",
-    "Determine"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=276",
-    "Esiti di gara"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=487",
-    "Incarichi professionali"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=278",
-    "Ordinanze"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=279",
-    "Permessi di costruire"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=281",
-    "Pubblicazioni di matrimonio"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=284",
-    "Selezione personale"
-   ],
-   [
-    "https://trasparenzapa.it/ente/storico.aspx",
-    "STORICO ALBO PRETORIO"
-   ],
-   [
-    "javascript:history.back()",
-    "< INDIETRO"
-   ],
-   [
-    "https://trasparenzapa.it/ente/ammintrasparente.aspx",
-    "Amministrazione Trasparente"
-   ],
-   [
-    "https://www.trasparenzapa.it",
-    "trasparenzaPA.it"
-   ],
-   [
-    "http://www.asfweb.it",
-    "A Software Factory Srl"
-   ],
-   [
-    "https://trasparenzapa.it/ente/albopretorio.aspx?tipoid=-1",
-    "ALBO PRETORIO ON-LINE"
-   ],
-   [
-    "http://www.comune.comiziano.na.it/",
-    "Comune di Comiziano"
-   ]
-  ],
-  "script": [
-   "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
-   "https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"
   ],
   "iframe": []
  },
