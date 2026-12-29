@@ -38,8 +38,8 @@ ALBO_MANUALI = {
     # punto 3: Comuni sopra 15.000 abitanti
     "Modugno": "https://servizi.comune.modugno.ba.it/openweb/albo/albo_pretorio.php",
     "Cerveteri": "https://servizionline.comune.cerveteri.rm.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00035231&w3cbt=S",
-    "Cassino": ["https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-46873",
-                "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S"],
+    "Cassino": ["https://servizionline.hspromilaprod.hypersicapp.net/cmscassino/portale/albopretorio/albopretorioconsultazione.aspx?P=600",
+                "https://servizionline.hspromilaprod.hypersicapp.net/cmscassino/portale/albopretorio/albopretorioconsultazione.aspx?P=400"],
     "Rocca di Papa": "https://roccadipapa.halleyegov.it/redirect.html?F=MC09",
     "Terlizzi": "https://www.comune.terlizzi.ba.it/redirect.html?F=MC09",
     "Santeramo in Colle": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
@@ -51,12 +51,16 @@ ALBO_MANUALI = {
     "Capurso": "https://www.comune.capurso.bari.it/in-albo/",
     "San Severo": "https://comunesansevero.traspare.com/albo",
     # Comuni sopra 15.000 abitanti, giro del 29/12
-    "Foggia": ["https://comunefoggia.traspare.com/albo", "https://www.comune.foggia.it/it/menu/news"],
-    "Barletta": ["https://servizionline.hspromilaprod.hypersicapp.net/cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"],
+    "Foggia": ["https://portalehypersic.comune.foggia.it/cmsfoggia/portale/albopretorio/albopretorioconsultazione.aspx?P=600",
+               "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/albopretorio/albopretorioconsultazione.aspx?P=400"],
+    "Barletta": "https://servizionline.hypersic.net/cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+    "Ladispoli": "https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "Roseto Degli Abruzzi": "https://servizi.comune.roseto.te.it/redirect.html?F=MC09",
+    "San Giorgio a Cremano": "https://www.comune.sangiorgioacremano.na.it/sito/",
     "Cassano all'Ionio": "https://cassanoalloionio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
     "Capaccio Paestum": "https://portale-capaccio.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
-    "Gallipoli": "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/albo-pretorio",
-    "San Nicola La Strada": "https://www.comune.sannicolalastrada.ce.it/it/sezione/page/albo-pretorio",
+    "Gallipoli": "https://trasparenza.parsec326.it/it/widget/web/gallipoli/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+    "San Nicola La Strada": "https://sannicolalastrada.soluzionipa.it/openweb/albo/albo_pretorio.php",
     "Mesagne": "https://www.comune.mesagne.br.it/albo-pretorio/",
     "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
     "Reggio Calabria": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
@@ -658,8 +662,9 @@ def _wp_parsec(S, finale):
     o = urlparse(finale)
     ajax = f"{o.scheme}://{o.netloc}/wp-admin/admin-ajax.php"
     righe, stato = [], None
-    for pag in range(1, 5):
-        r = S.get(ajax, params={"action": "load_pag_albopretorio_parsec", "page": pag, "tipologia": ""},
+    visti = set()
+    for pag in range(0, 4):
+        r = S.get(ajax, params={"action": "load_pag_albopretorio_parsec", "page": pag, "tipologia": "-1"},
                   headers={"X-Requested-With": "XMLHttpRequest", "Referer": finale}, timeout=(8, 40))
         stato = r.status_code
         try:
@@ -679,8 +684,9 @@ def _wp_parsec(S, finale):
                 for w in v:
                     raccogli(w)
         raccogli(j)
-        nuove = _righe("".join(pezzi), finale) if pezzi else []
-        if pag == 1 and not nuove:
+        nuove = [x for x in (_righe("".join(pezzi), finale) if pezzi else []) if x["testo"] not in visti]
+        visti.update(x["testo"] for x in nuove)
+        if pag == 0 and not nuove:
             _CAMPIONI_API[finale] = json.dumps(j, ensure_ascii=False)[:1500]
         if not nuove:
             break
@@ -760,8 +766,10 @@ def _publisys_esterni(S, url):
             intorno = testo[max(0, m.start() - 300):m.end() + 100]
             if urlparse(u).netloc == p.netloc or not ESTERNO_ALBO.search(u):
                 continue
-            if re.search(r"albo", intorno, re.I) and not re.search(r"trasparen|fornitor|whistle", u, re.I):
-                trovati.append(u)
+            if re.search(r"fornitor|whistle", u, re.I) or (re.search(r"trasparen", u, re.I) and "albo" not in u.lower()):
+                continue
+            if re.search(r"albo", intorno, re.I):
+                trovati.append(u.replace("/menu-albo-pretorio", "/albo-pretorio"))
     return list(dict.fromkeys(trovati))[:4]
 
 
@@ -935,7 +943,8 @@ def leggi_comune(c):
                 S.verify = False
             try:
                 st, pg, rr = _leggi_albo(S, u)
-                tutte += rr
+                gia = {x["testo"] for x in tutte}
+                tutte += [x for x in rr if x["testo"] not in gia]
                 ultima = (st, pg)
             except Exception as e:  # noqa: BLE001
                 esito["errore"] = e.__class__.__name__
