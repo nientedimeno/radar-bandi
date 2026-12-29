@@ -38,8 +38,8 @@ ALBO_MANUALI = {
     # punto 3: Comuni sopra 15.000 abitanti
     "Modugno": "https://servizi.comune.modugno.ba.it/openweb/albo/albo_pretorio.php",
     "Cerveteri": "https://servizionline.comune.cerveteri.rm.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00035231&w3cbt=S",
-    "Cassino": ["https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
-                "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-albo-pretorio"],
+    "Cassino": ["https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-46873",
+                "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S"],
     "Rocca di Papa": "https://roccadipapa.halleyegov.it/redirect.html?F=MC09",
     "Terlizzi": "https://www.comune.terlizzi.ba.it/redirect.html?F=MC09",
     "Santeramo in Colle": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
@@ -50,6 +50,14 @@ ALBO_MANUALI = {
     "Ostuni": "https://dgegovpa.it/ostuni/Albo/Albo",
     "Capurso": "https://www.comune.capurso.bari.it/in-albo/",
     "San Severo": "https://comunesansevero.traspare.com/albo",
+    # Comuni sopra 15.000 abitanti, giro del 29/12
+    "Foggia": ["https://comunefoggia.traspare.com/albo", "https://www.comune.foggia.it/it/menu/news"],
+    "Barletta": ["https://servizionline.hspromilaprod.hypersicapp.net/cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx?P=400"],
+    "Cassano all'Ionio": "https://cassanoalloionio.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+    "Capaccio Paestum": "https://portale-capaccio.cloud.cstsistemisud.it/web/trasparenza/albo-pretorio",
+    "Gallipoli": "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/albo-pretorio",
+    "San Nicola La Strada": "https://www.comune.sannicolalastrada.ce.it/it/sezione/page/albo-pretorio",
+    "Mesagne": "https://www.comune.mesagne.br.it/albo-pretorio/",
     "L'Aquila": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00042700",
     "Reggio Calabria": "https://albo.reggiocal.it/albopretorioreggiocalabria/",
     "Bari": "https://albobari.egov.ba.it/AlboPretorio/",
@@ -70,6 +78,14 @@ COMUNI_EXTRA = [
     {"comune": "Reggio Calabria", "regione": "Calabria", "provincia": "RC", "stato": 200,
      "url_finale": "https://www.comune.reggio-calabria.it/", "albo": []},
     {"comune": "Lecce", "regione": "Puglia", "provincia": "LE", "stato": 200, "url_finale": "https://www.comune.lecce.it/", "albo": []},
+    {"comune": "Capaccio Paestum", "regione": "Campania", "provincia": "SA", "stato": 200,
+     "url_finale": "https://www.comune.capaccio.sa.it/", "albo": []},
+    {"comune": "Cassano all'Ionio", "regione": "Calabria", "provincia": "CS", "stato": 200,
+     "url_finale": "https://www.comune.cassanoalloionio.cs.it/", "albo": []},
+    {"comune": "Gallipoli", "regione": "Puglia", "provincia": "LE", "stato": 200,
+     "url_finale": "https://www.comune.gallipoli.le.it/", "albo": []},
+    {"comune": "San Giorgio a Cremano", "regione": "Campania", "provincia": "NA", "stato": 200,
+     "url_finale": "https://www.comune.sangiorgioacremano.na.it/", "albo": []},
 ]
 _CAMPIONI_API = {}
 DATA = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b")
@@ -637,6 +653,41 @@ def _akropolis(S, finale, html):
     return stato, finale, righe
 
 
+# --- WordPress con albo Parsec via admin-ajax (es. Mesagne): azione load_pag_albopretorio_parsec
+def _wp_parsec(S, finale):
+    o = urlparse(finale)
+    ajax = f"{o.scheme}://{o.netloc}/wp-admin/admin-ajax.php"
+    righe, stato = [], None
+    for pag in range(1, 5):
+        r = S.get(ajax, params={"action": "load_pag_albopretorio_parsec", "page": pag, "tipologia": ""},
+                  headers={"X-Requested-With": "XMLHttpRequest", "Referer": finale}, timeout=(8, 40))
+        stato = r.status_code
+        try:
+            j = r.json()
+        except ValueError:
+            _CAMPIONI_API[finale] = r.text[:1500]
+            break
+        pezzi = []
+
+        def raccogli(v):
+            if isinstance(v, str) and "<" in v:
+                pezzi.append(v)
+            elif isinstance(v, dict):
+                for w in v.values():
+                    raccogli(w)
+            elif isinstance(v, list):
+                for w in v:
+                    raccogli(w)
+        raccogli(j)
+        nuove = _righe("".join(pezzi), finale) if pezzi else []
+        if pag == 1 and not nuove:
+            _CAMPIONI_API[finale] = json.dumps(j, ensure_ascii=False)[:1500]
+        if not nuove:
+            break
+        righe += nuove
+    return stato, finale, righe
+
+
 # --- Plone / io-Comune (siti con ++api++): elenco via API REST
 def _plone(S, url):
     p = urlparse(url)
@@ -742,6 +793,10 @@ def _leggi_albo(S, url):
     if ".traspare.com/albo" in url:
         return _traspare(S, url)
     stato, finale, html = _get(S, url)
+    if "load_pag_albopretorio_parsec" in html:
+        ris = _wp_parsec(S, finale)
+        if ris and len(_con_date(ris[2])) >= 3:
+            return ris
     if "akropolis.cloud/albopretorio/api/pfo-pbl-attis-byCriteria" in html:
         ris = _akropolis(S, finale, html)
         if ris and len(_con_date(ris[2])) >= 3:
