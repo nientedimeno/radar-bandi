@@ -1,26 +1,5 @@
 [
  {
-  "comune": "Accettura",
-  "dominio": "publisys.it",
-  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
-  "testo": "Portale istituzionale",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "./assets/js/altcha.min.js",
-   "runtime.2181dbe5ceb426ad.js",
-   "polyfills.678ac6e4e4655271.js",
-   "scripts.513b8f6e74dc091e.js",
-   "vendor.41ed181bc66c65f0.js",
-   "main.d053a96d94454bfe.js",
-   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
-   "assets/custom-color-agent.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Accumoli",
   "dominio": "sito del comune",
   "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
@@ -41,6 +20,27 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Accettura",
+  "dominio": "publisys.it",
+  "pagina": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "albo": "https://siopi.publisys.it/sito-accettura/albo-pretorio",
+  "testo": "Portale istituzionale",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "./assets/js/altcha.min.js",
+   "runtime.2181dbe5ceb426ad.js",
+   "polyfills.678ac6e4e4655271.js",
+   "scripts.513b8f6e74dc091e.js",
+   "vendor.41ed181bc66c65f0.js",
+   "main.d053a96d94454bfe.js",
+   "https://cdn.jsdelivr.net/npm/sienna-accessibility@2.0.1/dist/sienna-accessibility.umd.js",
+   "assets/custom-color-agent.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Acerenza",
@@ -815,6 +815,19 @@
   "iframe": []
  },
  {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -827,19 +840,6 @@
   "iframe": [
    "javascript:''"
   ]
- },
- {
-  "comune": "Castel Castagna",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.castelcastagna.te.it/",
-  "albo": "https://www.comune.castelcastagna.te.it/",
-  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Castelbottaccio",
@@ -1717,15 +1717,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
