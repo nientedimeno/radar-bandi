@@ -27,6 +27,60 @@
     "categoriaPortale": []
   },
   {
+    "idBando": "028e5ebcb32fd8f0",
+    "titoloBando": "Concessione fornitura colazioni, merende e pranzi del lunedì Liceo Tecnologico Franchetti Salviani",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "111250",
+    "stazioneAppaltante": null,
+    "enteCommittente": "MINISTERO DELL'ISTRUZIONE",
+    "descrizioneEnte": "MINISTERO DELL'ISTRUZIONE",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1800010800000,
+    "categoria": [
+      "Alimenti, ristorazione e buoni pasto"
+    ],
+    "numeroRdo": "7062173",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Alimenti, ristorazione e buoni pasto",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
+    "idBando": "3639bdceba5bca8a",
+    "titoloBando": "FORNITURA DI BEVANDE ALLA SPINA PER IL BAR E PIZZERIA DELL’OPS DEL  5 REGGIMENTO CARABINIERI PRESSO LA CASERMA “MAZZONI”  VIA DELLE ARMI N. 2, BOLOGNA  PERIODO DAL 01/01/2027 AL 31/12/2027.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "12000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "MINISTERO DELLA DIFESA",
+    "descrizioneEnte": "MINISTERO DELLA DIFESA",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1799406000000,
+    "categoria": [
+      "Alimenti, ristorazione e buoni pasto"
+    ],
+    "numeroRdo": "7067255",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Alimenti, ristorazione e buoni pasto",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "f56090841be7f53c",
     "titoloBando": "Fornitura attrezzature informatiche Ufficio Tecnico - 3 lotti",
     "descrizioneBando": "",
@@ -68,52 +122,6 @@
         "id": null,
         "descrizione": "Servizi per il Funzionamento delle P.A.",
         "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/serviziPA_Sfondato.svg"
-      }
-    ],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "3911a3fe39f5190e",
-    "titoloBando": "AVVISO ESPLORATIVO DI INDAGINE DI MERCATO FORNITURA DI MATERIALE DI CONSUMO “KIT ATTACCO/STACCO FISTOLA ARTEROVENOSA” DA DESTINARE ALLA S.C. NEFROLOGIA E DIALISI DELL’AZIENDA USL DELLA VALLE D’AOSTA.",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "1",
-    "stazioneAppaltante": null,
-    "enteCommittente": "AUSL VALLE D'AOSTA",
-    "descrizioneEnte": "AUSL VALLE D'AOSTA",
-    "dataPubblicazione": 1798412400000,
-    "dataScadenzaBando": 1800874800000,
-    "categoria": [],
-    "numeroRdo": "7064979",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "ccad8e2e8b871115",
-    "titoloBando": "Concessione del servizio di somministrazione di bevande calde, fredde e snack mediante distributori automatici",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "5000",
-    "stazioneAppaltante": null,
-    "enteCommittente": "ISPETTORATO NAZIONALE DEL LAVORO",
-    "descrizioneEnte": "ISPETTORATO NAZIONALE DEL LAVORO",
-    "dataPubblicazione": 1798412400000,
-    "dataScadenzaBando": 1801846800000,
-    "categoria": [
-      "Alimenti, ristorazione e buoni pasto"
-    ],
-    "numeroRdo": "6643541",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Alimenti, ristorazione e buoni pasto",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
       }
     ],
     "categoriaPortale": []
