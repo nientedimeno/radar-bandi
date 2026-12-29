@@ -43,28 +43,6 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -113,6 +91,28 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Acquaro",
@@ -608,20 +608,12 @@
  },
  {
   "comune": "Barletta",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.barletta.bt.it/sito/albo-pretorio",
-  "albo": "https://www.comune.barletta.bt.it/sito/",
-  "testo": "Portale istituzionale -->",
+  "dominio": "indirizzo manuale (piu pagine)",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "testo": "The resource cannot be found. Server Error in '/' Application. The resource cannot be found. Description: HTTP 404. The resource you are looking for (or one of its dependencies) could have been removed, had its name changed, or is temporarily unavailable. Please review the following URL and make sure that it is spelled correctly. Requested URL: /cmsbarletta/portale/albopretorio/albopretorioconsultazione.aspx",
   "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
+  "script": [],
   "iframe": []
  },
  {
@@ -670,16 +662,6 @@
   "iframe": []
  },
  {
-  "comune": "Belmonte Calabro",
-  "dominio": "asmenet.it",
-  "pagina": "http://albobelmontecalabro.asmenet.it/",
-  "albo": "http://albobelmontecalabro.asmenet.it/",
-  "testo": "403 Forbidden Forbidden You don't have permission to access / on this server.",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Bellante",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.bellante.te.it/",
@@ -690,6 +672,16 @@
    "/env.js",
    "/static/js/main.d4248813.js"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Belmonte Calabro",
+  "dominio": "asmenet.it",
+  "pagina": "http://albobelmontecalabro.asmenet.it/",
+  "albo": "http://albobelmontecalabro.asmenet.it/",
+  "testo": "403 Forbidden Forbidden You don't have permission to access / on this server.",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -860,258 +852,23 @@
   ]
  },
  {
-  "comune": "Cassino",
-  "dominio": "indirizzo manuale (piu pagine)",
-  "pagina": "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-albo-pretorio",
-  "albo": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
-  "testo": "Documenti albo pretorio - Comune di Cassino Questo sito utilizza soltanto cookie tecnici per offrirti una migliore esperienza di navigazione. chiudi Leggi la Cookies policy Vai ai contenuti Vai alla navigazione principale Vai al footer Regione Lazio (Apre il link in una nuova scheda) - Provincia di Frosinone (Apre il link in una nuova scheda) Visit Cassino Lingua attiva: ITA ENG FRA DEU Accedi all'area personale Comune di Cassino Seguici su Facebook (Apre il link in una nuova scheda) Instagram (Apre il link in una nuova scheda) RSS Feeds cerca Comune di Cassino Amministrazione Novità Servizi Vivere il Comune Argomenti: Patrimonio culturale Accesso all'informazione Trasparenza amministrativa Tutti gli argomenti... Seguici su Facebook (Apre il link in una nuova scheda) Instagram (Apre il link in una nuova scheda) RSS Feeds Visit Cassino Home / Amministrazione / Documenti e dati / Documenti albo pretorio Documenti albo pretorio Atti amministrativi per i quali è previsto l'obbligo di pubblicità legale ai sensi della legge 69/2009 Esplora Documenti albo pretorio Albo pretorio Bandi e avvisi di gara Procedure senza bando Bandi di concorso Altri atti Valuta la pagina Quanto sono chiare le informazioni su questa pagina? Salta la valutazione della pagina Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri Indirizzo Indietro Avanti Vai al sito Next Generation EU Comune di Cassino Amministrazione Organi di governo Aree amministrative Uffici Politici Personale amministrativo Documenti e dati Elezioni Categorie di servizio Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Novità Avvisi Bollettino di allerta meteoidrologica Vivere i",
-  "link": [
-   [
-    "https://www.comune.cassino.fr.it/it-it/privacy",
-    "Leggi la Cookies policy"
-   ],
-   [
-    "http://www.regione.lazio.it",
-    "Regione Lazio (Apre il link in una nuova scheda)"
-   ],
-   [
-    "https://www.provincia.fr.it/",
-    "Provincia di Frosinone (Apre il link in una nuova scheda)"
-   ],
-   [
-    "https://visitcassino.com",
-    "Visit Cassino"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/en-us/amministrazione/documenti-albo-pretorio",
-    "ENG"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/fr-fr/amministrazione/documenti-albo-pretorio",
-    "FRA"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/de-de/amministrazione/documenti-albo-pretorio",
-    "DEU"
-   ],
-   [
-    "https://servizi.comune.cassino.fr.it/urbi/progs/urp/crsurlog.sto?DB_NAME=n1201257&amp;w3cbt=S&amp;Login_Service=https%253A%252F%252Fservizi.comune.cassino.fr.it%252Furbi%252Fprogs%252Furp%252Fur1UR101.sto%253FDB_NAME%253Dn1201257%2526StwEvent%253D103%2526w3cbt%253DS%2526Stepper_StepAttivo%253D2&amp;catnome=Portale%2520Istituzionale&amp;caturl=https://www.comune.cassino.fr.it/it-it/home&amp;servnome=Area%2520personale&amp;servurl=",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Comune di Cassino"
-   ],
-   [
-    "https://www.facebook.com/CassinoComunica/",
-    "Facebook (Apre il link in una nuova scheda)"
-   ],
-   [
-    "http://www.instagram.com/cassinocomunica/",
-    "Instagram (Apre il link in una nuova scheda)"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/feed-rss",
-    "RSS Feeds"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/ricerca",
-    ""
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Comune di Cassino"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/novita",
-    "Novità"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune",
-    "Vivere il Comune"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/argomenti/patrimonio-culturale",
-    "Patrimonio culturale"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/argomenti/accesso-all-informazione",
-    "Accesso all'informazione"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/argomenti/trasparenza-amministrativa",
-    "Trasparenza amministrativa"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/argomenti",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.facebook.com/CassinoComunica/",
-    "Facebook (Apre il link in una nuova scheda)"
-   ],
-   [
-    "http://www.instagram.com/cassinocomunica/",
-    "Instagram (Apre il link in una nuova scheda)"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/feed-rss",
-    "RSS Feeds"
-   ],
-   [
-    "https://visitcassino.com",
-    "Visit Cassino"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Home"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-46873",
-    "Albo pretorio"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/bandi-di-gara",
-    "Bandi e avvisi di gara"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/procedure-senza-bando",
-    "Procedure senza bando"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/bandi-di-concorso",
-    "Bandi di concorso"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/altri-atti",
-    "Altri atti"
-   ],
-   [
-    "https://next-generation-eu.europa.eu/index_it",
-    "Vai al sito Next Generation EU"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/home",
-    "Comune di Cassino"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/organi-di-governo",
-    "Organi di governo"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/aree",
-    "Aree amministrative"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/uffici",
-    "Uffici"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/politici",
-    "Politici"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/personale-amministrativo",
-    "Personale amministrativo"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati",
-    "Documenti e dati"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/amministrazione/elezioni-referendum",
-    "Elezioni"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/ambiente",
-    "Ambiente"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/anagrafe-e-stato-civile",
-    "Anagrafe e stato civile"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/appalti-pubblici",
-    "Appalti pubblici"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/autorizzazioni",
-    "Autorizzazioni"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/catasto-e-urbanistica",
-    "Catasto e urbanistica"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/cultura-e-tempo-libero",
-    "Cultura e tempo libero"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/educazione-e-formazione",
-    "Educazione e formazione"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/giustizia-e-sicurezza-pubblica",
-    "Giustizia e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/imprese-e-commercio",
-    "Imprese e commercio"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/mobilita-e-trasporti",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/salute-benessere-e-assistenza",
-    "Salute, benessere e assistenza"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/servizi/tributi-finanze-e-contravvenzioni",
-    "Tributi, finanze e contravvenzioni"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/novita/avvisi",
-    "Avvisi"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/novita/allerta-meteo",
-    "Bollettino di allerta meteoidrologica"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/oggi",
-    "Eventi"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/vivere-luoghi",
-    "Luoghi"
-   ],
-   [
-    "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/vivere-territorio",
-    "Territorio"
-   ]
-  ],
-  "script": [
-   "/it-it/bootstrap-italia/js/bootstrap-italia.bundle.min.js?639262986186413010",
-   "/it-it/bundles/js?v=wOYOu8CGHWUAFgBXfBBj0hDWhQqR-t_A3cbeneA-AWg1",
-   "/it-it/js/ep-cookiebar.min.js?639105036249158810"
-  ],
+  "comune": "Cagnano Varano",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "https://trasparenza.parsec326.it/it/widget/web/cagnano-varano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "504 Gateway Time-out 504 Gateway Time-out",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Arnesano",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "https://trasparenza.parsec326.it/it/widget/web/arnesano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "502 Bad Gateway 502 Bad Gateway",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1150,6 +907,141 @@
    "/urbi/bootstrap-italia/2.3.8/js/datepicker/datepicker.js?2.3.8",
    "/urbi/progs/urp/stjsfuncbt2.js?20261229"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Cavallino",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/it/widget/web/cavallino/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "https://trasparenza.parsec326.it/it/widget/web/cavallino/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "502 Bad Gateway 502 Bad Gateway",
+  "link": [],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Cassino",
+  "dominio": "indirizzo manuale (piu pagine)",
+  "pagina": "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201257&w3cbt=S",
+  "albo": "https://www.comune.cassino.fr.it/it-it/amministrazione/documenti-dati-ext/albo-pretorio-46873",
+  "testo": "Albo Pretorio CARICAMENTO IN CORSO Funzionamento garantito solamente con javascript abilitati © 2026 - PA Digitale SpA - Cookie Policy Cookie Policy Chiudi Nessun dato personale degli utenti viene di proposito acquisito dal sito. L'uso di c.d. cookies di sessione (che non vengono memorizzati in modo persistente sul computer dell'utente e svaniscono con la chiusura del browser) e strettamente limitato alla trasmissione di identificativi di sessione (costituiti da numeri casuali generati dal server) necessari per consentire l'esplorazione sicura ed efficiente del sito. I c.d. cookies di sessione utilizzati in questo sito evitano il ricorso ad altre tecniche informatiche potenzialmente pregiudizievoli per la riservatezza della navigazione degli utenti e non consentono l'acquisizione di dati personali identificativi dell'utente. Comune di Cassino Servizi on Line .: Sei in Home » Servizi On Line » Pagamenti On Line :. Pagamenti On Line Funzionamento garantito solamente con javascript abilitati Avvisi Attesi Funzionamento garantito solamente con javascript abilitati Avvisi Spontanei Funzionamento garantito solamente con javascript abilitati Avvisi Spontanei (senza accreditamento) Funzionamento garantito solamente con javascript abilitati Servizio di Pagamento PagoPA Funzionamento garantito solamente con javascript abilitati Servizio di Pagamento Spontaneo PagoPA Funzionamento garantito solamente con javascript abilitati SUE On Line Funzionamento garantito solamente con javascript abilitati Avvia procedimento SUE Funzionamento garantito solamente con javascript abilitati Consulta lo stato dei tuoi procedimenti SUE Funzionamento garantito solamente con javascript abilitati SERVIZI SCOLASTICI Funzionamento garantito solamente con javascript abilitati Consulta le tue posizioni Funzionamento garantito solamente con javascript abilitati Disdetta Pasti Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione alla Mensa Scolastica Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione al Trasporto Scolastico Funzionamento garantito solamente con javascript abilitati Richiedere iscrizione ai servizi di infanzia Funzionamento garantito solamente con javascript abilitati Iscrizione ai servizi a domanda Funzionamento garantito solamente con javascript abilitati Istanze On Line Funzionamento garantito solamente con javascript abilitati Avvio Procedimento Funzionamento garantito solamente con javascript abilitati Portale dei P",
+  "link": [
+   [
+    "javascript:onTabClick(",
+    "\"; tabtxt +=\" \"; } if(ns4) { var doc=this.doc.layers[\"tabDiv"
+   ],
+   [
+    "javascript:ShowInfoBox(",
+    "Cookie Policy"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Home"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home",
+    "Servizi On Line"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=1",
+    "Pagamenti On Line"
+   ],
+   [
+    "https://spid.gov.it",
+    ""
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=1",
+    "Pagamenti On Line"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Avvisi Attesi"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Avvisi Spontanei"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Avvisi Spontanei (senza accreditamento)"
+   ],
+   [
+    "https://servizi.comune.cassino.fr.it/urbi/progs/urp/ur1UR200.sto?DB_NAME=n1201257",
+    "Servizio di Pagamento PagoPA"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Servizio di Pagamento Spontaneo PagoPA"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=2",
+    "SUE On Line"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Avvia procedimento SUE"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Consulta lo stato dei tuoi procedimenti SUE"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=3",
+    "SERVIZI SCOLASTICI"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Consulta le tue posizioni"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Disdetta Pasti"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Richiedere iscrizione alla Mensa Scolastica"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Richiedere iscrizione al Trasporto Scolastico"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Richiedere iscrizione ai servizi di infanzia"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Iscrizione ai servizi a domanda"
+   ],
+   [
+    "https://www.comune.cassino.fr.it/it-it/home&amp;areaAttiva=4",
+    "Istanze On Line"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Avvio Procedimento"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Portale dei Procedimenti"
+   ],
+   [
+    "javascript:UrlNuovaScheda(",
+    "Consultazione Procedimenti"
+   ]
+  ],
+  "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Casalvecchio di Puglia",
+  "dominio": "parsec326.it",
+  "pagina": "https://trasparenza.parsec326.it/it/widget/web/casalvecchiodipuglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "albo": "https://trasparenza.parsec326.it/it/widget/web/casalvecchiodipuglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
+  "testo": "502 Bad Gateway 502 Bad Gateway",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
@@ -1203,6 +1095,24 @@
   "iframe": []
  },
  {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castelmauro",
   "dominio": "hseweb.it",
   "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
@@ -1223,24 +1133,6 @@
   "iframe": [
    "about:blank"
   ]
- },
- {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Chieti",
@@ -1606,6 +1498,72 @@
   ]
  },
  {
+  "comune": "Marcetelli",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "link": [
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+    "Cittadini"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
+    "Tutti i servizi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "Servizi online"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
+   ]
+  ],
+  "script": [
+   "/cmsmarcetelli/script/common.js",
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1706,72 +1664,6 @@
   "iframe": []
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Melicucca'",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
@@ -1798,6 +1690,268 @@
   "testo": "ERRORE: 02 - Configurazione non valida",
   "link": [],
   "script": [],
+  "iframe": []
+ },
+ {
+  "comune": "Mesagne",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://www.comune.mesagne.br.it/servizio/elenco-pec/",
+  "albo": "https://www.comune.mesagne.br.it/albo-pretorio/",
+  "testo": "Elenco PEC – Comune di Mesagne Vai ai contenuti Vai al footer Regione Puglia Lingua attiva: ITA ITA selezionata ENG --> Amministrazione trasparente --> Amministrazione trasparente Albo pretorio Accedi all'area personale Comune di Mesagne Seguici su: Youtube Facebook Instagram Cerca Nascondi la navigazione Comune di Mesagne Amministrazione Novità Servizi Vivere il Comune Elezioni Trasparenti PEC Fatturazione PA Tutti gli argomenti... Seguici su: Youtube Facebook Instagram Home / Servizi / Vita lavorativa / Elenco PEC Elenco PEC Servizio attivo Elenco PEC Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Indice della pagina A chi è rivolto Come fare Cosa si ottiene Tempi e scadenze Accedi al servizio Condizioni di servizio Contatti A chi è rivolto Per tutti i cittadini residenti nel Comune Come fare AREA SERVIZI AL TERRITORIO contratti@pec.comune.mesagne.br.it SERVIZI CULTURA cultura@pec.comune.mesagne.br.it BIBLIOTECA biblioteca@pec.comune.mesagne.br.it SPORTELO UNICO ATTIVITA' PRODUTTIVE suap@pec.comune.mesagne.br.it UFFICIO MESSI NOTIFICATORI ufficiomessi@pec.comune.mesagne.br.it SEGRETARIO GENERALE info@pec.comune.mesagne.br.it SERVIZI SOCIALI politichesociali@pec.comune.mesagne.br.it SERVIZIO RISORSE UMANE risorseumane@pec.comune.mesagne.br.it POLIZIA MUNICIPALE ED AMMINISTRATIVA vigili@pec.comune.mesagne.br.it UFFICIO LEGALE legale@pec.comune.mesagne.br.it SERVIZI FINANZIARI ragioneria@pec.comune.mesagne.br.it SEGRETERIA GENERALE segreteria@pec.comune.mesagne.br.it STAFF DEL SINDACO staff@pec.comune.mesagne.br.it SERVIZIO TRIBUTI tributi@pec.comune.mesagne.br.it SERVIZI TECNICI lavori@pec.comune.mesagne.br.it SERVIZIO URBANISTICA urbanistica@pec.comune.mesagne.br.it SERVIZIO EDILIZIA edilizia@pec.comune.mesagne.br.it SERVIZI INFORMATICI si@pec.comune.mesagne.br.it UFFICIO DEMOGRAFICO servizi.demografici@pec.comune.mesagne.br.it UFFICIO ELETTORALE elettorale@pec.comune.mesagne.br.it UFFICIO RELAZIONI CON IL PUBBLICO urp@pec.comune.mesagne.br.it SERVIZIO RANDAGISMO randagismo@pec.comune.mesagne.br.it PATRIMONIO - AGRICOLTURA patrimonio@pec.comune.mesagne.br.it MANUTENZIONI manutenzioni@pec.comune.mesagne.br.it Cosa serve Informazione non disponibile Cosa si ottiene Informazione non disponibile Tempi e scadenze Informazione non disponibile Accedi al servizio Oppure, puoi prenotare un appuntamento e presentarti presso gli uffici. Prenota appuntamento Condizioni di servizio Per conoscere i dettagli di scadenze, requisiti e altre ",
+  "link": [
+   [
+    "https://www.regione.puglia.it/",
+    "Regione Puglia"
+   ],
+   [
+    "https://trasparenza.parsec326.it/en/web/mesagne/amministrazione-trasparente",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://trasparenza.parsec326.it/en/web/mesagne/amministrazione-trasparente",
+    "Amministrazione trasparente"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/albo-pretorio/",
+    "Albo pretorio"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/accedi",
+    "Accedi all'area personale"
+   ],
+   [
+    "https://www.comune.mesagne.br.it",
+    "Comune di Mesagne"
+   ],
+   [
+    "https://www.youtube.com/@ComunediMesagne1/videos",
+    "Youtube"
+   ],
+   [
+    "https://www.facebook.com/comunemesagne",
+    "Facebook"
+   ],
+   [
+    "https://www.instagram.com/comunemesagne",
+    "Instagram"
+   ],
+   [
+    "https://www.comune.mesagne.br.it",
+    "Comune di Mesagne"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/amministrazione/",
+    "Amministrazione"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/novita/",
+    "Novità"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/servizi/",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/vivere-il-comune/",
+    "Vivere il Comune"
+   ],
+   [
+    "https://elezioni.comune.mesagne.br.it/elezioni_trasparenti/index.html",
+    "Elezioni Trasparenti"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/servizio/elenco-pec/",
+    "PEC"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/servizio/fatturazione-elettronica-pa/",
+    "Fatturazione PA"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomenti/",
+    "Tutti gli argomenti..."
+   ],
+   [
+    "https://www.youtube.com/@ComunediMesagne1/videos",
+    "Youtube"
+   ],
+   [
+    "https://www.facebook.com/comunemesagne",
+    "Facebook"
+   ],
+   [
+    "https://www.instagram.com/comunemesagne",
+    "Instagram"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/",
+    "Home"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/servizi",
+    "Servizi"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/servizi-categoria/vita-lavorativa/",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.facebook.com/sharer/sharer.php?u=https://www.comune.mesagne.br.it/servizio/elenco-pec/",
+    "Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolt"
+   ],
+   [
+    "mailto:contratti@pec.comune.mesagne.br.it",
+    "contratti@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:cultura@pec.comune.mesagne.br.it",
+    "cultura@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:biblioteca@pec.comune.mesagne.br.it",
+    "biblioteca@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:suap@pec.comune.mesagne.br.it",
+    "suap@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:ufficiomessi@pec.comune.mesagne.br.it",
+    "ufficiomessi@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:info@pec.comune.mesagne.br.it",
+    "info@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:politichesociali@pec.comune.mesagne.br.it",
+    "politichesociali@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:risorseumane@pec.comune.mesagne.br.it",
+    "risorseumane@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:vigili@pec.comune.mesagne.br.it",
+    "vigili@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:legale@pec.comune.mesagne.br.it",
+    "legale@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:ragioneria@pec.comune.mesagne.br.it",
+    "ragioneria@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:segreteria@pec.comune.mesagne.br.it",
+    "segreteria@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:staff@pec.comune.mesagne.br.it",
+    "staff@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:tributi@pec.comune.mesagne.br.it",
+    "tributi@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:lavori@pec.comune.mesagne.br.it",
+    "lavori@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:urbanistica@pec.comune.mesagne.br.it",
+    "urbanistica@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:edilizia@pec.comune.mesagne.br.it",
+    "edilizia@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:si@pec.comune.mesagne.br.it",
+    "si@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:servizi.demografici@pec.comune.mesagne.br.it",
+    "servizi.demografici@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:elettorale@pec.comune.mesagne.br.it",
+    "elettorale@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:urp@pec.comune.mesagne.br.it",
+    "urp@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:randagismo@pec.comune.mesagne.br.it",
+    "randagismo@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:patrimonio@pec.comune.mesagne.br.it",
+    "patrimonio@pec.comune.mesagne.br.it"
+   ],
+   [
+    "mailto:manutenzioni@pec.comune.mesagne.br.it",
+    "manutenzioni@pec.comune.mesagne.br.it"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/wp-content/uploads/2024/03/Termini-e-condizioni-di-servizio.pdf",
+    "Termini e condizioni di servizio (PDF 88.97 kB)"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/amministrazione/unita_organizzativa/ufficio-per-la-transizione-al-digitale/",
+    "Ufficio per la transizione al digitale"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/agricoltura-e-alimentazione/",
+    "Agricoltura e alimentazione"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/ambiente/",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/economia-e-finanze/",
+    "Economia e finanze"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/energia/",
+    "Energia"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/giustizia-sistema-giuridico-e-sicurezza-pubblica/",
+    "Giustizia, sistema giuridico e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/governo-e-settore-pubblico/",
+    "Governo e settore pubblico"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/istruzione-cultura-e-sport/",
+    "Istruzione, cultura e sport"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/mobilita-e-trasporti/",
+    "Mobilità e trasporti"
+   ],
+   [
+    "https://www.comune.mesagne.br.it/argomento/popolazione-e-societa/",
+    "Popolazione e società"
+   ]
+  ],
+  "script": [
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery-2.2.4.min.js?ver=7.1.5",
+   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/jquery.validate.min.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/additional-methods.min.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/localization/messages_it.min.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/funzionario.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/pubblicazione_matrimonio.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/script_area_personale.js?ver=7.1.5",
+   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/script_segnalazione.js?ver=7.1.5",
+   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2"
+  ],
   "iframe": []
  },
  {
@@ -1936,11 +2090,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -2020,56 +2174,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Lequile",
-  "dominio": "parsec326.it",
-  "pagina": "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "Pubblicazioni Online Legge 18 giugno 2009, n. 69 \"Disposizioni per lo sviluppo economico, la semplificazione, la competitività nonché in materia di processo civile\" pubblicata nella Gazzetta Ufficiale n. 140 del 19 giugno 2009 - Supplemento ordinario n. 95 ................................................................................................................. Capo I INNOVAZIONE Art. 1. (Banda larga) 1. Il Governo, nel rispetto delle attribuzioni costituzionali delle regioni e nel rispetto dell'articolo 4, comma 3, lettera h) , del codice delle comunicazioni elettroniche, di cui al decreto legislativo 1º agosto 2003, n. 259, individua un programma di interventi infrastrutturali nelle aree sottoutilizzate necessari per facilitare l'adeguamento delle reti di comunicazione elettronica pubbliche e private all'evoluzione tecnologica e alla fornitura dei servizi avanzati di informazione e di comunicazione del Paese. Nell'individuare le infrastrutture di cui al presente comma, il Governo procede secondo finalità di riequilibrio socio-economico tra le aree del territorio nazionale. Il Governo individua e sottopone al Comitato interministeriale per la programmazione economica (CIPE) per l'approvazione nel programma le risorse necessarie, che integrano i finanziamenti pubblici, comunitari e privati allo scopo disponibili. Al relativo finanziamento si provvede con una dotazione di 800 milioni di euro per il periodo 2007-2013 a valere sulle risorse del fondo per le aree sottoutilizzate, di cui all'articolo 61 della legge 27 dicembre 2002, n. 289, e successive modificazioni. In ogni caso è fatta salva la ripartizione dell'85 per cento delle risorse alle regioni del Mezzogiorno. 2. La progettazione e la realizzazione delle infrastrutture di cui al comma 1 nelle aree sottoutilizzate possono avvenire mediante modalità di finanza di progetto ai sensi del codice dei contratti pubblici relativi a lavori, servizi e forniture, di cui al decreto legislativo 12 aprile 2006, n. 163. Nell'ambito dei criteri di valutazione delle proposte o delle offerte deve essere indicata come prioritaria la condizione che i progetti, nelle soluzioni tecniche e di assetto imprenditoriale, contribuiscano allo sviluppo di un sistema di reti aperto alla concorrenza, nel rispetto dei princìpi e delle norme comunitarie. 3. A valere sul fondo di cui al comma 1 sono finanziati gli interventi che, nelle aree sottoutilizzate, incentivino la razionalizzazione dell'uso dello spettro radio al fine di",
-  "link": [
-   [
-    "http://albo.parsec326.it/AlboPretorio/Manuale/Manuale.pdf",
-    "manuale utente"
-   ],
-   [
-    "http://get.adobe.com/it/reader/",
-    ""
-   ],
-   [
-    "https://www.firma.infocert.it/installazione/installazione_DiKe.php",
-    ""
-   ],
-   [
-    "mailto:posta@parsec326.it",
-    "Parsec 3.26"
-   ],
-   [
-    "javascript:;",
-    ""
-   ]
-  ],
-  "script": [
-   "/html/js/barebone.jsp?browserId=other&amp;themeId=classic&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=it_IT&amp;b=6102&amp;t=1386675927267",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=jsf.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=javax.faces&_pubblicazionionline_WAR_pubblicazionionlineportlet_stage=Development&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=bridge.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.core&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-jquery.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-components.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=icefaces-compat.uncompressed.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=ice.compat&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/it/widget/web/lequile/albo-pretorio;jsessionid=FD2FC8C8636487A7795DC37E754A8F35?p_p_id=pubblicazionionline_WAR_pubblicazionionlineportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=1&_pubblicazionionline_WAR_pubblicazionionlineportlet_javax.faces.resource=util%2Face-datatable.js&_pubblicazionionline_WAR_pubblicazionionlineportlet_ln=icefaces.ace&v=3_3_0_130416",
-   "http://trasparenza.parsec326.it/html/themes/classic/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=6102&amp;t=1736771020330"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -2135,15 +2248,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
@@ -2426,6 +2539,268 @@
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.metadata.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/extras/jquery.tablesorter.pager.min.js",
    "https://servizionline.asmecal.it/umbriatico/wp-content/plugins/itaFrontOffice/public/vendor/tablesorter/2.21.5/js/widgets/widget-reflow.min.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Gallipoli",
+  "dominio": "indirizzo manuale",
+  "pagina": "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/albo-pretorio",
+  "albo": "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/albo-pretorio",
+  "testo": "document->getCharset(); ?>\"> --> Comune di Gallipoli - Albo pretorio --> Menu superiore Regione Puglia Menu a scomparsa Apri menu burger MENU Comune di Gallipoli Stemma dell'Ente Seguici su: Facebook Twitter YouTube Google Instagram --> Tutti i social Cerca nel sito mobile --> Amministrazione Accesso rapido Albo Pretorio Amministrazione Trasparente Ufficio Relazioni con il Pubblico Posta Elettronica Certificata Come fare per Guida ai servizi Sportello Unico Edilizia Segnalazione di condotte illecite Ente Statuto Sindaco Giunta Comunale Consiglio Comunale Segretario generale Organigramma Orari uffici Storico amministrazioni Commissioni, comitati e consulte Atti e pubblicazioni Autocertificazione Atti del Commissario Avvisi pubblici Bandi di concorso Bandi di gara e contratti Delibere di Consiglio Delibere di Giunta Determine Modulistica Ordinanze e decreti Regolamenti Procedimenti per ufficio Altri provvedimenti Tutti gli atti Vivere il Comune Territorio Stemma Cenni storici Personaggi illustri Da visitare Come raggiungerci Gallerie immagini Cultura e tradizioni Aree territoriali Turismo Feste, sagre e fiere I.A.T. e Pro Loco Itinerari Attività Bacheca Notizie Eventi Video Lavoro e formazione Progetti Informazioni Utilità Dati Istat Numeri utili Elenco siti tematici Servizi di Egovernment attivi Servizi di Egovernment di futura attivazione Accessibilità Mappa del sito Elenco banner Valuta il sito: rispondi al questionario div > .uk-panel'}\" data-uk-grid-margin> Cerca nel sito mobile Cerca nel sito Menu di navigazione Home Amministrazione Accesso rapido Albo Pretorio Albo pretorio Per Albo Pretorio si intende lo spazio in cui vengono affissi tutti quegli atti a pubblicazione obbligatoria che, per divenire efficaci e produrre effetti di legge, sono posti all'evidenza della collettività. Ogni tipologia di documento dovrà essere consultabile pubblicamente e liberamente, per un numero di giorni considerato congruo, cioè sufficiente perché i cittadini vengano a conoscenza dell'atto. La pubblicazione ha ordinariamente durata pari a 15 giorni, ove non diversamente indicato da leggi o regolamenti, oppure nel caso in cui il soggetto richiedente la pubblicazione indichi una specifica durata. Documenti e link Link : Consulta l'Albo Pretorio Menu Accesso rapido Albo Pretorio Amministrazione Trasparente Ufficio Relazioni con il Pubblico Posta Elettronica Certificata Come fare per Guida ai servizi Sportello Unico Edilizia Segnalazione di condotte illecite Ente Statuto Sin",
+  "link": [
+   [
+    "http://www.regione.puglia.it/",
+    "Regione Puglia"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it",
+    "Comune di Gallipoli Stemma dell'Ente"
+   ],
+   [
+    "https://www.facebook.com/ComunediGallipoli/",
+    "Facebook"
+   ],
+   [
+    "https://twitter.com/ComuneGallipoli",
+    "Twitter"
+   ],
+   [
+    "https://www.youtube.com/user/ComunediGallipoli",
+    "YouTube"
+   ],
+   [
+    "https://plus.google.com/117667513542221257705?hl=it",
+    "Google"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/albo-pretorio",
+    "Albo Pretorio"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa",
+    "Amministrazione Trasparente"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/ufficio-relazioni-con-il-pubblico",
+    "Ufficio Relazioni con il Pubblico"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/posta-elettronica-certificata",
+    "Posta Elettronica Certificata"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/come-fare-per",
+    "Come fare per"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/guida-ai-servizi",
+    "Guida ai servizi"
+   ],
+   [
+    "https://www.gallipoli.cportal.it/",
+    "Sportello Unico Edilizia"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/whistleblowing",
+    "Segnalazione di condotte illecite"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/statuto-comunale",
+    "Statuto"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/sindaco",
+    "Sindaco"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/giunta-comunale",
+    "Giunta Comunale"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/consiglio-comunale",
+    "Consiglio Comunale"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/segretario-generale",
+    "Segretario generale"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/organigramma",
+    "Organigramma"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/orari-company",
+    "Orari uffici"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/storico-amministrazioni",
+    "Storico amministrazioni"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/ente/commissioni-comunali",
+    "Commissioni, comitati e consulte"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/certificati",
+    "Autocertificazione"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/atti-del-commissario",
+    "Atti del Commissario"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/avvisi-pubblici",
+    "Avvisi pubblici"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/concorsi",
+    "Bandi di concorso"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/bandi-di-gara-e-contratti",
+    "Bandi di gara e contratti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/delibere-di-consiglio",
+    "Delibere di Consiglio"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/delibere-di-giunta",
+    "Delibere di Giunta"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/determine",
+    "Determine"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/modulistica",
+    "Modulistica"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/ordinanze",
+    "Ordinanze e decreti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/statuto-e-regolamenti",
+    "Regolamenti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/procedimenti-per-ufficio",
+    "Procedimenti per ufficio"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/altri-provvedimenti",
+    "Altri provvedimenti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/amministrazione/attivita/tutti-gli-atti",
+    "Tutti gli atti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/stemma",
+    "Stemma"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/cenni-storici",
+    "Cenni storici"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/personaggi-illustri",
+    "Personaggi illustri"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/da-visitare",
+    "Da visitare"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/come-raggiungerci",
+    "Come raggiungerci"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/gallerie-immagini",
+    "Gallerie immagini"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/cultura-e-tradizioni",
+    "Cultura e tradizioni"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/territorio/aree-territoriali",
+    "Aree territoriali"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/turismo/feste-patronali",
+    "Feste, sagre e fiere"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/turismo/i-a-t-e-pro-loco",
+    "I.A.T. e Pro Loco"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/turismo/itinerari",
+    "Itinerari"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/bacheca",
+    "Bacheca"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/notizie",
+    "Notizie"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/eventi-in-evidenza",
+    "Eventi"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/video",
+    "Video"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/lavoro-e-formazione",
+    "Lavoro e formazione"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/vivere-il-comune/attivita/progetti",
+    "Progetti"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/dati-istat",
+    "Dati Istat"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/numeri-utili",
+    "Numeri utili"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/elenco-siti-tematici",
+    "Elenco siti tematici"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/servizi-di-egovernment-attivi",
+    "Servizi di Egovernment attivi"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/servizi-di-egovernment-di-futura-attivazione",
+    "Servizi di Egovernment di futura attivazione"
+   ],
+   [
+    "https://www.comune.gallipoli.le.it/sezione-informazioni/utilita/accessibilita",
+    "Accessibilità"
+   ]
+  ],
+  "script": [
+   "/media/jui/js/jquery.min.js?61222dc328c7f3ccd9eb4e75542d3791",
+   "/media/jui/js/jquery-noconflict.js?61222dc328c7f3ccd9eb4e75542d3791",
+   "/media/jui/js/jquery-migrate.min.js?61222dc328c7f3ccd9eb4e75542d3791",
+   "/media/zoo/assets/js/responsive.js?ver=20210216",
+   "/components/com_zoo/assets/js/default.js?ver=20210216",
+   "/templates/yoo_master2/warp/vendor/uikit/js/uikit.js?ver=20210216",
+   "/plugins/system/zlframework/zlframework/vendor/zlux/js/zlux.min.js?ver=20210216",
+   "/media/jui/js/bootstrap.min.js?61222dc328c7f3ccd9eb4e75542d3791",
+   "/plugins/system/gdpr/assets/js/jquery.fancybox.min.js",
+   "/plugins/system/gdpr/assets/js/cookieconsent.min.js"
   ],
   "iframe": []
  }
