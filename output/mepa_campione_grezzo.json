@@ -1,5 +1,32 @@
 [
   {
+    "idBando": "adae21cb3186ac49",
+    "titoloBando": "AFFIDAMENTO DEL SERVIZIO DI SISTEMAZIONE E CURA DELLE AREE VERDI DELL’A.S.L. AL.  MESI 12.",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "192000",
+    "stazioneAppaltante": null,
+    "enteCommittente": "ASL AL",
+    "descrizioneEnte": "ASL AL",
+    "dataPubblicazione": 1798498800000,
+    "dataScadenzaBando": 1801130400000,
+    "categoria": [
+      "Strade, verde pubblico e gestione del territorio"
+    ],
+    "numeroRdo": "7068792",
+    "riassuntoBando": "Servizi",
+    "statoBando": null,
+    "categorieMerceologiche": [
+      {
+        "id": null,
+        "descrizione": "Strade, verde pubblico e gestione del territorio",
+        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/stradeEtc_Sfondato.svg"
+      }
+    ],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "cef30131b1a69f62",
     "titoloBando": "AFFIDAMENTO DEL SERVIZIO DI TESORERIA COMUNALE PER ANNI TRE.",
     "descrizioneBando": "",
@@ -97,33 +124,6 @@
     "riassuntoBando": "Beni",
     "statoBando": null,
     "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "028e5ebcb32fd8f0",
-    "titoloBando": "Concessione fornitura colazioni, merende e pranzi del lunedì Liceo Tecnologico Franchetti Salviani",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "111250",
-    "stazioneAppaltante": null,
-    "enteCommittente": "MINISTERO DELL'ISTRUZIONE",
-    "descrizioneEnte": "MINISTERO DELL'ISTRUZIONE",
-    "dataPubblicazione": 1798498800000,
-    "dataScadenzaBando": 1800010800000,
-    "categoria": [
-      "Alimenti, ristorazione e buoni pasto"
-    ],
-    "numeroRdo": "7062173",
-    "riassuntoBando": "Servizi",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Alimenti, ristorazione e buoni pasto",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/ristorazioneAlimenti_Sfondato.svg"
-      }
-    ],
     "categoriaPortale": []
   }
 ]

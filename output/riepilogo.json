@@ -1,15 +1,15 @@
 {
-  "eseguito": "2026-12-29T14:34:12.113006+00:00",
+  "eseguito": "2026-12-29T15:16:32.277772+00:00",
   "periodo": [
     "2026-11-29",
     "2026-12-29"
   ],
   "atti_anac_italia": 5808,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 300,
-  "mepa_rdo_regioni_o_nd": 243,
-  "nelle_7_regioni": 4261,
-  "candidati_prefiltro": 3809,
+  "mepa_rdo_aperte_italia": 302,
+  "mepa_rdo_regioni_o_nd": 244,
+  "nelle_7_regioni": 4268,
+  "candidati_prefiltro": 3815,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
   "albi": {
@@ -59,13 +59,13 @@
         "comuni": 12,
         "letti": 2
       },
-      "hypersicapp.net": {
-        "comuni": 10,
-        "letti": 10
-      },
       "asmenet.it": {
         "comuni": 10,
         "letti": 6
+      },
+      "hypersicapp.net": {
+        "comuni": 10,
+        "letti": 10
       },
       "halleyegov.it": {
         "comuni": 6,
@@ -103,11 +103,11 @@
         "comuni": 1,
         "letti": 1
       },
-      "netminds.it": {
+      "datamanagementitalia.it": {
         "comuni": 1,
         "letti": 1
       },
-      "datamanagementitalia.it": {
+      "netminds.it": {
         "comuni": 1,
         "letti": 1
       },
@@ -128,15 +128,15 @@
         "letti": 0
       }
     },
-    "secondi": 204
+    "secondi": 187
   },
   "opportunita_aperte": 25,
   "opportunita_per_fonte": {
     "ANAC pubblicita legale": 3,
     "Albo pretorio": 22
   },
-  "mercato_affidamenti_pertinenti": 1997,
-  "scartati_dall_ai": 1787,
+  "mercato_affidamenti_pertinenti": 2000,
+  "scartati_dall_ai": 1790,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -150,7 +150,7 @@
     "Abruzzo": 60,
     "Basilicata": 45,
     "Calabria": 122,
-    "Campania": 1189,
+    "Campania": 1192,
     "Lazio": 328,
     "Molise": 61,
     "Puglia": 192
@@ -216,5 +216,5 @@
     "cpv:92340000": 0,
     "cpv:92370000": 0
   },
-  "secondi": 699
+  "secondi": 673
 }

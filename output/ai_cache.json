@@ -36485,5 +36485,47 @@
 "punteggio": 75,
 "opportunita": false,
 "motivo": "Approvazione del cartellone di eventi natalizi; atto di programmazione senza invito a operatori."
+},
+"albo-68bf1209edeb6f54": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Servizio di security per eventi natalizi, non tra le attivita del profilo; affidamento gia concluso."
+},
+"albo-dc90f264746671c5": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Liquidazione di contributo per rassegna letteraria, attivita non prevista dal profilo; esito concluso."
+},
+"albo-d45019d065efbce9": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 60,
+"opportunita": false,
+"motivo": "Contributo per festival musicale estivo; attivita del profilo, ma esito gia concluso."
+},
+"albo-9ac559c9ca21de93": {
+"pertinente": true,
+"categoria": "spettacolo",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Contributo per prestazioni musicali di due date; informazione di mercato su spettacoli, gia concluso."
+},
+"albo-b52c16f57dc83f48": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 65,
+"opportunita": false,
+"motivo": "Adesione a rassegna teatrale stagionale; attivita di spettacolo del profilo, delibera gia adottata."
+},
+"albo-fef234fa146133b2": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Sola installazione di luminarie natalizie senza eventi o spettacoli nello stesso affidamento."
 }
 }

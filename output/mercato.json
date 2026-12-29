@@ -15,7 +15,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910275?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910275?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -4461,7 +4461,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916814?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916814?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -4581,6 +4581,110 @@
    "punteggio": 40,
    "opportunita": false,
    "motivo": "Impegno a società in house per guardiania e supporto organizzativo a eventi culturali; affidamento già assegnato."
+  }
+ },
+ {
+  "id": "albo-d45019d065efbce9",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Determinazione Dirigenziale | 201617 | CONCESSIONE CONTRIBUTO ECONOMICO ALL'ASSOCIAZIONE \"LAVORATE UNITA\" PER LA REALIZZAZIONE DELL'EVENTO DENOMINATO \"LAVORATE FOOD E MUSIC FESTIVAL\" NELL'AMBITO DEGLI EVENTI ESTIVI - ANNO 2026. IMPEGNO E LIQUIDAZIONE DI SPESA.",
+  "descrizione": "",
+  "ente": "Comune di Sarno",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-13",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sarno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.sarno.sa.it/sito/albo-pretorio/dettaglio/11038670",
+  "link_anac": null,
+  "albo": "https://www.comune.sarno.sa.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-29",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Contributo per festival musicale estivo; attivita del profilo, ma esito gia concluso."
+  }
+ },
+ {
+  "id": "albo-9ac559c9ca21de93",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Determinazione Dirigenziale | 201617 | CONCESSIONE CONTRIBUTO ALL’APS “MUSICA E CULTURA – CITTÀ DI SARNO” PER LE PRESTAZIONI MUSICALI SVOLTE IN DATA 15 AGOSTO E 4 NOVEMBRE 2026. IMPEGNO E LIQUIDAZIONE DI SPESA.",
+  "descrizione": "",
+  "ente": "Comune di Sarno",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-13",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sarno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.sarno.sa.it/sito/albo-pretorio/dettaglio/11038683",
+  "link_anac": null,
+  "albo": "https://www.comune.sarno.sa.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-29",
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 45,
+   "opportunita": false,
+   "motivo": "Contributo per prestazioni musicali di due date; informazione di mercato su spettacoli, gia concluso."
+  }
+ },
+ {
+  "id": "albo-b52c16f57dc83f48",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 4614 Mittente COMUNE DI TORRE ANNUNZIATA Tipo DELIBERA COMMISSARIALE DI GIUNTA Oggetto RASSEGNA TEATRALE STAGIONE 2026/2027 ADESIONE PROPOSTA ASSOCIAZIONE C.T.R.C. TEATRO PUBBLICO CAMPANO Numero atto 112 Data atto 29/12/2026 Registro generale Non definito Data registro generale 29/12/2026 Data inizio 29/12/2026 Data fine 13/01/2027 Documento Allegati 4 Numero pubblicazione 4614 Mittente COMUNE DI TORRE ANNUNZIATA Tipo Delibera Commissariale Di Giunta Oggetto RASSEGNA TEATRALE STAGIONE 2026/2027 ADESIONE PROPOSTA ASSOCIAZIONE C.T.R.C. TEATRO PUBBLICO CAMPANO Numero atto 112",
+  "descrizione": "",
+  "ente": "Comune di Torre Annunziata",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-13",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Torre Annunziata"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_dettaglio.php?id_pubbl=67937",
+  "link_anac": null,
+  "albo": "https://servizi-online.comune.torreannunziata.na.it/c063083/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna",
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-29",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 65,
+   "opportunita": false,
+   "motivo": "Adesione a rassegna teatrale stagionale; attivita di spettacolo del profilo, delibera gia adottata."
   }
  },
  {
@@ -6103,7 +6207,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5911797?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5911797?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -6138,7 +6242,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910848?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910848?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -6490,7 +6594,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912782?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912782?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -9800,7 +9904,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;GPTjp490E7wBlq6I30MjOE27wRysAH7ptQLvklkam7zHz3Wgt--QYg5Fm&lowbar;krZDqPLOXt8FgKq5l7FSzu7s9OKkbrDvVwsqpXpCB58VmKD8LVUaF-OgKWMqc6BZXJyvinHlp5VcvQ6TdAlGRP5TIP&lowbar;wsTMGW&lowbar;NS7o1ExWdSR6PEswtbyDNE4pLe45Xw95FCFc6X1N-328dBzqj8SlNcebwY3xutArZd8-9Sv6aHDbZEY",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;kHtyhbVa5jpukdXKbOJJQ9do0Yxt5BJq9oyrK3piYIgcOPIUO8fqeGzqPqjeOrE7RiIC0OzWK0WRytcnPdTrwCwK3Rk11jrfxx9LLQLQwftn3IhuXISJkb18hKz&lowbar;4eDT20mPeBtlP8wMFR1t6NcbkFF4AJiGBNQywKEzI&fjlig;571ioDXDRNaBfwqpNSfpM1&lowbar;S5R8F5zgCUWfdmA8EcB4K&lowbar;V80UMRGWEYIDj087OFcLoyg",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -10254,7 +10358,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5907651?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5907651?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -10640,7 +10744,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;F1KbQyRqHENFeluZtrjXqFVv0yZCLvb4Ky-&lowbar;FZY3JGNG-dr21SPrefu2DikKRvxaK0gOnyLpJE9I&lowbar;2v&lowbar;HAK6lyeBkB5N0GE0y7te6bvjnivO8g8WC-g-8tYIeR4&lowbar;UEtlC1Cw5fgP&lowbar;4inZfiiTswzCEi5BZERkTdh07dzRfad5kI6AmUTrfx0TUbW0JLT537MqoMzVD-jcg90hrhNkAtb--2mE&lowbar;Ldtn4fQmhmMPdtkO0",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;HiqzCDDS-yNZo2Yp1WptBXNjiCq&lowbar;Skt&lowbar;9PqrpW1TyA9S7GwVeg60IR&lowbar;rMhmzEy2LeBqq1hkMdf8mcJFoj4b2J4lsg6Ru-OKTL8LB7y&lowbar;ybfLVjKeQpHcPif1HQTkcl&lowbar;w6zL7MvLl6j3xu8MP7hC4TIi5-DKPjdIsTE1v6K11sjAYmKhbTgU-5JKXMzKLdvS6V2mrQh6Hu6LS9R1-79LQujFxfqJswyb&lowbar;NUgLs9WnSO0w",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -14010,7 +14114,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5906045?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5906045?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -14045,7 +14149,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905543?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905543?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -15018,7 +15122,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904095?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904095?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -19697,7 +19801,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899660?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899660?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -19732,7 +19836,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899657?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899657?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -19769,7 +19873,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899654?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899654?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -20184,7 +20288,7 @@
    "Santo Stefano del Sole"
   ],
   "lotti": [],
-  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5896408?p_auth=zBicSHLb&p_p_state=pop_up",
+  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5896408?p_auth=gTZhmLlW&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/25072",
   "regione": "Campania",
@@ -24753,7 +24857,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893300?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893300?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -24789,7 +24893,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893295?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893295?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -24825,7 +24929,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893068?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893068?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -25624,7 +25728,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5892479?p_auth=6rXSss7w&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5892479?p_auth=zTaeToMy&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -30036,7 +30140,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Ki4N4djaKZwcOVD-PM6-JS2tyO-fqrpP2-eIYntAd4lOTbi53S2hC0vo2igTSKo89nk&lowbar;e8jJVWqZjVlVvjq15DL4eI36klL&lowbar;73Gixlni4pT0DY5YdPBBJZKDJkB82D0ZHR4lwLV8AQNyp9dEEwIPU1YJZ1t1wUsWnp79t6qLaEMkK7YjDS1&lowbar;M8FkIY&lowbar;b9r33Wj&lowbar;5ZFWioHWhmlRamYX77qi2RVplMAgBh&lowbar;oNb6YZ6Ng",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;N4vcEVkla0Hz7ixeEoNdl9uJhS47X7p8VgxioIy4ufmnnRmrKBgA23M-BP9muso9iUa&lowbar;kAOX-jakabxs&lowbar;SdVFAUvJga010ww5wFriHjleBr8x8hZbckx6xwSpipa2fDlJ8FIjHn-Ss544bpLHkfsX6x&lowbar;qSAqc5woGL7f0XURmgycxtNxSokPG4x3lEZXLHmsnFa41iuD901r-uASDjj1oRVtw5JlyfcNvhiE-QebSUo",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -31061,7 +31165,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -32423,7 +32527,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890209?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890209?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -32457,7 +32561,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5886993?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5886993?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -37388,7 +37492,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5885944?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5885944?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -41496,7 +41600,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5880374?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5880374?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -41532,7 +41636,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879836?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879836?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -41568,7 +41672,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878126?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878126?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -42925,7 +43029,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879548?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879548?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -47480,7 +47584,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;DvBFDuZ6plm9k2QsUpvelkQVPinZVs4UuVr6wQIBMnL2Q588XBUClYM-10nqDo5mdujsQzmBiEDTm&lowbar;JvMJa9drTICTQOQ5xdY85hkem3qFjyuXMfh9aY7bf22vHcPwJqsE3-JQTJD5XvWfug6t5JuQNbpCRHfcxXGbBNPGd-w0KxwjyNwvoByQ6mt4HkuGHu44FMSCFSQysrA&lowbar;5Ng-9S3fyxY26Bt-BNbN5iNbP&lowbar;x2w",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;jG4yaNnXh82pegdw6DtmH5Ttmnk6tXuk9R7SAe1fI9MsjGtbWXPTIeLcR3oVtApPQsq7eIKs89omJ&lowbar;fNihes26NiVMobjYu4PpcnpnHv3we&lowbar;yCsBEolKzeFnqAJ66xx6ljWSTfReQTlWgMkcViy2E1vnwl6LWWKAB4YbQvQrfvJOsImRt0KgCNQ3xSeVbbWjcdUSbmBG0VI-QBmYNAhN4-Vw0xh6NfzAYlIvtI80-vk",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -47516,7 +47620,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;HI5uscfWR9jRrqA1C-HtS0wIkpFu-G3PJJ8zid1CTcocGMk&lowbar;BImxIHV24DOXH&lowbar;pV6hIO5wFzMMdEHQpVlAeyYw9RuHNHAEKHwxMJXDJso5QHqMzhkMVpA3LosCygWreunJDNZZSJ4F-rH5h4DCG8VMBtIZGbvI35TsW9QRXRL1MFfquk6jcstTWd7fXNKikkHckEeP6DIjbs-RB3k9Vj3dS9ZYJOpzi2q9ZthleBhv8",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;LbR9kLFoXTm9wwSWQUyk1oZyhjgKNmolZ8STgbB-KAkbHDLngTz3aa08aG4MrVdmPRtcAHZ6LWAzmm5LEeOO4A3Klvza6QUaKWG7p6Y6T0qQWT7MCGO6TTrvRn4f5WCI8NRgIv6-7OshyLiDsqb0Hq-Nx&lowbar;gfGniWEbWxdGFQ-4btBi6xSTAnjBShF7pbtb0bQmSk9oUcfUI-cbB3FTlvGWYeof-dqb3J6Csv7RAa90Q",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -47552,7 +47656,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;P8KlQQWMfMUVcmN25-bgy3pft01V4F1voafKshv25k-t5rIrhA9zC2KlY-dEcTAMWe7qQXrbCr0npyEwohiNKrZNLS1sxtnVKXfdgFrTvQa42Ju2HtckQENAyLY4gR1ns5&lowbar;b&lowbar;nxO6k7n2nRQmDAphLzbXMorKGKNozrj-Vd1AiyeFitQjhUnbS8FnWmGIlR63yAdX-le7&lowbar;biQlVQq1io4sEcaMVQTVNhKaqf85nl6zM",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;qfwCJZs8pL90Wgnfp0t1-PoyJ2kYrxE1mpiQ6A893hBex3URpgovBA6LN&lowbar;jFKzwvEbMEMFUlfZtEU6Ew5s0pszxHgIQV9wd-31oVqZAAqX3jSLBa75v-zA4zcEGMnl9uwYOeTpEfVWRHLyld7QrCIJrytgQ&lowbar;dfYlnposjj10qgbevQ5REZO9UGT&lowbar;WYC0uVQ5KuHpkS5acMFMHMRx8kIEqEUG4MwkcX-lXwmJ1P-ZSJw",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -48600,7 +48704,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5874898?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5874898?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -54126,7 +54230,7 @@
    "Casaletto Spartano"
   ],
   "lotti": [],
-  "link_documenti": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870650?p_auth=PT7BpSLi&p_p_state=pop_up",
+  "link_documenti": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870650?p_auth=1oToGNW9&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://casalettospartano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/3046",
   "regione": "Campania",
@@ -54577,7 +54681,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870100?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870100?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -54613,7 +54717,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870097?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5870097?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -55103,7 +55207,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5869589?p_auth=6rXSss7w&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5869589?p_auth=zTaeToMy&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -55137,7 +55241,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5866223?p_auth=6rXSss7w&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5866223?p_auth=zTaeToMy&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -55524,7 +55628,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5866704?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5866704?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -60162,7 +60266,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;j8HWuH6ey8O&lowbar;LgPJ8Jew7Tzn6ISKex06AtyTk28DfbOebXwpIvpWXaktR1rtKyny-GS5VMJzx2JyoHVvPWlj4NhLH88V1RJ6NxPAexm49rSAibFqkG5pEPKNO&lowbar;JMeovY2qq8LG0qr2lgkY3FBsRUlV7lQ-i1Y1zroWhi&lowbar;vPJ440B2OADBlzFDpTSQD0vB-AblDsctUPKT15ecYRAv8Ty0Ft7E4oEhApcqyFkn9I5LLQ",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;SJ7ZEMZdkhYSjaLmN7HgCQduGsDpCqjmSrhG&lowbar;strCb3PduPs1Kk-QEHPKS2k6WNh&lowbar;HUVF098OyB-6E3G6xnaRGkS0gqdApfCs9jdOu9XEs6Bl0PK4pWjTFD9h88L-g4jyKrSkYq3vIFXpAxHzPn&lowbar;3H0m&lowbar;TZNQzbzigDdKtUYhATjRDBKdVNZE&lowbar;d3OgI&lowbar;y4cxt42fozHXu-N&lowbar;-rB4tgU14I0uvfc6QOLcy1S3QVohdSo",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -65875,7 +65979,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;7n5GIRPP4fIYksT&lowbar;uAQeqN93E&lowbar;3WwbwARPV553LsotEwC2Mfas7t3F0af7feKUzw5OQSbjB9BREfg96PcKKrd91AHABS0diQe1B&lowbar;FzsWGPCBKoe71gdeY-6Vr041IFEFPhPA4oB1HUBTv0&lowbar;eUxCbx3CYKrpE7fFXY&lowbar;S1kx0bUJOtO6KghvcSMQNnr7POC9oW-WnmohrZawf5ZcXpHKjPL5YXSsi9dfptbEh2krIfeyY",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Vwu97-PqhFRJIJDOaSfT47YCcj4SFIiFfXtABMHp00xpSS&lowbar;BLLyjdq9E3YA1famehO8jnO1LtL9CnJM1gWVD7jhE1U0babcjuIv22jCxZA6RxfkiYeBn6&lowbar;PZZhxa9SFVLyYD9NU-xbEq2egzsXLxgBCjgY3RdT9pXL8vaRP70Zi59eOQrL4ON&lowbar;j94pShBjdpngjTxZM7LoHBABtx7kONyp2sHrzGU6StYWTW6ChUJKU",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -66494,7 +66598,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890212?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890212?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -70357,7 +70461,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;52PdrzQhVk9a-&lowbar;zGvcF4Iqsh&lowbar;t7kNo725Rw716jYfEwjjCadEk&lowbar;fazUy8S4yb5HcAnbF&lowbar;5eNHcPxhPdRZdGUUPha-k3me9LbhJUn5ttltsI5vKiSN2RIr8bIihKi5umQ2DpQlInfocwHocBZo&lowbar;0cOtVK0P3mv4zIjwgtEXyC4m4cn0V67I&lowbar;KXQQDdZ0zgZNSb3SebPekmNGf&lowbar;eVZoKNluo5MmyplfWR6QByBAaTEY6w",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;MNkBqiYTPNkOZEvPLWJrr-RBbYCU5w9Ek8sYytxj03sCjJHp-fQ5OYqU35BR9EBAnPls1jsXRyYyVrogQ417UC7zh3tNmCT0RDtfSBGLqYDmqHas2EP2RX-R9HShuB97Q3UoVe49CNJpuK7t8wFDueupJVPTQw-xe6z83YAAqJcO-GPSjrj&lowbar;xaGXC8dOrHpuUJq9jnqndz248MqwgHXZ7VRpMD0caCeabigz0rc9q9A",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -89312,7 +89416,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904092?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904092?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -89347,7 +89451,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904089?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904089?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -89486,7 +89590,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904899?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904899?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -90245,7 +90349,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5869096?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5869096?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -91112,7 +91216,7 @@
    "Montesano sulla Marcellana"
   ],
   "lotti": [],
-  "link_documenti": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916176?p_auth=TOxtp3cT&p_p_state=pop_up",
+  "link_documenti": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916176?p_auth=SY30c6Ld&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/19556",
   "regione": "Campania",
@@ -91252,7 +91356,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904896?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904896?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",

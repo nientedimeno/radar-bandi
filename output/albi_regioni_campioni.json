@@ -43,28 +43,6 @@
   ]
  },
  {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -113,6 +91,28 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "Acquaro",
@@ -1395,72 +1395,6 @@
   "iframe": []
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Melicucca'",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/melicucca/sol/pubblicazioni_albo",
@@ -1709,15 +1643,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
   ],
   "iframe": []
  },
@@ -1783,15 +1717,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
@@ -1832,54 +1766,26 @@
   "iframe": []
  },
  {
-  "comune": "Praia a Mare",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "albo": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "testo": "COMUNE DI PRAIA A MARE Albo pretorio web 100% Complete albo pretorio COMUNE DI PRAIA A MARE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/3643 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2321 DEL 29/12/2026 ADESIONE ALLA CONVENZIONE CONSIP “TM2900” PER UN PERIODO DI 24 MESI E PROROGABILE FINO AD ULTERIORI 6 (SEI) MESI DA PARTE DI CONSIP, PER LA FORNITURA DEI SERVIZI DI TELEFONIA E DATI PER LE PUBBLICHE AMMINISTRAZIONI. CODICE CIG DERIVATO: BE696377DF 2321 200 0 29/12/2026 - 13/01/2027 2026/3642 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2319 DEL 29/12/2026 LAVORI DI RIQUALIFICAZIONE DELL’AREA SPORTIVA E SKATEPARK DI VIA V. PADULA – LUNGOMARE SIRIMARCO DEL COMUNE DI PRAIA A MARE - CIG: BE8572931D – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E. 2319 432 0 29/12/2026 - 13/01/2027 2026/3641 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2315 DEL 29/12/2026 ADEGUAMENTO FUNZIONALE DELLA VIABILITA’ PEDONALE DI VIA ROMA NEI TRATTI RICOMPRESI TRA VIA MAZZINI E P.ZZA STURZO E TRA VIA GARIBALDI E VIA MARZABOTTO DEL COMUNE DI PRAIA A MARE - CIG: BE80ED0F16 – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E. 2315 431 0 29/12/2026 - 13/01/2027 2026/3640 AREA ECONOMICA FINANZIARIA ED ECONOMATO - FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 2318 DEL 29/12/2026 VERSAMENTO IVA ISTITUZIONALE MESE DI DICEMBRE 2026 2318 290 0 29/12/2026 - 13/01/2027 2026/3639 Protezione Civile Regione Calabria AVVISO DI ALLERTA METEO AVVISO DI ALLERTA METEO - FASE PREVISIONALE 0 0 43283 29/12/2026 - 03/01/2027 2026/3638 AREA POLIZIA LOCALE - POLIZIA LOCALE DETERMINAZIONE DIRIGENZIALE NR. 2317 DEL 29/12/2026 DETERMINA AFFIDAMENTO DIRETTO SUL MEPA PER LA FORNITURA DELL’ABBONAMENTO AI SERVIZI TELEMATICI DI BASE E DELL’ABBONAMENTO AL SERVIZIO DI COLLEGAMENTO ALLA BANCA DATI ACI PRA PER L’ANNO 2027, IN FAVORE DI ANCI DIGITALE S.P.A. 2317 198 0 29/12/2026 - 13/01/2027 2026/3637 AREA AMMINISTRAZIONE GENERALE - MESSO COMUNALE DETERMINAZIONE DIRIGENZIALE NR. 2316 DEL 29/12/2026 EVENTI NATALE 2026 – AVVISO PUBBLICO REGIONALE “AGORA’ CALABRIA” 2026 – DITTA THINKING S.R.L. CON SEDE IN ROMA (RM). LIQUIDAZIONE. CIG. N. BE1D79926C 2316 347 0 29/12/2026 - 13/01/20",
+  "comune": "San Benedetto in Perillis",
+  "dominio": "halleyweb.com",
+  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
   "link": [
    [
-    "http://praiaamare.asmenet.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00392090783",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00392090783",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00392090783",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00392090783",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
+    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
   ],
-  "iframe": []
+  "iframe": [
+   "about:blank"
+  ]
  },
  {
   "comune": "San Donato Val di Comino",
@@ -1946,28 +1852,6 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
   ],
   "iframe": []
- },
- {
-  "comune": "San Benedetto in Perillis",
-  "dominio": "halleyweb.com",
-  "pagina": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "albo": "http://halleyweb.com/c066086/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fhalleyweb.com%2Fc066086%2Fhh%2Findex.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di San Benedetto in Perillis (AQ) Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://halleyweb.com/c066086/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Sezze",

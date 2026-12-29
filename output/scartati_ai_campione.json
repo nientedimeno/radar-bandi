@@ -1356,7 +1356,7 @@
    "Salerno"
   ],
   "lotti": [],
-  "link_documenti": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=13%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fservizi.comune.salerno.it%2Fweb%2Fservizi%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D144237%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D23%26p_r_p_564233524_menuItemId%3D23&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=29%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=144237&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&p_r_p_564233524_menuItemId=23",
+  "link_documenti": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=13%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fservizi.comune.salerno.it%2Fweb%2Fservizi%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D144237%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D23%26p_r_p_564233524_menuItemId%3D23&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=29%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=144237&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&p_r_p_564233524_menuItemId=23",
   "link_anac": null,
   "albo": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
   "regione": "Campania",
@@ -1514,6 +1514,75 @@
   }
  },
  {
+  "id": "albo-68bf1209edeb6f54",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0004709 Affidamento del servizio di security management per eventi natalizi; Beneficiario: Mauro Panico; Importo: Euro 2.000,00 onnicomprensivi; CIG: BE705FB33F. Determine nr.3062 del 29/12/2026 29/12/2026 13/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pomigliano D'Arco",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-13",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pomigliano D'Arco"
+  ],
+  "lotti": [],
+  "link_documenti": "https://pomigliano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=40305",
+  "link_anac": null,
+  "albo": "https://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-29",
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Servizio di security per eventi natalizi, non tra le attivita del profilo; affidamento gia concluso."
+  }
+ },
+ {
+  "id": "albo-dc90f264746671c5",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0004706 Liquidazione contributo economico per il progetto di rassegna letteraria \"Pomigliano Letteratura – Rassegna delle parole e delle idee” nella misura del 50% ai sensi dell'art. 13 del Regolamento per i contributi vigente; Importo: 3.550,00 euro onnicomprensivi; Beneficiario: Associazione Culturale “I Colori della Poesia” (anagrafica dettagliata agli atti del Settore 2). Determine nr.3060 del 29/12/2026 29/12/2026 13/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Pomigliano D'Arco",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-13",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pomigliano D'Arco"
+  ],
+  "lotti": [],
+  "link_documenti": "https://pomigliano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=40302",
+  "link_anac": null,
+  "albo": "https://pomigliano.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "rassegna"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-29",
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 25,
+   "opportunita": false,
+   "motivo": "Liquidazione di contributo per rassegna letteraria, attivita non prevista dal profilo; esito concluso."
+  }
+ },
+ {
   "id": "albo-1078e2055b420d68",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -1529,7 +1598,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;qkEI&lowbar;3lOxsHcA4510EoISrfJeyQTfulODDptVM41WR8TKOL-3N&lowbar;f8M9i5Z3ig3r&lowbar;LKUgd5uoA2eA2ERnBvmGnOgnan9RaoFooPOnjxE48HLJZuFQ9d4Lb7esrAbUIxT6Y-ZYeN-Bhbj0E48gA&lowbar;-YWiBh5JDsVP-1Lt2aeCcS4V2WnwpIxLNYeBYo44VE6OPwTSFLXmA8L5DS3NjE7xuVKTfhwERdhyY16wxxgHPMWnA",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;cUgPuJdV-EDZ-NoAgrykI738kHvgOApo8M9T4mFDcZeNL&lowbar;Pir-cfrn17H9BHEEj9-mGLWKrt&lowbar;GxFAnyLlC21nGsnblflu1eHFkFpCpMmp&lowbar;7QaCM9ts9U&lowbar;YVMNTa&lowbar;3UvJ&lowbar;MkvVwVFTEnSlwr53sgZZhZ&lowbar;15uDrT5enRsjMC9K5Av8fzOJonrW0Ilq59-QMSqJ3dADiHULWQTHTUWX1ShtfDZEUlCYlz2RiHFnf1-4B-E",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -2729,7 +2798,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912680?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912680?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -2763,7 +2832,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910707?p_auth=DulWYFrf&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910707?p_auth=akSgvADe&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -4457,7 +4526,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5903082?p_auth=6rXSss7w&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5903082?p_auth=zTaeToMy&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -4976,7 +5045,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;&lowbar;4oqCisezW7mXqG-p&lowbar;5IUr2CmQmX1N84FN1C6B9oOpyKF4QyuGZQu06w-YH-ZiwPGSr9LTzdv4wDd5BapsNH2tw4Feb&lowbar;Uky2qfLyl7An1xM0l4tb6bU2k9yHoYh&lowbar;JuYuwyPDgsqmVVDo5&lowbar;Kvt43GZpEmiGJXX6TV&lowbar;LQL9tYVOaEklXW4X98Y-VWdSPT2hedPT4GadjScv30LOTvEhsTQWQqRgPyw&lowbar;-dfdbw7d0YMMTE",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;8V88s9ZndtavbBygMtK0v77YBuKsJrO0ZxwNONUIHeKqELv9RSsJb7i5Rg8jdgqEwIB9Ueaaf3rSFX24lIZq&lowbar;rqtEAWQY1XrMGNbIT89mmc8WuOHVzMOsgLbLmQcMKbvyNzDPabl4Z3stMEYCMpsIKQY7IXJQtNiHwybLF1OCKXyhA6g3OeevwS-jYmlmYUwoKXF2ooMqQZI&lowbar;IfQ27IV8NSPp1E7F4pP9IiqasrALjY",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -5973,7 +6042,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905552?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905552?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -6007,7 +6076,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905549?p_auth=gk6uTIbo&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905549?p_auth=3trymV3l&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -6815,74 +6884,6 @@
    "punteggio": 0,
    "opportunita": false,
    "motivo": "Ordinanza di chiusura uffici: nessuna attività del profilo."
-  }
- },
- {
-  "id": "albo-b3768e073bd1f073",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Pubblicazione n. 608 Chiusura anticipata degli uffici comunali per festivita natalizie 24 dicembre e 31 dicembre 2026 Mittente: Comune di San Mauro Cilento Tipo: ATTO AMMINISTRATIVO Atto n. del 23-12-2026 Registro generale n. 0 del",
-  "descrizione": "",
-  "ente": "Comune di San Mauro Cilento",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Mauro Cilento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sanmaurocilento.halleyegov.it/redirect.html?F=MC09",
-  "link_anac": null,
-  "albo": "https://sanmaurocilento.halleyegov.it/redirect.html?F=MC09",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-29",
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Avviso di chiusura anticipata uffici: nessuna attività del profilo."
-  }
- },
- {
-  "id": "albo-1d4bd1e4d357727b",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "DECRETO SINDACALE N. 9 DEL 23/12/2026 - CHIUSURA ANTICIPATA DEGLI UFFICI COMUNALI ALLE ORE 12:30 NEI GIORNI DI GIOVEDÌ 24 DICEMBRE 2026 E GIOVEDÌ 31 DICEMBRE 2026 IN OCCASIONE DELLE FESTIVITÀ NATALIZIE. [ALTRO]",
-  "descrizione": "",
-  "ente": "Comune di Omignano",
-  "pubblicato": "2026-12-23",
-  "scadenza": "2027-01-07",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Omignano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200433&w3cbt=S",
-  "link_anac": null,
-  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n200433&w3cbt=S",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-29",
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 0,
-   "opportunita": false,
-   "motivo": "Chiusura anticipata degli uffici comunali."
   }
  }
 ]
