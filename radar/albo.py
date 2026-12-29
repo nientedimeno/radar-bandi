@@ -73,7 +73,7 @@ ALBO_MANUALI = {
     "Catanzaro": "https://albo.comunecatanzaro.it/albopa/alboonline/avvioalbo.jsf",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
-CERTIFICATO_NON_VALIDO = {"servizi-online.comune.torreannunziata.na.it", "www.comune.lecce.it",
+CERTIFICATO_NON_VALIDO = {"www.regione.abruzzo.it", "servizi-online.comune.torreannunziata.na.it", "www.comune.lecce.it",
                           "ww2.gazzettaamministrativa.it"}
 # server con TLS vecchio: servono cifrari meno recenti per aprire la connessione (solo lettura di pagine pubbliche)
 TLS_VECCHIO = {"ww2.gazzettaamministrativa.it"}
@@ -92,6 +92,37 @@ COMUNI_EXTRA = [
     {"comune": "San Giorgio a Cremano", "regione": "Campania", "provincia": "NA", "stato": 200,
      "url_finale": "https://www.comune.sangiorgioacremano.na.it/", "albo": []},
 ]
+# Portali regionali: gare telematiche, bandi e avvisi di Regioni e agenzie regionali (non comunali)
+ENTI_REGIONALI = [
+    ("Puglia", "EmPULIA - gare telematiche", "https://eproc.empulia.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Puglia", "Regione Puglia - Bandi e avvisi", "https://www.regione.puglia.it/bandi-e-avvisi"),
+    ("Puglia", "Pugliapromozione - Bandi e avvisi", "https://aret.regione.puglia.it/bandi-e-avvisi"),
+    ("Puglia", "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi", "https://www.pugliasounds.it/avvisi-pubblici/"),
+    ("Puglia", "Apulia Film Commission - Bandi", "https://www.apuliafilmcommission.it/bandi-e-fornitori/"),
+    ("Campania", "Regione Campania - Portale gare", "https://pgt.regione.campania.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Campania", "Regione Campania - Notizie e avvisi", "https://www.regione.campania.it/"),
+    ("Lazio", "Regione Lazio - S.TEL.LA. gare telematiche", "https://stella.regione.lazio.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Lazio", "Regione Lazio - Avvisi e bandi", "https://www.regione.lazio.it/avvisi-e-bandi"),
+    ("Lazio", "Regione Lazio - Avvisi di affidamento", "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento"),
+    ("Lazio", "LAZIOcrea - Avvisi e bandi", "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/"),
+    ("Lazio", "LAZIOcrea - Bandi di gara", "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html"),
+    ("Basilicata", "SUA Basilicata - Bandi di gara", "https://www.sua-rb.it/PortaleAppalti/it/ppgare_bandi_lista.wp"),
+    ("Basilicata", "SUA Basilicata - Avvisi", "https://www.sua-rb.it/PortaleAppalti/it/ppgare_avvisi_lista.wp"),
+    ("Basilicata", "Regione Basilicata - Portale bandi", "https://portalebandi.regione.basilicata.it/"),
+    ("Calabria", "Regione Calabria - Bandi e avvisi di gara", "https://www.regione.calabria.it/feed/?post_type=rc-procedure"),
+    ("Calabria", "Regione Calabria - Bandi altre amministrazioni", "https://www.regione.calabria.it/bandi-altre-amministrazioni/"),
+    ("Molise", "Regione Molise - Portale gare", "https://eproc.regione.molise.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Molise", "Regione Molise - Ultimi bandi", "https://eproc.regione.molise.it/portale/"),
+    ("Abruzzo", "Regione Abruzzo - Bandi di gara aperti", "https://www.regione.abruzzo.it/content/bandi-di-gara-aperti"),
+]
+
+
+def enti_regionali(regioni):
+    return [{"comune": nome, "ente": nome, "fonte": "Portale regionale", "regione": reg, "stato": 200,
+             "albo": [url], "url_finale": url, "albo_dominio": "portale regionale"}
+            for reg, nome, url in ENTI_REGIONALI if reg in regioni]
+
+
 _CAMPIONI_API = {}
 DATA = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b")
 BLOCCHI = re.compile(r"<(tr|li|article)\b[^>]*>(.*?)</\1>", re.I | re.S)
@@ -658,6 +689,55 @@ def _akropolis(S, finale, html):
     return stato, finale, righe
 
 
+# --- Feed RSS (portali gare regionali "rss_bandi.asp" e feed WordPress): una riga per <item>
+def _rss_righe(xml, base):
+    if "\u00e2\u0080" in xml:  # UTF-8 letto come Latin-1
+        try:
+            xml = xml.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
+    out = []
+    for it in re.findall(r"<item\b.*?</item>", xml, re.S | re.I):
+        def campo(nome):
+            m = re.search(rf"<{nome}\b[^>]*>(.*?)</{nome}>", it, re.S | re.I)
+            v = m.group(1) if m else ""
+            v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+            return _html.unescape(_html.unescape(v))
+        testo = _testo(campo("title") + " | " + campo("description"))
+        date = _date(testo)
+        pd = re.search(r"(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (20\d\d)", campo("pubDate"))
+        if pd:
+            mesi = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+            date = [f"{int(pd.group(1)):02d}/{mesi.index(pd.group(2)) + 1:02d}/{pd.group(3)}"] + date
+        link = campo("link").strip() or base
+        if testo:
+            out.append({"testo": testo[:1500], "date": date[:4], "link": [urljoin(base, link)]})
+    return out
+
+
+def _rss(S, url):
+    if "nPag=" in url:
+        pagine = [re.sub(r"nPag=\d+", f"nPag={n}", url) for n in range(1, 11)]
+    elif "/feed/" in url:
+        pagine = [url] + [url + ("&" if "?" in url else "?") + f"paged={n}" for n in range(2, 6)]
+    else:
+        pagine = [url]
+    righe, stato, finale = [], None, url
+    for n, u in enumerate(pagine):
+        try:
+            st, fin, xml = _get(S, u)
+        except Exception:  # noqa: BLE001
+            break
+        if n == 0:
+            stato, finale = st, fin
+        visti = {r["testo"] for r in righe}
+        nuove = [x for x in _rss_righe(xml, fin) if x["testo"] not in visti]
+        if not nuove:
+            break
+        righe += nuove
+    return stato, finale, righe
+
+
 # --- Gazzetta Amministrativa: schede <h4> titolo + div.alboItem con descrizione e date
 def _gazzetta(S, url):
     stato, finale, html = _get(S, url)
@@ -806,6 +886,8 @@ def _leggi_albo(S, url):
         return stato, pagina, righe
     if "redirect.html?F=" in url:
         return _halley_egov(S, url)
+    if "rss_bandi.asp" in url or "/feed/" in url:
+        return _rss(S, url)
     if "gazzettaamministrativa.it" in url:
         ris = _gazzetta(S, url)
         if ris[2]:
@@ -947,6 +1029,8 @@ def leggi_comune(c):
     esito = {"comune": c["comune"], "regione": c["regione"], "provincia": c.get("provincia"),
              "albo": (c.get("albo") or [None])[0], "dominio": _famiglia(c.get("albo_dominio")),
              "software": c.get("software"), "righe": 0, "righe_con_data": 0, "pertinenti": []}
+    if c.get("ente"):
+        esito.update(ente=c["ente"], fonte=c.get("fonte"))
     tentativi = list(dict.fromkeys(_ritocca(u) for u in (c.get("albo") or [])))[:3]
     if ALBO_MANUALI.get(c["comune"]) == "NOTIZIE" and c.get("url_finale"):
         tentativi = _pagine_notizie(S, c["url_finale"])
@@ -1044,11 +1128,11 @@ def record(esito, r):
 
     return {
         "id": "albo-" + chiave,
-        "fonte": "Albo pretorio",
+        "fonte": esito.get("fonte") or "Albo pretorio",
         "tipologia": "ATTO_ALBO_PRETORIO",
         "titolo": r["testo"][:600],
         "descrizione": "",
-        "ente": "Comune di " + esito["comune"],
+        "ente": esito.get("ente") or "Comune di " + esito["comune"],
         "pubblicato": iso(date[0]) if date else None,
         "scadenza": max(iso(d) for d in date) if len(date) > 1 else None,
         "importo": None, "cig": [], "cpv": [], "luoghi": [esito["comune"]], "lotti": [],
@@ -1062,13 +1146,17 @@ def record(esito, r):
     }
 
 
-def esegui(regioni, log=print, nome="albi"):
+def esegui(regioni, log=print, nome="albi", comuni=None):
     t0 = time.time()
     try:
+        if comuni is not None:
+            raise StopIteration
         with open("output/comuni.json", encoding="utf-8") as f:
             comuni = [c for c in json.load(f) if c.get("regione") in regioni and c.get("stato") == 200]
         presenti = {c["comune"] for c in comuni}
         comuni += [dict(c) for c in COMUNI_EXTRA if c["regione"] in regioni and c["comune"] not in presenti]
+    except StopIteration:
+        pass
     except Exception as e:  # noqa: BLE001
         progresso.segna(f"Albi: censimento non disponibile ({e})", forza=True)
         return [], {}
