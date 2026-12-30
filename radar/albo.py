@@ -95,8 +95,8 @@ COMUNI_EXTRA = [
 # Portali regionali: gare telematiche, bandi e avvisi di Regioni e agenzie regionali (non comunali)
 ENTI_REGIONALI = [
     ("Puglia", "EmPULIA - gare telematiche", "https://eproc.empulia.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
-    ("Puglia", "Regione Puglia - Bandi e avvisi", "https://www.regione.puglia.it/bandi-e-avvisi"),
-    ("Puglia", "Pugliapromozione - Bandi e avvisi", "https://aret.regione.puglia.it/bandi-e-avvisi"),
+    ("Puglia", "Regione Puglia - Bandi e avvisi", "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1"),
+    ("Puglia", "Pugliapromozione - Bandi e avvisi", "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1"),
     ("Puglia", "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi", "https://www.pugliasounds.it/avvisi-pubblici/"),
     ("Puglia", "Apulia Film Commission - Bandi", "https://www.apuliafilmcommission.it/bandi-e-fornitori/"),
     ("Campania", "Regione Campania - Portale gare", "https://pgt.regione.campania.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
@@ -106,9 +106,8 @@ ENTI_REGIONALI = [
     ("Lazio", "Regione Lazio - Avvisi di affidamento", "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento"),
     ("Lazio", "LAZIOcrea - Avvisi e bandi", "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/"),
     ("Lazio", "LAZIOcrea - Bandi di gara", "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html"),
-    ("Basilicata", "SUA Basilicata - Bandi di gara", "https://www.sua-rb.it/PortaleAppalti/it/ppgare_bandi_lista.wp"),
-    ("Basilicata", "SUA Basilicata - Avvisi", "https://www.sua-rb.it/PortaleAppalti/it/ppgare_avvisi_lista.wp"),
-    ("Basilicata", "Regione Basilicata - Portale bandi", "https://portalebandi.regione.basilicata.it/"),
+    # SUA Basilicata (PortaleAppalti) ha una verifica anti-robot: non la aggiro
+    ("Basilicata", "Regione Basilicata - Portale bandi (anche Comuni lucani)", "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/feed/"),
     ("Calabria", "Regione Calabria - Bandi e avvisi di gara", "https://www.regione.calabria.it/feed/?post_type=rc-procedure"),
     ("Calabria", "Regione Calabria - Bandi altre amministrazioni", "https://www.regione.calabria.it/bandi-altre-amministrazioni/"),
     ("Molise", "Regione Molise - Portale gare", "https://eproc.regione.molise.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
@@ -719,7 +718,7 @@ def _rss(S, url):
     if "nPag=" in url:
         pagine = [re.sub(r"nPag=\d+", f"nPag={n}", url) for n in range(1, 11)]
     elif "/feed/" in url:
-        pagine = [url] + [url + ("&" if "?" in url else "?") + f"paged={n}" for n in range(2, 6)]
+        pagine = [url] + [url + ("&" if "?" in url else "?") + f"paged={n}" for n in range(2, 9)]
     else:
         pagine = [url]
     righe, stato, finale = [], None, url
@@ -735,6 +734,25 @@ def _rss(S, url):
         if not nuove:
             break
         righe += nuove
+    return stato, finale, righe
+
+
+# --- Liferay (Regione Puglia, Pugliapromozione): l'elenco arriva da una "resource" della portlet
+def _liferay(S, url):
+    if "resource_id=search" in url:  # AssetSearchPortlet: POST senza dati
+        r = S.post(url, headers={"X-Requested-With": "XMLHttpRequest"}, timeout=(10, 45))
+        html, stato, finale = r.text, r.status_code, url
+    else:
+        stato, finale, html = _get(S, url)
+    if "news-list-item" in html:
+        righe = []
+        for pezzo in html.split("news-list-item")[1:]:
+            pezzo = pezzo[:6000]
+            link = re.search(r'href="(https?://[^"]+)"', pezzo)
+            testo = _testo(pezzo)
+            righe.append({"testo": testo[:1500], "link": [link.group(1)] if link else [finale], "date": _date(testo)})
+    else:
+        righe = _righe(html, finale)
     return stato, finale, righe
 
 
@@ -888,6 +906,8 @@ def _leggi_albo(S, url):
         return _halley_egov(S, url)
     if "rss_bandi.asp" in url or "/feed/" in url:
         return _rss(S, url)
+    if "p_p_lifecycle=2" in url and "p_p_resource_id=" in url:
+        return _liferay(S, url)
     if "gazzettaamministrativa.it" in url:
         ris = _gazzetta(S, url)
         if ris[2]:
