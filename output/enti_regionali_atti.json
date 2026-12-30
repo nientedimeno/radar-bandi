@@ -1,31 +1,5 @@
 [
  {
-  "id": "albo-3d7dee9a4d4279de",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
-  "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Campania - Notizie e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
-  "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -156,6 +130,32 @@
   "aperto": true
  },
  {
+  "id": "albo-3d7dee9a4d4279de",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "descrizione": "",
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Campania - Notizie e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_anac": null,
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-b3385ce44f90eb0f",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -263,6 +263,32 @@
   "aperto": true
  },
  {
+  "id": "albo-5099897db752bce5",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Avviso per Manifestazione d’interesse alla gestione di n. 6 casette in legno presso “Il Villaggio di Natale al Castello di Santa Severa” (8 DICEMBRE 2026 – 6 GENNAIO 2027) Data pubblicazione: 20/11/2026 Data scadenza: 04/12/2026",
+  "descrizione": "",
+  "ente": "LAZIOcrea - Avvisi e bandi",
+  "pubblicato": "2026-11-20",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "LAZIOcrea - Avvisi e bandi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/avviso-per-manifestazione-dinteresse-alla-gestione-di-n-6-casette-in-legno-presso-il-villaggio-di-natale-al-castello-di-santa-severa-8-dicembre-2026-6-gennaio-20/",
+  "link_anac": null,
+  "albo": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
+  "regione": "Lazio",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-e932ef019fd154f4",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -282,6 +308,32 @@
   "link_anac": null,
   "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
   "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-2c17df7fce1ee64e",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Home / Area Operatori / Avvisi pubblici attivi Avvisi pubblici attivi Circolare – Workshop/eventi mercati esteri – Anno 2027 30 Dicembre 2026 https://www.aptbasilicata.it/wp-content/uploads/2026/12/7001-812693-Circolare_manifestazione_interesse_per_worshop_esteri_anno_2027-6.pdf",
+  "descrizione": "",
+  "ente": "APT Basilicata - Avvisi pubblici attivi",
+  "pubblicato": "2026-12-30",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "APT Basilicata - Avvisi pubblici attivi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.aptbasilicata.it/",
+  "link_anac": null,
+  "albo": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
+  "regione": "Basilicata",
   "segnali": [
    "\\beventi?\\b"
   ],
@@ -471,32 +523,6 @@
   "aperto": true
  },
  {
-  "id": "albo-5099897db752bce5",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Avviso per Manifestazione d’interesse alla gestione di n. 6 casette in legno presso “Il Villaggio di Natale al Castello di Santa Severa” (8 DICEMBRE 2026 – 6 GENNAIO 2027) Data pubblicazione: 20/11/2026 Data scadenza: 04/12/2026",
-  "descrizione": "",
-  "ente": "LAZIOcrea - Avvisi e bandi",
-  "pubblicato": "2026-11-20",
-  "scadenza": "2027-01-06",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "LAZIOcrea - Avvisi e bandi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/avviso-per-manifestazione-dinteresse-alla-gestione-di-n-6-casette-in-legno-presso-il-villaggio-di-natale-al-castello-di-santa-severa-8-dicembre-2026-6-gennaio-20/",
-  "link_anac": null,
-  "albo": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
-  "regione": "Lazio",
-  "segnali": [
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-99fcf5ceb9dae5c6",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -596,32 +622,6 @@
   "regione": "Puglia",
   "segnali": [
    "promozione turistica"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-2c17df7fce1ee64e",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Home / Area Operatori / Avvisi pubblici attivi Avvisi pubblici attivi Circolare – Workshop/eventi mercati esteri – Anno 2027 30 Dicembre 2026 https://www.aptbasilicata.it/wp-content/uploads/2026/12/7001-812693-Circolare_manifestazione_interesse_per_worshop_esteri_anno_2027-6.pdf",
-  "descrizione": "",
-  "ente": "APT Basilicata - Avvisi pubblici attivi",
-  "pubblicato": "2026-12-30",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "APT Basilicata - Avvisi pubblici attivi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.aptbasilicata.it/",
-  "link_anac": null,
-  "albo": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
-  "regione": "Basilicata",
-  "segnali": [
-   "\\beventi?\\b"
   ],
   "esclusioni": [],
   "aperto": true

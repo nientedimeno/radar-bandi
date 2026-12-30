@@ -38312,5 +38312,33 @@
 "punteggio": 3,
 "opportunita": false,
 "motivo": "Appalto di arredi e servizi per riconversione di centro: forniture non legate a eventi."
+},
+"albo-2ce003a67d7ed3ab": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 75,
+"opportunita": false,
+"motivo": "Calendario di eventi natalizi 2026-2027 con individuazione di iniziative; determina impegno già conclusa"
+},
+"albo-e464ba5f39386e10": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 20,
+"opportunita": false,
+"motivo": "Campagna di solidarietà di un'associazione con impegno di spesa, non organizzazione di eventi"
+},
+"albo-78176fe174f5ab61": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 10,
+"opportunita": false,
+"motivo": "Ordinanza di viabilità per eventi di Capodanno: atto di traffico, non affidamento di servizi evento"
+},
+"mepa-d3b50dac05ce10b4": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 0,
+"opportunita": true,
+"motivo": "Fornitura di contenitori e sigilli antimanomissione, nessun legame con eventi; RdO aperta"
 }
 }

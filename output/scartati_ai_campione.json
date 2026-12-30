@@ -1921,6 +1921,75 @@
   }
  },
  {
+  "id": "albo-e464ba5f39386e10",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "CAMPAGNA DI SOLIDARIETÀ «NATALE OPEN 2026 – NON TI SCORDAR DI ME» A CURA DELL’ASSOCIAZIONE OPEN ODV - IMPEGNO DI SPESA [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Salerno",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Salerno"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_detailscontroller_WAR_maggiolialbopretorioportlet_dataFinePubblicazioneAtto=14%2F01%2F2027&_detailscontroller_WAR_maggiolialbopretorioportlet_view=documentDetails&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_backURL=https%3A%2F%2Fservizi.comune.salerno.it%2Fweb%2Fservizi%2Falbo-pretorio%3Fp_p_id%3Ddetailscontroller_WAR_maggiolialbopretorioportlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_isBackURL%3Dtrue%26_detailscontroller_WAR_maggiolialbopretorioportlet_targetId%3D1%26_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro%3DENTRAMBI%26_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId%3D144329%26_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId%3D23%26p_r_p_564233524_menuItemId%3D23&_detailscontroller_WAR_maggiolialbopretorioportlet_dataInizioPubblicazioneAtto=30%2F12%2F2026&_detailscontroller_WAR_maggiolialbopretorioportlet_attoRegistro=ENTRAMBI&_detailscontroller_WAR_maggiolialbopretorioportlet_documentoId=144329&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&p_r_p_564233524_menuItemId=23",
+  "link_anac": null,
+  "albo": "https://servizi.comune.salerno.it/web/servizi/albo-pretorio?p_p_id=detailscontroller_WAR_maggiolialbopretorioportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_detailscontroller_WAR_maggiolialbopretorioportlet_targetId=1&_detailscontroller_WAR_maggiolialbopretorioportlet_profiloId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_menuItemId=23&_detailscontroller_WAR_maggiolialbopretorioportlet_search=false&_detailscontroller_WAR_maggiolialbopretorioportlet_advancedSearch=false&_detailscontroller_WAR_maggiolialbopretorioportlet_delta=200",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 20,
+   "opportunita": false,
+   "motivo": "Campagna di solidarietà di un'associazione con impegno di spesa, non organizzazione di eventi"
+  }
+ },
+ {
+  "id": "albo-78176fe174f5ab61",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0003117 Provvedimenti di modifica temporanea della circolazione stradale in Piazza T. Tasso e alcuni tratti urbani del centro storico - eventi 'Ciuccio di fuoco e notte di Capodanno 2027' Ordinanze Dirigenziali nr.309 del 30/12/2026 30/12/2026 14/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Sorrento",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Sorrento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170097",
+  "link_anac": null,
+  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 10,
+   "opportunita": false,
+   "motivo": "Ordinanza di viabilità per eventi di Capodanno: atto di traffico, non affidamento di servizi evento"
+  }
+ },
+ {
   "id": "albo-ef104a34d6b601c3",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3744,6 +3813,40 @@
   }
  },
  {
+  "id": "mepa-d3b50dac05ce10b4",
+  "fonte": "MEPA RdO aperte",
+  "tipologia": "RDO_APERTA_MEPA",
+  "titolo": "FORNITURA PER FABBISOGNO AZIENDALE PRESUNTO ANNUALE DI CONTENITORI E SIGILLI ANTIMANOMISSIONE PER LE ESIGENZE ASREM RICHIESTA PREVENTIVO.",
+  "descrizione": "",
+  "ente": "ASREM - AZIENDA SANITARIA REGIONALE DEL MOLISE",
+  "pubblicato": "2026-12-29T23:00:00+00:00",
+  "scadenza": "2027-01-15T11:00:00+00:00",
+  "importo": 8000.0,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [],
+  "lotti": [],
+  "categoria_mepa": [
+   "Attrezzature, indumenti e DPI "
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "link_anac": null,
+  "id_mepa": "d3b50dac05ce10b4",
+  "regione": "Molise",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": false,
+   "categoria": "nessuna",
+   "punteggio": 0,
+   "opportunita": true,
+   "motivo": "Fornitura di contenitori e sigilli antimanomissione, nessun legame con eventi; RdO aperta"
+  }
+ },
+ {
   "id": "albo-1078e2055b420d68",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3759,7 +3862,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;DxRInkKysT2CBBvXuJ0&lowbar;-svlEshdBdsWcAwyh&lowbar;elMjG-Lab6QK8JSdo-40LolMnuUXPQ4qH1gfY0AqYAPRXbOCXIQFiEvM3IsfuqbM5DvHNwkfgeC&lowbar;SO3OhlLmc8ZAwyL9quYgQ3P8614P1kbeNNQYztuehaDvqIbxXvsdw59IgGnmn6f1aWM7YNFUfoF7TJEmoVbZi1Gc1DdoG7&lowbar;tjKfo3WcPOKKPJhuwrEunobH-o",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;59uPpmVf9eo0Nke9hjkyvmoSGR1ispZxXMxzHD-hhamhxKJFBrfD8Hi5SDZO5jdI8&lowbar;v9FbeR&lowbar;1GzbHM0plQiiIW2jgN&lowbar;u2--YPrr2NMaT3EbNddMp2tULgvRNEQq8S91-5ofx5kE3dLED5hFtJ5eyRVqFs2LfdblowxLB4DVg9v1VqS7Ww73v2vhdxvaXkguTT-RxaiazHvG&lowbar;ZoJLixhxN7lCJZoaEcgU&lowbar;etl6OzUc8",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -4924,7 +5027,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912680?p_auth=4ytXAw6m&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912680?p_auth=d5gtYQlD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -4958,7 +5061,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910707?p_auth=4ytXAw6m&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910707?p_auth=d5gtYQlD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -6814,110 +6917,6 @@
    "punteggio": 5,
    "opportunita": false,
    "motivo": "Ordinanza sindacale su orari di un pubblico esercizio, nessuna gara."
-  }
- },
- {
-  "id": "albo-c0d80f940fc4334a",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002484 PROVVEDIMENTI DI MODIFICA TEMPORANEA DELLA DISCIPLINA DELLA CIRCOLAZIONE STRADALE ADOTTATI IN OCCASIONE DELLE MANIFESTAZIONI NATALIZIE PREVISTE PER IL GIORNO DOMENICA 27 DICEMBRE 2026. Ordinanze Dirigenziali nr.373 del 24/12/2026 24/12/2026 08/01/2027",
-  "descrizione": "",
-  "ente": "Comune di San Giuseppe Vesuviano",
-  "pubblicato": "2026-12-24",
-  "scadenza": "2027-01-08",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Giuseppe Vesuviano"
-  ],
-  "lotti": [],
-  "link_documenti": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_dettagli.php?id=5064",
-  "link_anac": null,
-  "albo": "https://sangiuseppevesuviano.soluzionipa.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "\\bnatal",
-   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-30",
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 5,
-   "opportunita": false,
-   "motivo": "Sola ordinanza di viabilità per manifestazioni natalizie, nessun servizio."
-  }
- },
- {
-  "id": "albo-372b0fb4a3dd7d58",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Notizia 24-12-2026 NATALE A SAN MARZANO SUL SARNO - Programma eventi dicembre 2026 - gennaio 2027 Storie di Santi e tradizioni, IV edizione: prossimi appuntamenti il 3 e il 5 gennaio 2027",
-  "descrizione": "",
-  "ente": "Comune di San Marzano sul Sarno",
-  "pubblicato": "2026-12-24",
-  "scadenza": "2027-01-05",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "San Marzano sul Sarno"
-  ],
-  "lotti": [],
-  "link_documenti": "https://comune.sanmarzanosulsarno.sa.it/",
-  "link_anac": null,
-  "albo": "https://comune.sanmarzanosulsarno.sa.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-28",
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 15,
-   "opportunita": false,
-   "motivo": "Notizia sul programma eventi comunali, nessun affidamento o invito a operatori."
-  }
- },
- {
-  "id": "albo-470de7869e7faba5",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0003081 Realizzazione di spettacoli pirotecnici 2026/2027; Trattativa MEPA n. 7060825; CIG: BE7D12C109 Determinazioni nr.1595 del 24/12/2026 28/12/2026 12/01/2027",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-24",
-  "scadenza": "2027-01-12",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=170061",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-30",
-  "ai": {
-   "pertinente": false,
-   "categoria": "nessuna",
-   "punteggio": 25,
-   "opportunita": false,
-   "motivo": "Spettacoli pirotecnici in trattativa MEPA, attivita non presente nel profilo."
   }
  }
 ]

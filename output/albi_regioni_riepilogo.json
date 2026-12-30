@@ -1,13 +1,13 @@
 {
  "comuni": 1497,
- "albi_letti_bene": 1325,
- "albi_con_poche_righe": 50,
- "albi_vuoti_o_errore": 122,
- "righe_del_settore": 6096,
+ "albi_letti_bene": 1317,
+ "albi_con_poche_righe": 52,
+ "albi_vuoti_o_errore": 128,
+ "righe_del_settore": 6089,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
-   "letti": 487
+   "letti": 485
   },
   "halleyegov (sito del comune)": {
    "comuni": 208,
@@ -55,11 +55,11 @@
   },
   "indirizzo manuale": {
    "comuni": 24,
-   "letti": 23
+   "letti": 22
   },
   "parsec326.it": {
    "comuni": 24,
-   "letti": 24
+   "letti": 19
   },
   "dgegovpa.it": {
    "comuni": 18,
@@ -113,13 +113,13 @@
    "comuni": 2,
    "letti": 2
   },
-  "archive.org": {
-   "comuni": 1,
-   "letti": 1
-  },
   "outlook.com": {
    "comuni": 1,
    "letti": 0
+  },
+  "archive.org": {
+   "comuni": 1,
+   "letti": 1
   },
   "net4market.com": {
    "comuni": 1,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 366
+ "secondi": 350
 }

@@ -1,5 +1,20 @@
 [
  {
+  "comune": "Apulia Film Commission - Bandi",
+  "regione": "Puglia",
+  "provincia": null,
+  "albo": "https://www.apuliafilmcommission.it/bandi-e-fornitori/",
+  "dominio": "portale regionale",
+  "software": null,
+  "righe": 20,
+  "righe_con_data": 10,
+  "ente": "Apulia Film Commission - Bandi",
+  "fonte": "Portale regionale",
+  "stato": 200,
+  "pagina": "https://www.apuliafilmcommission.it/bandi-e-fornitori/",
+  "n_pertinenti": 5
+ },
+ {
   "comune": "Regione Campania - Notizie e avvisi",
   "regione": "Campania",
   "provincia": null,
@@ -15,19 +30,19 @@
   "n_pertinenti": 1
  },
  {
-  "comune": "Apulia Film Commission - Bandi",
-  "regione": "Puglia",
+  "comune": "AreaCom - Notizie e gare",
+  "regione": "Abruzzo",
   "provincia": null,
-  "albo": "https://www.apuliafilmcommission.it/bandi-e-fornitori/",
+  "albo": "https://areacom.eu/rss.xml",
   "dominio": "portale regionale",
   "software": null,
-  "righe": 20,
+  "righe": 10,
   "righe_con_data": 10,
-  "ente": "Apulia Film Commission - Bandi",
+  "ente": "AreaCom - Notizie e gare",
   "fonte": "Portale regionale",
   "stato": 200,
-  "pagina": "https://www.apuliafilmcommission.it/bandi-e-fornitori/",
-  "n_pertinenti": 5
+  "pagina": "https://areacom.eu/rss.xml",
+  "n_pertinenti": 0
  },
  {
   "comune": "LAZIOcrea - Bandi di gara",
@@ -45,19 +60,34 @@
   "n_pertinenti": 1
  },
  {
-  "comune": "AreaCom GIADA - gare telematiche",
-  "regione": "Abruzzo",
+  "comune": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "regione": "Puglia",
   "provincia": null,
-  "albo": "https://giada.areacom.eu/portalegare/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1",
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
   "dominio": "portale regionale",
   "software": null,
-  "righe": 0,
+  "righe": 6,
   "righe_con_data": 0,
-  "ente": "AreaCom GIADA - gare telematiche",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
   "fonte": "Portale regionale",
-  "stato": 404,
-  "pagina": "https://giada.areacom.eu/portalegare/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1",
-  "n_pertinenti": 0
+  "stato": 200,
+  "pagina": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "n_pertinenti": 3
+ },
+ {
+  "comune": "LAZIOcrea - Avvisi e bandi",
+  "regione": "Lazio",
+  "provincia": null,
+  "albo": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
+  "dominio": "portale regionale",
+  "software": null,
+  "righe": 12,
+  "righe_con_data": 7,
+  "ente": "LAZIOcrea - Avvisi e bandi",
+  "fonte": "Portale regionale",
+  "stato": 200,
+  "pagina": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
+  "n_pertinenti": 1
  },
  {
   "comune": "Regione Molise - Portale gare",
@@ -73,21 +103,6 @@
   "stato": 200,
   "pagina": "https://eproc.regione.molise.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
   "n_pertinenti": 0
- },
- {
-  "comune": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "regione": "Puglia",
-  "provincia": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "dominio": "portale regionale",
-  "software": null,
-  "righe": 6,
-  "righe_con_data": 0,
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "fonte": "Portale regionale",
-  "stato": 200,
-  "pagina": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "n_pertinenti": 3
  },
  {
   "comune": "Regione Lazio - Avvisi e bandi",
@@ -195,6 +210,21 @@
   "n_pertinenti": 0
  },
  {
+  "comune": "APT Basilicata - Avvisi pubblici attivi",
+  "regione": "Basilicata",
+  "provincia": null,
+  "albo": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
+  "dominio": "portale regionale",
+  "software": null,
+  "righe": 23,
+  "righe_con_data": 4,
+  "ente": "APT Basilicata - Avvisi pubblici attivi",
+  "fonte": "Portale regionale",
+  "stato": 200,
+  "pagina": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
+  "n_pertinenti": 1
+ },
+ {
   "comune": "Fondazione Campania dei Festival - Bandi di gara",
   "regione": "Campania",
   "provincia": null,
@@ -225,21 +255,6 @@
   "n_pertinenti": 4
  },
  {
-  "comune": "LAZIOcrea - Avvisi e bandi",
-  "regione": "Lazio",
-  "provincia": null,
-  "albo": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
-  "dominio": "portale regionale",
-  "software": null,
-  "righe": 12,
-  "righe_con_data": 7,
-  "ente": "LAZIOcrea - Avvisi e bandi",
-  "fonte": "Portale regionale",
-  "stato": 200,
-  "pagina": "https://www.laziocrea.it/avvisi-e-bandi-altre-categorie/",
-  "n_pertinenti": 1
- },
- {
   "comune": "Pugliapromozione - Bandi e avvisi",
   "regione": "Puglia",
   "provincia": null,
@@ -253,21 +268,6 @@
   "stato": 200,
   "pagina": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
   "n_pertinenti": 4
- },
- {
-  "comune": "APT Basilicata - Avvisi pubblici attivi",
-  "regione": "Basilicata",
-  "provincia": null,
-  "albo": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
-  "dominio": "portale regionale",
-  "software": null,
-  "righe": 23,
-  "righe_con_data": 4,
-  "ente": "APT Basilicata - Avvisi pubblici attivi",
-  "fonte": "Portale regionale",
-  "stato": 200,
-  "pagina": "https://www.aptbasilicata.it/avvisi-pubblici-attivi/",
-  "n_pertinenti": 1
  },
  {
   "comune": "Regione Calabria - Bandi altre amministrazioni",
