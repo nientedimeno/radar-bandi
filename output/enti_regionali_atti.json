@@ -1,5 +1,31 @@
 [
  {
+  "id": "albo-3d7dee9a4d4279de",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "descrizione": "",
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Campania - Notizie e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_anac": null,
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -130,32 +156,6 @@
   "aperto": true
  },
  {
-  "id": "albo-3d7dee9a4d4279de",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
-  "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Campania - Notizie e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
-  "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-b3385ce44f90eb0f",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -177,87 +177,6 @@
   "regione": "Lazio",
   "segnali": [
    "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
   ],
   "esclusioni": [],
   "aperto": true
@@ -289,6 +208,87 @@
   "aperto": true
  },
  {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-e932ef019fd154f4",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -308,6 +308,58 @@
   "link_anac": null,
   "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
   "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-d6a9f34fce3c572c",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Giunta: i provvedimenti del 29 dicembre | Giunta: i provvedimenti del 29 dicembre nello.simonelli Mer, 30 Dic 2026 - 14:59 La Giunta regionale, riunitasi in seduta straordinaria martedì 29 dicembre, ha approvato i seguenti provvedimenti. Su proposta del presidente Marco Marsilio , la Giunta ha aggiornato il Piano di attuazione del Fondo sociale europeo Plus 2021-2027, recependo la decisione della Commissione europea relativa alla riprogrammazione, incrementando di 45,4 milioni di euro le dotazioni dei seguenti interventi: 22 milioni di euro per il diritto allo studio universitario degli studen",
+  "descrizione": "",
+  "ente": "Regione Abruzzo - Novita e avvisi",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Abruzzo - Novita e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.regione.abruzzo.it/notizie/giunta-i-provvedimenti-del-29-dicembre",
+  "link_anac": null,
+  "albo": "https://www.regione.abruzzo.it/rss.xml",
+  "regione": "Abruzzo",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-1dd9c4370c51ebad",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo | Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo nello.simonelli Mar, 29 Dic 2026 - 17:56 “Con un emendamento alla manovra di bilancio prevediamo l’istituzione di un fondo da oltre 45 milioni di euro per finanziare, nel corso del 2027, interventi ed iniziative di particolare rilevanza per il territorio abruzzese. Una scelta che individua priorità precise, con particolare attenzione alle famiglie, ai giovani, alle persone più fragili e allo sviluppo economico e sociale della nostra reg",
+  "descrizione": "",
+  "ente": "Regione Abruzzo - Novita e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Abruzzo - Novita e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.regione.abruzzo.it/notizie/bilancio-quaglieri-oltre-45-milioni-gli-interventi-strategici-abruzzo",
+  "link_anac": null,
+  "albo": "https://www.regione.abruzzo.it/rss.xml",
+  "regione": "Abruzzo",
   "segnali": [
    "\\beventi?\\b"
   ],
@@ -419,110 +471,6 @@
   "aperto": true
  },
  {
-  "id": "albo-5e98bcd92e9ad832",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\"",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-73c30030113da1e2",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027”",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-03",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-b89853f40086d763",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-9c00c9593b80e024",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-22",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-99fcf5ceb9dae5c6",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -627,6 +575,110 @@
   "aperto": true
  },
  {
+  "id": "albo-5e98bcd92e9ad832",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\"",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-73c30030113da1e2",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027”",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-03",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-b89853f40086d763",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-9c00c9593b80e024",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-22",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-adcb755de0b422b8",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -646,32 +698,6 @@
   "link_anac": null,
   "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
   "regione": "Calabria",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-1dd9c4370c51ebad",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo | Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo nello.simonelli Mar, 29 Dic 2026 - 17:56 “Con un emendamento alla manovra di bilancio prevediamo l’istituzione di un fondo da oltre 45 milioni di euro per finanziare, nel corso del 2027, interventi ed iniziative di particolare rilevanza per il territorio abruzzese. Una scelta che individua priorità precise, con particolare attenzione alle famiglie, ai giovani, alle persone più fragili e allo sviluppo economico e sociale della nostra reg",
-  "descrizione": "",
-  "ente": "Regione Abruzzo - Novita e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2026-12-29",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Abruzzo - Novita e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.regione.abruzzo.it/notizie/bilancio-quaglieri-oltre-45-milioni-gli-interventi-strategici-abruzzo",
-  "link_anac": null,
-  "albo": "https://www.regione.abruzzo.it/rss.xml",
-  "regione": "Abruzzo",
   "segnali": [
    "\\beventi?\\b"
   ],

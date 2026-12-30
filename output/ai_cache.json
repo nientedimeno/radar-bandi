@@ -38340,5 +38340,61 @@
 "punteggio": 0,
 "opportunita": true,
 "motivo": "Fornitura di contenitori e sigilli antimanomissione, nessun legame con eventi; RdO aperta"
+},
+"albo-6b64f699ca191917": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Ordinanza di viabilita per evento di Capodanno, non un affidamento di servizi di organizzazione."
+},
+"albo-5a2b2d5c9930fab8": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 2,
+"opportunita": false,
+"motivo": "Liquidazione per fornitura di panettoni, bene non legato a eventi."
+},
+"albo-d5398184b6dc9b34": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 25,
+"opportunita": false,
+"motivo": "Allestimento floreale natalizio, non scenografia di evento; affidamento diretto gia concluso."
+},
+"albo-58306f1e3b6291ff": {
+"pertinente": true,
+"categoria": "animazione_intrattenimento",
+"punteggio": 55,
+"opportunita": false,
+"motivo": "Contributo per iniziative di eventi natalizi di animazione; determina gia conclusa."
+},
+"albo-b0ea31cb6674762b": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 40,
+"opportunita": false,
+"motivo": "Liquidazione per mostra e rassegna culturale; evento pertinente ma esito gia concluso."
+},
+"albo-e6a687068514af1c": {
+"pertinente": true,
+"categoria": "festival_spettacolo",
+"punteggio": 45,
+"opportunita": false,
+"motivo": "Patrocinio e uso gratuito del teatro per festival giovanile; delibera gia conclusa."
+},
+"albo-10ff4a039b7440b9": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 3,
+"opportunita": false,
+"motivo": "Fornitura di omaggi natalizi per allievi scolastici, non legata a eventi."
+},
+"albo-1d42b4c3a7bc2177": {
+"pertinente": false,
+"categoria": "nessuna",
+"punteggio": 5,
+"opportunita": false,
+"motivo": "Laboratori didattico-creativi natalizi: servizi educativi, esclusi dal profilo."
 }
 }

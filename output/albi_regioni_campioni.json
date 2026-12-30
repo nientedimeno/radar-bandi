@@ -992,26 +992,6 @@
   ]
  },
  {
-  "comune": "Galatone",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/web/galatone/albo-pretorio",
-  "albo": "https://trasparenza.parsec326.it/it/web/galatone/albo-pretorio",
-  "testo": "",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Gravina In Puglia",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/gravina-in-puglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/gravina-in-puglia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "502 Bad Gateway 502 Bad Gateway",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Genazzano",
   "dominio": "golemnet.it",
   "pagina": "https://websol.golemnet.it/genazzano/sol/pubblicazioni_albo",
@@ -1315,72 +1295,6 @@
   ]
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1510,23 +1424,69 @@
   "iframe": []
  },
  {
-  "comune": "Martano",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/martano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/martano/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "504 Gateway Time-out 504 Gateway Time-out",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
-  "comune": "Margherita di Savoia",
-  "dominio": "parsec326.it",
-  "pagina": "https://trasparenza.parsec326.it/it/widget/web/margherita-di-savoia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "albo": "https://trasparenza.parsec326.it/it/widget/web/margherita-di-savoia/albo-pretorio/-/pubblicazionionline_WAR_pubblicazionionlineportlet",
-  "testo": "504 Gateway Time-out 504 Gateway Time-out",
-  "link": [],
-  "script": [],
+  "comune": "Marcetelli",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "link": [
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+    "Cittadini"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
+    "Tutti i servizi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "Servizi online"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
+   ]
+  ],
+  "script": [
+   "/cmsmarcetelli/script/common.js",
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
+  ],
   "iframe": []
  },
  {
@@ -1665,11 +1625,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -1684,268 +1644,6 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Mesagne",
-  "dominio": "indirizzo manuale",
-  "pagina": "https://www.comune.mesagne.br.it/servizio/elenco-pec/",
-  "albo": "https://www.comune.mesagne.br.it/albo-pretorio/",
-  "testo": "Elenco PEC – Comune di Mesagne Vai ai contenuti Vai al footer Regione Puglia Lingua attiva: ITA ITA selezionata ENG --> Amministrazione trasparente --> Amministrazione trasparente Albo pretorio Accedi all'area personale Comune di Mesagne Seguici su: Youtube Facebook Instagram Cerca Nascondi la navigazione Comune di Mesagne Amministrazione Novità Servizi Vivere il Comune Elezioni Trasparenti PEC Fatturazione PA Tutti gli argomenti... Seguici su: Youtube Facebook Instagram Home / Servizi / Vita lavorativa / Elenco PEC Elenco PEC Servizio attivo Elenco PEC Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Indice della pagina A chi è rivolto Come fare Cosa si ottiene Tempi e scadenze Accedi al servizio Condizioni di servizio Contatti A chi è rivolto Per tutti i cittadini residenti nel Comune Come fare AREA SERVIZI AL TERRITORIO contratti@pec.comune.mesagne.br.it SERVIZI CULTURA cultura@pec.comune.mesagne.br.it BIBLIOTECA biblioteca@pec.comune.mesagne.br.it SPORTELO UNICO ATTIVITA' PRODUTTIVE suap@pec.comune.mesagne.br.it UFFICIO MESSI NOTIFICATORI ufficiomessi@pec.comune.mesagne.br.it SEGRETARIO GENERALE info@pec.comune.mesagne.br.it SERVIZI SOCIALI politichesociali@pec.comune.mesagne.br.it SERVIZIO RISORSE UMANE risorseumane@pec.comune.mesagne.br.it POLIZIA MUNICIPALE ED AMMINISTRATIVA vigili@pec.comune.mesagne.br.it UFFICIO LEGALE legale@pec.comune.mesagne.br.it SERVIZI FINANZIARI ragioneria@pec.comune.mesagne.br.it SEGRETERIA GENERALE segreteria@pec.comune.mesagne.br.it STAFF DEL SINDACO staff@pec.comune.mesagne.br.it SERVIZIO TRIBUTI tributi@pec.comune.mesagne.br.it SERVIZI TECNICI lavori@pec.comune.mesagne.br.it SERVIZIO URBANISTICA urbanistica@pec.comune.mesagne.br.it SERVIZIO EDILIZIA edilizia@pec.comune.mesagne.br.it SERVIZI INFORMATICI si@pec.comune.mesagne.br.it UFFICIO DEMOGRAFICO servizi.demografici@pec.comune.mesagne.br.it UFFICIO ELETTORALE elettorale@pec.comune.mesagne.br.it UFFICIO RELAZIONI CON IL PUBBLICO urp@pec.comune.mesagne.br.it SERVIZIO RANDAGISMO randagismo@pec.comune.mesagne.br.it PATRIMONIO - AGRICOLTURA patrimonio@pec.comune.mesagne.br.it MANUTENZIONI manutenzioni@pec.comune.mesagne.br.it Cosa serve Informazione non disponibile Cosa si ottiene Informazione non disponibile Tempi e scadenze Informazione non disponibile Accedi al servizio Oppure, puoi prenotare un appuntamento e presentarti presso gli uffici. Prenota appuntamento Condizioni di servizio Per conoscere i dettagli di scadenze, requisiti e altre ",
-  "link": [
-   [
-    "https://www.regione.puglia.it/",
-    "Regione Puglia"
-   ],
-   [
-    "https://trasparenza.parsec326.it/en/web/mesagne/amministrazione-trasparente",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://trasparenza.parsec326.it/en/web/mesagne/amministrazione-trasparente",
-    "Amministrazione trasparente"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/albo-pretorio/",
-    "Albo pretorio"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/accedi",
-    "Accedi all'area personale"
-   ],
-   [
-    "https://www.comune.mesagne.br.it",
-    "Comune di Mesagne"
-   ],
-   [
-    "https://www.youtube.com/@ComunediMesagne1/videos",
-    "Youtube"
-   ],
-   [
-    "https://www.facebook.com/comunemesagne",
-    "Facebook"
-   ],
-   [
-    "https://www.instagram.com/comunemesagne",
-    "Instagram"
-   ],
-   [
-    "https://www.comune.mesagne.br.it",
-    "Comune di Mesagne"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/amministrazione/",
-    "Amministrazione"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/novita/",
-    "Novità"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/servizi/",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/vivere-il-comune/",
-    "Vivere il Comune"
-   ],
-   [
-    "https://elezioni.comune.mesagne.br.it/elezioni_trasparenti/index.html",
-    "Elezioni Trasparenti"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/servizio/elenco-pec/",
-    "PEC"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/servizio/fatturazione-elettronica-pa/",
-    "Fatturazione PA"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomenti/",
-    "Tutti gli argomenti..."
-   ],
-   [
-    "https://www.youtube.com/@ComunediMesagne1/videos",
-    "Youtube"
-   ],
-   [
-    "https://www.facebook.com/comunemesagne",
-    "Facebook"
-   ],
-   [
-    "https://www.instagram.com/comunemesagne",
-    "Instagram"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/",
-    "Home"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/servizi",
-    "Servizi"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/servizi-categoria/vita-lavorativa/",
-    "Vita lavorativa"
-   ],
-   [
-    "https://www.facebook.com/sharer/sharer.php?u=https://www.comune.mesagne.br.it/servizio/elenco-pec/",
-    "Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolt"
-   ],
-   [
-    "mailto:contratti@pec.comune.mesagne.br.it",
-    "contratti@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:cultura@pec.comune.mesagne.br.it",
-    "cultura@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:biblioteca@pec.comune.mesagne.br.it",
-    "biblioteca@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:suap@pec.comune.mesagne.br.it",
-    "suap@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:ufficiomessi@pec.comune.mesagne.br.it",
-    "ufficiomessi@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:info@pec.comune.mesagne.br.it",
-    "info@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:politichesociali@pec.comune.mesagne.br.it",
-    "politichesociali@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:risorseumane@pec.comune.mesagne.br.it",
-    "risorseumane@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:vigili@pec.comune.mesagne.br.it",
-    "vigili@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:legale@pec.comune.mesagne.br.it",
-    "legale@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:ragioneria@pec.comune.mesagne.br.it",
-    "ragioneria@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:segreteria@pec.comune.mesagne.br.it",
-    "segreteria@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:staff@pec.comune.mesagne.br.it",
-    "staff@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:tributi@pec.comune.mesagne.br.it",
-    "tributi@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:lavori@pec.comune.mesagne.br.it",
-    "lavori@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:urbanistica@pec.comune.mesagne.br.it",
-    "urbanistica@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:edilizia@pec.comune.mesagne.br.it",
-    "edilizia@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:si@pec.comune.mesagne.br.it",
-    "si@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:servizi.demografici@pec.comune.mesagne.br.it",
-    "servizi.demografici@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:elettorale@pec.comune.mesagne.br.it",
-    "elettorale@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:urp@pec.comune.mesagne.br.it",
-    "urp@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:randagismo@pec.comune.mesagne.br.it",
-    "randagismo@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:patrimonio@pec.comune.mesagne.br.it",
-    "patrimonio@pec.comune.mesagne.br.it"
-   ],
-   [
-    "mailto:manutenzioni@pec.comune.mesagne.br.it",
-    "manutenzioni@pec.comune.mesagne.br.it"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/wp-content/uploads/2024/03/Termini-e-condizioni-di-servizio.pdf",
-    "Termini e condizioni di servizio (PDF 88.97 kB)"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/amministrazione/unita_organizzativa/ufficio-per-la-transizione-al-digitale/",
-    "Ufficio per la transizione al digitale"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/agricoltura-e-alimentazione/",
-    "Agricoltura e alimentazione"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/ambiente/",
-    "Ambiente"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/economia-e-finanze/",
-    "Economia e finanze"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/energia/",
-    "Energia"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/giustizia-sistema-giuridico-e-sicurezza-pubblica/",
-    "Giustizia, sistema giuridico e sicurezza pubblica"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/governo-e-settore-pubblico/",
-    "Governo e settore pubblico"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/istruzione-cultura-e-sport/",
-    "Istruzione, cultura e sport"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/mobilita-e-trasporti/",
-    "Mobilità e trasporti"
-   ],
-   [
-    "https://www.comune.mesagne.br.it/argomento/popolazione-e-societa/",
-    "Popolazione e società"
-   ]
-  ],
-  "script": [
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery-2.2.4.min.js?ver=7.1.5",
-   "https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/jquery.validate.min.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/additional-methods.min.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/jquery_validate/localization/messages_it.min.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/funzionario.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/pubblicazione_matrimonio.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/script_area_personale.js?ver=7.1.5",
-   "https://www.comune.mesagne.br.it/wp-content/plugins/pluginserviziattivi/assets/script_segnalazione.js?ver=7.1.5",
-   "https://code.jquery.com/jquery-migrate-3.5.2.min.js?ver=3.5.2"
   ],
   "iframe": []
  },
@@ -2011,15 +1709,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
   ],
   "iframe": []
  },
@@ -2505,7 +2203,7 @@
     "Informazioni utili"
    ],
    [
-    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;hq-tgKVinUG7KH1GjuwPR7iYSrVi5zI2rt4CB84AiAJRsz2no3DzthtBeP&lowbar;wyDFkchEHY7nEuwWZLEXGKxk-wMPWL7CCXA0U9USYyFXIRNbzgILwEBv&lowbar;EZuhabVH-mxQUG2wrBIsviBpR71Q645bmo2wXO3Jn-BTPwbk17-g7ROMehWt1Km9pUW9nx9iQB34gHMt52fRPXTTKmZOHUINg4UzXZrjwHCMZBx9yGdNN&lowbar;s",
+    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;tePwht0CZ9hqA&lowbar;-HmY95hWTShQ3NEnt7EGgqynU-ZEENpDKvKQblYpgLJza0qr2BZebGOIf8boGVAQWhzCSgkHBcBF6zBzvCDOxKxT&lowbar;BGxI&lowbar;&lowbar;DzGQYOlF&lowbar;FtjXSfyrpqEruLi0rZHWFBzHvX4JN&lowbar;6ux3gtlPbQSxJsZZ590ZBVvNnXAHZhM97kkdGIgT4NcJQ1CpD-GHDn4LzEzknIP0YEiN4D73PiLETlxR0V6Bakg",
     ""
    ],
    [

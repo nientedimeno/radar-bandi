@@ -259,16 +259,6 @@
   "iframe": []
  },
  {
-  "comune": "Regione Molise - Portale gare",
-  "dominio": "portale regionale",
-  "pagina": "https://eproc.regione.molise.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
-  "albo": "https://eproc.regione.molise.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1",
-  "testo": "Elenco dei bandi di gara In Corso 15 Bandi pubblici portalegare IT-it 0",
-  "link": [],
-  "script": [],
-  "iframe": []
- },
- {
   "comune": "Regione Lazio - Avvisi e bandi",
   "dominio": "portale regionale",
   "pagina": "https://www.regione.lazio.it/avvisi-e-bandi",
@@ -528,6 +518,16 @@
    "/themes/custom/regionelaziotheme/libraries/splidejs/splide.min.js?v=1.2.4.1",
    "/themes/custom/regionelaziotheme/js/custom-scripts.js?v=1.2.4.1"
   ],
+  "iframe": []
+ },
+ {
+  "comune": "Regione Molise - Portale gare",
+  "dominio": "portale regionale",
+  "pagina": "https://eproc.regione.molise.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
+  "albo": "https://eproc.regione.molise.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1",
+  "testo": "Elenco dei bandi di gara In Corso 15 Bandi pubblici portalegare IT-it 0",
+  "link": [],
+  "script": [],
   "iframe": []
  },
  {
