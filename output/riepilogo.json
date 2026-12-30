@@ -1,23 +1,23 @@
 {
-  "eseguito": "2026-12-30T12:46:36.553013+00:00",
+  "eseguito": "2026-12-30T13:37:47.701573+00:00",
   "periodo": [
     "2026-11-30",
     "2026-12-30"
   ],
-  "atti_anac_italia": 6024,
+  "atti_anac_italia": 6344,
   "mepa": "ok",
-  "mepa_rdo_aperte_italia": 305,
-  "mepa_rdo_regioni_o_nd": 239,
-  "nelle_7_regioni": 4348,
-  "candidati_prefiltro": 3891,
+  "mepa_rdo_aperte_italia": 306,
+  "mepa_rdo_regioni_o_nd": 240,
+  "nelle_7_regioni": 4696,
+  "candidati_prefiltro": 3946,
   "filtro_ai": "ok",
   "ai_in_attesa": 0,
   "albi": {
     "comuni": 536,
     "albi_letti_bene": 452,
-    "albi_con_poche_righe": 18,
-    "albi_vuoti_o_errore": 66,
-    "righe_del_settore": 1838,
+    "albi_con_poche_righe": 19,
+    "albi_vuoti_o_errore": 65,
+    "righe_del_settore": 1861,
     "per_dominio": {
       "sito del comune": {
         "comuni": 185,
@@ -91,15 +91,11 @@
         "comuni": 1,
         "letti": 0
       },
-      "asmecal.it": {
-        "comuni": 1,
-        "letti": 1
-      },
       "151.91:90": {
         "comuni": 1,
         "letti": 0
       },
-      "netminds.it": {
+      "asmecal.it": {
         "comuni": 1,
         "letti": 1
       },
@@ -107,13 +103,13 @@
         "comuni": 1,
         "letti": 1
       },
-      "datamanagementitalia.it": {
+      "netminds.it": {
         "comuni": 1,
         "letti": 1
       },
-      "trasparenzapa.it": {
+      "datamanagementitalia.it": {
         "comuni": 1,
-        "letti": 0
+        "letti": 1
       },
       "indirizzo manuale (piu pagine)": {
         "comuni": 1,
@@ -126,17 +122,21 @@
       "app": {
         "comuni": 1,
         "letti": 1
+      },
+      "trasparenzapa.it": {
+        "comuni": 1,
+        "letti": 0
       }
     },
-    "secondi": 129
+    "secondi": 190
   },
   "opportunita_aperte": 24,
   "opportunita_per_fonte": {
     "ANAC pubblicita legale": 3,
     "Albo pretorio": 21
   },
-  "mercato_affidamenti_pertinenti": 2047,
-  "scartati_dall_ai": 1820,
+  "mercato_affidamenti_pertinenti": 2063,
+  "scartati_dall_ai": 1859,
   "opportunita_per_regione": {
     "Abruzzo": 0,
     "Basilicata": 0,
@@ -147,13 +147,13 @@
     "Puglia": 0
   },
   "mercato_per_regione": {
-    "Abruzzo": 60,
+    "Abruzzo": 61,
     "Basilicata": 47,
     "Calabria": 125,
-    "Campania": 1200,
+    "Campania": 1212,
     "Lazio": 352,
-    "Molise": 62,
-    "Puglia": 201
+    "Molise": 63,
+    "Puglia": 203
   },
   "ricerche_troncate": [],
   "conteggi_ricerche": {
@@ -214,7 +214,16 @@
     "cpv:92312000": 10,
     "cpv:92331210": 5,
     "cpv:92340000": 0,
-    "cpv:92370000": 0
+    "cpv:92370000": 0,
+    "ente:Scabec S.p.A. (Campania)": 9,
+    "ente:Regione Basilicata e SUA-RB": 31,
+    "ente:Regione Campania": 60,
+    "ente:Regione Puglia": 48,
+    "ente:Regione Lazio": 67,
+    "ente:Regione Calabria": 40,
+    "ente:Regione Molise": 39,
+    "ente:Regione Abruzzo": 42,
+    "ente:AreaCom (Abruzzo)": 6
   },
-  "secondi": 728
+  "secondi": 780
 }

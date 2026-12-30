@@ -15,7 +15,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910275?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910275?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -3889,6 +3889,210 @@
    "punteggio": 65,
    "opportunita": false,
    "motivo": "Affidamento diretto di uno spettacolo/concerto per evento di promozione turistica."
+  }
+ },
+ {
+  "id": "albo-01b6e0877b52891c",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Promozione eventi sportivi e ricreativi gennaio 2027. Atto d'indirizzo. | Deliberazione di Giunta | 209270",
+  "descrizione": "",
+  "ente": "Comune di Angri",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Angri"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.angri.sa.it/sito/albo-pretorio/dettaglio/11193645",
+  "link_anac": null,
+  "albo": "https://www.comune.angri.sa.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Atto d'indirizzo sulla promozione di eventi ricreativi, non invita operatori"
+  }
+ },
+ {
+  "id": "albo-8eabb05eecf43635",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/818 ATTI AMMINISTRATIVI / DETERMINE EPIFANIA VILLAGE DEL 6 GENNAIO 2027. DECISIONE A CONTRARRE, AFFIDAMENTO DIRETTO DEL SERVIZIO DI ANIMAZIONE E ALLESTIMENTO E IMPEGNO DI SPESA. CIG BE7699A8FB. 30/12/2026 14/01/2027 3",
+  "descrizione": "",
+  "ente": "Comune di Cesinali",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Cesinali"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cesinali.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4587888?p_p_state=pop_up",
+  "link_anac": null,
+  "albo": "https://cesinali.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/19245",
+  "regione": "Campania",
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di animazione e allestimento per evento Epifania Village"
+  }
+ },
+ {
+  "id": "albo-14a892925af17213",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "PROGETTO \"CULTURA NEI PICCOLI COMUNI – ED. I\" (MIC – DGCC) – LUCUS FESTIVAL \"TAMBURI PER LE MADRI, TRA LA LUNA E IL SOLE\". AFFIDAMENTO DELLA DIREZIONE ARTISTICA AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023. IMPEGNO DI SPESA. CIG BE87461FCA (DETERMINA/2026/856/30-12-2026)(SERVIZIO AFFARI GENERALI - 314) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Curti",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Curti"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 80,
+   "opportunita": false,
+   "motivo": "Affidamento direzione artistica di festival, affidamento già determinato"
+  }
+ },
+ {
+  "id": "albo-b2fcc87dea11f7cb",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "PROGETTO \"CULTURA NEI PICCOLI COMUNI – ED. I\" (MIC – DGCC) – LUCUS FESTIVAL \"TAMBURI PER LE MADRI, TRA LA LUNA E IL SOLE\". AFFIDAMENTO FORNITURA N. 9 TOTEM -LEGGII AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023. IMPEGNO DI SPESA. CIG BE872705AA (DETERMINA/2026/855/30-12-2026)(SERVIZIO AFFARI GENERALI - 313) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Curti",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Curti"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Fornitura di totem legati al festival, ambito di scenografia debole"
+  }
+ },
+ {
+  "id": "albo-78b65ba0b1f024f4",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "PROGETTO \"CULTURA NEI PICCOLI COMUNI – ED. I\" (MIC – DGCC) – LUCUS FESTIVAL \"TAMBURI PER LE MADRI, TRA LA LUNA E IL SOLE\". AFFIDAMENTO SERVIZIO PROMOTING E SERVICE AI SENSI DELL'ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023. IMPEGNO DI SPESA. CIG BE8739DE0C (DETERMINA/2026/854/30-12-2026)(SERVIZIO AFFARI GENERALI - 312) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Curti",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Curti"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=wt00002763&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Servizio di promozione e service per festival, gara mista già affidata"
+  }
+ },
+ {
+  "id": "albo-f379c26e14f7375a",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ORGANIZZAZIONE EVENTI CULTURALI E SPORTIVI - PROVVEDIMENTI (DETERMINA/2026/759/29-12-2026)(AREA AFFARI GENERALI - 281) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Falciano del Massico",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Falciano del Massico"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200162&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 65,
+   "opportunita": false,
+   "motivo": "Provvedimenti per organizzazione di eventi culturali e sportivi"
   }
  },
  {
@@ -7925,7 +8129,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916814?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916814?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -8634,6 +8838,76 @@
    "punteggio": 55,
    "opportunita": false,
    "motivo": "Liquidazione per montaggio di pedana e gazebo per un concerto."
+  }
+ },
+ {
+  "id": "albo-7d3535d5d7311ad2",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 1361 Mittente Area Demografica Tipo DETERMINAZIONE Oggetto Impegno di spesa per servizio di noleggio del service audio e luci per l'esecuzione dell'evento musicale in programma il 30 dicembre 2026 - \"VOLCEY WINTER DAY\". Numero atto 144 Data atto 29/12/2026 Data inizio 30/12/2026 Data fine 14/01/2027 Documento Allegati 4 Numero pubblicazione 1361 Mittente Area Demografica Tipo Determinazione Oggetto Impegno di spesa per servizio di noleggio del service audio e luci per l'esecuzione dell'evento musicale in programma il 30 dicembre 2026 - \"VOLCEY WINTER DAY\". Numero atto 144 ",
+  "descrizione": "",
+  "ente": "Comune di Buccino",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Buccino"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.halleyweb.com/c065017/mc/mc_p_dettaglio.php?id_pubbl=5125",
+  "link_anac": null,
+  "albo": "http://www.halleyweb.com/c065017/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "service audio",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Impegno di spesa per noleggio service audio e luci di evento musicale"
+  }
+ },
+ {
+  "id": "albo-442ba4dc36f3d8ce",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 4759 Procedura negoziata senza bando ai sensi dell'art. 76, comma 2, lett. b) n. 1 del d.lgs. n. 36/2023 in favore dell'agenzia Musikandance Agency per la prestazione artistica \" Epiphany Parade\" 06 gennaio 2027 rientrante nel \"Cartellone degli Eventi Metropolitani 2026-2027\" - Progetto \"Nola In festa. Da dicembre a giugno. Dal Natale ai Gigli\" - CIG BE88B77CE1 CUP D79I2600159003 Mittente: Comune di Nola Tipo: DETERMINAZIONE DIRIGENZIALE Atto n. 1206 del 29-12-2026",
+  "descrizione": "",
+  "ente": "Comune di Nola",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-01-06",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.nola.na.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.nola.na.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Affidamento di singola prestazione artistica per parata, già determinato"
   }
  },
  {
@@ -10156,7 +10430,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5911797?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5911797?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -10191,7 +10465,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910848?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5910848?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -10543,7 +10817,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912782?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5912782?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -13887,7 +14161,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;k9teCkPA6jmZ3-g8dK-O9miG9sSi2dep7PzuHtM4hfNKDVmBHX5-WjpNtoRja7g58vwUHmHH&lowbar;02rYc7r8hIqDJqNSoTSyJUxlMoCmHbzMYXqZn1WZSS-J4RcODWZ4v11VvtjsOhTo5q8TOnWvV2RTRfFdD1J8PP2dDTcQNWgAQbtjIEYCkCIy1jmfkUoBHSFZYCAi5h2PWfzhkG3O-B&lowbar;-7bXzuLSbQgIa59nv59vaQE",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;5Gek-xxDh8Ik5m2DVTN-3c-yn-9VbvCsZluLR65q3Uvaq&lowbar;X1zjC-U41S24K-DhQTtFZmPrlPMOLAzwCmZT1wymE4aC1R26IOnF-qwib1UnvHWN67Frs9I5EZ&lowbar;8UN&lowbar;uBGT9ECkE0&lowbar;GRTBTjhuyx4RPWD9J3UN3cdLZzai6R9vj0kox6xMv5MxwHBctMF7wcMdqFWFiTezQpTIqXgbd&lowbar;0fXDDPr105XwwhQxz5ZgaeP20",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -14341,7 +14615,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5907651?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5907651?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -14727,7 +15001,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;sTf-IXGsY9dFzuPh&lowbar;h&lowbar;cB7vPIcr0u02tQU2jMO1Mul5C1rXLjEmBFArz0t8zniSWdK25Yfa1QYyV1Tv0-aAR12QBi7m9I95vsyyCgqRh-RMjHM32&lowbar;7WMMpbYn5kwPmVB0&lowbar;SotdfsgkGB4TBFUfp00nOz1jOekAJ2tHcAJTn9v-XQVtntGNv8ob7xA8L61w4iQRi0&lowbar;2w3agZJHZ01mNRAbG1kloxxgqcgrQ7icuqjxMQ",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;8T6n6tzMrOcoMiC5U2uGLP8tMmEloeRNNp&lowbar;WHm&lowbar;yYM9zmnL1LnkVlf3JcxwgZUZ7FPuWTetf2csqTRGVBNNIfoBVQDsW&lowbar;MkGAWfO5fNBFUlq5aHClhGDXMG&lowbar;P2pVHtVfk5cdEucSm&lowbar;5YIxG3YeqQaIFsT8k-kPIqK0xwBz-y9y98FVHZYN2pqHUTWwklNu8BkE0RfHo352D6hshfVp39Bojfy&lowbar;L2edAn7Q3&lowbar;lml0rAA",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -15024,6 +15298,42 @@
    "punteggio": 65,
    "opportunita": false,
    "motivo": "Affidamento diretto di allestimento audio e luci per evento Calata della Stella"
+  }
+ },
+ {
+  "id": "albo-0f4ebacc234135de",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 4758 Decisione a contrarre ed affidamento diretto del servizio di animazione e intrattenimento per bambini all'operatore economico Pako's Events di Pasquale Antonucci in occasione dell'evento Capodanno dei bambini del 31 dicembre 2026 presso Piazza Giacomo Matteotti (Piazza Immacolata). CIG BE72743A2A CUP D79I26001420001. Mittente: Comune di Nola Tipo: DETERMINAZIONE DIRIGENZIALE Atto n. 1196 del 24-12-2026",
+  "descrizione": "",
+  "ente": "Comune di Nola",
+  "pubblicato": "2026-12-24",
+  "scadenza": "2026-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Nola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.nola.na.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.nola.na.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "animazion",
+   "intratteniment",
+   "capodanno"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di animazione per bambini a Capodanno, già determinato"
   }
  },
  {
@@ -18201,7 +18511,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5906045?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5906045?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -18236,7 +18546,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905543?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5905543?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -19175,7 +19485,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904095?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904095?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -23888,7 +24198,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899660?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899660?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -23923,7 +24233,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899657?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899657?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -23960,7 +24270,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899654?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5899654?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -24375,7 +24685,7 @@
    "Santo Stefano del Sole"
   ],
   "lotti": [],
-  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5896408?p_auth=VuzJ1dot&p_p_state=pop_up",
+  "link_documenti": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5896408?p_auth=UMMaz3yy&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://santostefanodelsole.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/25072",
   "regione": "Campania",
@@ -26648,6 +26958,59 @@
    "punteggio": 70,
    "opportunita": false,
    "motivo": "Organizzazione e realizzazione di rassegna culturale con conferenze pubbliche"
+  }
+ },
+ {
+  "id": "anac-3889a09a-01bf-4e8d-adc6-d37e0bfd6791",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "AffidamentoAffidamento dei servizi e delle forniture per l’organizzazione dell’evento “Molise in movimento” - 22 dicembre 2026 dei servizi e delle forniture per l’organizzazione dell’evento “Molise in movimento” - 22 dicembre 2026",
+  "descrizione": "AffidamentoAffidamento dei servizi e delle forniture per l’organizzazione dell’evento “Molise in movimento” - 22 dicembre 2026 dei servizi e delle forniture per l’organizzazione dell’evento “Molise in movimento” - 22 dicembre 2026",
+  "ente": "REGIONE MOLISE",
+  "pubblicato": "2026-12-21T07:00:00.413+00:00",
+  "scadenza": null,
+  "importo": 12295.08,
+  "cig": [
+   "BE5F0CE7AC"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "CAMPOBASSO"
+  ],
+  "aggiudicatari": [
+   "Art Event Live"
+  ],
+  "lotti": [
+   {
+    "cig": "BE5F0CE7AC",
+    "descrizione": "Affidamento dei servizi e delle forniture per l’organizzazione dell’evento “Molise in movimento” - 22 dicembre 2026",
+    "cpv": null,
+    "importo": 12295.08,
+    "luogo_istat": "CAMPOBASSO",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/635a7195f7c22a0b",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "Art Event Live"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/635a7195f7c22a0b",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/3889a09a-01bf-4e8d-adc6-d37e0bfd6791",
+  "regione": "Molise",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 80,
+   "opportunita": false,
+   "motivo": "Organizzazione di evento regionale con servizi e forniture, affidamento diretto già assegnato."
   }
  },
  {
@@ -28979,7 +29342,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893300?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893300?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -29015,7 +29378,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893295?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893295?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -29051,7 +29414,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893068?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5893068?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -29850,7 +30213,7 @@
    "Bellizzi"
   ],
   "lotti": [],
-  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5892479?p_auth=1LST4EE1&p_p_state=pop_up",
+  "link_documenti": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5892479?p_auth=2F9NjuDD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://bellizzi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/36253",
   "regione": "Campania",
@@ -34262,7 +34625,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;-M2kNkobZYhVh1crljRz3gRPALk7rHz8m6PtL5kjMLs6AtAcF5mTXJ3tyoeZGfRjOOZMWIdyJexca1vTqYqaLbY2S67MEwJ7h4G-tZT-Pzgeye3ulpXV-cd&lowbar;Ty55mSbJclCxz5uDqdndVnXCxXw0dqFkpbM-Ave9PSIFfsQESIu7SWEGKSfrvF8qfDw8sUkQ9L3Ir-qlrtuU93Cig50rvuouobQoDNgKO2t8zmbTuYE",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;RbKlqtrmgxUWKqwASULKwg9FW2vnhwaHbTWh9tLPGlYBo2U4qfRhFjtF02q2i68ZnVrU-xd-UAvsFMh&lowbar;2dor2uyMTvrqiYgu3cgyWozgdwijD&lowbar;3MhxXrx4uJpqyzE8YzlFZKmP7QMLymEfg2GI&lowbar;CxDmVkFKXy758VwcaKtijEoCDUvaYUsKcekjvXB-dANKDtP0jN2HxG2hKqWctahinlQw7ruGTwCOaH5fIzcqo45Q",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -35287,7 +35650,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5889563?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -36649,7 +37012,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890209?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890209?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -36683,7 +37046,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5886993?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5886993?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -41685,7 +42048,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5885944?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5885944?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -44221,6 +44584,59 @@
   }
  },
  {
+  "id": "anac-e9616ddb-eaed-4ac3-8945-9f8fd81677d7",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "Avviso di richiesta di preventivi, ai sensi dell’art. 50, co. 1, lett. b del D.Lgs. n. 36/2023, per l’affidamento del servizio di organizzazione chiavi in mano del quinto FORUM G.A.S. della Regione Puglia.",
+  "descrizione": "Avviso di richiesta di preventivi, ai sensi dell’art. 50, co. 1, lett. b del D.Lgs. n. 36/2023, per l’affidamento del servizio di organizzazione chiavi in mano del quinto FORUM G.A.S. della Regione Puglia.",
+  "ente": "REGIONE PUGLIA",
+  "pubblicato": "2026-12-16T07:00:00.283+00:00",
+  "scadenza": null,
+  "importo": 16393.44,
+  "cig": [
+   "BE4CCBC186"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "BARI"
+  ],
+  "aggiudicatari": [
+   "LAB Love Art Brand di Martucci Filippo Davide"
+  ],
+  "lotti": [
+   {
+    "cig": "BE4CCBC186",
+    "descrizione": "Avviso di richiesta di preventivi, ai sensi dell’art. 50, co. 1, lett. b del D.Lgs. n. 36/2023, per l’affidamento del servizio di organizzazione chiavi in mano del quinto FORUM G.A.S. della Regione Puglia.",
+    "cpv": null,
+    "importo": 16393.44,
+    "luogo_istat": "BARI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://dati.anticorruzione.it/superset/dashboard/appalti/",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "LAB Love Art Brand di Martucci Filippo Davide"
+    ]
+   }
+  ],
+  "link_documenti": "https://dati.anticorruzione.it/superset/dashboard/appalti/",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/e9616ddb-eaed-4ac3-8945-9f8fd81677d7",
+  "regione": "Puglia",
+  "segnali": [
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 85,
+   "opportunita": true,
+   "motivo": "Richiesta di preventivi per organizzazione chiavi in mano di forum: evento pienamente in profilo."
+  }
+ },
+ {
   "id": "anac-3d8420d1-9249-46f5-9a3b-793c55bdb96c",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -45827,7 +46243,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5880374?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5880374?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -45863,7 +46279,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879836?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879836?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -45899,7 +46315,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878126?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878126?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -47256,7 +47672,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879548?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5879548?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -51811,7 +52227,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;le62tdt3wN-Vy1Om&lowbar;Isehn0Ujh307fOyZb5NnOh3ZSEgBQkVOZ2rIAFMlj3it9C0q3fr5n8p2&lowbar;O&lowbar;mnxTPOknKwxOFpER9jF6FGJDvlI774CrPZMGgWceIu-zd7Zfhim5bvhw1cdTkI5yhpLRmf9hyG4MDRzfT&lowbar;hfaZQhm8rR1FmxGnbujD1c0dd9d-Gcf0b01UwewD7AZNM90kpZ8kcqyHj2NBudwcXnj8tSxWJ9jyA",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;KCcHIBFrd923161oQHg7HFJBMHSe9xxf4VV40sGBO-XOL&lowbar;gm3BwmRjtFObcEz9YiA8jE85PC1Huli-VJO&lowbar;6yxr9mHb5805lTXvOAff-w9wsMxKY6pzOSuEsO4J-nwPcgrOUDo6x7DSVosm8&lowbar;i1Rer&lowbar;CD3LCzPtAzdja0cKHTP1Y3UGCUgRFABwPzIqXYeZgk-PI0Qml4YJlR9Saa-8-yKarwN5Uv8faXbFiwzpUdja0",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -51847,7 +52263,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;HfWeUkdFzxEfHHtZrpH6tALDGztEfbprPDfH9qKhjHKordNWRzJVTj2am4u9WjggztL9la7qnTSb5C8sPA7x5BKbUY0pqxfKrZwAJqoZorEF5jwSfMNllCc&lowbar;YcPIoflyknSqqDqTiC6JCJtb--1lM&lowbar;PAEqpr&lowbar;xHco1-Kx-vKDYbCp0w6w&lowbar;l4yYHxxIQ24ycRy9BBU7PyGCL83QU5P5sryCpn-8HvYYvq8lKj89iRhIk",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;KAScA2Xo5zeeadnBYEFhcrl6I2-gwUdSA6KH99OGDG6AWuCAcTgpcaFeaiYV0P1BtfO5Qlj1rbJeVk238SCG0dvBdTPldyjNzCJMUMUWSMeNYMBKXiLHDKQ8lBGf4r5bJi9lRIYCfQU9Se5zGIOgy4HMAYvLP9pkcO&lowbar;afmxNEMGsSECiI4b6Z-QZ0lV3koAxzpJVkMalX7CMibLDThGjyvReiac0aJd-2yV4xM8s-Fo",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -51883,7 +52299,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;LsP3rWEorQPLOh4XokkJaOlEdmVZefT5dZWJn0FgCJlXoWEfChTROIL0OcHA-IZ&lowbar;RX4FFITtBFhm9TYroDXnndNdWbzhH0aRu1AgpfTflHX0k125cfxLNSOz5dcpTmna90h5GFBuc9cbwi5j2XnxD0PwzSOJNBGG6WLuzTXmDbDgNi0QUbFLKh6i17uj2c0lj4oNJG8JUXFxTGNKugDISIa3UIfKgLgea4PhXuRXXso",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;LV9Z3vyvtOJxvzXGBnpSBZ3hCwhHxy6AMIlvUqxbAG3NOFMQfrdFztuc7z0Ue7OlXaKFyqEp5xBS9DHfKQUJnmLUiu5fD9k-uvoRnWu2QYNDf2kCwpxDFi38wAjiOd7pBtryoyUlQnZOThk5v6iQU9efzroM9IRg0VxHEPk2x5uyV87n7OOxwrSxCikgOww&lowbar;cb58LDO10PH6iVmrond39nQ4TxC36Vu4eMd6kAxgHpc",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -52967,7 +53383,7 @@
    "Ottaviano"
   ],
   "lotti": [],
-  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5874898?p_auth=5AZogP8z&p_p_state=pop_up",
+  "link_documenti": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5874898?p_auth=Z2qcGByD&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://ottaviano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/37028",
   "regione": "Campania",
@@ -63273,7 +63689,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;SQUj7WR7KNCXbPZz8&lowbar;X0I5uxp94JoK5iMem6yzpUGyZGrFTLWsVaMFZuTkxYPPouQsiwvQnN9fET1Yd0QetA1oQ-a2D-KsavyIq0rUBmGAIXApwveA2LnGDCf8rhpfMMmsc&lowbar;EXvv2EabpulnnZAjfclFOOkUXEEY7SnS4yxauUHA5UR0bkQRWvIBww3wYksxVkCoF1Kc&lowbar;xKwIt31i86VPOvZcRQsimxJgtl5i0QxznA",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;vC9T88YLQGZlmnCvAH9QrIQiRNkUKldGLCnHo3hsI&lowbar;GXMISh4Zy3m0wAPMRA-cwVCdsDfw4TU3S0pNpKHSHPZt5mchP6mhaWVhwwTUhcP4B32rc3e2z1dtCRFx6f-lQhtHlDdnAEULrdhesuO-aPV26mxydmom8TCwAD7n-tnJAu7Y9udrTx&lowbar;xGGQhQO8FU&lowbar;U6LtIqxSe6YS5bBKat6OlIFN&lowbar;dfe6HvsPhI99NnDpeI",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -63818,6 +64234,41 @@
   }
  },
  {
+  "id": "albo-1d8d0b13a8bfceee",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Numero pubblicazione 1225 Mittente Il Responsabile della Pubblicazione Tipo DETERMINAZIONE Oggetto FORUM DEI GIOVANI DI SAN CIPRIANO PICENTINO - CINEFORUM ED EVENTI NATALIZI 2026. IMPEGNO DI SPESA Numero atto 180 Data atto 11/12/2026 Data inizio 30/12/2026 Data fine 14/01/2027 Documento Allegati 2 Numero pubblicazione 1225 Mittente Il Responsabile della Pubblicazione Tipo Determinazione Oggetto FORUM DEI GIOVANI DI SAN CIPRIANO PICENTINO - CINEFORUM ED EVENTI NATALIZI 2026. IMPEGNO DI SPESA Numero atto 180 Data atto 11/12/2026 Data inizio 30/12/2026 Data fine 14/01/2027",
+  "descrizione": "",
+  "ente": "Comune di San Cipriano Picentino",
+  "pubblicato": "2026-12-11",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Cipriano Picentino"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.halleyweb.com/c065118/mc/mc_p_dettaglio.php?id_pubbl=1536",
+  "link_anac": null,
+  "albo": "https://www.halleyweb.com/c065118/mc/mc_p_ricerca.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 60,
+   "opportunita": false,
+   "motivo": "Impegno di spesa per cineforum ed eventi natalizi, già assunto"
+  }
+ },
+ {
   "id": "anac-23a45fdd-885a-4a90-a4a2-af8bc4d8d7e0",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -64184,6 +64635,57 @@
    "categoria": "spettacolo",
    "punteggio": 65,
    "motivo": "Concerto di Natale: affidamento di spettacolo musicale."
+  }
+ },
+ {
+  "id": "anac-d21d6ed7-a776-4a6c-a696-1281e2f68e44",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "RISULTATI",
+  "codice_scheda": "A2_29",
+  "titolo": "POC ABRUZZO 2014-2020 – OT6 – Azione 6.8.3- Servizio di organizzazione, realizzazione, produzione audiovisiva e diffusione della 78° edizione del PRIX ITALIA, in programma nella Città dell’Aquila dal 28 settembre al 2 ottobre 2026",
+  "descrizione": "POC ABRUZZO 2014-2020 – OT6 – Azione 6.8.3- Servizio di organizzazione, realizzazione, produzione audiovisiva e diffusione della 78° edizione del PRIX ITALIA, in programma nella Città dell’Aquila dal 28 settembre al 2 ottobre 2026",
+  "ente": "REGIONE ABRUZZO",
+  "pubblicato": "2026-12-10T07:00:00.912+00:00",
+  "scadenza": null,
+  "importo": 250000.0,
+  "cig": [
+   "BCD59C8659"
+  ],
+  "cpv": [
+   "Servizi di produzione di film e video"
+  ],
+  "luoghi": [
+   "L'AQUILA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BCD59C8659",
+    "descrizione": "Servizio di organizzazione, realizzazione, produzione audiovisiva e diffusione della 78° edizione del PRIX ITALIA",
+    "cpv": "Servizi di produzione di film e video",
+    "importo": 250000.0,
+    "luogo_istat": "L'AQUILA",
+    "luogo_nuts": "L'Aquila",
+    "termine": null,
+    "link": null,
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/d21d6ed7-a776-4a6c-a696-1281e2f68e44",
+  "regione": "Abruzzo",
+  "segnali": [
+   "audio"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Organizzazione e realizzazione di festival del Prix Italia: esito già aggiudicato."
   }
  },
  {
@@ -69225,7 +69727,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890212?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5890212?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -85024,6 +85526,60 @@
   }
  },
  {
+  "id": "anac-65679e92-e6fa-47b4-bba8-3b77c20e0b7f",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
+  "codice_scheda": "AD3",
+  "titolo": "REALIZZAZIONE DELLE ATTIVITA’ DI ANIMAZIONE, SHOW COOKING E DEGUSTAZIONE DI PRODOTTI AGROALIMENTARI PUGLIESI DI QUALITÀ NELL’AMBITO NELL’AMBITO DELL’EVENTO APULIAN RUNWAY EXPERIENCE 2026 FASHION, BUSINESS, TERRITORY  INTERNATIONAL RELATIONS 3  8",
+  "descrizione": "REALIZZAZIONE DELLE ATTIVITA’ DI ANIMAZIONE, SHOW COOKING E DEGUSTAZIONE DI PRODOTTI AGROALIMENTARI PUGLIESI DI QUALITÀ NELL’AMBITO NELL’AMBITO DELL’EVENTO APULIAN RUNWAY EXPERIENCE 2026 FASHION, BUSINESS, TERRITORY  INTERNATIONAL RELATIONS 3  8",
+  "ente": "REGIONE PUGLIA",
+  "pubblicato": "2026-12-02T07:00:00.765+00:00",
+  "scadenza": null,
+  "importo": 12000.0,
+  "cig": [
+   "BE0E8EAA9F"
+  ],
+  "cpv": [],
+  "luoghi": [
+   "BARI"
+  ],
+  "aggiudicatari": [
+   "CASTEL DI PIETRA SRL"
+  ],
+  "lotti": [
+   {
+    "cig": "BE0E8EAA9F",
+    "descrizione": "REALIZZAZIONE DELLE ATTIVITA’ DI ANIMAZIONE, SHOW COOKING E DEGUSTAZIONE DI PRODOTTI AGROALIMENTARI PUGLIESI DI QUALITÀ NELL’AMBITO NELL’AMBITO DELL’EVENTO APULIAN RUNWAY EXPERIENCE 2026 FASHION, BUSINESS, TERRITORY  INTERNATIONAL RELATIONS 3  8",
+    "cpv": null,
+    "importo": 12000.0,
+    "luogo_istat": "BARI",
+    "luogo_nuts": null,
+    "termine": null,
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/e9935e6741523bd4",
+    "natura": "Servizi",
+    "aggiudicatari": [
+     "CASTEL DI PIETRA SRL"
+    ]
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/e9935e6741523bd4",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/65679e92-e6fa-47b4-bba8-3b77c20e0b7f",
+  "regione": "Puglia",
+  "segnali": [
+   "animazion",
+   "event"
+  ],
+  "esclusioni": [],
+  "aperto": false,
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 75,
+   "opportunita": false,
+   "motivo": "Animazione e show cooking per evento moda: pertinente, include degustazione alimentare."
+  }
+ },
+ {
   "id": "anac-76a4d97e-4b58-43a2-933d-0a02a6ac7480",
   "fonte": "ANAC pubblicita legale",
   "tipologia": "AFFIDAMENTI_DIRETTI_SOTTO_SOGLIA",
@@ -91967,7 +92523,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904092?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904092?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -92002,7 +92558,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904089?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904089?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -92141,7 +92697,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904899?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904899?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",
@@ -92432,6 +92988,41 @@
    "punteggio": 70,
    "opportunita": false,
    "motivo": "Impegno per contributo ANAC su affidamento cartellone di eventi culturali"
+  }
+ },
+ {
+  "id": "albo-34fdd78fd7005a34",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 1470 PROGRAMMA DEGLI EVENTI NATALIZI: \" LA LUCE DEL NATALE 2026/2027\"- PROGRAMMAZIONE MANIFESTAZIONI IN COLLABORAZIONE CON LE ASSOCIAZIONI NON A SCOPO DI LUCRO- DESTINAZIONE OBIETTIVO E SPESA. Mittente: AREA AMMINISTRATIVA Tipo: DELIBERA DI GIUNTA Atto n. 136 del 19-11-2026",
+  "descrizione": "",
+  "ente": "Comune di Minori",
+  "pubblicato": "2026-11-19",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Minori"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.minori.sa.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.minori.sa.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 55,
+   "opportunita": false,
+   "motivo": "Programmazione di manifestazioni natalizie con associazioni, atto di giunta"
   }
  },
  {
@@ -93409,6 +94000,40 @@
   }
  },
  {
+  "id": "albo-24a18b33adbfeb70",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002277 \"Notte Bianca\" del 5 gennaio 2027 – Atto di indirizzo per la realizzazione dell'iniziativa serale a sostegno del commercio, del centro storico e della promozione territoriale – Presa d'atto degli indirizzi preliminari, richiamo alla relazione tecnica di cui alla nota prot. n. 45353 del 24/09/2026 e al dispositivo di viabilità. Delibera Di Giunta nr.84 del 30/12/2026 30/12/2026 14/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Melito di Napoli",
+  "pubblicato": "2026-09-24",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Melito di Napoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://melito.soluzionipa.it/openweb/albo/albo_dettagli.php?id=102385",
+  "link_anac": null,
+  "albo": "https://melito.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "notte bianca"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Atto di indirizzo per Notte Bianca con finalità commerciali e promozionali"
+  }
+ },
+ {
   "id": "albo-43d22ad1e8ff92d7",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -93838,7 +94463,7 @@
    "Montesano sulla Marcellana"
   ],
   "lotti": [],
-  "link_documenti": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916176?p_auth=opNiaBV9&p_p_state=pop_up",
+  "link_documenti": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5916176?p_auth=HKJzjgXA&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://montesano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/19556",
   "regione": "Campania",
@@ -93978,7 +94603,7 @@
    "Procida"
   ],
   "lotti": [],
-  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904896?p_auth=rzyEimhp&p_p_state=pop_up",
+  "link_documenti": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5904896?p_auth=4ytXAw6m&p_p_state=pop_up",
   "link_anac": null,
   "albo": "https://procida.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/igrid/16350",
   "regione": "Campania",

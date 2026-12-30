@@ -47,8 +47,37 @@
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
   "albo": "https://albo.tinnvision.cloud/?ente=00172780686",
-  "testo": "Albo pretorio web 100% Complete albo pretorio Attenzione: sembra esserci un problema tecnico. Attendere la risoluzione o contattare il fornitore. Ci scusiamo per il disagio.",
-  "link": [],
+  "testo": "COMUNE DI ABBATEGGIO Albo pretorio web 100% Complete albo pretorio COMUNE DI ABBATEGGIO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/165 AGENZIA DELLE ENTRATE PUBBLICAZIONE ELENCO VARIAZIONI COLTURALI AGEA - ANNO 2026 - RICHIESTA PUBBLICIZZAZIONE ELENCHI DEL COMUNE DI ABBATEGGIO (A008) [D.L. 262/2006 E S.M.I.] [ENTRATE|AGEDP-PE|REGISTRO UFFICIALE|126591|26-11-2026][418559741|406722693] 0 0 0 16/12/2026 - 13/02/2027 Powered by × Dettaglio pubblicazione numero Periodo pubblicazione {%periodo%} ({%durata%} giorni) Tipologia {%tipo%} Numero {%settore%} Data {%dataAtto%} Provenienza {%provenienza%} Numero registro generale {%generale%} Data registro generale {%dataEs%} Oggetto {%oggetto%} Num. prot {%prot%} Note {%note%} Chiudi",
+  "link": [
+   [
+    "https://www.comune.abbateggio.pe.it/",
+    ""
+   ],
+   [
+    "https://albo.tinnvision.cloud/archivio?ente=00172780686",
+    "Ricerca avanzata"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00172780686",
+    ".csv"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00172780686",
+    ".xml"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/json?wich=",
+    ".json"
+   ],
+   [
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00172780686",
+    "Per stampa"
+   ],
+   [
+    "http://www.tinn.it",
+    ""
+   ]
+  ],
   "script": [
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
@@ -342,231 +371,256 @@
   "iframe": []
  },
  {
-  "comune": "Amato",
+  "comune": "Amaseno",
   "dominio": "sito del comune",
-  "pagina": "https://www.comune.amato.cz.it/it/page/138334",
-  "albo": "https://www.comune.amato.cz.it/it/page/138334",
-  "testo": "Albo Pretorio - Comune di Amato Salta al contenuto principale Regione Calabria Accedi all'area personale Comune di Amato Seguici su Cerca Comune di Amato Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Albo Pretorio Albo Pretorio Albo pretorio Ultimo aggiornamento : 10 ottobre 2024, 16:03 LINK ALBO PRETORIO SINO AL 09/10/2024 LINK ALBO PRETORIO DAL 10/10/2024 Vedi azioni Invia Stampa Ascolta Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune 0961 993045 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amato Seguici su Facebook Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Imprese e Commercio Catasto e urbanistica Mobilita e trasporti Educazione e formazione Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amato Via G. Marconi 14 - 88040 - Amato Codice Fiscale: 00297380792 Partita IVA: 00297380792 PEC: [email protetta] Centralino Unico: 0961 068085 EMAIL: [email protetta] Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Albo Pretorio Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amato • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Servizi Eventi Punti di interesse Eventi della vita Pagine Rifiuti FAQ Argomenti cerca nel sito",
+  "pagina": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "albo": "https://www.comune.amaseno.fr.it/it/page/117498",
+  "testo": "Albo pretorio - Comune di Amaseno Salta al contenuto principale Regione Lazio Accedi all'area personale Comune di Amaseno Seguici su Cerca Comune di Amaseno Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Altre informazioni - pagine > Albo pretorio Albo pretorio Ultimo aggiornamento : 16 aprile 2024, 14:14 Argomenti : Trasparenza amministrativa Albo Pretorio Online fino al 15/01/2024 Albo Pretorio Online dal 16/01/2024 Quanto sono chiare le informazioni su questa pagina? Valuta il Servizio 5 stelle 4 stelle 3 stelle 2 stelle 1 stella Grazie, il tuo parere ci aiuterà a migliorare il servizio! Quali sono stati gli aspetti che hai preferito? 1/2 Le indicazioni erano chiare Le indicazioni erano complete Capivo sempre che stavo procedendo correttamente Non ho avuto problemi tecnici Altro Dove hai incontrato le maggiori difficoltà? 1/2 A volte le indicazioni non erano chiare A volte le indicazioni non erano complete A volte non capivo se stavo procedendo correttamente Ho avuto problemi tecnici Altro Vuoi aggiungere altri dettagli? 2/2 Dettaglio Inserire massimo 200 caratteri È necessario verificare che tu non sia un robot precedente successivo Contatta il comune Leggi le domande frequenti Richiedi Assistenza Chiama il comune +39 0775 65021 Prenota un appuntamento Problemi in città Segnala disservizio Comune di Amaseno Seguici su Facebook Twitter Amministrazione Organi di Governo Aree Amministrative Uffici Enti e fondazioni Politici Personale Amministrativo Documenti e dati Categorie di Servizio Anagrafe e stato civile Cultura e tempo libero Vita lavorativa Imprese e Commercio Catasto e urbanistica Turismo Mobilita e trasporti Educazione e formazione Giustizia e sicurezza pubblica Tributi,finanze e contravvenzioni Ambiente Salute, benessere e assistenza Autorizzazioni Novita Notizie Comunicati Avvisi Vivere il Comune Luoghi Eventi Contatti Comune di Amaseno Viale Umberto I - 3021 - Amaseno Codice Fiscale: 00281260604 Partita IVA: 00281260604 PEC: [email protetta] Centralino Unico: +39 0775 65021 Prenotazione appuntamento Segnalazione disservizio Leggi le FAQ Richiesta assistenza Amministrazione trasparente Informativa privacy Note legali Dichiarazione di accessibilita RSS Privacy Cookie Mappa del sito Copyright © 2026 • Comune di Amaseno • Powered by Municipium • Accesso redazione Cerca Inserisci i termini di ricerca Seleziona il tipo di contenuti in cui vuoi cercare Tutto Amministrazione Notizie Ser",
   "link": [
    [
-    "https://www.regione.calabria.it/website/",
-    "Regione Calabria"
+    "http://www.regione.lazio.it",
+    "Regione Lazio"
    ],
    [
-    "https://www.comune.amato.cz.it/it/private",
+    "https://www.comune.amaseno.fr.it/it/private",
     "Accedi all'area personale"
    ],
    [
-    "https://www.comune.amato.cz.it/",
-    "Comune di Amato"
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
    ],
    [
-    "https://www.facebook.com/comunediamato/",
+    "https://www.facebook.com/comunediamaseno/",
     ""
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/amministrazione",
+    "https://twitter.com/comunediamaseno?lang=en",
+    ""
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/menu/amministrazione",
     "Amministrazione"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/news",
+    "https://www.comune.amaseno.fr.it/it/menu/news",
     "Novità"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/servizi",
+    "https://www.comune.amaseno.fr.it/it/menu/servizi",
     "Servizi"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/vivere-il-comune",
+    "https://www.comune.amaseno.fr.it/it/menu/vivere-il-comune",
     "Vivere il Comune"
    ],
    [
-    "https://www.comune.amato.cz.it/it/topics",
+    "https://www.comune.amaseno.fr.it/it/topics",
     "Tutti gli argomenti"
    ],
    [
-    "https://www.comune.amato.cz.it/it/private",
+    "https://www.comune.amaseno.fr.it/it/private",
     "Accedi all'area personale"
    ],
    [
-    "https://www.facebook.com/comunediamato/",
+    "https://www.facebook.com/comunediamaseno/",
     ""
    ],
    [
-    "https://www.comune.amato.cz.it/it",
+    "https://twitter.com/comunediamaseno?lang=en",
+    ""
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it",
     "Home"
    ],
    [
-    "http://alboamato.asmenet.it/",
-    "LINK ALBO PRETORIO SINO AL 09/10/2024"
+    "https://www.comune.amaseno.fr.it/it/menu/275501",
+    "Altre informazioni - pagine"
    ],
    [
-    "https://amato.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
-    "LINK ALBO PRETORIO DAL 10/10/2024"
+    "https://www.comune.amaseno.fr.it/it/topics/56",
+    "Trasparenza amministrativa"
    ],
    [
-    "https://www.comune.amato.cz.it/it/faq",
+    "https://albo.apkappa.it/amaseno/albo/index.php",
+    "Albo Pretorio Online fino al 15/01/2024"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsamaseno/listaservizi.aspx?U=1&amp;S=200",
+    "Albo Pretorio Online dal 16/01/2024"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/faq",
     "Leggi le domande frequenti"
    ],
    [
-    "https://www.comune.amato.cz.it/it/help",
+    "https://www.comune.amaseno.fr.it/it/help",
     "Richiedi Assistenza"
    ],
    [
-    "tel:0961 993045",
-    "Chiama il comune 0961 993045"
+    "tel:+39 0775 65021",
+    "Chiama il comune +39 0775 65021"
    ],
    [
-    "https://www.comune.amato.cz.it/it/book",
+    "https://www.comune.amaseno.fr.it/it/book",
     "Prenota un appuntamento"
    ],
    [
-    "https://www.comune.amato.cz.it/it/new-issue",
+    "https://www.comune.amaseno.fr.it/it/new-issue",
     "Segnala disservizio"
    ],
    [
-    "https://www.comune.amato.cz.it/",
-    "Comune di Amato"
+    "https://www.comune.amaseno.fr.it/",
+    "Comune di Amaseno"
    ],
    [
-    "https://www.facebook.com/comunediamato/",
+    "https://www.facebook.com/comunediamaseno/",
     "Facebook"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/organi-di-governo-298",
+    "https://twitter.com/comunediamaseno?lang=en",
+    "Twitter"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/organi-di-governo",
     "Organi di Governo"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/aree-amministrative-296",
+    "https://www.comune.amaseno.fr.it/it/page/aree-amministrative",
     "Aree Amministrative"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/uffici-327",
+    "https://www.comune.amaseno.fr.it/it/page/uffici",
     "Uffici"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/enti-e-fondazioni-299",
+    "https://www.comune.amaseno.fr.it/it/page/enti-e-fondazioni",
     "Enti e fondazioni"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/politici-301",
+    "https://www.comune.amaseno.fr.it/it/page/politici",
     "Politici"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/personale-amministrativo-301",
+    "https://www.comune.amaseno.fr.it/it/page/personale-amministrativo",
     "Personale Amministrativo"
    ],
    [
-    "https://www.comune.amato.cz.it/it/menu/191911",
+    "https://www.comune.amaseno.fr.it/it/menu/253310",
     "Documenti e dati"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/anagrafe-e-stato-civile-303?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114201?fromService=1",
     "Anagrafe e stato civile"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/imprese-e-commercio-295?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114202?fromService=1",
+    "Cultura e tempo libero"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114203?fromService=1",
+    "Vita lavorativa"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114204?fromService=1",
     "Imprese e Commercio"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/catasto-e-urbanistica-293?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114206?fromService=1",
     "Catasto e urbanistica"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/mobilita-e-trasporti-297?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/7534?fromService=1",
+    "Turismo"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114207?fromService=1",
     "Mobilita e trasporti"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/educazione-e-formazione-295?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114208?fromService=1",
     "Educazione e formazione"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/salute-benessere-e-assistenza-289?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114209?fromService=1",
+    "Giustizia e sicurezza pubblica"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114210?fromService=1",
+    "Tributi,finanze e contravvenzioni"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114211?fromService=1",
+    "Ambiente"
+   ],
+   [
+    "https://www.comune.amaseno.fr.it/it/page/114212?fromService=1",
     "Salute, benessere e assistenza"
    ],
    [
-    "https://www.comune.amato.cz.it/it/page/autorizzazioni-289?fromService=1",
+    "https://www.comune.amaseno.fr.it/it/page/114213?fromService=1",
     "Autorizzazioni"
    ],
    [
-    "https://www.comune.amato.cz.it/it/news?type=1",
+    "https://www.comune.amaseno.fr.it/it/news?type=1",
     "Notizie"
    ],
    [
-    "https://www.comune.amato.cz.it/it/news?type=2",
+    "https://www.comune.amaseno.fr.it/it/news?type=2",
     "Comunicati"
    ],
    [
-    "https://www.comune.amato.cz.it/it/news?type=3",
+    "https://www.comune.amaseno.fr.it/it/news?type=3",
     "Avvisi"
    ],
    [
-    "https://www.comune.amato.cz.it/it/point-of-interests",
+    "https://www.comune.amaseno.fr.it/it/point-of-interests",
     "Luoghi"
    ],
    [
-    "https://www.comune.amato.cz.it/it/events",
+    "https://www.comune.amaseno.fr.it/it/events",
     "Eventi"
    ],
    [
-    "https://www.comune.amato.cz.it/it/book",
+    "https://www.comune.amaseno.fr.it/it/book",
     "Prenotazione appuntamento"
    ],
    [
-    "https://www.comune.amato.cz.it/it/new-issue",
+    "https://www.comune.amaseno.fr.it/it/new-issue",
     "Segnalazione disservizio"
    ],
    [
-    "https://www.comune.amato.cz.it/it/faq",
+    "https://www.comune.amaseno.fr.it/it/faq",
     "Leggi le FAQ"
    ],
    [
-    "https://www.comune.amato.cz.it/it/help",
+    "https://www.comune.amaseno.fr.it/it/help",
     "Richiesta assistenza"
    ],
    [
-    "http://trasparenzaamato.asmenet.it/",
+    "https://www.comune.amaseno.fr.it/it/page/amministrazione-trasparente-4",
     "Amministrazione trasparente"
    ],
    [
-    "http://alboamato.asmenet.it/",
-    "Albo Pretorio"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/privacy",
+    "https://www.comune.amaseno.fr.it/it/privacy",
     "Informativa privacy"
    ],
    [
-    "https://www.comune.amato.cz.it/it/legal_notices",
+    "https://www.comune.amaseno.fr.it/it/legal_notices",
     "Note legali"
    ],
    [
-    "https://form.agid.gov.it/view/3df5f770-9fde-11ee-86a5-0daa745a18b2",
+    "https://form.agid.gov.it/view/81db65b0-4362-11ef-bac0-77293996c97d",
     "Dichiarazione di accessibilita"
    ],
    [
-    "https://www.comune.amato.cz.it/it/feeds",
+    "https://www.comune.amaseno.fr.it/it/feeds",
     "RSS"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/privacy",
-    "Privacy"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/cookie",
-    "Cookie"
-   ],
-   [
-    "https://www.comune.amato.cz.it/it/sitemap",
-    "Mappa del sito"
-   ],
-   [
-    "http://www.municipiumapp.it",
-    "Municipium"
    ]
   ],
   "script": [
-   "//cdn.cookie-script.com/s/cea0f9d15f511c4d24e39037bec4bff3.js",
+   "/s3/0/sito/jquery/3.7.1/jquery.min.js",
+   "//cdn.cookie-script.com/s/eae5ecd868f04993fe8ccbefa4f54e68.js",
    "/js/agid-home.js?id=41b2c3cb7b1d7c4ca4f6",
    "/js/all-agid-home.js?id=94c8f09930846f70794d",
    "/js/agid.js?id=e7e674689ba494b93976",
@@ -574,6 +628,21 @@
    "/js/jquery-validation/dist/jquery.validate.min.js",
    "/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js",
    "https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1"
+  ],
+  "iframe": [
+   "https://www.meteoblue.com/it/tempo/widget/daily/amaseno_italia_3183124?geoloc=fixed&days=7&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&coloured=monochrome&pictoicon=0&pictoicon=1&maxtemperature=0&maxtemperature=1&mintemperature=0&mintemperature=1&windspeed=0&windspeed=1&windgust=0&winddirection=0&uv=0&humidity=0&precipitation=0&precipitationprobability=0&spot=0&pressure=0&layout=light"
+  ]
+ },
+ {
+  "comune": "Basciano",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
   ],
   "iframe": []
  },
@@ -583,19 +652,6 @@
   "pagina": "https://www.comune.barrea.aq.it/",
   "albo": "https://www.comune.barrea.aq.it/",
   "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Basciano",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -786,6 +842,19 @@
   "iframe": []
  },
  {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -798,19 +867,6 @@
   "iframe": [
    "javascript:''"
   ]
- },
- {
-  "comune": "Castel Castagna",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.castelcastagna.te.it/",
-  "albo": "https://www.comune.castelcastagna.te.it/",
-  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
  },
  {
   "comune": "Castelbottaccio",
@@ -1266,72 +1322,6 @@
   ]
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1596,11 +1586,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -1891,56 +1881,6 @@
   ]
  },
  {
-  "comune": "San Vincenzo Valle Roveto",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00217860667",
-  "albo": "https://albo.tinnvision.cloud/?ente=00217860667",
-  "testo": "COMUNE DI SAN VINCENZO VALLE ROVETO Albo pretorio web 100% Complete albo pretorio COMUNE DI SAN VINCENZO VALLE ROVETO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/705 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 485 DEL 30/12/2026 AFFIDAMENTO LAVORI DI MANUTENZIONE STRAORDINARIA VOLKSWAGEN CADDY GN327MH- AUTOFFICINA CORSETTI 485 154 0 30/12/2026 - 14/01/2027 2026/704 AREA SERVIZI DEMOGRAFICI - UFFICIO SERVIZI DEMOGRAFICI, ANAGRAFE, ELETTORALE ATTO DELL'UFFICIO ANAGRAFE CANCELLAZIONE DALL'ANAGRAFE DELLA POPOLAZIONE RESIDENTE PER IRREPERIBILITà DI: TUDOR CORNEL. 0 0 0 30/12/2026 - 19/01/2027 2026/703 AREA VIGILANZA - UFFICIO VIGILANZA DETERMINAZIONE DIRIGENZIALE NR. 482 DEL 30/12/2026 AFFIDAMENTO DIRETTO AI SENSI DELL’ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 E CONTESTUALE IMPEGNO DI SPESA PER LA FORNITURA E POSA IN OPERA DI SEGNALETICA STRADALE VERTICALE E ORIZZONTALE NELLA FRAZIONE ROCCAVIVI 482 2 0 30/12/2026 - 14/01/2027 2026/702 AREA TECNICA - UFFICIO TECNICO DETERMINAZIONE DIRIGENZIALE NR. 477 DEL 29/12/2026 TRAFFICO TELEFONICO DELLE UTENZE COMUNALI - RIDUZIONE IMPEGNO DI SPESA ANNO 2026 477 222 0 29/12/2026 - 13/01/2027 2026/701 AREA TECNICA - UFFICIO TECNICO DETERMINAZIONE DIRIGENZIALE NR. 473 DEL 23/12/2026 SERVIZIO IDRICO IMPIANTI PUBBLICI - CONSORZIO ACQUEDOTTISTICO MARSICANO CAM S.P.A - ASSUNZIONE IMPEGNO DI SPESA PER L’ANNO 2026 473 220 0 29/12/2026 - 13/01/2027 2026/700 AREA SERVIZI DEMOGRAFICI - UFFICIO SERVIZI DEMOGRAFICI, ANAGRAFE, ELETTORALE DETERMINAZIONE DIRIGENZIALE NR. 476 DEL 28/12/2026 IMPEGNO DI SPESA PER RILEGATURA REGISTRI DELLO STATO CIVILE RELATIVI ALL’ANNO 2026 ED ACQUISTO MATERIALE VARIO DITTA GRAFICHE E. GASPARI – CIG. BE482B13BD; 476 21 0 28/12/2026 - 12/01/2027 2026/699 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 475 DEL 28/12/2026 IMPEGNO DI SPESA PATROCINIO E CONTRIBUTI ALLE PRO LOCO PER MANIFESTAZIONI NATALIZIE E INIZIO NUOVO ANNO. 475 153 0 28/12/2026 - 12/01/2027 2026/698 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 474 DEL 28/12/2026 CONTRIBUTO DI CUI ALL'ART. 1, COMMA 496, LETT. A), DELLA LEGGE N. 213/2023 (SERVIZI SOCIALI R.S.O.) – DPCM DEL 14/09/2026. IMPEGNO DI SPESA. 474 152 0 28/12/2026 - 12/",
-  "link": [
-   [
-    "http://www.comune.sanvincenzovalleroveto.aq.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00217860667",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00217860667",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00217860667",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00217860667",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Sezze",
   "dominio": "indirizzo manuale",
   "pagina": "https://servizi.comune.sezze.lt.it/ServiziOnLine/Istanze/landingIstanza?Id=1",
@@ -2224,7 +2164,7 @@
     "Informazioni utili"
    ],
    [
-    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;9BJsUnPH1RsjmRMYsDLUIw0vLewILBAJ5hzZqjWoupMU83UtsWQKJtHbWSEwYLWGMt6mFWz2tGynqDHo7CfVDl5peiO3oOLNHk0XpkrGsXHqbnxFRuLVZH1PhHUcyEi85EvnQzSNjTojC5nnTg7k-PkECzOrWGo00HEqiuGlm7JV&lowbar;1mHDeoonrL7sLeVRK&lowbar;UCYh2MWQojftAT3Ng83mvjQrXOavAi3WFdFlY5cPsaP4",
+    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;DbSlGDmoZQ&lowbar;Wr3I1csC6j-&lowbar;6IK-YVdXmXn4USxCU9J6WBhcuNWS&lowbar;KPGioSBz6rd813dOvG3Q-YBN4AUVP74N54mrVB5w1Du65O&lowbar;9vzSPz84eI1dZOegLtFDEh20-gpIJf5XLV&lowbar;nqhy1R45D03cc&lowbar;RpkGuIn9-hpwgp56sJLZSlZ4rUKX9se6nkDN9hXQKcqaI1VOuBfno17rgG9x0pz6RIfcZyp9lENAbszG3tJx3UM",
     ""
    ],
    [
