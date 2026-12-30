@@ -112,6 +112,14 @@ ENTI_REGIONALI = [
     ("Calabria", "Regione Calabria - Bandi altre amministrazioni", "https://www.regione.calabria.it/bandi-altre-amministrazioni/"),
     ("Molise", "Regione Molise - Portale gare", "https://eproc.regione.molise.it/portale/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
     ("Molise", "Regione Molise - Ultimi bandi", "https://eproc.regione.molise.it/portale/"),
+    ("Campania", "Fondazione Campania dei Festival - Bandi di gara", "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/"),
+    ("Lazio", "Lazio Innova - Bandi", "https://www.lazioinnova.it/bandi/feed/"),
+    ("Lazio", "Lazio Innova - Altri avvisi", "https://www.lazioinnova.it/altri-avvisi/"),
+    ("Basilicata", "APT Basilicata - Avvisi pubblici attivi", "https://www.aptbasilicata.it/avvisi-pubblici-attivi/"),
+    ("Basilicata", "APT Basilicata - Bandi pubblici", "https://www.aptbasilicata.it/bandi-pubblici/"),
+    ("Basilicata", "Regione Basilicata - Indagini di mercato", "https://www.regione.basilicata.it/feed/?post_type=avvisi-im"),
+    ("Basilicata", "Regione Basilicata - Avvisi di selezione", "https://www.regione.basilicata.it/feed/?post_type=avvisi-sel"),
+    ("Calabria", "Calabria Film Commission - Bandi e avvisi", "https://www.calabriafilmcommission.it/bandi-avvisi/"),
     ("Abruzzo", "Regione Abruzzo - Bandi di gara aperti", "https://www.regione.abruzzo.it/content/bandi-di-gara-aperti"),
 ]
 
@@ -749,7 +757,7 @@ def _liferay(S, url):
         for pezzo in html.split("news-list-item")[1:]:
             pezzo = pezzo[:6000]
             link = re.search(r'href="(https?://[^"]+)"', pezzo)
-            testo = _testo(pezzo)
+            testo = _testo(pezzo).lstrip('"> ').replace('<div class="row', '').strip()
             righe.append({"testo": testo[:1500], "link": [link.group(1)] if link else [finale], "date": _date(testo)})
     else:
         righe = _righe(html, finale)
