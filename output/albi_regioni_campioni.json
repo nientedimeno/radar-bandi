@@ -21,41 +21,34 @@
   "iframe": []
  },
  {
+  "comune": "Accumoli",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
   "albo": "https://albo.tinnvision.cloud/?ente=00172780686",
-  "testo": "COMUNE DI ABBATEGGIO Albo pretorio web 100% Complete albo pretorio COMUNE DI ABBATEGGIO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/165 AGENZIA DELLE ENTRATE PUBBLICAZIONE ELENCO VARIAZIONI COLTURALI AGEA - ANNO 2026 - RICHIESTA PUBBLICIZZAZIONE ELENCHI DEL COMUNE DI ABBATEGGIO (A008) [D.L. 262/2006 E S.M.I.] [ENTRATE|AGEDP-PE|REGISTRO UFFICIALE|126591|26-11-2026][418559741|406722693] 0 0 0 16/12/2026 - 13/02/2027 Powered by × Dettaglio pubblicazione numero Periodo pubblicazione {%periodo%} ({%durata%} giorni) Tipologia {%tipo%} Numero {%settore%} Data {%dataAtto%} Provenienza {%provenienza%} Numero registro generale {%generale%} Data registro generale {%dataEs%} Oggetto {%oggetto%} Num. prot {%prot%} Note {%note%} Chiudi",
-  "link": [
-   [
-    "https://www.comune.abbateggio.pe.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00172780686",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00172780686",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00172780686",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00172780686",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
+  "testo": "Albo pretorio web 100% Complete albo pretorio Attenzione: sembra esserci un problema tecnico. Attendere la risoluzione o contattare il fornitore. Ci scusiamo per il disagio.",
+  "link": [],
   "script": [
    "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
    "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
@@ -349,28 +342,6 @@
   "iframe": []
  },
  {
-  "comune": "Accumoli",
-  "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Amato",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.amato.cz.it/it/page/138334",
@@ -607,11 +578,11 @@
   "iframe": []
  },
  {
-  "comune": "Basciano",
+  "comune": "Barrea",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.basciano.te.it/",
-  "albo": "https://www.comune.basciano.te.it/",
-  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.barrea.aq.it/",
+  "albo": "https://www.comune.barrea.aq.it/",
+  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -620,11 +591,11 @@
   "iframe": []
  },
  {
-  "comune": "Barrea",
+  "comune": "Basciano",
   "dominio": "notizie del sito",
-  "pagina": "https://www.comune.barrea.aq.it/",
-  "albo": "https://www.comune.barrea.aq.it/",
-  "testo": "Comune di Barrea You need to enable JavaScript to run this app.",
+  "pagina": "https://www.comune.basciano.te.it/",
+  "albo": "https://www.comune.basciano.te.it/",
+  "testo": "Comune di Basciano You need to enable JavaScript to run this app.",
   "link": [],
   "script": [
    "/env.js",
@@ -815,19 +786,6 @@
   "iframe": []
  },
  {
-  "comune": "Castel Castagna",
-  "dominio": "notizie del sito",
-  "pagina": "https://www.comune.castelcastagna.te.it/",
-  "albo": "https://www.comune.castelcastagna.te.it/",
-  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
-  "link": [],
-  "script": [
-   "/env.js",
-   "/static/js/main.d4248813.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castel del Monte",
   "dominio": "net4market.com",
   "pagina": "https://asmel.net4market.com/alboeproc/albo_asmel",
@@ -840,6 +798,19 @@
   "iframe": [
    "javascript:''"
   ]
+ },
+ {
+  "comune": "Castel Castagna",
+  "dominio": "notizie del sito",
+  "pagina": "https://www.comune.castelcastagna.te.it/",
+  "albo": "https://www.comune.castelcastagna.te.it/",
+  "testo": "Comune di Castel Castagna You need to enable JavaScript to run this app.",
+  "link": [],
+  "script": [
+   "/env.js",
+   "/static/js/main.d4248813.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Castelbottaccio",
@@ -1295,6 +1266,72 @@
   ]
  },
  {
+  "comune": "Marcetelli",
+  "dominio": "hypersicapp.net",
+  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
+  "link": [
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
+    "Avatar utente ACCEDI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
+    "Cittadini"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
+    "Tutti i servizi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
+    "Servizi online"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
+    "Consultazione documenti pubblicati per obbligo di legge"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
+    "Consultazione atti ufficiali: delibere, determine, ordinanze"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
+    "Albo pretorio, atti di concessione, Bandi, ..."
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
+    "Albo pretorio"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
+    "Atti amministrativi"
+   ],
+   [
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
+    "Trasparenza"
+   ]
+  ],
+  "script": [
+   "/cmsmarcetelli/script/common.js",
+   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
+   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1410,72 +1447,6 @@
    "./assets/popper.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.min.js",
    "./bootstrap-4.5.3-dist/js/bootstrap.bundle.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
   ],
   "iframe": []
  },
@@ -1709,15 +1680,15 @@
   ],
   "script": [
    "/cmsmontesgsabina/script/common.js",
-   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271617",
-   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271617"
+   "/cmsmontesgsabina/assets/externals/easepick.min.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apktools.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apklocaldb.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkinputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkatom.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkform.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkmodals.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkoutputs.js?v=202612271555",
+   "/cmsmontesgsabina/assets/scripts/apkcontainers.js?v=202612271555"
   ],
   "iframe": []
  },
@@ -1783,15 +1754,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
   ],
   "iframe": []
  },
@@ -1828,56 +1799,6 @@
    "../librerie/js/jquery.tablesorter.pager.js",
    "albo.js",
    "//cookieinfoscript.com/js/cookieinfo.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "Praia a Mare",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "albo": "https://albo.tinnvision.cloud/?ente=00392090783",
-  "testo": "COMUNE DI PRAIA A MARE Albo pretorio web 100% Complete albo pretorio COMUNE DI PRAIA A MARE Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/3659 ORGANI DI GOVERNO ORDINANZA NR. 157 DEL 30/12/2026 ORDINANZA CONTINGIBILE ED URGENTE PER LA MANIFESTAZIONE TEMPORANEA DI PUBBLICO SPETTACOLO DENOMINATA “PROVENZANO DJ E GABRY SANGINETO DJ” DEL 31.12.2026 - PROVVEDIMENTI VIABILISTICI ED ALTRI PROVVEDIMENTI. 0 157 0 30/12/2026 - 30/01/2027 2026/3658 ORGANI DI GOVERNO DECRETO NR. 42 DEL 30/12/2026 CONFERIMENTO DI INCARICHI DI ELEVATA QUALIFICA 0 42 0 30/12/2026 - 31/01/2027 2026/3657 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2330 DEL 30/12/2026 PROROGA DI MESI UNO RELATIVO AL SERVIZIO DI MANUTENZIONE DEL PATRIMONIO COMUNALE E PULIZIA IMMOBILI DI PROPRIETA’ E/O NELLA DISPONIBILITA’ DEL COMUNE PRAIA A MARE – CIG: BA2B2D5C3E 2330 437 0 30/12/2026 - 14/01/2027 2026/3656 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2332 DEL 30/12/2026 LAVORI DI RIQUALIFICAZIONE E VALORIZZAZIONE DELL’AREA ESTERNA DEL PLESSO SCOLASTICO DI VIA VERDI DEL COMUNE DI PRAIA A MARE - CIG: BE8948ED2E – AGGIUDICAZIONE DEFINITIVA E RIMODULAZIONE Q.E. 2332 434 0 30/12/2026 - 14/01/2027 2026/3655 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2331 DEL 30/12/2026 PROROGA DI MESI UNO RELATIVO AL SERVIZIO DI MANUTENZIONE PULIZIA DELLE RETI FOGNARIE-VASCHE DI SOLLEVAMENTO DEI REFLUI FOGNARI-MANUTENZIONE IMPIANTO DI DEPURAZIONE DEL COMUNE DI PRAIA A MARE – CIG: BA2093F9E1 2331 436 0 30/12/2026 - 14/01/2027 2026/3654 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2329 DEL 30/12/2026 AFFIDAMENTO DIRETTO AI SENSI DEL D.LGS. 36/2023 ART. 50 PER INCARICO DI PROGETTAZIONE PER L’ADEGUAMENTO E AMMODERNAMENTO DELLA P.ZZA DEI MARTIRI – P.ZZA DEI CADUTI E AREA PARCHEGGIO DI VIA COLOMBO. CIG: BE89808DA2 2329 435 0 30/12/2026 - 14/01/2027 2026/3653 AREA MANUTENZIONI - MANUTENZIONI - SERVIZIO IDRICO INTEGRATO - SERVIZI CIMITERIALI - DETERMINAZIONE DIRIGENZIALE NR. 2333 DEL 30/12/2026 LAVORI DI RIQUALIFICAZIONE DELL’AREA COMUNALE ADIBITA A PARCO GIOCHI DI VIA ",
-  "link": [
-   [
-    "http://praiaamare.asmenet.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=00392090783",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00392090783",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00392090783",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00392090783",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
@@ -1970,26 +1891,26 @@
   ]
  },
  {
-  "comune": "Salle",
+  "comune": "San Vincenzo Valle Roveto",
   "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=02417120686",
-  "albo": "https://albo.tinnvision.cloud/?ente=02417120686",
-  "testo": "UNIONE DEI COMUNI CITTA' DELLA MAIELLA Albo pretorio web 100% Complete albo pretorio UNIONE DEI COMUNI CITTA' DELLA MAIELLA Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/124 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 66 DEL 17/12/2026 Liquidazione intervento di manutenzione ordinaria veicolo ad uso esclusivo del Servizio di Polizia Locale Città della Maiella 66 37 0 18/12/2026 - 02/01/2027 2026/123 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 67 DEL 17/12/2026 Liquidazione fornitura di apparati radio portatili per le esigenze operative del Servizio di Polizia Locale Città della Maiella 67 38 0 18/12/2026 - 02/01/2027 2026/122 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 68 DEL 17/12/2026 Liquidazione parziale fornitura carburante mese novembre per autoveicoli in dotazione al Servizio di Polizia Locale \"Città della Maiella\" 68 39 0 18/12/2026 - 02/01/2027 2026/121 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 64 DEL 17/12/2026 Impegno di spesa per fornitura di materiale di cancelleria e articoli di consumo per le esigenze operative e amministrative del Servizio di Polizia Locale dell’Unione dei Comuni “Città della Maiella” 64 40 0 18/12/2026 - 02/01/2027 2026/120 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 69 DEL 17/12/2026 Liquidazione parziale anno 2026 Software per la gestione del Servizio della Polizia Locale Città della Maiella 69 41 0 18/12/2026 - 02/01/2027 2026/119 AREA PROGRAMMAZIONE E CONTROLLO DETERMINAZIONE DIRIGENZIALE NR. 65 DEL 17/12/2026 Impegno di spesa per Manutenzione ordinaria del veicolo di servizio Jeep Avenger targato YA985AD – Esecuzione del tagliando periodico 65 42 0 18/12/2026 - 02/01/2027 Powered by × Dettaglio pubblicazione numero Periodo pubblicazione {%periodo%} ({%durata%} giorni) Tipologia {%tipo%} Numero {%settore%} Data {%dataAtto%} Provenienza {%provenienza%} Numero registro generale {%generale%} Data registro generale {%dataEs%} Oggetto {%oggetto%} Num. prot {%prot%} Note {%note%} Chiudi",
+  "pagina": "https://albo.tinnvision.cloud/?ente=00217860667",
+  "albo": "https://albo.tinnvision.cloud/?ente=00217860667",
+  "testo": "COMUNE DI SAN VINCENZO VALLE ROVETO Albo pretorio web 100% Complete albo pretorio COMUNE DI SAN VINCENZO VALLE ROVETO Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/705 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 485 DEL 30/12/2026 AFFIDAMENTO LAVORI DI MANUTENZIONE STRAORDINARIA VOLKSWAGEN CADDY GN327MH- AUTOFFICINA CORSETTI 485 154 0 30/12/2026 - 14/01/2027 2026/704 AREA SERVIZI DEMOGRAFICI - UFFICIO SERVIZI DEMOGRAFICI, ANAGRAFE, ELETTORALE ATTO DELL'UFFICIO ANAGRAFE CANCELLAZIONE DALL'ANAGRAFE DELLA POPOLAZIONE RESIDENTE PER IRREPERIBILITà DI: TUDOR CORNEL. 0 0 0 30/12/2026 - 19/01/2027 2026/703 AREA VIGILANZA - UFFICIO VIGILANZA DETERMINAZIONE DIRIGENZIALE NR. 482 DEL 30/12/2026 AFFIDAMENTO DIRETTO AI SENSI DELL’ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 E CONTESTUALE IMPEGNO DI SPESA PER LA FORNITURA E POSA IN OPERA DI SEGNALETICA STRADALE VERTICALE E ORIZZONTALE NELLA FRAZIONE ROCCAVIVI 482 2 0 30/12/2026 - 14/01/2027 2026/702 AREA TECNICA - UFFICIO TECNICO DETERMINAZIONE DIRIGENZIALE NR. 477 DEL 29/12/2026 TRAFFICO TELEFONICO DELLE UTENZE COMUNALI - RIDUZIONE IMPEGNO DI SPESA ANNO 2026 477 222 0 29/12/2026 - 13/01/2027 2026/701 AREA TECNICA - UFFICIO TECNICO DETERMINAZIONE DIRIGENZIALE NR. 473 DEL 23/12/2026 SERVIZIO IDRICO IMPIANTI PUBBLICI - CONSORZIO ACQUEDOTTISTICO MARSICANO CAM S.P.A - ASSUNZIONE IMPEGNO DI SPESA PER L’ANNO 2026 473 220 0 29/12/2026 - 13/01/2027 2026/700 AREA SERVIZI DEMOGRAFICI - UFFICIO SERVIZI DEMOGRAFICI, ANAGRAFE, ELETTORALE DETERMINAZIONE DIRIGENZIALE NR. 476 DEL 28/12/2026 IMPEGNO DI SPESA PER RILEGATURA REGISTRI DELLO STATO CIVILE RELATIVI ALL’ANNO 2026 ED ACQUISTO MATERIALE VARIO DITTA GRAFICHE E. GASPARI – CIG. BE482B13BD; 476 21 0 28/12/2026 - 12/01/2027 2026/699 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 475 DEL 28/12/2026 IMPEGNO DI SPESA PATROCINIO E CONTRIBUTI ALLE PRO LOCO PER MANIFESTAZIONI NATALIZIE E INIZIO NUOVO ANNO. 475 153 0 28/12/2026 - 12/01/2027 2026/698 AREA AFFARI GENERALI - UFFICIO AFFARI GENERALI E SOCIALI DETERMINAZIONE DIRIGENZIALE NR. 474 DEL 28/12/2026 CONTRIBUTO DI CUI ALL'ART. 1, COMMA 496, LETT. A), DELLA LEGGE N. 213/2023 (SERVIZI SOCIALI R.S.O.) – DPCM DEL 14/09/2026. IMPEGNO DI SPESA. 474 152 0 28/12/2026 - 12/",
   "link": [
    [
-    "https://www.unionecomunicittadellamaiella.it/it",
+    "http://www.comune.sanvincenzovalleroveto.aq.it/",
     ""
    ],
    [
-    "https://albo.tinnvision.cloud/archivio?ente=02417120686",
+    "https://albo.tinnvision.cloud/archivio?ente=00217860667",
     "Ricerca avanzata"
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=02417120686",
+    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00217860667",
     ".csv"
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=02417120686",
+    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00217860667",
     ".xml"
    ],
    [
@@ -1997,7 +1918,7 @@
     ".json"
    ],
    [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=02417120686",
+    "https://albo.tinnvision.cloud/export/print?wich=&ente=00217860667",
     "Per stampa"
    ],
    [
@@ -2303,7 +2224,7 @@
     "Informazioni utili"
    ],
    [
-    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;ktsRSsvDCEJTsJrsvV2POTEBL9iMDwytcNB-aT7bTFz5HNrpdlRdztBNp6o9mfaKUATvhsbkVHfNGXlNsMgj9nBpMKfHvYhKkJAQRzRYwYHSMOhIX673NFEcfxBdts8A0&lowbar;s22bLJbCIXyTM-F63cwtO4IzKWQqeLTtEq76a-5m8K69PVYJNJCqzuiND4Ycoovyt9w2UhIemUgsIsQ6cxOAizYCVyGhomaB4kJIQ6th0",
+    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;9BJsUnPH1RsjmRMYsDLUIw0vLewILBAJ5hzZqjWoupMU83UtsWQKJtHbWSEwYLWGMt6mFWz2tGynqDHo7CfVDl5peiO3oOLNHk0XpkrGsXHqbnxFRuLVZH1PhHUcyEi85EvnQzSNjTojC5nnTg7k-PkECzOrWGo00HEqiuGlm7JV&lowbar;1mHDeoonrL7sLeVRK&lowbar;UCYh2MWQojftAT3Ng83mvjQrXOavAi3WFdFlY5cPsaP4",
     ""
    ],
    [

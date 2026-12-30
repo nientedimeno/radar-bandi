@@ -1,9 +1,9 @@
 {
  "comuni": 1497,
- "albi_letti_bene": 1322,
+ "albi_letti_bene": 1324,
  "albi_con_poche_righe": 50,
- "albi_vuoti_o_errore": 125,
- "righe_del_settore": 6012,
+ "albi_vuoti_o_errore": 123,
+ "righe_del_settore": 6057,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
@@ -21,11 +21,11 @@
    "comuni": 84,
    "letti": 81
   },
-  "urbi.it": {
+  "halleyweb.com": {
    "comuni": 52,
    "letti": 50
   },
-  "halleyweb.com": {
+  "urbi.it": {
    "comuni": 52,
    "letti": 50
   },
@@ -35,7 +35,7 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 44
+   "letti": 46
   },
   "soluzionipa.it": {
    "comuni": 46,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 391
+ "secondi": 418
 }
