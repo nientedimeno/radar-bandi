@@ -1,5 +1,24 @@
 [
   {
+    "idBando": "ea6ce451fdaf485d",
+    "titoloBando": "APPARECCHIATURE ELETTRICHEPER IL DIPARTIMENTO ECCELLENZA DIETI",
+    "descrizioneBando": "",
+    "strumento": "RDO Aperte",
+    "strumentoSigla": "RDO",
+    "valore": "162400",
+    "stazioneAppaltante": null,
+    "enteCommittente": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
+    "descrizioneEnte": "UNIVERSITA' DEGLI STUDI DI NAPOLI FEDERICO II",
+    "dataPubblicazione": 1798585200000,
+    "dataScadenzaBando": 1800460800000,
+    "categoria": [],
+    "numeroRdo": "6593496",
+    "riassuntoBando": "Beni",
+    "statoBando": null,
+    "categorieMerceologiche": [],
+    "categoriaPortale": []
+  },
+  {
     "idBando": "32fde31ffc686525",
     "titoloBando": "Acquisizione dei certificati di Firma Digitale Remota Infocert",
     "descrizioneBando": "",
@@ -73,33 +92,6 @@
     "riassuntoBando": "Beni",
     "statoBando": null,
     "categorieMerceologiche": [],
-    "categoriaPortale": []
-  },
-  {
-    "idBando": "74173d8e1befdaa6",
-    "titoloBando": "FORNITUIRA DI SCALDABIBERON ELETTRICI  PER  LE ESIGENZE DEI PP.OO. SANTOBONO, PAUSILIPON E CAVALLINO",
-    "descrizioneBando": "",
-    "strumento": "RDO Aperte",
-    "strumentoSigla": "RDO",
-    "valore": "1600",
-    "stazioneAppaltante": null,
-    "enteCommittente": "AZIENDA OSPEDALIERA SANTOBONO PAUSILIPON NAPOLI",
-    "descrizioneEnte": "AZIENDA OSPEDALIERA SANTOBONO PAUSILIPON NAPOLI",
-    "dataPubblicazione": 1798585200000,
-    "dataScadenzaBando": 1799830800000,
-    "categoria": [
-      "Arredi, complementi ed elettrodomestici  "
-    ],
-    "numeroRdo": "7070267",
-    "riassuntoBando": "Beni",
-    "statoBando": null,
-    "categorieMerceologiche": [
-      {
-        "id": null,
-        "descrizione": "Arredi, complementi ed elettrodomestici  ",
-        "pathIcona": "/opencms/opencms/immagini/rifacimento_nuovo_portale/Iniziative/aree/arredi_Sfondato.svg"
-      }
-    ],
     "categoriaPortale": []
   }
 ]

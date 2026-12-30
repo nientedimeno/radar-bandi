@@ -1,5 +1,31 @@
 [
  {
+  "id": "albo-3d7dee9a4d4279de",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "descrizione": "",
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Campania - Notizie e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_anac": null,
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -130,27 +156,108 @@
   "aperto": true
  },
  {
-  "id": "albo-3d7dee9a4d4279de",
+  "id": "albo-b3385ce44f90eb0f",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
   "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
+  "ente": "LAZIOcrea - Bandi di gara",
+  "pubblicato": "2026-12-23",
+  "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Campania - Notizie e avvisi"
+   "LAZIOcrea - Bandi di gara"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
   "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
+  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+  "regione": "Lazio",
   "segnali": [
-   "\\beventi?\\b"
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
   ],
   "esclusioni": [],
   "aperto": true
@@ -182,106 +289,103 @@
   "aperto": true
  },
  {
-  "id": "albo-ce3c037f4a943584",
+  "id": "albo-e932ef019fd154f4",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
+  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
   "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "ente": "Regione Lazio - Avvisi di affidamento",
   "pubblicato": null,
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+   "Regione Lazio - Avvisi di affidamento"
   ],
   "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
   "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-b3385ce44f90eb0f",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
-  "descrizione": "",
-  "ente": "LAZIOcrea - Bandi di gara",
-  "pubblicato": "2026-12-23",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "LAZIOcrea - Bandi di gara"
-  ],
-  "lotti": [],
-  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
-  "link_anac": null,
-  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
   "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-4b32ae6206e32be8",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per informazioni di ordine tecnico-amministrativo si prega di scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “CHIARIMENTI IN MERITO A > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-8395171101745468",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per inviare le offerte scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “OFFERTA > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-a96f87cd66dc09b4",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per inviare manifestazioni di interesse scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “MANIFESTAZIONE DI INTERESSE > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
   "segnali": [
    "festival"
   ],
@@ -393,110 +497,6 @@
   "aperto": true
  },
  {
-  "id": "albo-e932ef019fd154f4",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
-  "descrizione": "",
-  "ente": "Regione Lazio - Avvisi di affidamento",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Lazio - Avvisi di affidamento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
-  "link_anac": null,
-  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
-  "regione": "Lazio",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-4b32ae6206e32be8",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Per informazioni di ordine tecnico-amministrativo si prega di scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “CHIARIMENTI IN MERITO A > Titolo della gara > CIG di riferimento”",
-  "descrizione": "",
-  "ente": "Fondazione Campania dei Festival - Bandi di gara",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Fondazione Campania dei Festival - Bandi di gara"
-  ],
-  "lotti": [],
-  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
-  "link_anac": null,
-  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-8395171101745468",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Per inviare le offerte scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “OFFERTA > Titolo della gara > CIG di riferimento”",
-  "descrizione": "",
-  "ente": "Fondazione Campania dei Festival - Bandi di gara",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Fondazione Campania dei Festival - Bandi di gara"
-  ],
-  "lotti": [],
-  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
-  "link_anac": null,
-  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-a96f87cd66dc09b4",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Per inviare manifestazioni di interesse scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “MANIFESTAZIONE DI INTERESSE > Titolo della gara > CIG di riferimento”",
-  "descrizione": "",
-  "ente": "Fondazione Campania dei Festival - Bandi di gara",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Fondazione Campania dei Festival - Bandi di gara"
-  ],
-  "lotti": [],
-  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
-  "link_anac": null,
-  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
-  "regione": "Campania",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-adcb755de0b422b8",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -518,32 +518,6 @@
   "regione": "Calabria",
   "segnali": [
    "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-acd692732fe6397a",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando | Invito Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lettera b)punto 2 , del D. Lgs. 36/2023 e s.m.i per l’affidamento della fornitura di consumo dedicato Ventilatore Polmonare CARESTATION 850. in dotazione alla S.C. Anestesia e Rianimazione. Scadenza : 08/01/2027",
-  "descrizione": "",
-  "ente": "EmPULIA - gare telematiche",
-  "pubblicato": "2027-01-08",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "EmPULIA - gare telematiche"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3021758&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-08T10:00:00",
-  "link_anac": null,
-  "albo": "https://eproc.empulia.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
-  "regione": "Puglia",
-  "segnali": [
-   "animazion"
   ],
   "esclusioni": [],
   "aperto": true
@@ -648,6 +622,32 @@
   "regione": "Puglia",
   "segnali": [
    "promozione turistica"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-acd692732fe6397a",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando | Invito Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lettera b)punto 2 , del D. Lgs. 36/2023 e s.m.i per l’affidamento della fornitura di consumo dedicato Ventilatore Polmonare CARESTATION 850. in dotazione alla S.C. Anestesia e Rianimazione. Scadenza : 08/01/2027",
+  "descrizione": "",
+  "ente": "EmPULIA - gare telematiche",
+  "pubblicato": "2027-01-08",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "EmPULIA - gare telematiche"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3021758&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-08T10:00:00",
+  "link_anac": null,
+  "albo": "https://eproc.empulia.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
+  "regione": "Puglia",
+  "segnali": [
+   "animazion"
   ],
   "esclusioni": [],
   "aperto": true
