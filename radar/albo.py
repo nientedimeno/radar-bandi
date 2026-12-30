@@ -73,7 +73,7 @@ ALBO_MANUALI = {
     "Catanzaro": "https://albo.comunecatanzaro.it/albopa/alboonline/avvioalbo.jsf",
 }
 # Albi pubblici con certificato HTTPS scaduto o incompleto: li leggo senza verificarlo (solo lettura)
-CERTIFICATO_NON_VALIDO = {"www.regione.abruzzo.it", "servizi-online.comune.torreannunziata.na.it", "www.comune.lecce.it",
+CERTIFICATO_NON_VALIDO = {"www.regione.abruzzo.it", "www2.regione.abruzzo.it", "servizi-online.comune.torreannunziata.na.it", "www.comune.lecce.it",
                           "ww2.gazzettaamministrativa.it"}
 # server con TLS vecchio: servono cifrari meno recenti per aprire la connessione (solo lettura di pagine pubbliche)
 TLS_VECCHIO = {"ww2.gazzettaamministrativa.it"}
@@ -120,6 +120,12 @@ ENTI_REGIONALI = [
     ("Basilicata", "Regione Basilicata - Indagini di mercato", "https://www.regione.basilicata.it/feed/?post_type=avvisi-im"),
     ("Basilicata", "Regione Basilicata - Avvisi di selezione", "https://www.regione.basilicata.it/feed/?post_type=avvisi-sel"),
     ("Calabria", "Calabria Film Commission - Bandi e avvisi", "https://www.calabriafilmcommission.it/bandi-avvisi/"),
+    ("Abruzzo", "AreaCom GIADA - gare telematiche", "https://giada.areacom.eu/portalegare/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Abruzzo", "AreaCom GIADA - bandi", "https://giada.areacom.eu/portalegare/index.php/bandi"),
+    ("Abruzzo", "AreaCom - Bandi di gara aperti", "https://areacom.eu/bandi-gara-aperti"),
+    ("Abruzzo", "Regione Abruzzo - Novita e avvisi", "https://www.regione.abruzzo.it/rss.xml"),
+    ("Abruzzo", "Regione Abruzzo - Bandi, contributi e finanziamenti", "https://www2.regione.abruzzo.it/content/bandi-contributi-e-finanziamenti"),
+    ("Abruzzo", "Regione Abruzzo - Bandi di gara e contratti", "https://www2.regione.abruzzo.it/content/bandi-di-gara-contratti-1"),
     ("Abruzzo", "Regione Abruzzo - Bandi di gara aperti", "https://www.regione.abruzzo.it/content/bandi-di-gara-aperti"),
 ]
 
@@ -912,7 +918,7 @@ def _leggi_albo(S, url):
         return stato, pagina, righe
     if "redirect.html?F=" in url:
         return _halley_egov(S, url)
-    if "rss_bandi.asp" in url or "/feed/" in url:
+    if "rss_bandi.asp" in url or "/feed/" in url or url.endswith("rss.xml"):
         return _rss(S, url)
     if "p_p_lifecycle=2" in url and "p_p_resource_id=" in url:
         return _liferay(S, url)
