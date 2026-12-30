@@ -1,31 +1,5 @@
 [
  {
-  "id": "albo-3d7dee9a4d4279de",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
-  "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Campania - Notizie e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
-  "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -156,27 +130,27 @@
   "aperto": true
  },
  {
-  "id": "albo-b3385ce44f90eb0f",
+  "id": "albo-3d7dee9a4d4279de",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
   "descrizione": "",
-  "ente": "LAZIOcrea - Bandi di gara",
-  "pubblicato": "2026-12-23",
-  "scadenza": null,
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "LAZIOcrea - Bandi di gara"
+   "Regione Campania - Notizie e avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
   "link_anac": null,
-  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
-  "regione": "Lazio",
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
   "segnali": [
-   "festival"
+   "\\beventi?\\b"
   ],
   "esclusioni": [],
   "aperto": true
@@ -203,6 +177,373 @@
   "regione": "Lazio",
   "segnali": [
    "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-b3385ce44f90eb0f",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
+  "descrizione": "",
+  "ente": "LAZIOcrea - Bandi di gara",
+  "pubblicato": "2026-12-23",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "LAZIOcrea - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
+  "link_anac": null,
+  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
+  "regione": "Lazio",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-5e98bcd92e9ad832",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\"",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-73c30030113da1e2",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027”",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-03",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-b89853f40086d763",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-9c00c9593b80e024",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-22",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-e932ef019fd154f4",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "descrizione": "",
+  "ente": "Regione Lazio - Avvisi di affidamento",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Lazio - Avvisi di affidamento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_anac": null,
+  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
+  "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-4b32ae6206e32be8",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per informazioni di ordine tecnico-amministrativo si prega di scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “CHIARIMENTI IN MERITO A > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-8395171101745468",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per inviare le offerte scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “OFFERTA > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-a96f87cd66dc09b4",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Per inviare manifestazioni di interesse scrivere all’indirizzo ufficiogare@pec.fondazionecampaniadeifestival.it indicando nell’oggetto: “MANIFESTAZIONE DI INTERESSE > Titolo della gara > CIG di riferimento”",
+  "descrizione": "",
+  "ente": "Fondazione Campania dei Festival - Bandi di gara",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Fondazione Campania dei Festival - Bandi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "mailto:ufficiogare@pec.fondazionecampaniadeifestival.it",
+  "link_anac": null,
+  "albo": "https://trasparenza.fondazionecampaniadeifestival.it/amministrazione-trasparente/bandi-di-gara-e-contratti/",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-adcb755de0b422b8",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura, Turismo ed Eventi",
+  "descrizione": "",
+  "ente": "Regione Calabria - Bandi altre amministrazioni",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Calabria - Bandi altre amministrazioni"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
+  "link_anac": null,
+  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
+  "regione": "Calabria",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-acd692732fe6397a",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando | Invito Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lettera b)punto 2 , del D. Lgs. 36/2023 e s.m.i per l’affidamento della fornitura di consumo dedicato Ventilatore Polmonare CARESTATION 850. in dotazione alla S.C. Anestesia e Rianimazione. Scadenza : 08/01/2027",
+  "descrizione": "",
+  "ente": "EmPULIA - gare telematiche",
+  "pubblicato": "2027-01-08",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "EmPULIA - gare telematiche"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3021758&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-08T10:00:00",
+  "link_anac": null,
+  "albo": "https://eproc.empulia.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
+  "regione": "Puglia",
+  "segnali": [
+   "animazion"
   ],
   "esclusioni": [],
   "aperto": true
@@ -312,264 +653,105 @@
   "aperto": true
  },
  {
-  "id": "albo-e932ef019fd154f4",
+  "id": "albo-72fba75df125e12a",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "titolo": "Contributi allo spettacolo dal vivo 2027 | Domande online su GeCoWEB Plus dalle ore 12 del 13 ottobre alle ore 23:59 del 9 novembre 2026 (SCADENZA PROROGATA)",
   "descrizione": "",
-  "ente": "Regione Lazio - Avvisi di affidamento",
-  "pubblicato": null,
-  "scadenza": null,
+  "ente": "Lazio Innova - Bandi",
+  "pubblicato": "2026-10-07",
+  "scadenza": "2026-11-09",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Lazio - Avvisi di affidamento"
+   "Lazio Innova - Bandi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_documenti": "https://www.lazioinnova.it/bandi/contributi-allo-spettacolo-dal-vivo-2027/",
   "link_anac": null,
-  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
+  "albo": "https://www.lazioinnova.it/bandi/feed/",
   "regione": "Lazio",
   "segnali": [
-   "\\beventi?\\b"
+   "spettacol"
   ],
   "esclusioni": [],
   "aperto": true
  },
  {
-  "id": "albo-ce3c037f4a943584",
+  "id": "albo-a6a7a8df252ca19c",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
+  "titolo": "Contributi allo spettacolo dal vivo – 2026 | Presentazione delle domande entro le ore 23:59 del 31 ottobre 2025",
   "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
+  "ente": "Lazio Innova - Bandi",
+  "pubblicato": "2025-10-03",
+  "scadenza": "2025-10-31",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+   "Lazio Innova - Bandi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_documenti": "https://www.lazioinnova.it/bandi/contributi-allo-spettacolo-dal-vivo-2026/",
   "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
+  "albo": "https://www.lazioinnova.it/bandi/feed/",
+  "regione": "Lazio",
   "segnali": [
-   "festival",
-   "musical"
+   "spettacol"
   ],
   "esclusioni": [],
   "aperto": true
  },
  {
-  "id": "albo-ce3c037f4a943584",
+  "id": "albo-a2d62f05d59457c7",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
+  "titolo": "Contributi allo spettacolo dal vivo – annualità 2025 | Domande online su GeCoWEB Plus dal 2 al 31 ottobre 2024",
   "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
+  "ente": "Lazio Innova - Bandi",
+  "pubblicato": "2024-10-02",
+  "scadenza": "2024-10-31",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+   "Lazio Innova - Bandi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_documenti": "https://www.lazioinnova.it/bandi/contributi-allo-spettacolo-dal-vivo-annualita-2025/",
   "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
+  "albo": "https://www.lazioinnova.it/bandi/feed/",
+  "regione": "Lazio",
   "segnali": [
-   "festival",
-   "musical"
+   "spettacol"
   ],
   "esclusioni": [],
   "aperto": true
  },
  {
-  "id": "albo-ce3c037f4a943584",
+  "id": "albo-bfe3261ecc6a9703",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
+  "titolo": "Contributi allo spettacolo dal vivo – annualità 2024 | Presentazione delle domande dal 2 ottobre ed entro il 31 ottobre 2023 (ore 23.59)",
   "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
+  "ente": "Lazio Innova - Bandi",
+  "pubblicato": "2023-09-28",
+  "scadenza": "2023-10-31",
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+   "Lazio Innova - Bandi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_documenti": "https://www.lazioinnova.it/bandi/contributi-allo-spettacolo-dal-vivo-annualita-2024/",
   "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
+  "albo": "https://www.lazioinnova.it/bandi/feed/",
+  "regione": "Lazio",
   "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-34d5bcb97a4987e9",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "\"> Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\" <div class=\"row",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-1d6296072d6793ac",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "\"> Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027” <div class=\"row",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-03",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-dad8b17886e9bd63",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "\"> Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori <div class=\"row",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-d8638467a50811cb",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "\"> Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito <div class=\"row",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-22",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-acd692732fe6397a",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando | Invito Procedura negoziata senza previa pubblicazione di un bando di gara, ai sensi dell’art. 76, comma 2, lettera b)punto 2 , del D. Lgs. 36/2023 e s.m.i per l’affidamento della fornitura di consumo dedicato Ventilatore Polmonare CARESTATION 850. in dotazione alla S.C. Anestesia e Rianimazione. Scadenza : 08/01/2027",
-  "descrizione": "",
-  "ente": "EmPULIA - gare telematiche",
-  "pubblicato": "2027-01-08",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "EmPULIA - gare telematiche"
-  ],
-  "lotti": [],
-  "link_documenti": "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/New_Dettaglio Bando di Gara.aspx?getdettaglio=yes&bando=3021758&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-01-08T10:00:00",
-  "link_anac": null,
-  "albo": "https://eproc.empulia.it/portale/rss_new.asp?Table=DASHBOARD_VIEW_DOCUMENTI_PUBBLICI&FilterHide=bScaduto%3D0+and+tipo%3C%3E%27Esito%27+&Filter=&ML_KEY=TEMPLATE_RSS_DPCM_ML&sort=DtScadenzaBandoTecnical&sortorder=asc&numRowForPag=20&nPag=1",
-  "regione": "Puglia",
-  "segnali": [
-   "animazion"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-adcb755de0b422b8",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura, Turismo ed Eventi",
-  "descrizione": "",
-  "ente": "Regione Calabria - Bandi altre amministrazioni",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Calabria - Bandi altre amministrazioni"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
-  "link_anac": null,
-  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
-  "regione": "Calabria",
-  "segnali": [
-   "\\beventi?\\b"
+   "spettacol"
   ],
   "esclusioni": [],
   "aperto": true

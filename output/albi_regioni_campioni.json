@@ -21,6 +21,50 @@
   "iframe": []
  },
  {
+  "comune": "Accumoli",
+  "dominio": "sito del comune",
+  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
+  "comune": "Acerenza",
+  "dominio": "sito del comune",
+  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
+  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
+  "link": [
+   [
+    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
+    "Istruzioni per l'apertura di un file con firma digitale"
+   ]
+  ],
+  "script": [
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
+   "../include/js/jquery-1.4.3.min.js",
+   "../include/js/jquery.ThreeDots.min.js",
+   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
+  ],
+  "iframe": [
+   "about:blank"
+  ]
+ },
+ {
   "comune": "Abbateggio",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00172780686",
@@ -69,28 +113,6 @@
    "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
- },
- {
-  "comune": "Acerenza",
-  "dominio": "sito del comune",
-  "pagina": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "albo": "http://intranet.comune.acerenza.pz.it/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fcomune.acerenza.pz.it%2F",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Acerenza Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "http://intranet.comune.acerenza.pz.it/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "http://intranet.comune.acerenza.pz.it/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
  },
  {
   "comune": "Acquaro",
@@ -349,28 +371,6 @@
   "iframe": []
  },
  {
-  "comune": "Accumoli",
-  "dominio": "sito del comune",
-  "pagina": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "albo": "https://www.halleyweb.com/c057001/mc/mc_gridev_messi.php",
-  "testo": "Albo Pretorio Caricamento in corso... . Comune di Accumoli Albo Pretorio Pubblicazione dal Al Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
-  "link": [
-   [
-    "https://www.halleyweb.com/c057001/po/po_p_guida_p7m.php",
-    "Istruzioni per l'apertura di un file con firma digitale"
-   ]
-  ],
-  "script": [
-   "https://www.halleyweb.com/dx/common_lib/dhx/dhtmlx.js",
-   "../include/js/jquery-1.4.3.min.js",
-   "../include/js/jquery.ThreeDots.min.js",
-   "https://www.halleyweb.com/dx/common_lib/dhx/dxgridev.js"
-  ],
-  "iframe": [
-   "about:blank"
-  ]
- },
- {
   "comune": "Amato",
   "dominio": "sito del comune",
   "pagina": "https://www.comune.amato.cz.it/it/page/138334",
@@ -607,6 +607,40 @@
   "iframe": []
  },
  {
+  "comune": "Andria",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "https://andria.trasparenza-valutazione-merito.it/",
+  "albo": "https://andria.trasparenza-valutazione-merito.it/",
+  "testo": "Maggioli Informatica - JcityGov Home Chi Siamo J-City GOV 0 0 6 Giorni 1 2 Ore 0 5 Minuti 3 9 Secondi Servizi temporaneamente in manutenzione, si prega di riprovare piu' tardi. Ci scusiamo per il disagio. Gruppo Maggioli Innovatori per tradizione Definirci “Innovatori per tradizione” è una delle poche cose, in oltre cento anni di storia, che non abbiamo mai cambiato. Esprime bene il nostro spirito imprenditoriale, interpreta i principi e i valori che stanno alla base della nostra cultura organizzativa e sintetizza al meglio i nostri obiettivi di consolidamento della leadership nel mercato italiano e di crescita e di sviluppo nei mercati internazionali. In altre parole, definisce noi e il nostro modo, unico e distintivo, di essere e fare impresa. What We Do? Conoscenza e tecnologia sono le nostre passioni, e il nostro business. Noi le trasformiamo in prodotti, servizi e soluzioni integrate per promuovere e sostenere la trasformazione digitale, l’innovazione di processo e la semplificazione della Pubblica Amministrazione, delle Aziende e del mondo delle Libere Professioni. Cloud, IoT, AI, Blockchain … le sfide ci hanno sempre fatto crescere, e insieme a noi, progetto dopo progetto, sono cresciuti i nostri clienti e fornitori. Per questo partnership è una parola che ci piace di più di leadership. IL PORTALE DI SERVIZI PER L’E-GOVERNMENT Servizi al cittadino J-City.gov è un vero e proprio “Sistema” per la gestione completa dell’interazione dei cittadini e delle imprese con l’Ente e i suoi gestionali in back office. Un Portale Web flessibile e configurabile, facilmente accessibile anche su dispositivi mobili. Moduli Servizio Amministrazione Trasparente Servizi Demografici Imposta di Soggiorno Tributi Locali Finanziaria Codice della Strada Pagamenti S.U.E. – Sportello Unico Edilizia S.U.A.P. – Sportello Unico Attività Produttive La Piattaforma Alla base del sistema c’è una piattaforma applicativa che fornisce tutte le funzionalità infrastrutturali comuni ai moduli applicativi verticali. Maggioli Informatica ha accuratamente selezionato, progettato e realizzato tali funzionalità e le ha trasformate in solide fondamenta per l’intero sistema. Le principali funzionalità condivise sono, l’autenticazione dell’utente unica per tutti i moduli, la configurazione centralizzata dell’intero Portale, l’inoltro di Istanze Generiche, uniforme a prescindere dallo specifico dominio, la comunicazioni al Cittadino (G2C) e la reportistica integrata. --> @ 2020 All Right Reserved",
+  "link": [
+   [
+    "https://it-it.facebook.com/GruppoMaggioli/",
+    ""
+   ],
+   [
+    "https://twitter.com/gruppo_maggioli",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/gruppo-maggioli/?originalSubdomain=it",
+    ""
+   ]
+  ],
+  "script": [
+   "assets/js/jquery-1.11.2.min.js",
+   "assets/boostrap-files/js/bootstrap.min.js",
+   "assets/js/modernizr.custom.js",
+   "assets/js/jquery.easing.1.3.js",
+   "assets/js/jquery.stellar.min.js",
+   "assets/js/jquery.parallax-1.1.3.js",
+   "assets/js/jquery.appear.js",
+   "assets/js/placeholders.min.js",
+   "assets/js/jquery.nicescroll.min.js",
+   "assets/js/jquery.lwtCountdown-1.0.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Basciano",
   "dominio": "notizie del sito",
   "pagina": "https://www.comune.basciano.te.it/",
@@ -815,48 +849,36 @@
   "iframe": []
  },
  {
-  "comune": "Capistrello",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=00181790668",
-  "albo": "https://albo.tinnvision.cloud/?ente=00181790668",
-  "testo": "Comune di Capistrello Albo pretorio web 100% Complete albo pretorio Comune di Capistrello Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/972 SETTORE AFFARI GENERALI DETERMINAZIONE DIRIGENZIALE NR. 644 DEL 30/12/2026 QUOTA DI COMPARTECIPAZIONE ALLA GESTIONE DEI SERVIZI SOCIALI PREVISTI NEL PIANO DISTRETTUALE SOCIALE - ANNUALITA' 2026: IMPEGNO 644 220 0 30/12/2026 - 14/01/2027 2026/971 SETTORE AFFARI GENERALI DETERMINAZIONE DIRIGENZIALE NR. 643 DEL 30/12/2026 Concorso pubblico per l'assunzione a tempo indeterminato e pieno di n. 1 Istruttore Amministrativo (Area degli Istruttori) - Settore Affari Generali, Ufficio Anagrafe e Stato Civile - Impegno di spesa per compensi alla Commissione Giudicatrice 643 218 0 30/12/2026 - 14/01/2027 2026/970 SETTORE AFFARI GENERALI DETERMINAZIONE DIRIGENZIALE NR. 642 DEL 30/12/2026 CORSO DI FORMAZIONE OBBLIGATORIA DEL PERSONALE DIPENDENTE - AFFIDAMENTO DIRETTO ALLA DITTA SOLE 24 ORE S.P.A. - IMPEGNO DI SPESA 642 219 0 30/12/2026 - 14/01/2027 2026/969 SETTORE FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 101 DEL 28/12/2026 AUTORIZZAZIONE ALL’UTILIZZO DI ENTRATE A SPECIFICA DESTINAZIONE PER IL PAGAMENTO DI SPESE CORRENTI AI SENSI DELL’ART. 195 DEL D.LGS. N. 267/2000 PER L’ESERCIZIO 2027 0 101 0 29/12/2026 - 13/01/2027 2026/968 SETTORE FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 100 DEL 28/12/2026 AUTORIZZAZIONE ALL’ATTIVAZIONE DELL’ ANTICIPAZIONE DI TESORERIA PER L’ESERCIZIO 2027 AI SENSI DELL’ART. 222, D.LGS. N. 267/2000 E UTILIZZO IN TERMINI DI CASSA DI ENTRATE AVENTI SPECIFICA DESTINAZIONE AI SENSI DELL’ART. 195 DEL D.LGS. 267/2000 0 100 0 29/12/2026 - 13/01/2027 2026/967 SETTORE FINANZIARIO DELIBERAZIONE DI GIUNTA NR. 102 DEL 28/12/2026 QUANTIFICAZIONE DELLE SOMME IMPIGNORABILI PER IL PRIMO SEMESTRE DELL’ANNO 2027 (ART. 159, COMMA 3, D.LGS. 18 AGOSTO 2000, N. 267). 0 102 0 29/12/2026 - 13/01/2027 2026/966 SETTORE FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 640 DEL 29/12/2026 APPROVAZIONE RENDICONTO SPESE ECONOMALI RELATIVE AL 4° TRIMESTRE 2026. IMPEGNO DI SPESA 640 74 0 29/12/2026 - 13/01/2027 2026/965 SETTORE FINANZIARIO DETERMINAZIONE DIRIGENZIALE NR. 641 DEL 29/12/2026 REGOLARIZZAZIONE PROVVISORI DI USCITA-BANCA DI CREITO COOPERATIVO 641 75 0 29/12/2026 - 13/01/2027 2026/964 SETTORE AFFARI GENERALI DETERMINAZIONE DIRIGENZIALE NR. 639 DEL 28/12/2026 ",
+  "comune": "Carpineto Romano",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "https://carpinetoromano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "albo": "https://carpinetoromano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "testo": "Maggioli Informatica - JcityGov Home Chi Siamo J-City GOV 0 0 6 Giorni 1 2 Ore 0 5 Minuti 3 9 Secondi Servizi temporaneamente in manutenzione, si prega di riprovare piu' tardi. Ci scusiamo per il disagio. Gruppo Maggioli Innovatori per tradizione Definirci “Innovatori per tradizione” è una delle poche cose, in oltre cento anni di storia, che non abbiamo mai cambiato. Esprime bene il nostro spirito imprenditoriale, interpreta i principi e i valori che stanno alla base della nostra cultura organizzativa e sintetizza al meglio i nostri obiettivi di consolidamento della leadership nel mercato italiano e di crescita e di sviluppo nei mercati internazionali. In altre parole, definisce noi e il nostro modo, unico e distintivo, di essere e fare impresa. What We Do? Conoscenza e tecnologia sono le nostre passioni, e il nostro business. Noi le trasformiamo in prodotti, servizi e soluzioni integrate per promuovere e sostenere la trasformazione digitale, l’innovazione di processo e la semplificazione della Pubblica Amministrazione, delle Aziende e del mondo delle Libere Professioni. Cloud, IoT, AI, Blockchain … le sfide ci hanno sempre fatto crescere, e insieme a noi, progetto dopo progetto, sono cresciuti i nostri clienti e fornitori. Per questo partnership è una parola che ci piace di più di leadership. IL PORTALE DI SERVIZI PER L’E-GOVERNMENT Servizi al cittadino J-City.gov è un vero e proprio “Sistema” per la gestione completa dell’interazione dei cittadini e delle imprese con l’Ente e i suoi gestionali in back office. Un Portale Web flessibile e configurabile, facilmente accessibile anche su dispositivi mobili. Moduli Servizio Amministrazione Trasparente Servizi Demografici Imposta di Soggiorno Tributi Locali Finanziaria Codice della Strada Pagamenti S.U.E. – Sportello Unico Edilizia S.U.A.P. – Sportello Unico Attività Produttive La Piattaforma Alla base del sistema c’è una piattaforma applicativa che fornisce tutte le funzionalità infrastrutturali comuni ai moduli applicativi verticali. Maggioli Informatica ha accuratamente selezionato, progettato e realizzato tali funzionalità e le ha trasformate in solide fondamenta per l’intero sistema. Le principali funzionalità condivise sono, l’autenticazione dell’utente unica per tutti i moduli, la configurazione centralizzata dell’intero Portale, l’inoltro di Istanze Generiche, uniforme a prescindere dallo specifico dominio, la comunicazioni al Cittadino (G2C) e la reportistica integrata. --> @ 2020 All Right Reserved",
   "link": [
    [
-    "https://albo.tinnvision.cloud/archivio?ente=00181790668",
-    "Ricerca avanzata"
+    "https://it-it.facebook.com/GruppoMaggioli/",
+    ""
    ],
    [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=00181790668",
-    ".csv"
+    "https://twitter.com/gruppo_maggioli",
+    ""
    ],
    [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=00181790668",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=00181790668",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
+    "https://www.linkedin.com/company/gruppo-maggioli/?originalSubdomain=it",
     ""
    ]
   ],
   "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
+   "assets/js/jquery-1.11.2.min.js",
+   "assets/boostrap-files/js/bootstrap.min.js",
+   "assets/js/modernizr.custom.js",
+   "assets/js/jquery.easing.1.3.js",
+   "assets/js/jquery.stellar.min.js",
+   "assets/js/jquery.parallax-1.1.3.js",
+   "assets/js/jquery.appear.js",
+   "assets/js/placeholders.min.js",
+   "assets/js/jquery.nicescroll.min.js",
+   "assets/js/jquery.lwtCountdown-1.0.js"
   ],
   "iframe": []
  },
@@ -926,6 +948,154 @@
   "iframe": []
  },
  {
+  "comune": "Castiglione Cosentino",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "http://albocastiglionecosentino.asmenet.it/",
+  "albo": "http://albocastiglionecosentino.asmenet.it/",
+  "testo": "Albo pretorio on-line Comune di Castiglione Cosentino @ lbo p retorio o n- l ine Comune di Castiglione Cosentino(CS) MercoledÃ¬ 30 Dicembre 2026 Home Torna al portale Autorizzazioni [0] Avvisi vari [0] Bandi di gara - Esiti gare e appalti [0] Concorsi - Sel. borse di studio [0] Decreti [0] Delibere di consiglio [0] Delibere di giunta [0] Determine Dirigenziali [0] Manifesti [0] Ordinanze [0] Permessi di costruzione [0] Stato Civile - Pubb. di matrimonio [0] Stato Civile - Cambio di nome [0] Anagrafe - mancata iscrizione anagrafica [0] Liste elettorali [0] Convocazioni [0] Leva [0] Ufficio Anagrafe [0] Tutti gli atti in pubblicazione [0] Copyright by Asmenet Cam --> Powered by Asmenet Calabria",
+  "link": [
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php",
+    ""
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/rss.php",
+    ""
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php",
+    "Home"
+   ],
+   [
+    "http://www.comune.castiglionecosentino.cs.it/",
+    "Torna al portale"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=1",
+    "Autorizzazioni [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=2",
+    "Avvisi vari [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=3",
+    "Bandi di gara - Esiti gare e appalti [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=4",
+    "Concorsi - Sel. borse di studio [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=5",
+    "Decreti [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=9",
+    "Delibere di consiglio [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=10",
+    "Delibere di giunta [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=11",
+    "Determine Dirigenziali [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=12",
+    "Manifesti [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=13",
+    "Ordinanze [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=14",
+    "Permessi di costruzione [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=15",
+    "Stato Civile - Pubb. di matrimonio [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=16",
+    "Stato Civile - Cambio di nome [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=17",
+    "Anagrafe - mancata iscrizione anagrafica [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=18",
+    "Liste elettorali [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=19",
+    "Convocazioni [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=21",
+    "Leva [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=22",
+    "Ufficio Anagrafe [0]"
+   ],
+   [
+    "http://albocastiglionecosentino.asmenet.it/index.php?sez=p",
+    "Tutti gli atti in pubblicazione [0]"
+   ],
+   [
+    "http://www.asmenetcalabria.it",
+    "Asmenet Calabria"
+   ]
+  ],
+  "script": [
+   "js/jquery.js",
+   "js/jquery-latest.pack.js",
+   "js/jquery.tablesorter.min.js",
+   "js/jquery.metadata.js",
+   "js/date.js",
+   "js/fdue01.js"
+  ],
+  "iframe": []
+ },
+ {
+  "comune": "Celico",
+  "dominio": "trasparenza-valutazione-merito.it",
+  "pagina": "https://celico.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "albo": "https://celico.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "testo": "Maggioli Informatica - JcityGov Home Chi Siamo J-City GOV 0 0 6 Giorni 1 2 Ore 0 5 Minuti 3 9 Secondi Servizi temporaneamente in manutenzione, si prega di riprovare piu' tardi. Ci scusiamo per il disagio. Gruppo Maggioli Innovatori per tradizione Definirci “Innovatori per tradizione” è una delle poche cose, in oltre cento anni di storia, che non abbiamo mai cambiato. Esprime bene il nostro spirito imprenditoriale, interpreta i principi e i valori che stanno alla base della nostra cultura organizzativa e sintetizza al meglio i nostri obiettivi di consolidamento della leadership nel mercato italiano e di crescita e di sviluppo nei mercati internazionali. In altre parole, definisce noi e il nostro modo, unico e distintivo, di essere e fare impresa. What We Do? Conoscenza e tecnologia sono le nostre passioni, e il nostro business. Noi le trasformiamo in prodotti, servizi e soluzioni integrate per promuovere e sostenere la trasformazione digitale, l’innovazione di processo e la semplificazione della Pubblica Amministrazione, delle Aziende e del mondo delle Libere Professioni. Cloud, IoT, AI, Blockchain … le sfide ci hanno sempre fatto crescere, e insieme a noi, progetto dopo progetto, sono cresciuti i nostri clienti e fornitori. Per questo partnership è una parola che ci piace di più di leadership. IL PORTALE DI SERVIZI PER L’E-GOVERNMENT Servizi al cittadino J-City.gov è un vero e proprio “Sistema” per la gestione completa dell’interazione dei cittadini e delle imprese con l’Ente e i suoi gestionali in back office. Un Portale Web flessibile e configurabile, facilmente accessibile anche su dispositivi mobili. Moduli Servizio Amministrazione Trasparente Servizi Demografici Imposta di Soggiorno Tributi Locali Finanziaria Codice della Strada Pagamenti S.U.E. – Sportello Unico Edilizia S.U.A.P. – Sportello Unico Attività Produttive La Piattaforma Alla base del sistema c’è una piattaforma applicativa che fornisce tutte le funzionalità infrastrutturali comuni ai moduli applicativi verticali. Maggioli Informatica ha accuratamente selezionato, progettato e realizzato tali funzionalità e le ha trasformate in solide fondamenta per l’intero sistema. Le principali funzionalità condivise sono, l’autenticazione dell’utente unica per tutti i moduli, la configurazione centralizzata dell’intero Portale, l’inoltro di Istanze Generiche, uniforme a prescindere dallo specifico dominio, la comunicazioni al Cittadino (G2C) e la reportistica integrata. --> @ 2020 All Right Reserved",
+  "link": [
+   [
+    "https://it-it.facebook.com/GruppoMaggioli/",
+    ""
+   ],
+   [
+    "https://twitter.com/gruppo_maggioli",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/gruppo-maggioli/?originalSubdomain=it",
+    ""
+   ]
+  ],
+  "script": [
+   "assets/js/jquery-1.11.2.min.js",
+   "assets/boostrap-files/js/bootstrap.min.js",
+   "assets/js/modernizr.custom.js",
+   "assets/js/jquery.easing.1.3.js",
+   "assets/js/jquery.stellar.min.js",
+   "assets/js/jquery.parallax-1.1.3.js",
+   "assets/js/jquery.appear.js",
+   "assets/js/placeholders.min.js",
+   "assets/js/jquery.nicescroll.min.js",
+   "assets/js/jquery.lwtCountdown-1.0.js"
+  ],
+  "iframe": []
+ },
+ {
   "comune": "Civitella Roveto",
   "dominio": "tinnvision.cloud",
   "pagina": "https://albo.tinnvision.cloud/?ente=00216210666",
@@ -976,24 +1146,6 @@
   "iframe": []
  },
  {
-  "comune": "Corleto Perticara",
-  "dominio": "publisys (/sito)",
-  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
-  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
-  "testo": "Portale istituzionale -->",
-  "link": [],
-  "script": [
-   "./assets/env.js",
-   "./assets/chatbotenv.js",
-   "polyfills-6GRKN56X.js",
-   "scripts-IORK6PAC.js",
-   "main-Z2WCO3JT.js",
-   "assets/custom-color-agent.js",
-   "assets/accessibility-widget.bundle.js"
-  ],
-  "iframe": []
- },
- {
   "comune": "Castelmauro",
   "dominio": "hseweb.it",
   "pagina": "http://egov.hseweb.it/cmauro/mc/mc_gridev_messi.php?x=&servizio=&bck=",
@@ -1014,6 +1166,24 @@
   "iframe": [
    "about:blank"
   ]
+ },
+ {
+  "comune": "Corleto Perticara",
+  "dominio": "publisys (/sito)",
+  "pagina": "https://www.comune.corletoperticara.pz.it/sito/albo-pretorio",
+  "albo": "https://www.comune.corletoperticara.pz.it/sito/",
+  "testo": "Portale istituzionale -->",
+  "link": [],
+  "script": [
+   "./assets/env.js",
+   "./assets/chatbotenv.js",
+   "polyfills-6GRKN56X.js",
+   "scripts-IORK6PAC.js",
+   "main-Z2WCO3JT.js",
+   "assets/custom-color-agent.js",
+   "assets/accessibility-widget.bundle.js"
+  ],
+  "iframe": []
  },
  {
   "comune": "Coreno Ausonio",
@@ -1341,72 +1511,6 @@
   ]
  },
  {
-  "comune": "Marcetelli",
-  "dominio": "hypersicapp.net",
-  "pagina": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-  "testo": "Servizi per cittadini - COMUNE DI MARCETELLI Cookie Questo sito utilizza cookie tecnici, analytics e di terze parti. Proseguendo nella navigazione accetti l'utilizzo dei cookie. Per maggiori informazioni consulta la Cookie Policy Accetto i cookies Torna in cima alla pagina Torna su Salta e vai al contenuto Salta e vai al footer Avatar utente ACCEDI COMUNE DI MARCETELLI COMUNE DI MARCETELLI Cerca Apri la modale di ricerca Apri menù Nascondi la navigazione Chiudi menù Cittadini Tutti i servizi Servizi online / Cittadini Cittadini Servizi per i cittadini: trasparenza, anagrafe, scuola, tributi, ... Esplora tutti i servizi in \"Cittadini\" Consultazione documenti pubblicati per obbligo di legge Consultazione atti ufficiali: delibere, determine, ordinanze Albo pretorio, atti di concessione, Bandi, ... COMUNE DI MARCETELLI Cittadini Albo pretorio Atti amministrativi Trasparenza Informazioni e contatti COMUNE DI MARCETELLI Via del Municipio 02020 MARCETELLI (RI) CF: 00077920577 P.IVA: 00077920577 Modal Chiudo il modale Ok Cerca nei servizi Inserisci qui il testo di ricerca... Cerca GUIDA AL PORTALE DEI SERVIZI",
-  "link": [
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx?login=true",
-    "Avatar utente ACCEDI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "COMUNE DI MARCETELLI COMUNE DI MARCETELLI"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listautenti.aspx?U=1",
-    "Cittadini"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/elencoservizi.aspx",
-    "Tutti i servizi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/",
-    "Servizi online"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=200",
-    "Consultazione documenti pubblicati per obbligo di legge"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=300",
-    "Consultazione atti ufficiali: delibere, determine, ordinanze"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&amp;S=500",
-    "Albo pretorio, atti di concessione, Bandi, ..."
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=200",
-    "Albo pretorio"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=300",
-    "Atti amministrativi"
-   ],
-   [
-    "https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcetelli/listaservizi.aspx?U=1&S=500",
-    "Trasparenza"
-   ]
-  ],
-  "script": [
-   "/cmsmarcetelli/script/common.js",
-   "/cmsmarcetelli/assets/externals/easepick.min.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apktools.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apklocaldb.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkinputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkatom.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkform.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkmodals.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkoutputs.js?v=202612271352",
-   "/cmsmarcetelli/assets/scripts/apkcontainers.js?v=202612271352"
-  ],
-  "iframe": []
- },
- {
   "comune": "Miglierina",
   "dominio": "halleysud.it",
   "pagina": "https://portale6.halleysud.it/miglierina/mc/mc_p_ricerca.php?servizio=&sto=1",
@@ -1671,11 +1775,11 @@
     "Modifica Password"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa Privacy - Note Legali - Disclaimer"
    ],
    [
-    "https://ww2.gazzettaamministrativa.it/opencms/export/sites/default/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_resources/_documenti/Privacy_Gazzetta_Amministrativa.pdf",
     "Informativa sulla Privacy"
    ]
   ],
@@ -1829,15 +1933,15 @@
   ],
   "script": [
    "/cmsparghelia/script/common.js",
-   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apktools.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkform.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271603",
-   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271603"
+   "/cmsparghelia/assets/externals/easepick.min.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apktools.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apklocaldb.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkinputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkatom.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkform.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkmodals.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkoutputs.js?v=202612271537",
+   "/cmsparghelia/assets/scripts/apkcontainers.js?v=202612271537"
   ],
   "iframe": []
  },
@@ -1940,56 +2044,6 @@
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.barRenderer.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.highlighter.min.js",
    "/opencms/export/system/modules/it.acubelab.base/resources/_js/_jquery/jqplot.cursor.min.js"
-  ],
-  "iframe": []
- },
- {
-  "comune": "San Demetrio Ne' Vestini",
-  "dominio": "tinnvision.cloud",
-  "pagina": "https://albo.tinnvision.cloud/?ente=80002710665",
-  "albo": "https://albo.tinnvision.cloud/?ente=80002710665",
-  "testo": "COMUNE DI SAN DEMETRIO NE' VESTINI Albo pretorio web 100% Complete albo pretorio COMUNE DI SAN DEMETRIO NE' VESTINI Ricerca avanzata Esporta dati Open-data .csv .xml .json --> Altro Per stampa # Pubblicazione Provenienza Tipologia Oggetto Num. reg. gen. Num. reg. set. Num. prot. Periodo pubblicazione Pubbl. Provenienza Tipologia Oggetto --> 2026/1119 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 699 DEL 29/12/2026 ACQUISTO CROCCHETTE ANIMALI – IMPEGNO DI SPESA CICCONE GINO & FIGLI SNC 699 224 0 29/12/2026 - 13/01/2027 2026/1118 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 698 DEL 29/12/2026 SERVIZIO PULIZIA UFFICI COMUNALI E SALA CONFERENZE – NENE’ SERVICES SOCIETà COOPERATIVA – IMPEGNO DI SPESA 698 223 0 29/12/2026 - 13/01/2027 2026/1117 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 697 DEL 29/12/2026 IMPEGNO DI SPESA PER NOLEGGIO FOTOCOPIATRICE MULTIFUNZIONE - LOVREGLIO SRLS 697 222 0 29/12/2026 - 13/01/2027 2026/1116 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 696 DEL 29/12/2026 SERVIZIO PULIZIA DELL’IMMOBILE “EX SCUOLA VOLPICELLI” – L’OASI DEL PULITO – IMPEGNO DI SPESA 696 221 0 29/12/2026 - 13/01/2027 2026/1115 AREA AMMINISTRATIVA - UFFICIO AMMINISTRATIVO DETERMINAZIONE DIRIGENZIALE NR. 700 DEL 29/12/2026 FORNITURA APPARECCHIATURE INFORMATICHE – DATA SISTEMI - IMPEGNO DI SPESA 700 220 0 29/12/2026 - 13/01/2027 2026/1114 AREA DEMOGRAFICI - UFFICIO DEMOGRAFICI ATTO DELL'UFFICIO DI STATO CIVILE PUBBLICAZIONI DI MATRIMONIO - COLETTI ALESSANDRO RANIERI LAURA 0 0 0 29/12/2026 - 06/01/2027 2026/1113 AREA DI GIUNTA DELIBERAZIONE DI GIUNTA NR. 116 APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2027 – 2029 (ART. 11 D.LGS. N. 118/2011) 0 116 0 24/12/2026 - 08/01/2027 2026/1112 AREA DI GIUNTA DELIBERAZIONE DI GIUNTA NR. 114 DETERMINAZIONE TARIFFE SERVIZIO MENSA SCOLASTICA E TRASPORTO SCOLASTICO - ANNO 2027 0 114 0 24/12/2026 - 08/01/2027 2026/1111 AREA DI GIUNTA DELIBERAZIONE DI GIUNTA NR. 113 CANONE UNICO PATRIMONIALE – APPROVAZIONE TARIFFE 2027 (CONFERMA TARIFFE) 0 113 0 24/12/2026 - 08/01/2027 2026/1110 AREA DI GIUNTA DELIBERAZIONE DI GIUNTA NR. 112 DESTINAZIONE PROVENTI DERIVANTI DALLE SANZIONI AMMINISTRATIVE IRROGATE PER VIOLAZIONE DEL CODICE DELLA STRADA – ANNO 2027 0 112 0 24/12/2026 - 08/01/2027 2026/1109 AREA DI GIUNTA DELIBERAZIONE DI GIUNTA NR. 111 PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2027–2029.",
-  "link": [
-   [
-    "https://www.comune.sandemetrionevestini.aq.it/",
-    ""
-   ],
-   [
-    "https://albo.tinnvision.cloud/archivio?ente=80002710665",
-    "Ricerca avanzata"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/csv?wich=&ente=80002710665",
-    ".csv"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/xml?wich=&ente=80002710665",
-    ".xml"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/json?wich=",
-    ".json"
-   ],
-   [
-    "https://albo.tinnvision.cloud/export/print?wich=&ente=80002710665",
-    "Per stampa"
-   ],
-   [
-    "http://www.tinn.it",
-    ""
-   ]
-  ],
-  "script": [
-   "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js",
-   "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js",
-   "/commons/resources/bootstrap/js/jquery.js",
-   "/commons/resources/bootstrap/js/bootstrap.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/jquery.dataTables.min.js",
-   "/commons/resources/DataTables-1.10.13/media/js/dataTables.jqueryui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery-ui.min.js",
-   "/commons/resources/jquery-ui-1.12.1.custom/jquery.ui.datepicker-it.js",
-   "/commons/resources/DataTables-1.10.13/extensions/Responsive/js/dataTables.responsive.min.js",
-   "/commons/resources/jQuery/plugins/searchHighlight/jquery.highlight.js"
   ],
   "iframe": []
  },
@@ -2299,7 +2353,7 @@
     "Informazioni utili"
    ],
    [
-    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;jxP7C0TxWjsTMZA6gdr8mirpyfUk&lowbar;1d4tGVMWNXff2tba9V6JhL3f8Nds27Vwgzjw5ZC9c8u2878HAdOMVVvQCeMLO1VZ0ki1PpHvvY-5pugwhiINs8kTGC9IIPLqTTFSDuhFSDrBCYfDDp-DGAhMPjs3Lmu0unoDWo8UoDrXJ2zFUXG7piKrH-JeHd4AsijIvV0xgwXw9z7yxltQiFJW-CcvVH8ajxbWJMl-UUTrZg",
+    "https://servizionline.asmecal.it/umbriatico/https&colon;&sol;&sol;servizionline&period;asmecal&period;it&sol;umbriatico&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;TZYw8ICVFLhU&lowbar;siotqX5yC4kquuxEA2kjDXdWprc0Rt14Lg56mYZZydTSBleDcgdccGvJbMJeonDrmQqW5Sdj7XMhcsXaG79kMgoer5VYQbnwG8lLEUGeeQRwbOEMMWFF0DXE2ubljhGdOgAqtvsmOn1lecwHfPOj4oxaLWuJJuSBiwaN8iB9mGtOHPFbSE9og4NS9SB5aZUSvR0mP1qlGL28QTJWRhFW1nGqzHXKzo",
     ""
    ],
    [

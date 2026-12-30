@@ -215,6 +215,44 @@
   }
  },
  {
+  "id": "albo-19e46bd5a0585072",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 3968 Cartellone degli Eventi Natalizi 2026/2027 - Service Audio/Luci per evento \" Concerto di Capodanno \" in programmazione il 01.01.2027 presso il Galoppatoio Reale della Reggia di Portici - CIG : BE8A78105E Mittente: SETTORE ORGANIZZAZIONE E SERVIZI ALLA CITTA' Tipo: DETERMINAZIONE DIRIGENZIALE Atto n. 426 del 30-12-2026",
+  "descrizione": "",
+  "ente": "Comune di Portici",
+  "pubblicato": "2027-01-01",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Portici"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.portici.na.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.portici.na.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b",
+   "concert",
+   "\\bnatal",
+   "capodanno",
+   "service audio"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "scenografie_tecnica",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Service audio e luci per concerto di Capodanno; affidamento gia determinato."
+  }
+ },
+ {
   "id": "albo-e525b4be899a2d68",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -3504,6 +3542,109 @@
    "punteggio": 70,
    "opportunita": false,
    "motivo": "Affidamento diretto di service audio e luci per manifestazioni natalizie, gia conclusa"
+  }
+ },
+ {
+  "id": "albo-da8a5fcd544fc039",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0023877 Determina a contrarre ed affidamento diretto, ai sensi dell'art. 50 comma 1 lett. b) del D.Lgs. n. 36/2023, del format musicale denominato \"Urban Generation Napoli 2026\", in programma per il giorno 30.12.2026, nell'ambito dei festeggiamenti del Capodanno 2026-2027, presso l'impianto sportivo comunale denominato Palavesuvio. Determinazione dirigenziale (con impegno di spesa) nr.3251 del 17/12/2026 30/12/2026 14/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Napoli",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Napoli"
+  ],
+  "lotti": [],
+  "link_documenti": "https://napoli.soluzionipa.it/openweb/albo/albo_dettagli.php?id=60236",
+  "link_anac": null,
+  "albo": "https://napoli.soluzionipa.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "capodanno",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 70,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di un format musicale per Capodanno; informazione di mercato."
+  }
+ },
+ {
+  "id": "albo-0a99db941dc7e226",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festa di Sant'Anna anno 2026 - liquidazione all'Associazione Diapason band | Determinazione Dirigenziale | 200185",
+  "descrizione": "",
+  "ente": "Comune di San Giorgio a Cremano",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Giorgio a Cremano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.sangiorgioacremano.na.it/sito/albo-pretorio/dettaglio/18094282",
+  "link_anac": null,
+  "albo": "https://www.comune.sangiorgioacremano.na.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "\\bband\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "spettacolo",
+   "punteggio": 40,
+   "opportunita": false,
+   "motivo": "Liquidazione a band per festa patronale; esito concluso, informazione di mercato."
+  }
+ },
+ {
+  "id": "albo-32c9c432385003c8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Decisione di contrarre, affidamento diretto e impegno di spesa per il servizio di animazione di strada “Strade in Festa – Edizione Epifania” a sostegno del commercio locale – 4 e 5 gennaio 2027. | Determinazione Dirigenziale | 200185",
+  "descrizione": "",
+  "ente": "Comune di San Giorgio a Cremano",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Giorgio a Cremano"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.sangiorgioacremano.na.it/sito/albo-pretorio/dettaglio/18094271",
+  "link_anac": null,
+  "albo": "https://www.comune.sangiorgioacremano.na.it/sito/albo-pretorio",
+  "regione": "Campania",
+  "segnali": [
+   "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "animazione_intrattenimento",
+   "punteggio": 85,
+   "opportunita": false,
+   "motivo": "Affidamento diretto di animazione di strada per eventi natalizi; gia aggiudicato."
   }
  },
  {
@@ -13468,7 +13609,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;inM9x&lowbar;FWl7RHv--Fjze8Ajd4UkOs4bIZ0PmjS5qX6ctGMpANN3vE-frz3AxdBm5rILd5fzjuI0upLTMnP6glwmyVeoFGhzidNCp4oGatLa3wykpGHUlxr&lowbar;K452HlIiiG&lowbar;1LYKy63DQ7w77DNaQXibkdro780KqXsG2Rtg&lowbar;slfEnuwGbEKOJcRrxVjC2TahtctHs7UZ1xeHVmIgzrID4VEJ8xcHUV9-HJUrj8C02bqkY",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;35zXy9JfMI3Q6vpsQW7SJs6gNa4MXPzq8N9IvNp7NhOwqHjWFtRq7Wv6Fo5HnxRDHxQ3rrgbM5keZgSWd&lowbar;v4Hnq&lowbar;m0MkKt59XmVdIZ4AzH3NBzkGfCMW0lFrTloja6wQLV08qfTadfe7X&lowbar;bNQjE8s8Hdh0rmX9c23N1VaIbtzFqCLxxOkXuAnayCYBGQ3Ju0y8YPGZg2xjQ&lowbar;AGQPhC3ulmAWlViMQ4Ww51gE3cGpbM8",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -14308,7 +14449,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;NyXzU-I71O8ezJVHQv-3N1HRBqrpXSXkviKEiFIehz-XaXWhZ8JXURxkt4YF0e8gCOLe0AXDweDx-bMabETc4mBXMAR-LKPboX3J4Ao56PTOsomSaTNSsJG2gEkD33y1&lowbar;XlX2kdAWFYQV8YZ7TVnFd7g1qoG6p1PKi86dk2w3jj3LDLXqpzHzLvg0yFGbmvRPVPtptgJf8J65yeCxFxYUa2ZDIoYYad0ExJ0fDDqvgQ",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;ZLwMWk2Bieb3LRZqgFP2ed9rXRiml9HkCx2D3LHa8ur8UOgivXwegTR5pzfNlXR7x4i4zex2ATnsxvfiG7CGMrdoaSnHYvT-9t6s7MSOwSpspqoS5zH25OXvtB-j1ibj86NxwdMcbapw9kKfUjJ4FmSUo4LyXOZ5sf7D-tENj1BwBMnLbYJyHnmRFmB4a6kUeZjGtpB67BSQq9r-omZYRJ9xbGvMIGQrszuTvDdATH4",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -33774,7 +33915,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;q42ecqSgvUXaTUOGPa4ygyQQ-Yq6SeWVH0WrIYn1u6M3ffMLPKjgwsqudGby-eXSJp6X4SxL&lowbar;PXDK7Du0QLQWpGi5ZtAlpEhbYwT0bAYnhlL3&lowbar;&lowbar;C3t0W1XHQuPI6oPYKuzd6TMsqKiwoaE1Fej2oNOZGJKQJ34uAjCyX7NAaMUKTvDtx4iMBvEkDJjHRuIWk6fkP0Mc5OPo9RUwC7Dxg3LPMrYwpAwzrs8qYisN8afc",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;NDCpUktoefAh2PoFQDjnRJQGb2KTgk91RzBmjhAm9rc7xQi9RRmgfFz&lowbar;SGZTApo6BGyXkHDo8Jh1O3cXhUfrQUAtMTFMh&lowbar;c9dhPXSHY8Ce2u4PqFRQFmbWm56Vw9B&lowbar;wdmZ02BXi5pPLoJvTLgVxRhsOAJ5GYBX44BMDu7QTfng3YtfcXrUQzpf3yJf-H4q&lowbar;aikhbcXLjT9VsvjZwaizk07UKJmEDoyeukyi9ugdb3FQ",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -41279,6 +41420,40 @@
    "punteggio": 55,
    "opportunita": false,
    "motivo": "Affidamento diretto per organizzazione di singolo spettacolo teatrale-musicale."
+  }
+ },
+ {
+  "id": "albo-bbc6644903e7a6e3",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "2026/0002455 Progetto POC Campania 2026 \"Irpinia Terra di Mezzo: un viaggio integrato tra ambiente, luoghi, cultura e tradizioni della 'tavola' irpina nella Valle del Sabato – 6ª edizione\" (CUP I89I26001350006) – Manifestazione \"Villaggio delle tradizioni\" – \"Mercatini natalizi\" (21, 22 e 23 dicembre 2026). Approvazione risultanze istruttorie, graduatoria ed assegnazione gratuita delle casette in legno presso la Villa Comunale \"Don Peppe Diana\". [...] DETERMINAZIONI nr.1660 del 17/12/2026 30/12/2026 14/01/2027",
+  "descrizione": "",
+  "ente": "Comune di Atripalda",
+  "pubblicato": "2026-12-17",
+  "scadenza": "2027-01-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Atripalda"
+  ],
+  "lotti": [],
+  "link_documenti": "https://servizi.comune.atripalda.av.it/openweb/albo/albo_dettagli.php?id=8227",
+  "link_anac": null,
+  "albo": "https://servizi.comune.atripalda.av.it/openweb/albo/albo_pretorio.php",
+  "regione": "Campania",
+  "segnali": [
+   "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2026-12-30",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 50,
+   "opportunita": false,
+   "motivo": "Mercatini natalizi e villaggio tematico; assegnazione casette, esito concluso."
   }
  },
  {
@@ -51253,7 +51428,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;Yuy5zny3S5aqohc&lowbar;F8KlUWtlUPh05Azq1khyQzL0&lowbar;ETYJdIEdGcqtkwpfBAEhLn2&lowbar;N&lowbar;rz&lowbar;vgGc6UFO7VgTMzxHUfTBGoQoFkR2FYWZ4GRgKdDFXZMVkJEoRLCo2eRcaBCFNSaf1owxNm-DAw7p0tPcnAoWjadDUZ3Xcn9wjRHtDQ7KydjJYdr3uDsFfTBvOpJPfd3fU6NJmz5&lowbar;3EtL7Xxisq&lowbar;qR1F&lowbar;KNoxxM&lowbar;WOxGe0",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;CnpLQA6gtFYhY4&lowbar;9Kiww9JpagC&lowbar;ORQX48ZfTk9YP8MlVbj-nwkPrz29IEodFIZpB7i3u2-srbfok9RXN19BuSklJQREfyX0cJYGmUkD5PKYZukam3BgBJBthahzN33R6PUgYJzCcIVn6DvddRqIGyZFN389IOwEtIHfNTTw5KK9umLg-3jAcSB&lowbar;yNEgMqiIgrX6Im0VWbGalb7Ls0O9tQx5x6x5dzeJjelSivkXhkfI",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -51289,7 +51464,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;A4bnLvTCezobtPC9fUeNnvHHZ5CkxHvjifkB-y7kspi35zR-Wen1YwORpgtAmSbo9w0zr4Aus1y-vmtUTuxVTNAtbRTa2O13kUKDno7RkE&lowbar;5XBtUSekxz9T956MduqhyBIANe6G&lowbar;QBiCRsEyRVRY7vXlbEU1GE23kxzIgvV5nIyuANqw7n-dca0V6WFpNe7YKK8V&lowbar;1sw4aC-TNpRm1ELGzc6o6B4VMeK-mNZ2Yq9&lowbar;ME",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;qvbjf03pxhYbYb-M10tFWGgFjSqoXbZrUBSgNzu5SZe-IKeoJ8pGIwZtdsmIMCZlkpaGglVn8OVgZCroXW45NV72g70fDJBQRTVddbk&lowbar;3oKSDYeQmufbwg9PIA102QRirpRzuJgzwD3jV&lowbar;0O5p8O9l6LvyW4zCT77lhHMhIFTRvhlufvEvWzw9xUDf2ViZQobKSS&lowbar;P-2OSsfGr9Wcz50H&lowbar;mwPzp2AFDlIjOnzubbC9I",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -51325,7 +51500,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;QTi3BVro0Ejay8YPpbwWhyXoI5n805ZnsQ-WncoRb1Op7IWccu90Qv5RmGqhd9r0Ut4IKhn5XYGxIAsdjwsicMJuSeGbp1Tijl1RUp2bSVQPAqJE21nkXpVleNtLhVjTTIaeHrhMDoydXnebfSxUr2RgcYnSoUxptpf&lowbar;37EsPfE7n&lowbar;SvMdTW1gSDxNy8wCOUZA0PjDJKSxnBTzPQN3E8jD5km1kgsT8pYjFSth7WJJo",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;O3Bs4GKOKIaHwBmH3BB20aKUjoqL8E&lowbar;MneaECiSNIQR0aUSpPNk7o4nhNYZhFdxs5yQQBqR9V&lowbar;DFOTzStk4uksgCpku51PULDV8Qfcxvvb3Vd-je-rFkfQdIurpwHmPGt7RY4qkhyGUpWBCmhJB4UPPL1KzzoqJMKraDyIJE-wCdcFzocdyieXOECgUDYJG7W9--ZD8NfAfcUIhqGmz3wYbgH&lowbar;KubN0I1Hm8jECylfw",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",
@@ -62715,7 +62890,7 @@
    "Aversa"
   ],
   "lotti": [],
-  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;XWmr3XMgLfrB1rdRoQkTGt7D6-x1gNGnR3jriiQg1zjxb&lowbar;cSNoai2StdrwaFkesvpkmVrO8NYUQOxz6Ol&lowbar;BSOTeFvPww11hvVoRkFYlfKWxN8gCnHxQcKgR3WCzqWPYZ4Voam37gt1JLMwBJORppGmPUYN8lJ&lowbar;EBYM2rlYVCiu95RHajt&lowbar;2rSzmnOP7WWHJjTnsVfkfdaXh9CdK2xFZehilc5dfX4gElA4LoM1oWwDs",
+  "link_documenti": "https://aversa.nuvolapalitalsoft.it/https&colon;&sol;&sol;aversa&period;nuvolapalitalsoft&period;it&sol;&quest;page&lowbar;id&equals;35624&amp;pub&lowbar;token&equals;SenQaFxNH9uSVrcCZZC&lowbar;n-sIIeSrRzrF1OomIpEipBf-43adrFKldu&lowbar;1roC2Q7B-0zdtN-SbI65wq1qAzatPcIZI-AggwodMVB0qWEgYr9n5Te5zpRABI5Dd-81kAJX5vDYaVoRt8OX1jy1hczDHVaeh9vXQaSM5IKuJ4G2iJp9aDLCkYS1z9mBGN9m0A33u&lowbar;iffzTbdxtJnoJ4vkUPFwv0gJ9Wtzmj8xZFe2l3Tyts",
   "link_anac": null,
   "albo": "https://aversa.nuvolapalitalsoft.it/?page_id=35624",
   "regione": "Campania",

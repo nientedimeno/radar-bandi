@@ -1,21 +1,21 @@
 {
  "comuni": 1497,
- "albi_letti_bene": 1323,
- "albi_con_poche_righe": 49,
- "albi_vuoti_o_errore": 125,
- "righe_del_settore": 5954,
+ "albi_letti_bene": 1307,
+ "albi_con_poche_righe": 52,
+ "albi_vuoti_o_errore": 138,
+ "righe_del_settore": 5895,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
    "letti": 487
   },
   "halleyegov (sito del comune)": {
-   "comuni": 208,
-   "letti": 208
+   "comuni": 207,
+   "letti": 207
   },
   "trasparenza-valutazione-merito.it": {
    "comuni": 106,
-   "letti": 106
+   "letti": 88
   },
   "hypersicapp.net": {
    "comuni": 84,
@@ -35,15 +35,15 @@
   },
   "tinnvision.cloud": {
    "comuni": 49,
-   "letti": 45
+   "letti": 47
   },
   "soluzionipa.it": {
    "comuni": 46,
    "letti": 46
   },
   "notizie del sito": {
-   "comuni": 43,
-   "letti": 8
+   "comuni": 44,
+   "letti": 9
   },
   "halleyegov.it": {
    "comuni": 31,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 964
+ "secondi": 789
 }
