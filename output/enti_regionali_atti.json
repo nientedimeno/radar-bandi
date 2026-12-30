@@ -182,87 +182,6 @@
   "aperto": true
  },
  {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-5099897db752bce5",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -284,6 +203,110 @@
   "regione": "Lazio",
   "segnali": [
    "\\bnatal"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-99fcf5ceb9dae5c6",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando di gara pubblicato il 07 maggio 2026 ACCORDO COESIONE/POC 2021-2027 (2° SEM 2026) OPEN CALL GRANDI EVENTI SEZIONE TURISMO E INTERNAZIONALIZZAZIONE. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
+  "descrizione": "",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-05-07",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pugliapromozione - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6908903/open-call-grandi-eventi-secondo-semestre-2026--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
+  "link_anac": null,
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-0ac57d56df52b226",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando di gara pubblicato il 30 aprile 2026 ACCORDO COESIONE/POC 2021-2027 (1° SEM 2026) OPEN CALL GRANDI EVENTI DIPARTIMENTO TURISMO-CULTURA. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
+  "descrizione": "",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-04-30",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pugliapromozione - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/7002971/accordo-coesione-poc-2021-2027-1%C2%B0-sem-2026-open-call-grandi-eventi-dipartimento-turismo-cultura--affidamenti-in-regime-di-esclusivita-per-la-comunicazione-e-promozione-del-brand-puglia-di-a-re-t--pugliapromozione",
+  "link_anac": null,
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-150767ec62975c87",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando di gara pubblicato il 17 marzo 2026 OPEN CALL GRANDI EVENTI SPORTIVI SEZIONE BILANCIO DELLA SALUTE E DELLO SPORT. AFFIDAMENTO PER LA FORNITURA DI SERVIZI DI COMUNICAZIONE PUBBLICITARIA IN REGIME DI ESCLUSIVITÀ, AI SENSI DELL’ART. 76, COMMA 2, LETT. B), N. 3 DEL D.LGS N. 36/2023 DI A.RE.T. PUGLIAPROMOZIONE",
+  "descrizione": "",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-03-17",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pugliapromozione - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6736269/open-call-grandi-eventi-sportivi--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
+  "link_anac": null,
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-d967a3133a3219cf",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando di gara pubblicato il 19 gennaio 2026 SERVIZI DI COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA E PARTECIPAZIONE ALL’EVENTO INTERNAZIONALE DI PROMOZIONE TURISTICA “TRUE NEW YORK 27-30 GENNAIO 2026 E VALLE D’ITRIA 12-14 APRILE 2026”",
+  "descrizione": "",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-01-19",
+  "scadenza": "2026-04-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pugliapromozione - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6611096/servizi-di-comunicazione-e-promozione-del-brand-puglia-e-partecipazione-all-evento-internazionale-di-promozione-turistica-true-new-york-27-30-gennaio-2026-e-valle-d-itria-12-14-aprile-2026-",
+  "link_anac": null,
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "promozione turistica"
   ],
   "esclusioni": [],
   "aperto": true
@@ -315,27 +338,186 @@
   "aperto": true
  },
  {
-  "id": "albo-adcb755de0b422b8",
+  "id": "albo-ce3c037f4a943584",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura, Turismo ed Eventi",
+  "titolo": "Festival musicali pugliesi",
   "descrizione": "",
-  "ente": "Regione Calabria - Bandi altre amministrazioni",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
   "pubblicato": null,
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Calabria - Bandi altre amministrazioni"
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
+  "link_documenti": "https://www.pugliasounds.it/festival/",
   "link_anac": null,
-  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
-  "regione": "Calabria",
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-ce3c037f4a943584",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Festival musicali pugliesi",
+  "descrizione": "",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.pugliasounds.it/festival/",
+  "link_anac": null,
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
+  "segnali": [
+   "festival",
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-34d5bcb97a4987e9",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "\"> Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\" <div class=\"row",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
   "segnali": [
    "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-1d6296072d6793ac",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "\"> Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027” <div class=\"row",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-03",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-dad8b17886e9bd63",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "\"> Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori <div class=\"row",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-d8638467a50811cb",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "\"> Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito <div class=\"row",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-22",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
   ],
   "esclusioni": [],
   "aperto": true
@@ -362,6 +544,136 @@
   "regione": "Puglia",
   "segnali": [
    "animazion"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-adcb755de0b422b8",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura, Turismo ed Eventi",
+  "descrizione": "",
+  "ente": "Regione Calabria - Bandi altre amministrazioni",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Calabria - Bandi altre amministrazioni"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
+  "link_anac": null,
+  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
+  "regione": "Calabria",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-f2ce473e1387a62d",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Avviso pubblico per la selezione e il finanziamento di Programmi di Produzione Teatrale 2026 | POC Calabria 2014-2020 Asse VI - Azione 6.7.1 – 6.8.3 L.R. 19/17 “Norme per la programmazione e lo sviluppo regionale dell’attività teatrale” DDG n. 18700 del 03/11/2026 Approvazione Avviso pubblico per la selezione e il finanziamento di Programmi di Produzione Teatrale 2026 L'articolo Avviso pubblico per la selezione e il finanziamento di Programmi di Produzione Teatrale 2026 proviene da Regione Calabria .",
+  "descrizione": "",
+  "ente": "Regione Calabria - Bandi e avvisi di gara",
+  "pubblicato": "2026-10-30",
+  "scadenza": "2026-11-03",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Calabria - Bandi e avvisi di gara"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.calabria.it/bandi/produzione-teatrale-2026/",
+  "link_anac": null,
+  "albo": "https://www.regione.calabria.it/feed/?post_type=rc-procedure",
+  "regione": "Calabria",
+  "segnali": [
+   "teatral"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-8be01e680c73f158",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ …. ANNO 2027 | REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ – (ai sensi dell’art. 11 della L. R.le n. 37 del 12.12.2014) ANNO 2027 L'articolo REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ …. ANNO 2027 proviene da CeBas .",
+  "descrizione": "",
+  "ente": "Regione Basilicata - Portale bandi (anche Comuni lucani)",
+  "pubblicato": "2026-12-28",
+  "scadenza": "2026-12-28",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Basilicata - Portale bandi (anche Comuni lucani)"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/regolamento-per-liscrizione-e-laggiornamento-allalbo-regionale-dello-spettacolo-criteri-e-modalita-anno-2027/",
+  "link_anac": null,
+  "albo": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/feed/",
+  "regione": "Basilicata",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-a6b60b26c29b5b76",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Avviso Pubblico Residenze Musicali | Avviso Pubblico Residenze Musicali L'articolo Avviso Pubblico Residenze Musicali proviene da CeBas .",
+  "descrizione": "",
+  "ente": "Regione Basilicata - Portale bandi (anche Comuni lucani)",
+  "pubblicato": "2026-02-09",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Basilicata - Portale bandi (anche Comuni lucani)"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-residenze-musicali/",
+  "link_anac": null,
+  "albo": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/feed/",
+  "regione": "Basilicata",
+  "segnali": [
+   "musical"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-80471c6c51ab3180",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ .. ANNO 2026 | REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ – (ai sensi dell’art. 11 della L. R.le n. 37 del 12.12.2014) ANNO 2026 L'articolo REGOLAMENTO PER L’ISCRIZIONE E L’AGGIORNAMENTO ALL’ALBO REGIONALE DELLO SPETTACOLO – CRITERI E MODALITA’ .. ANNO 2026 proviene da CeBas .",
+  "descrizione": "",
+  "ente": "Regione Basilicata - Portale bandi (anche Comuni lucani)",
+  "pubblicato": "2025-12-15",
+  "scadenza": "2025-12-15",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Basilicata - Portale bandi (anche Comuni lucani)"
+  ],
+  "lotti": [],
+  "link_documenti": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/regolamento-per-liscrizione-e-laggiornamento-allalbo-regionale-dello-spettacolo-criteri-e-modalita-anno-2026/",
+  "link_anac": null,
+  "albo": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/feed/",
+  "regione": "Basilicata",
+  "segnali": [
+   "spettacol"
   ],
   "esclusioni": [],
   "aperto": true
