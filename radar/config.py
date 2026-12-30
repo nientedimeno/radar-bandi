@@ -3,6 +3,20 @@
 REGIONI = {"Campania", "Puglia", "Lazio", "Basilicata", "Calabria", "Molise", "Abruzzo"}
 
 # Parole cercate nel testo completo degli atti su ANAC (ricerca esatta, non fuzzy)
+# Enti seguiti per codice fiscale sulla pubblicita legale ANAC: tutte le loro procedure, qualunque sia l'oggetto.
+# Serve per gli enti i cui siti bloccano i programmi automatici (Scabec, SUA Basilicata) e per le Regioni.
+ENTI_ANAC = {
+    "04476151214": "Scabec S.p.A. (Campania)",
+    "80002950766": "Regione Basilicata e SUA-RB",
+    "80011990639": "Regione Campania",
+    "80017210727": "Regione Puglia",
+    "80143490581": "Regione Lazio",
+    "02205340793": "Regione Calabria",
+    "00169440708": "Regione Molise",
+    "80003170661": "Regione Abruzzo",
+    "91022630676": "AreaCom (Abruzzo)",
+}
+
 PAROLE_RICERCA = [
     "animazione", "intrattenimento", "spettacolo", "spettacoli", "organizzazione eventi",
     "organizzazione di eventi", "evento", "eventi", "festival", "concerto", "concerti",

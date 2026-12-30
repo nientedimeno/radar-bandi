@@ -92,6 +92,11 @@ def main():
         conteggi[f"{tipo}:{valore}"] = len(res)
         for a in res:
             grezzi[a.get("idAvviso")] = a
+    for cf, nome in getattr(config, "ENTI_ANAC", {}).items():
+        res = anac.cerca(S, inizio, fine, keywords=cf, _troncati=troncati)
+        conteggi[f"ente:{nome}"] = len(res)
+        for a in res:
+            grezzi[a.get("idAvviso")] = a
     print(f"ANAC: atti unici raccolti in Italia: {len(grezzi)}")
     record = [anac.normalizza(a) for a in grezzi.values()]
 
