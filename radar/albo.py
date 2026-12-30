@@ -120,7 +120,7 @@ ENTI_REGIONALI = [
     ("Basilicata", "Regione Basilicata - Indagini di mercato", "https://www.regione.basilicata.it/feed/?post_type=avvisi-im"),
     ("Basilicata", "Regione Basilicata - Avvisi di selezione", "https://www.regione.basilicata.it/feed/?post_type=avvisi-sel"),
     ("Calabria", "Calabria Film Commission - Bandi e avvisi", "https://www.calabriafilmcommission.it/bandi-avvisi/"),
-    ("Abruzzo", "AreaCom GIADA - gare telematiche", "https://giada.areacom.eu/portalegare/rss_bandi.asp?FilterHide=bScaduto=0+and+tipo%3C%3E%27Esito%27+&numRowForPag=20&nPag=1"),
+    ("Abruzzo", "AreaCom - Notizie e gare", "https://areacom.eu/rss.xml"),
     ("Abruzzo", "AreaCom GIADA - bandi", "https://giada.areacom.eu/portalegare/index.php/bandi"),
     ("Abruzzo", "AreaCom - Bandi di gara aperti", "https://areacom.eu/bandi-gara-aperti"),
     ("Abruzzo", "Regione Abruzzo - Novita e avvisi", "https://www.regione.abruzzo.it/rss.xml"),
