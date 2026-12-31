@@ -1,31 +1,5 @@
 [
  {
-  "id": "albo-3d7dee9a4d4279de",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
-  "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Campania - Notizie e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
-  "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -156,32 +130,6 @@
   "aperto": true
  },
  {
-  "id": "albo-b3385ce44f90eb0f",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
-  "descrizione": "",
-  "ente": "LAZIOcrea - Bandi di gara",
-  "pubblicato": "2026-12-23",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "LAZIOcrea - Bandi di gara"
-  ],
-  "lotti": [],
-  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
-  "link_anac": null,
-  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
-  "regione": "Lazio",
-  "segnali": [
-   "festival"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-5099897db752bce5",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -289,25 +237,51 @@
   "aperto": true
  },
  {
-  "id": "albo-e932ef019fd154f4",
+  "id": "albo-b3385ce44f90eb0f",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "titolo": "UTILIZZO SALA PARROCCHIA S.CHIARA PER EVENTO FESTIVAL MUSICA SACRA 23/12/2026 BE7A2667C5",
   "descrizione": "",
-  "ente": "Regione Lazio - Avvisi di affidamento",
-  "pubblicato": null,
+  "ente": "LAZIOcrea - Bandi di gara",
+  "pubblicato": "2026-12-23",
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Lazio - Avvisi di affidamento"
+   "LAZIOcrea - Bandi di gara"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_documenti": "https://laziocrea.portaletrasparenza.net/dettagli/attodigara/4517/utilizzo-sala-parrocchia-s-chiara-per-evento-festival-musica-sacra.html",
   "link_anac": null,
-  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
+  "albo": "https://laziocrea.portaletrasparenza.net/it/trasparenza/bandi-di-gara-e-contratti.html",
   "regione": "Lazio",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-3d7dee9a4d4279de",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "descrizione": "",
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Campania - Notizie e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_anac": null,
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
   "segnali": [
    "\\beventi?\\b"
   ],
@@ -367,6 +341,32 @@
   "aperto": true
  },
  {
+  "id": "albo-e932ef019fd154f4",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "descrizione": "",
+  "ente": "Regione Lazio - Avvisi di affidamento",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Lazio - Avvisi di affidamento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_anac": null,
+  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
+  "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-2c17df7fce1ee64e",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -388,6 +388,110 @@
   "regione": "Basilicata",
   "segnali": [
    "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-5e98bcd92e9ad832",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\"",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-73c30030113da1e2",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027”",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-12-03",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-b89853f40086d763",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-29",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-9c00c9593b80e024",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito",
+  "descrizione": "",
+  "ente": "Regione Puglia - Bandi e avvisi",
+  "pubblicato": "2026-09-22",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Puglia - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
+  "link_anac": null,
+  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "cerimoni"
   ],
   "esclusioni": [],
   "aperto": true
@@ -570,110 +674,6 @@
   "regione": "Puglia",
   "segnali": [
    "promozione turistica"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-5e98bcd92e9ad832",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Salute, sport e buona vita 29 dicembre 2026 Avviso \"OPEN CALL GRANDI EVENTI SPORTIVI 2027\"",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/puglia-sportiva/-/avviso-open-call-grandi-eventi-sportivi-2027",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-73c30030113da1e2",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando chiuso Turismo e Cultura 3 dicembre 2026 Open Call “Grandi Eventi - Primavera 2027”",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-12-03",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/turismo/-/open-call-grandi-eventi-primavera-2027-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-b89853f40086d763",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Istituzione e partecipazione 29 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Nomina Vincitori",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-29",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-nomina-vincitor",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-9c00c9593b80e024",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Istituzione e partecipazione 22 settembre 2026 Avviso pubblico di mobilità ai sensi dell' art. 30 del D.LGS. N.165/2001 per N. 5 posizioni lavorative da assegnare alla Direzione Amministrativa del Gabinetto- Servizio CERIMONIALE, PROTOCOLLO E RAPPRESENTANZA ISTITUZIONALE – SEDE DI ROMA - Graduatorie di merito",
-  "descrizione": "",
-  "ente": "Regione Puglia - Bandi e avvisi",
-  "pubblicato": "2026-09-22",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Puglia - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.puglia.it/web/concorsi/-/avviso-pubblico-di-mobilit%C3%A0-ai-sensi-dell-art.-30-del-d.lgs.-n.165-2001-per-n.-5-posizioni-lavorative-da-assegnare-alla-direzione-amministrativa-del-gabinetto-servizio-cerimoniale-protocollo-e-rappresentanza-istituzionale-sede-di-roma-graduatorie-di-",
-  "link_anac": null,
-  "albo": "https://www.regione.puglia.it/bandi-e-avvisi?p_p_id=RicercaNews_INSTANCE_4CYftWJNTppj&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fricerca%2Fnews%2Fnews-list&p_p_cacheability=cacheLevelPage&_RicercaNews_INSTANCE_4CYftWJNTppj_delta=60&_RicercaNews_INSTANCE_4CYftWJNTppj_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "cerimoni"
   ],
   "esclusioni": [],
   "aperto": true

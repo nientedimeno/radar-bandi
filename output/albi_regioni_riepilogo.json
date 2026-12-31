@@ -1,13 +1,13 @@
 {
  "comuni": 1497,
  "albi_letti_bene": 1325,
- "albi_con_poche_righe": 50,
- "albi_vuoti_o_errore": 122,
- "righe_del_settore": 6117,
+ "albi_con_poche_righe": 44,
+ "albi_vuoti_o_errore": 128,
+ "righe_del_settore": 5776,
  "per_dominio": {
   "sito del comune": {
    "comuni": 581,
-   "letti": 487
+   "letti": 488
   },
   "halleyegov (sito del comune)": {
    "comuni": 208,
@@ -31,7 +31,7 @@
   },
   "asmenet.it": {
    "comuni": 49,
-   "letti": 36
+   "letti": 35
   },
   "tinnvision.cloud": {
    "comuni": 49,
@@ -142,5 +142,5 @@
    "letti": 0
   }
  },
- "secondi": 377
+ "secondi": 317
 }
