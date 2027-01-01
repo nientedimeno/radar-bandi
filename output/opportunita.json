@@ -1,75 +1,5 @@
 [
  {
-  "id": "albo-d57ea707e4e0d1dc",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002993 Realizzazione concerto Orchestra Mario Biondi – Avviso Manifestazione d’Interesse finalizzato ad acquisire proposte artistiche e musicali per la realizzazione di un concerto pop: CIG: BE4DDBA740 Determinazioni nr.1531 del 16/12/2026 16/12/2026 31/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-16",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=169973",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "concert",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-31",
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 70,
-   "opportunita": true,
-   "motivo": "Manifestazione d'interesse per proposte artistiche per un concerto pop: occasione aperta"
-  }
- },
- {
-  "id": "albo-b14b240c5868217a",
-  "fonte": "Albo pretorio",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "2026/0002979 OGGETTO: Avviso di indagine di mercato finalizzata ad acquisire manifestazioni di interesse per invito operatori economici a trattativa diretta sul MEPA per l'affidamento di spettacoli pirotecnici nell’ambito delle festività natalizie 2026/2027 (affidamento diretto ai sensi dell’art. 50 comma 1 lettera b) D.Lgs. 36/2023). Determinazioni nr.1517 del 15/12/2026 16/12/2026 31/12/2026",
-  "descrizione": "",
-  "ente": "Comune di Sorrento",
-  "pubblicato": "2026-12-15",
-  "scadenza": "2026-12-31",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Sorrento"
-  ],
-  "lotti": [],
-  "link_documenti": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_dettagli.php?id=169959",
-  "link_anac": null,
-  "albo": "https://servizi.comune.sorrento.na.it/openweb/albo/albo_pretorio.php",
-  "regione": "Campania",
-  "segnali": [
-   "spettacol",
-   "\\bnatal"
-  ],
-  "esclusioni": [],
-  "aperto": true,
-  "visto": "2026-12-31",
-  "ai": {
-   "pertinente": true,
-   "categoria": "spettacolo",
-   "punteggio": 50,
-   "opportunita": true,
-   "motivo": "Indagine di mercato per spettacoli pirotecnici natalizi su MEPA: spettacolo, non tipico del profilo."
-  }
- },
- {
   "id": "albo-c6f215e66d6f7669",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -94,7 +24,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "mista",
@@ -128,7 +58,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",
@@ -188,6 +118,40 @@
   }
  },
  {
+  "id": "albo-fa6631814eadfe4f",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "AVVISO PUBBLICO ESPLORATIVO E MODULISTICA PER LA SELEZIONE DI ENTI DEL TERZO SETTORE (ETS) AI FINI DELLA CO-PROGETTAZIONE (ART. 55 DEL D.LGS. N. 117/2017) DEL PROGETTO «APPRODI DEL MITO: FORUM CULTURA E MEDITERRANEO TRA BORGHI, MARE E SPETTACOLI» (1–14 GIUGNO 2027) PER PARTECIPAZIONE AVVISO PUBBLICO MIC – DGCC «CULTURA NEI PICCOLI COMUNI – EDIZIONE 2 – AZIONE ESTIVA» (DECRETO DIRETTORIALE N. 621 DEL 20/11/2026). A [ALTRO]",
+  "descrizione": "",
+  "ente": "Comune di Centola",
+  "pubblicato": "2026-12-31",
+  "scadenza": "2027-01-07",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Centola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2027-01-01",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 65,
+   "opportunita": true,
+   "motivo": "Avviso esplorativo per co-progettazione di festival culturale con spettacoli a giugno 2027"
+  }
+ },
+ {
   "id": "albo-01beedb1993248e5",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -212,7 +176,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "spettacolo",
@@ -246,7 +210,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "eventi_istituzionali",
@@ -361,6 +325,58 @@
   }
  },
  {
+  "id": "anac-6ef26908-e60d-4101-83dc-455c4e72c9e2",
+  "fonte": "ANAC pubblicita legale",
+  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+  "codice_scheda": "P7_1_3",
+  "titolo": "Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023, per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita - CPV 79952000-2",
+  "descrizione": "Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023, per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita - CPV 79952000-2",
+  "ente": "UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA'",
+  "pubblicato": "2026-12-31T07:00:00.267+00:00",
+  "scadenza": "2027-01-09T10:30:00.000+00:00",
+  "importo": 220000.0,
+  "cig": [
+   "BE8D4EECE8"
+  ],
+  "cpv": [
+   "Servizi di organizzazione di eventi"
+  ],
+  "luoghi": [
+   "ROMA"
+  ],
+  "aggiudicatari": [],
+  "lotti": [
+   {
+    "cig": "BE8D4EECE8",
+    "descrizione": "Lotto 1",
+    "cpv": "Servizi di organizzazione di eventi",
+    "importo": 220000.0,
+    "luogo_istat": "ROMA",
+    "luogo_nuts": "Roma",
+    "termine": "2027-01-09T10:30:00Z",
+    "link": "https://www.acquistinretepa.it/bandi/negoziata/adi/055359d2dabc8c04",
+    "natura": "Servizi",
+    "aggiudicatari": []
+   }
+  ],
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/055359d2dabc8c04",
+  "link_anac": "https://pubblicitalegale.anticorruzione.it/bandi/6ef26908-e60d-4101-83dc-455c4e72c9e2",
+  "regione": "Lazio",
+  "segnali": [
+   "event",
+   "allestiment"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "ai": {
+   "pertinente": true,
+   "categoria": "eventi_istituzionali",
+   "punteggio": 85,
+   "opportunita": true,
+   "motivo": "Accordo quadro per allestimento spazi di maxi eventi istituzionali, CPV organizzazione eventi"
+  }
+ },
+ {
   "id": "albo-06851a8170222c23",
   "fonte": "Albo pretorio",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -385,7 +401,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "mista",
@@ -420,7 +436,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "eventi_istituzionali",
@@ -456,13 +472,81 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "eventi_istituzionali",
    "punteggio": 90,
    "opportunita": true,
    "motivo": "Manifestazione di interesse per organizzazione di eventi natalizi e Carnevale, indagine esplorativa"
+  }
+ },
+ {
+  "id": "albo-877ae45a62805062",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "DELIBERA DI GIUNTA N.124 DEL 31/12/26 AD OGGETTO: AVVISO PUBBLICO DEL MINISTERO DELLA CULTURA «CULTURA NEI PICCOLI COMUNI – EDIZIONE 2, AZIONE ESTIVA» (D.D. DGCC REP. N. 621 DEL 20/11/2026). PARTECIPAZIONE DEL COMUNE DI ALIFE CON IL PROGETTO «FESTIVAL DEI CAMMINI E DEL TURISMO LENTO – ALIFE 2027: LA FRANCIGENA TRA VOLTURNO E MATESE». APPROVAZIONE DELL'AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L'INDIVIDUAZIONE DEI PARTNER E AVVIO DELL'ITER. [Delibere di Giunta]",
+  "descrizione": "",
+  "ente": "Comune di Alife",
+  "pubblicato": "2026-12-31",
+  "scadenza": "2027-01-15",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Alife"
+  ],
+  "lotti": [],
+  "link_documenti": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n00087b&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n00087b&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "festival"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2027-01-01",
+  "ai": {
+   "pertinente": true,
+   "categoria": "mista",
+   "punteggio": 50,
+   "opportunita": true,
+   "motivo": "Manifestazione di interesse per partner di un festival culturale e turistico."
+  }
+ },
+ {
+  "id": "albo-5eacb942b23b8601",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "ESECUZIONE DELIBERAZIONE DI GIUNTA COMUNALE N. 189 DEL 31/12/2026 — APPROVAZIONE AVVISO PUBBLICO ESPLORATIVO E MODULISTICA PER LA SELEZIONE DI ENTI DEL TERZO SETTORE (ETS) AI FINI DELLA CO-PROGETTAZIONE (ART. 55 DEL D.LGS. N. 117/2017) DEL PROGETTO «APPRODI DEL MITO: FORUM CULTURA E MEDITERRANEO TRA BORGHI, MARE E SPETTACOLI» (1–14 GIUGNO 2027), AVVISO PUBBLICO MIC – DGCC «CULTURA NEI PICCOLI COMUNI – EDIZIONE 2 – AZIONE ESTIVA» (DECRETO DIRETTORIALE N. 621 DEL 20/11/2026). (DETERMINE/2026/852/31-12-2026)(PROVVEDITORATO - 384) [DETERMINAZIONI]",
+  "descrizione": "",
+  "ente": "Comune di Centola",
+  "pubblicato": "2026-12-31",
+  "scadenza": "2027-01-15",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Centola"
+  ],
+  "lotti": [],
+  "link_documenti": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "link_anac": null,
+  "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n38261&w3cbt=S",
+  "regione": "Campania",
+  "segnali": [
+   "spettacol"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2027-01-01",
+  "ai": {
+   "pertinente": true,
+   "categoria": "festival_spettacolo",
+   "punteggio": 60,
+   "opportunita": true,
+   "motivo": "Determina che approva l'avviso esplorativo per il festival con spettacoli 2027"
   }
  },
  {
@@ -568,6 +652,34 @@
    "opportunita": true,
    "motivo": "Operation ed event management per partecipazione italiana a Expo, gara aperta."
   }
+ },
+ {
+  "id": "albo-ca2b5382e12c1ab8",
+  "fonte": "Albo pretorio",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Pubblicazione n. 1566 Esecuzione delibera di G.C. n. 82/2026 - Approvazione programma delle manifestazioni estive \"Illumina la notte Sapori sotto le Stelle\"- direttive - Impegno spesa ed affidamento per servizio noleggio di attrezzature audio, luci, video e strutture necessarie alla realizzazione del progetto - CUP J64H26000660005 Mittente: SETT. SERVIZI AL PUBBL. E POLITICO AMMINISTRATIVI Tipo: DETERMINA Atto n. 243 del 28-12-2026",
+  "descrizione": "",
+  "ente": "Comune di San Martino Valle Caudina",
+  "pubblicato": "2026-12-28",
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "San Martino Valle Caudina"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.comune.sanmartinovallecaudina.av.it/redirect.html?F=MC09",
+  "link_anac": null,
+  "albo": "https://www.comune.sanmartinovallecaudina.av.it/redirect.html?F=MC09",
+  "regione": "Campania",
+  "segnali": [
+   "manifestazioni? (culturali|natalizi|estiv|turistic|ricreativ)"
+  ],
+  "esclusioni": [],
+  "aperto": true,
+  "visto": "2027-01-01",
+  "ai": null
  },
  {
   "id": "albo-50c3a4f0520a8bfe",
@@ -697,7 +809,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "animazione_intrattenimento",
@@ -768,7 +880,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "mista",
@@ -802,7 +914,7 @@
   ],
   "esclusioni": [],
   "aperto": true,
-  "visto": "2026-12-31",
+  "visto": "2027-01-01",
   "ai": {
    "pertinente": true,
    "categoria": "festival_spettacolo",
