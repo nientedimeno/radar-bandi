@@ -1,5 +1,31 @@
 [
  {
+  "id": "albo-3d7dee9a4d4279de",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
+  "descrizione": "",
+  "ente": "Regione Campania - Notizie e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2027-02-26",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Campania - Notizie e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
+  "link_anac": null,
+  "albo": "https://www.regione.campania.it/",
+  "regione": "Campania",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-d89f27f1b7d2ea80",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -130,113 +156,6 @@
   "aperto": true
  },
  {
-  "id": "albo-3d7dee9a4d4279de",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura e turismo 29/12/2026 Avviso pubblico di manifestazione di interesse per la partecipazione a ITALY FOR WEDDINGS – THE EVENT 2027 L' evento dedicato al segmento destination wedding / lusso si svolgerà a Napoli dal 23 al 26 febbraio 2027 Leggi di più",
-  "descrizione": "",
-  "ente": "Regione Campania - Notizie e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2027-02-26",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Regione Campania - Notizie e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.regione.campania.it/aree-tematiche/cultura-turismo",
-  "link_anac": null,
-  "albo": "https://www.regione.campania.it/",
-  "regione": "Campania",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-ce3c037f4a943584",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Festival musicali pugliesi",
-  "descrizione": "",
-  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
-  "pubblicato": null,
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://www.pugliasounds.it/festival/",
-  "link_anac": null,
-  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
-  "regione": "Puglia",
-  "segnali": [
-   "festival",
-   "musical"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
   "id": "albo-b6102fbe49369512",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -289,131 +208,82 @@
   "aperto": true
  },
  {
-  "id": "albo-e932ef019fd154f4",
+  "id": "albo-ce3c037f4a943584",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "titolo": "Festival musicali pugliesi",
   "descrizione": "",
-  "ente": "Regione Lazio - Avvisi di affidamento",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
   "pubblicato": null,
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Lazio - Avvisi di affidamento"
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_documenti": "https://www.pugliasounds.it/festival/",
   "link_anac": null,
-  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
-  "regione": "Lazio",
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
+  "regione": "Puglia",
   "segnali": [
-   "\\beventi?\\b"
+   "festival",
+   "musical"
   ],
   "esclusioni": [],
   "aperto": true
  },
  {
-  "id": "albo-99fcf5ceb9dae5c6",
+  "id": "albo-ce3c037f4a943584",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando di gara pubblicato il 07 maggio 2026 ACCORDO COESIONE/POC 2021-2027 (2° SEM 2026) OPEN CALL GRANDI EVENTI SEZIONE TURISMO E INTERNAZIONALIZZAZIONE. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
+  "titolo": "Festival musicali pugliesi",
   "descrizione": "",
-  "ente": "Pugliapromozione - Bandi e avvisi",
-  "pubblicato": "2026-05-07",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Pugliapromozione - Bandi e avvisi"
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6908903/open-call-grandi-eventi-secondo-semestre-2026--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
+  "link_documenti": "https://www.pugliasounds.it/festival/",
   "link_anac": null,
-  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
   "regione": "Puglia",
   "segnali": [
-   "\\beventi?\\b"
+   "festival",
+   "musical"
   ],
   "esclusioni": [],
   "aperto": true
  },
  {
-  "id": "albo-0ac57d56df52b226",
+  "id": "albo-ce3c037f4a943584",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando di gara pubblicato il 30 aprile 2026 ACCORDO COESIONE/POC 2021-2027 (1° SEM 2026) OPEN CALL GRANDI EVENTI DIPARTIMENTO TURISMO-CULTURA. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
+  "titolo": "Festival musicali pugliesi",
   "descrizione": "",
-  "ente": "Pugliapromozione - Bandi e avvisi",
-  "pubblicato": "2026-04-30",
+  "ente": "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi",
+  "pubblicato": null,
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Pugliapromozione - Bandi e avvisi"
+   "Puglia Sounds (Teatro Pubblico Pugliese) - Avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/7002971/accordo-coesione-poc-2021-2027-1%C2%B0-sem-2026-open-call-grandi-eventi-dipartimento-turismo-cultura--affidamenti-in-regime-di-esclusivita-per-la-comunicazione-e-promozione-del-brand-puglia-di-a-re-t--pugliapromozione",
+  "link_documenti": "https://www.pugliasounds.it/festival/",
   "link_anac": null,
-  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "albo": "https://www.pugliasounds.it/avvisi-pubblici/",
   "regione": "Puglia",
   "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-150767ec62975c87",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando di gara pubblicato il 17 marzo 2026 OPEN CALL GRANDI EVENTI SPORTIVI SEZIONE BILANCIO DELLA SALUTE E DELLO SPORT. AFFIDAMENTO PER LA FORNITURA DI SERVIZI DI COMUNICAZIONE PUBBLICITARIA IN REGIME DI ESCLUSIVITÀ, AI SENSI DELL’ART. 76, COMMA 2, LETT. B), N. 3 DEL D.LGS N. 36/2023 DI A.RE.T. PUGLIAPROMOZIONE",
-  "descrizione": "",
-  "ente": "Pugliapromozione - Bandi e avvisi",
-  "pubblicato": "2026-03-17",
-  "scadenza": null,
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pugliapromozione - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6736269/open-call-grandi-eventi-sportivi--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
-  "link_anac": null,
-  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "\\beventi?\\b"
-  ],
-  "esclusioni": [],
-  "aperto": true
- },
- {
-  "id": "albo-d967a3133a3219cf",
-  "fonte": "Portale regionale",
-  "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bando di gara pubblicato il 19 gennaio 2026 SERVIZI DI COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA E PARTECIPAZIONE ALL’EVENTO INTERNAZIONALE DI PROMOZIONE TURISTICA “TRUE NEW YORK 27-30 GENNAIO 2026 E VALLE D’ITRIA 12-14 APRILE 2026”",
-  "descrizione": "",
-  "ente": "Pugliapromozione - Bandi e avvisi",
-  "pubblicato": "2026-01-19",
-  "scadenza": "2026-04-14",
-  "importo": null,
-  "cig": [],
-  "cpv": [],
-  "luoghi": [
-   "Pugliapromozione - Bandi e avvisi"
-  ],
-  "lotti": [],
-  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6611096/servizi-di-comunicazione-e-promozione-del-brand-puglia-e-partecipazione-all-evento-internazionale-di-promozione-turistica-true-new-york-27-30-gennaio-2026-e-valle-d-itria-12-14-aprile-2026-",
-  "link_anac": null,
-  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
-  "regione": "Puglia",
-  "segnali": [
-   "promozione turistica"
+   "festival",
+   "musical"
   ],
   "esclusioni": [],
   "aperto": true
@@ -523,6 +393,136 @@
   "aperto": true
  },
  {
+  "id": "albo-e932ef019fd154f4",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "POC Lazio 2014/2020. Progetto A0097E0027. Affidamento in house, ex art. 7 del D.lgs. 36/2023, a Lazio Innova S.p.A. dei servizi di organizzazione eventi CIG: BD57904CFE",
+  "descrizione": "",
+  "ente": "Regione Lazio - Avvisi di affidamento",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Lazio - Avvisi di affidamento"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento/3935",
+  "link_anac": null,
+  "albo": "https://www.regione.lazio.it/amministrazione-trasparente/atti-procedure-affidamento",
+  "regione": "Lazio",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-adcb755de0b422b8",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Cultura, Turismo ed Eventi",
+  "descrizione": "",
+  "ente": "Regione Calabria - Bandi altre amministrazioni",
+  "pubblicato": null,
+  "scadenza": null,
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Calabria - Bandi altre amministrazioni"
+  ],
+  "lotti": [],
+  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
+  "link_anac": null,
+  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
+  "regione": "Calabria",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-d883edbd348fed02",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Danni da mucillagine, Imprudente: 690mila euro alle imprese della pesca e dell'acquacoltura abruzzese | Danni da mucillagine, Imprudente: 690mila euro alle imprese della pesca e dell'acquacoltura abruzzese roberto.alfatti Ven, 1 Gen 2027 - 11:48 «Si tratta di un risultato importante, che testimonia l'attenzione della Regione Abruzzo verso il comparto della pesca e dell'acquacoltura. Abbiamo lavorato per ottenere il riconoscimento dei danni e attivare le misure di sostegno necessarie a dare una risposta concreta alle imprese colpite», dichiara il vicepresidente della Giunta regionale e assessor",
+  "descrizione": "",
+  "ente": "Regione Abruzzo - Novita e avvisi",
+  "pubblicato": "2027-01-01",
+  "scadenza": "2027-01-01",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Abruzzo - Novita e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.regione.abruzzo.it/notizie/danni-da-mucillagine-imprudente-690mila-euro-alle-imprese-della-pesca-e-dell-acquacoltura-abruzzese",
+  "link_anac": null,
+  "albo": "https://www.regione.abruzzo.it/rss.xml",
+  "regione": "Abruzzo",
+  "segnali": [
+   "estate (in|a|20)"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-44fc68e562650668",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Giunta: i provvedimenti adottati nella seduta del 29 dicembre | Giunta: i provvedimenti adottati nella seduta del 29 dicembre nello.simonelli Mer, 30 Dic 2026 - 14:59 La Giunta regionale, riunitasi in seduta straordinaria martedì 29 dicembre, ha approvato i seguenti provvedimenti. Su proposta del presidente Marco Marsilio , la Giunta ha aggiornato il Piano di attuazione del Fondo sociale europeo Plus 2021-2027, recependo la decisione della Commissione europea relativa alla riprogrammazione, incrementando di 45,4 milioni di euro le dotazioni dei seguenti interventi: 22 milioni di euro per il di",
+  "descrizione": "",
+  "ente": "Regione Abruzzo - Novita e avvisi",
+  "pubblicato": "2026-12-30",
+  "scadenza": "2027-12-31",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Abruzzo - Novita e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.regione.abruzzo.it/notizie/giunta-i-provvedimenti-del-29-dicembre",
+  "link_anac": null,
+  "albo": "https://www.regione.abruzzo.it/rss.xml",
+  "regione": "Abruzzo",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-1dd9c4370c51ebad",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo | Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo nello.simonelli Mar, 29 Dic 2026 - 17:56 “Con un emendamento alla manovra di bilancio prevediamo l’istituzione di un fondo da oltre 45 milioni di euro per finanziare, nel corso del 2027, interventi ed iniziative di particolare rilevanza per il territorio abruzzese. Una scelta che individua priorità precise, con particolare attenzione alle famiglie, ai giovani, alle persone più fragili e allo sviluppo economico e sociale della nostra reg",
+  "descrizione": "",
+  "ente": "Regione Abruzzo - Novita e avvisi",
+  "pubblicato": "2026-12-29",
+  "scadenza": "2026-12-29",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Regione Abruzzo - Novita e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "http://www.regione.abruzzo.it/notizie/bilancio-quaglieri-oltre-45-milioni-gli-interventi-strategici-abruzzo",
+  "link_anac": null,
+  "albo": "https://www.regione.abruzzo.it/rss.xml",
+  "regione": "Abruzzo",
+  "segnali": [
+   "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
   "id": "albo-2c17df7fce1ee64e",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
@@ -627,25 +627,25 @@
   "aperto": true
  },
  {
-  "id": "albo-adcb755de0b422b8",
+  "id": "albo-99fcf5ceb9dae5c6",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Cultura, Turismo ed Eventi",
+  "titolo": "Bando di gara pubblicato il 07 maggio 2026 ACCORDO COESIONE/POC 2021-2027 (2° SEM 2026) OPEN CALL GRANDI EVENTI SEZIONE TURISMO E INTERNAZIONALIZZAZIONE. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
   "descrizione": "",
-  "ente": "Regione Calabria - Bandi altre amministrazioni",
-  "pubblicato": null,
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-05-07",
   "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Calabria - Bandi altre amministrazioni"
+   "Pugliapromozione - Bandi e avvisi"
   ],
   "lotti": [],
-  "link_documenti": "https://www.regione.calabria.it/cultura-turismo-ed-eventi/",
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6908903/open-call-grandi-eventi-secondo-semestre-2026--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
   "link_anac": null,
-  "albo": "https://www.regione.calabria.it/bandi-altre-amministrazioni/",
-  "regione": "Calabria",
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
   "segnali": [
    "\\beventi?\\b"
   ],
@@ -653,25 +653,25 @@
   "aperto": true
  },
  {
-  "id": "albo-44fc68e562650668",
+  "id": "albo-0ac57d56df52b226",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Giunta: i provvedimenti adottati nella seduta del 29 dicembre | Giunta: i provvedimenti adottati nella seduta del 29 dicembre nello.simonelli Mer, 30 Dic 2026 - 14:59 La Giunta regionale, riunitasi in seduta straordinaria martedì 29 dicembre, ha approvato i seguenti provvedimenti. Su proposta del presidente Marco Marsilio , la Giunta ha aggiornato il Piano di attuazione del Fondo sociale europeo Plus 2021-2027, recependo la decisione della Commissione europea relativa alla riprogrammazione, incrementando di 45,4 milioni di euro le dotazioni dei seguenti interventi: 22 milioni di euro per il di",
+  "titolo": "Bando di gara pubblicato il 30 aprile 2026 ACCORDO COESIONE/POC 2021-2027 (1° SEM 2026) OPEN CALL GRANDI EVENTI DIPARTIMENTO TURISMO-CULTURA. AFFIDAMENTI IN REGIME DI ESCLUSIVITA' PER LA COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA DI A.RE.T. PUGLIAPROMOZIONE",
   "descrizione": "",
-  "ente": "Regione Abruzzo - Novita e avvisi",
-  "pubblicato": "2026-12-30",
-  "scadenza": "2027-12-31",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-04-30",
+  "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Abruzzo - Novita e avvisi"
+   "Pugliapromozione - Bandi e avvisi"
   ],
   "lotti": [],
-  "link_documenti": "http://www.regione.abruzzo.it/notizie/giunta-i-provvedimenti-del-29-dicembre",
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/7002971/accordo-coesione-poc-2021-2027-1%C2%B0-sem-2026-open-call-grandi-eventi-dipartimento-turismo-cultura--affidamenti-in-regime-di-esclusivita-per-la-comunicazione-e-promozione-del-brand-puglia-di-a-re-t--pugliapromozione",
   "link_anac": null,
-  "albo": "https://www.regione.abruzzo.it/rss.xml",
-  "regione": "Abruzzo",
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
   "segnali": [
    "\\beventi?\\b"
   ],
@@ -679,27 +679,53 @@
   "aperto": true
  },
  {
-  "id": "albo-1dd9c4370c51ebad",
+  "id": "albo-150767ec62975c87",
   "fonte": "Portale regionale",
   "tipologia": "ATTO_ALBO_PRETORIO",
-  "titolo": "Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo | Bilancio: Quaglieri, oltre 45 milioni per gli interventi strategici in Abruzzo nello.simonelli Mar, 29 Dic 2026 - 17:56 “Con un emendamento alla manovra di bilancio prevediamo l’istituzione di un fondo da oltre 45 milioni di euro per finanziare, nel corso del 2027, interventi ed iniziative di particolare rilevanza per il territorio abruzzese. Una scelta che individua priorità precise, con particolare attenzione alle famiglie, ai giovani, alle persone più fragili e allo sviluppo economico e sociale della nostra reg",
+  "titolo": "Bando di gara pubblicato il 17 marzo 2026 OPEN CALL GRANDI EVENTI SPORTIVI SEZIONE BILANCIO DELLA SALUTE E DELLO SPORT. AFFIDAMENTO PER LA FORNITURA DI SERVIZI DI COMUNICAZIONE PUBBLICITARIA IN REGIME DI ESCLUSIVITÀ, AI SENSI DELL’ART. 76, COMMA 2, LETT. B), N. 3 DEL D.LGS N. 36/2023 DI A.RE.T. PUGLIAPROMOZIONE",
   "descrizione": "",
-  "ente": "Regione Abruzzo - Novita e avvisi",
-  "pubblicato": "2026-12-29",
-  "scadenza": "2026-12-29",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-03-17",
+  "scadenza": null,
   "importo": null,
   "cig": [],
   "cpv": [],
   "luoghi": [
-   "Regione Abruzzo - Novita e avvisi"
+   "Pugliapromozione - Bandi e avvisi"
   ],
   "lotti": [],
-  "link_documenti": "http://www.regione.abruzzo.it/notizie/bilancio-quaglieri-oltre-45-milioni-gli-interventi-strategici-abruzzo",
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6736269/open-call-grandi-eventi-sportivi--affidamento-per-la-fornitura-di-servizi-di-comunicazione-pubblicitaria-in-regime-di-esclusivit%C3%80-ai-sensi-dell-art--76-comma-2-lett--b-n--3-del-d-lgs-n--36-2023",
   "link_anac": null,
-  "albo": "https://www.regione.abruzzo.it/rss.xml",
-  "regione": "Abruzzo",
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
   "segnali": [
    "\\beventi?\\b"
+  ],
+  "esclusioni": [],
+  "aperto": true
+ },
+ {
+  "id": "albo-d967a3133a3219cf",
+  "fonte": "Portale regionale",
+  "tipologia": "ATTO_ALBO_PRETORIO",
+  "titolo": "Bando di gara pubblicato il 19 gennaio 2026 SERVIZI DI COMUNICAZIONE E PROMOZIONE DEL BRAND PUGLIA E PARTECIPAZIONE ALL’EVENTO INTERNAZIONALE DI PROMOZIONE TURISTICA “TRUE NEW YORK 27-30 GENNAIO 2026 E VALLE D’ITRIA 12-14 APRILE 2026”",
+  "descrizione": "",
+  "ente": "Pugliapromozione - Bandi e avvisi",
+  "pubblicato": "2026-01-19",
+  "scadenza": "2026-04-14",
+  "importo": null,
+  "cig": [],
+  "cpv": [],
+  "luoghi": [
+   "Pugliapromozione - Bandi e avvisi"
+  ],
+  "lotti": [],
+  "link_documenti": "https://aret.regione.puglia.it/bandi-e-avvisi/dettaglio/-/asset_publisher/jhLefOyx4KOq/content/id/6611096/servizi-di-comunicazione-e-promozione-del-brand-puglia-e-partecipazione-all-evento-internazionale-di-promozione-turistica-true-new-york-27-30-gennaio-2026-e-valle-d-itria-12-14-aprile-2026-",
+  "link_anac": null,
+  "albo": "https://aret.regione.puglia.it/bandi-e-avvisi?p_p_id=com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=search&p_p_cacheability=cacheLevelPage&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_delta=40&_com_minsait_assetsearch_AssetSearchPortlet_INSTANCE_NPpoInPLEH2N_cur=1",
+  "regione": "Puglia",
+  "segnali": [
+   "promozione turistica"
   ],
   "esclusioni": [],
   "aperto": true
